@@ -1,5 +1,11 @@
 var NAVTREEINDEX174 =
 {
+"pprz__geodetic__float_8h_source.html":[9,0,1,0,4,15],
+"pprz__geodetic__int_8c.html":[9,0,1,0,4,16],
+"pprz__geodetic__int_8c_source.html":[9,0,1,0,4,16],
+"pprz__geodetic__int_8h.html":[9,0,1,0,4,17],
+"pprz__geodetic__int_8h_source.html":[9,0,1,0,4,17],
+"pprz__geodetic__utm_8h.html":[9,0,1,0,4,18],
 "pprz__geodetic__utm_8h_source.html":[9,0,1,0,4,18],
 "pprz__geodetic__wgs84_8h.html":[9,0,1,0,4,19],
 "pprz__geodetic__wgs84_8h_source.html":[9,0,1,0,4,19],
@@ -243,11 +249,5 @@ var NAVTREEINDEX174 =
 "pump__control_8c.html#a90324c2575a0619a3d1cba05e711d182":[9,0,1,0,6,54,0,2],
 "pump__control_8c.html#a947188865c051a8ee4e661b49fa84cf6":[9,0,1,0,6,54,0,9],
 "pump__control_8c.html#aa8579390a6cf4f76cbc3983a027fdccc":[9,0,1,0,6,54,0,4],
-"pump__control_8c.html#abae46a64a896d5a2322cf6ed51cf790a":[9,0,1,0,6,54,0,8],
-"pump__control_8c.html#abd2eed9d21325682d7b568db5264ec55":[9,0,1,0,6,54,0,16],
-"pump__control_8c.html#ad26b344aecdc7307b08d95319567eaac":[9,0,1,0,6,54,0,17],
-"pump__control_8c.html#ae8b5942668d7346e1cb00a97e1244b6f":[9,0,1,0,6,54,0,0,0],
-"pump__control_8c.html#aee94ea4468551ee0a52e8a7dc0bf60f8":[9,0,1,0,6,54,0,5],
-"pump__control_8c.html#structPumpControl":[9,0,1,0,6,54,0,0],
-"pump__control_8c_source.html":[9,0,1,0,6,54,0]
+"pump__control_8c.html#abae46a64a896d5a2322cf6ed51cf790a":[9,0,1,0,6,54,0,8]
 };

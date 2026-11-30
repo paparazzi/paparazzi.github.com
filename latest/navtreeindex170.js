@@ -1,5 +1,11 @@
 var NAVTREEINDEX170 =
 {
+"paparazzi_messages.html#MODULE_SPECIFIC_UP":[2,1,61],
+"paparazzi_messages.html#MOTOR_MIXING":[2,0,96],
+"paparazzi_messages.html#MOVE_WAYPOINT":[2,2,20],
+"paparazzi_messages.html#MOVE_WP":[2,1,1],
+"paparazzi_messages.html#MPPT":[2,0,47],
+"paparazzi_messages.html#MULTIGAZE_METERS":[2,0,93],
 "paparazzi_messages.html#NAVIGATION":[2,0,8],
 "paparazzi_messages.html#NAVIGATION_REF":[2,0,7],
 "paparazzi_messages.html#NAV_STATUS":[2,2,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX170 =
 "pca9685__i2c_8c.html#a52816310acaf462d02b745a50686483e":[9,0,1,0,6,52,0,66],
 "pca9685__i2c_8c.html#a5542edaf217dbdc49b2a588419908f18":[9,0,1,0,6,52,0,90],
 "pca9685__i2c_8c.html#a56a20271cec17179fc5a8bdef8b1e060":[9,0,1,0,6,52,0,79],
-"pca9685__i2c_8c.html#a5d557232e42f13d3a3dbbfbcb74c30f5":[9,0,1,0,6,52,0,68],
-"pca9685__i2c_8c.html#a66d0189e59d10ea51da415aa3f9481f9":[9,0,1,0,6,52,0,2],
-"pca9685__i2c_8c.html#a674d9f9666ad2bec45dc8bb52970069c":[9,0,1,0,6,52,0,58],
-"pca9685__i2c_8c.html#a6882e1c71a7a8c68a41ec6a417fc56fe":[9,0,1,0,6,52,0,50],
-"pca9685__i2c_8c.html#a6d61c6bfb3607df95b11349456857f2a":[9,0,1,0,6,52,0,5],
-"pca9685__i2c_8c.html#a6f73554a13cfeaed67787c049a4acda2":[9,0,1,0,6,52,0,74],
-"pca9685__i2c_8c.html#a6fa37545b323496b1bbf0a818f6b305f":[9,0,1,0,6,52,0,61]
+"pca9685__i2c_8c.html#a5d557232e42f13d3a3dbbfbcb74c30f5":[9,0,1,0,6,52,0,68]
 };

@@ -7,6 +7,8 @@ var nps__main_8h_structNpsMain =
     [ "fg_port_in", "nps__main_8h.html#a43dbd142fc8e450da5d6078fb09799cd", null ],
     [ "fg_time_offset", "nps__main_8h.html#ad8a78b460395201176c833c18e16992a", null ],
     [ "host_time_factor", "nps__main_8h.html#a6bb2995b72c8441d79ca14c4b5c0617e", null ],
+    [ "initial_pos_enu", "nps__main_8h.html#a421bdb20f923a354bbf4284ce83e1a5d", null ],
+    [ "initial_pos_lla", "nps__main_8h.html#a67367815cd78d24b44c3c52ddb988bb1", null ],
     [ "ivy_bus", "nps__main_8h.html#a93f3dc2550ba26ec5e095e1e3584d514", null ],
     [ "js_dev", "nps__main_8h.html#a0f484b4f4de43cc143a5875e86f59509", null ],
     [ "nodisplay", "nps__main_8h.html#a68aed38f06b7c11c3ee04855d0ba910a", null ],

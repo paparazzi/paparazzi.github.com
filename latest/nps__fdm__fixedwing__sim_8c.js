@@ -28,6 +28,7 @@ var nps__fdm__fixedwing__sim_8c =
     [ "nps_fdm_set_turbulence", "nps__fdm__fixedwing__sim_8c.html#ac07a0f8dffd889c21a81979e521a8d97", null ],
     [ "nps_fdm_set_wind", "nps__fdm__fixedwing__sim_8c.html#ae4550df0adab6dedcc57ae3d67205479", null ],
     [ "nps_fdm_set_wind_ned", "nps__fdm__fixedwing__sim_8c.html#a05c90019f11f90f6855e9b0c3224b4a3", null ],
+    [ "earth_radius", "nps__fdm__fixedwing__sim_8c.html#ab3d01be77ad902d3512d82a146ce149b", null ],
     [ "fdm", "nps__fdm__fixedwing__sim_8c.html#ae64a4e3a8d8202a279b0d36c7a415c84", null ],
     [ "ltpdef", "nps__fdm__fixedwing__sim_8c.html#af8e3cbce42455407e0f3461515ee62b2", null ],
     [ "sim_state", "nps__fdm__fixedwing__sim_8c.html#a6db935c97912708094755adf1debe9ba", null ]

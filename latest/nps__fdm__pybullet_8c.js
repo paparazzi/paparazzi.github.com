@@ -24,6 +24,7 @@ var nps__fdm__pybullet_8c =
     [ "py_check_status", "nps__fdm__pybullet_8c.html#ad7e507a71c4e68632586cf20071c69bf", null ],
     [ "python_init", "nps__fdm__pybullet_8c.html#a0ece8bc37dcf7241f7bc02f721c5c304", null ],
     [ "bullet_fdm", "nps__fdm__pybullet_8c.html#a53b805debf8775d9240ca8a6243fbb73", null ],
+    [ "earth_radius", "nps__fdm__pybullet_8c.html#ab3d01be77ad902d3512d82a146ce149b", null ],
     [ "fdm", "nps__fdm__pybullet_8c.html#ae64a4e3a8d8202a279b0d36c7a415c84", null ],
     [ "fdm_module", "nps__fdm__pybullet_8c.html#a6a00011a8d0de08c5be1f7d90946ac01", null ],
     [ "ltpdef", "nps__fdm__pybullet_8c.html#af8e3cbce42455407e0f3461515ee62b2", null ],
