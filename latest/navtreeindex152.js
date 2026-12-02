@@ -1,5 +1,6 @@
 var NAVTREEINDEX152 =
 {
+"nav__spiral__3D_8c.html#structNavSpiral3D":[9,0,1,0,6,47,58,0],
 "nav__spiral__3D_8c_source.html":[9,0,1,0,6,47,58],
 "nav__spiral__3D_8h.html":[9,0,1,0,6,47,59],
 "nav__spiral__3D_8h.html#a0673e7f58847806553b010453d197ca9":[9,0,1,0,6,47,59,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX152 =
 "nav__survey__polygon_8h.html#a4fe064564422de204527a0bee34c3434":[9,0,1,0,6,47,69,0,9],
 "nav__survey__polygon_8h.html#a53893dfd0d2633d82a97fead695aaa11":[9,0,1,0,6,47,69,0,14],
 "nav__survey__polygon_8h.html#a5a927158af0ad8bdeaff816e925a801e":[9,0,1,0,6,47,69,0,16],
-"nav__survey__polygon_8h.html#a73c8efd6c876dec2a786bbefe3cdebf5":[9,0,1,0,6,47,69,0,18],
-"nav__survey__polygon_8h.html#a7d0abb2e1508266e640878a19ed4db4f":[9,0,1,0,6,47,69,0,1]
+"nav__survey__polygon_8h.html#a73c8efd6c876dec2a786bbefe3cdebf5":[9,0,1,0,6,47,69,0,18]
 };

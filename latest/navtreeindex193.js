@@ -1,5 +1,6 @@
 var NAVTREEINDEX193 =
 {
+"rover__guidance_8h.html":[9,0,1,0,3,2,0,1],
 "rover__guidance_8h.html#a13fc097c3e6cd95ef10a4114f44f59fe":[9,0,1,0,3,2,0,1,1,2],
 "rover__guidance_8h.html#a1c5d14152545935d78448eae5d0a6b6d":[9,0,1,0,3,2,0,1,7],
 "rover__guidance_8h.html#a1c6cd7480cfe9a75080ac440144d60ca":[9,0,1,0,3,2,0,1,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX193 =
 "rssi_8h.html#a5dde64a283e85d2249ce9a8ec8ac494b":[9,0,1,0,6,46,12,0,0],
 "rssi_8h.html#a8525f713d3364a389ae96aced974e7f3":[9,0,1,0,6,46,12,7],
 "rssi_8h.html#a919690aaad3f7fefd2914a243294db59":[9,0,1,0,6,46,12,2],
-"rssi_8h.html#ad63506dd44ca6d130f519dae09a5b0e0":[9,0,1,0,6,46,12,5],
-"rssi_8h.html#adc960214e5a68957566004da4eba9eb2":[9,0,1,0,6,46,12,0,2]
+"rssi_8h.html#ad63506dd44ca6d130f519dae09a5b0e0":[9,0,1,0,6,46,12,5]
 };

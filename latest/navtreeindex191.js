@@ -1,5 +1,6 @@
 var NAVTREEINDEX191 =
 {
+"rotorcraft_2navigation_8c.html#a814c422380851a898590223433bc30e2":[9,0,1,0,3,1,20,6],
 "rotorcraft_2navigation_8c.html#a83611f5ef79754968abca36d8dbaf599":[9,0,1,0,3,1,20,20],
 "rotorcraft_2navigation_8c.html#a886b61a67281687fc4c33ce0fcbe85a7":[9,0,1,0,3,1,20,0],
 "rotorcraft_2navigation_8c.html#a971e6f38a6bce32fe9f78f676dccb587":[9,0,1,0,3,1,20,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX191 =
 "rotwing__state_8h.html#a145d4cb1e54adfb1a4651a53b55762ef":[9,0,1,0,6,61,1,4],
 "rotwing__state_8h.html#a193394bc5b357951cc100d7c10f252be":[9,0,1,0,6,61,1,10],
 "rotwing__state_8h.html#a1dfd1ae14592bb5b252398a74be1067c":[9,0,1,0,6,61,1,3,2],
-"rotwing__state_8h.html#a30542483ba57bd35dcf9ae681646c15a":[9,0,1,0,6,61,1,1,18],
-"rotwing__state_8h.html#a384cb1c416a3c27fff8645b2bd4fe3c4":[9,0,1,0,6,61,1,1,8]
+"rotwing__state_8h.html#a30542483ba57bd35dcf9ae681646c15a":[9,0,1,0,6,61,1,1,18]
 };

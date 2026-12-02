@@ -1,5 +1,6 @@
 var NAVTREEINDEX140 =
 {
+"modules_2ins_2ins__arduimu__basic_8c.html#a539730afad5660e5a0f9785ef8c2107d":[9,0,1,0,6,37,14,2],
 "modules_2ins_2ins__arduimu__basic_8c.html#a5a51d08f24d0844a38d7226509de72f6":[9,0,1,0,6,37,14,0],
 "modules_2ins_2ins__arduimu__basic_8c.html#a6f80e69d733254b945f208647409073f":[9,0,1,0,6,37,14,9],
 "modules_2ins_2ins__arduimu__basic_8c.html#a70b61a4232cbf0e9acbde8d9b62ce1c5":[9,0,1,0,6,37,14,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX140 =
 "mpu60x0__i2c_8h.html#unionMpu60x0__I2c_8data__accel":[9,0,1,0,7,101,1],
 "mpu60x0__i2c_8h.html#unionMpu60x0__I2c_8data__rates":[9,0,1,0,7,101,2],
 "mpu60x0__i2c_8h_source.html":[9,0,1,0,7,101],
-"mpu60x0__regs_8h.html":[9,0,1,0,7,102],
-"mpu60x0__regs_8h.html#a013de3f9f2adc6db252ae7f4ae379d7e":[9,0,1,0,7,102,69]
+"mpu60x0__regs_8h.html":[9,0,1,0,7,102]
 };

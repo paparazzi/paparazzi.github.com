@@ -22,6 +22,7 @@ var imu_8c =
     [ "IMU_MAG_Z_SIGN", "imu_8c.html#a8612bd2fe2f927e8f283a9a8e60010f5", null ],
     [ "IMU_RATE_EST_ALPHA", "imu_8c.html#a8f639f7704ecb6f4c2b51e333ab74491", null ],
     [ "IMU_RATE_EST_BOUND", "imu_8c.html#a018d170f59c22818a90d420520c21efb", null ],
+    [ "IMU_RATE_EST_INFO", "imu_8c.html#a7da401048c508e5cd14991d7bb94b164", null ],
     [ "IMU_RATE_EST_JITTER", "imu_8c.html#a8c74d81c9fecdfa7b6bdd64455aadd55", null ],
     [ "IMU_RATE_EST_REPORT", "imu_8c.html#a1c334b07344db28819a7df64670a4be9", null ],
     [ "IMU_RATE_EST_WINDOW", "imu_8c.html#a1e18ac9e0ebcedbb4b472fa77f81b291", null ],

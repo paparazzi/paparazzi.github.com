@@ -1,5 +1,6 @@
 var NAVTREEINDEX139 =
 {
+"module__wind_gfi.html#functions__wind_gfi":[1,309,1],
 "module__wind_gfi.html#module_load_example__wind_gfi":[1,309,0],
 "module__wind_gfi.html#module_xml__wind_gfi":[1,309,1,0],
 "module__windturbine.html":[1,310],
@@ -248,6 +249,5 @@ var NAVTREEINDEX139 =
 "modules_2ins_2ins__arduimu_8c_source.html":[9,0,1,0,6,37,12],
 "modules_2ins_2ins__arduimu__basic_8c.html":[9,0,1,0,6,37,14],
 "modules_2ins_2ins__arduimu__basic_8c.html#a0156f6669675c216bbcb413ea1879960":[9,0,1,0,6,37,14,8],
-"modules_2ins_2ins__arduimu__basic_8c.html#a3f8fc29cfe14b10518e7275613148bc9":[9,0,1,0,6,37,14,18],
-"modules_2ins_2ins__arduimu__basic_8c.html#a539730afad5660e5a0f9785ef8c2107d":[9,0,1,0,6,37,14,2]
+"modules_2ins_2ins__arduimu__basic_8c.html#a3f8fc29cfe14b10518e7275613148bc9":[9,0,1,0,6,37,14,18]
 };

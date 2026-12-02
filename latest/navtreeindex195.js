@@ -1,5 +1,6 @@
 var NAVTREEINDEX195 =
 {
+"sc18i600_8h.html#a5496f45b69442c13fb96ec826fb5c8b1":[9,0,1,0,7,130,3],
 "sc18i600_8h.html#a585fc94273f6258ad9e642fb6102b712":[9,0,1,0,7,130,0,0],
 "sc18i600_8h.html#a6ec77863a14e00725ad080007694371b":[9,0,1,0,7,130,14],
 "sc18i600_8h.html#a722c9537f72c79e04de8ac34775a669b":[9,0,1,0,7,130,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX195 =
 "sdlog__chibios_8c_source.html":[9,0,1,0,6,42,11],
 "sdlog__chibios_8h.html":[9,0,1,0,6,42,12],
 "sdlog__chibios_8h.html#a36efb0dfb5899cce0dc2919841e1ff14":[9,0,1,0,6,42,12,3],
-"sdlog__chibios_8h.html#a468073a8575335ab6b2d8291548e78ff":[9,0,1,0,6,42,12,6],
-"sdlog__chibios_8h.html#a56fe2f54111f9856eef3602b8bd522ed":[9,0,1,0,6,42,12,0,1]
+"sdlog__chibios_8h.html#a468073a8575335ab6b2d8291548e78ff":[9,0,1,0,6,42,12,6]
 };

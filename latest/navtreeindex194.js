@@ -1,5 +1,6 @@
 var NAVTREEINDEX194 =
 {
+"rssi_8h.html#adc960214e5a68957566004da4eba9eb2":[9,0,1,0,6,46,12,0,2],
 "rssi_8h.html#ae10c3fbe1fa8c77765a3c3775cf55e0e":[9,0,1,0,6,46,12,4],
 "rssi_8h.html#structrssi__info__":[9,0,1,0,6,46,12,0],
 "rssi_8h_source.html":[9,0,1,0,6,46,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX194 =
 "sc18i600_8h.html#a3b9fd83a2eebe1db2c2ec031b71fa42f":[9,0,1,0,7,130,1],
 "sc18i600_8h.html#a3c74f8f665bf79385644bbf6fe68be08":[9,0,1,0,7,130,16],
 "sc18i600_8h.html#a3df6a67a9ecdea88437b0e828c9bc9ed":[9,0,1,0,7,130,13],
-"sc18i600_8h.html#a410a918ed5fd1639f8600211480c5be8":[9,0,1,0,7,130,0,2],
-"sc18i600_8h.html#a5496f45b69442c13fb96ec826fb5c8b1":[9,0,1,0,7,130,3]
+"sc18i600_8h.html#a410a918ed5fd1639f8600211480c5be8":[9,0,1,0,7,130,0,2]
 };

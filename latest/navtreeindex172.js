@@ -1,5 +1,6 @@
 var NAVTREEINDEX172 =
 {
+"peripherals_2mcp355x_8h.html#a329ea6825fdd8dfeab29d6766309a493":[9,0,1,0,7,95,3],
 "peripherals_2mcp355x_8h.html#a432cd0706e314361d3602ac9528f2a05":[9,0,1,0,7,95,0],
 "peripherals_2mcp355x_8h.html#a43309b519e20c3a78b08cbae9ce2775a":[9,0,1,0,7,95,1],
 "peripherals_2mcp355x_8h.html#a43936b2cebe162bd29e00181b0282a91":[9,0,1,0,7,95,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX172 =
 "potential_8h.html#adda93a003e9b84061c28b3b2ef8bea4b":[9,0,1,0,6,46,10,5],
 "potential_8h.html#structforce__":[9,0,1,0,6,46,10,0],
 "potential_8h_source.html":[9,0,1,0,6,46,10],
-"power__switch_8c.html":[9,0,1,0,6,6,4],
-"power__switch_8c.html#a15d2e23b4bffbfeabc7942de6c5d9c33":[9,0,1,0,6,6,4,2]
+"power__switch_8c.html":[9,0,1,0,6,6,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"mpu9250__i2c_8h.html#a8dc8003465b7482470f4a0cbb09162b5":[9,0,1,0,7,108,4],
 "mpu9250__i2c_8h.html#a9186a17bab6df9561bd3f4bb088fa99e":[9,0,1,0,7,108,8],
 "mpu9250__i2c_8h.html#a93a28c373fc393c9377b503d8432beab":[9,0,1,0,7,108,0,8],
 "mpu9250__i2c_8h.html#a967fa8a6c8aa8f969b3e7fb17221658c":[9,0,1,0,7,108,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "ms5611_8h.html#aeabcd6fb6c9a54ba10c34130f71f855bad80b7547e536d830370c7cf96a6cb84d":[9,0,1,0,7,115,1,0],
 "ms5611_8h.html#structMs5611Data":[9,0,1,0,7,115,0],
 "ms5611_8h_source.html":[9,0,1,0,7,115],
-"ms5611__i2c_8c.html":[9,0,1,0,7,116],
-"ms5611__i2c_8c.html#a14e55ee13fb38c32b8c0bb6146695ca9":[9,0,1,0,7,116,0]
+"ms5611__i2c_8c.html":[9,0,1,0,7,116]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX222 =
 {
+"throttle__curve_8h.html#a6dd506225a07a2ea4e6f39cfb34d6397":[9,0,1,0,6,34,3,3],
 "throttle__curve_8h.html#a71b94c3f20e327d42a39399df67581d8":[9,0,1,0,6,34,3,1,13],
 "throttle__curve_8h.html#a872e44c3e0589415992c9a067184e1de":[9,0,1,0,6,34,3,1,12],
 "throttle__curve_8h.html#aab25080e2aea9f3af7e268f71974b801":[9,0,1,0,6,34,3,1,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX222 =
 "tmotor_2aiof7_2v1_2board_8h.html#a5f9812dc9a552b1e90934ccd1671c2a2":[9,0,1,0,1,15,0,0,0,104],
 "tmotor_2aiof7_2v1_2board_8h.html#a5fa8143be1e374a6d7ffc6d16b1f614c":[9,0,1,0,1,15,0,0,0,348],
 "tmotor_2aiof7_2v1_2board_8h.html#a5fb91f7b01530570bccabe9a416e79bb":[9,0,1,0,1,15,0,0,0,414],
-"tmotor_2aiof7_2v1_2board_8h.html#a5fd2bf2f466c8bf878926c09bbaba9f5":[9,0,1,0,1,15,0,0,0,157],
-"tmotor_2aiof7_2v1_2board_8h.html#a5fe253032a24cd2b4a7bd766c4921d2e":[9,0,1,0,1,15,0,0,0,323]
+"tmotor_2aiof7_2v1_2board_8h.html#a5fd2bf2f466c8bf878926c09bbaba9f5":[9,0,1,0,1,15,0,0,0,157]
 };

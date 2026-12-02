@@ -1,5 +1,6 @@
 var NAVTREEINDEX173 =
 {
+"power__switch_8c.html#a15d2e23b4bffbfeabc7942de6c5d9c33":[9,0,1,0,6,6,4,2],
 "power__switch_8c.html#a61d9e7223196f3b57ec5d7f1624fc9d9":[9,0,1,0,6,6,4,1],
 "power__switch_8c.html#aa1890f26c3d69efce64fb193430e8a87":[9,0,1,0,6,6,4,0],
 "power__switch_8c_source.html":[9,0,1,0,6,6,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX173 =
 "pprz__geodetic__float_8h.html#structEnuCoor__f":[9,0,1,0,4,15,3],
 "pprz__geodetic__float_8h.html#structLlaCoor__f":[9,0,1,0,4,15,1],
 "pprz__geodetic__float_8h.html#structLtpDef__f":[9,0,1,0,4,15,5],
-"pprz__geodetic__float_8h.html#structNedCoor__f":[9,0,1,0,4,15,2],
-"pprz__geodetic__float_8h.html#structUtmCoor__f":[9,0,1,0,4,15,4]
+"pprz__geodetic__float_8h.html#structNedCoor__f":[9,0,1,0,4,15,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX220 =
 {
+"tawaki__v2_80_8h.html#af754c909b4a07f3a9bfd585238432b00":[9,0,1,0,1,14,0,3,2,29],
 "tawaki__v2_80_8h.html#af93888595216eb71acfec667e7b5bdd2":[9,0,1,0,1,14,0,3,2,103],
 "tawaki__v2_80_8h.html#afa171425c899787769e5d3612c80acd2":[9,0,1,0,1,14,0,3,2,63],
 "tawaki__v2_80_8h.html#afa6139b5c97fc9b81136faccec4e11e5":[9,0,1,0,1,14,0,3,2,113],
@@ -248,6 +249,5 @@ var NAVTREEINDEX220 =
 "textons_8c.html#ad239f51eb3b581eb4c76a6fcb7f92e2f":[9,0,1,0,6,12,38,25],
 "textons_8c.html#ad3496f352df7302ad18c9e49f1fa7d93":[9,0,1,0,6,12,38,9],
 "textons_8c.html#ad726b4008ebe779a46694b15b12aed2c":[9,0,1,0,6,12,38,3],
-"textons_8c.html#ad9f4684e873bdf99de13d33c89db8efa":[9,0,1,0,6,12,38,30],
-"textons_8c.html#adb3106a866f9e54bad0ea09d8f0cffb9":[9,0,1,0,6,12,38,14]
+"textons_8c.html#ad9f4684e873bdf99de13d33c89db8efa":[9,0,1,0,6,12,38,30]
 };

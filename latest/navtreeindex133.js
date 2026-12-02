@@ -1,5 +1,6 @@
 var NAVTREEINDEX133 =
 {
+"module__gps_udp.html#functions__gps_udp":[1,174,2],
 "module__gps_udp.html#module_load_example__gps_udp":[1,174,0],
 "module__gps_udp.html#module_xml__gps_udp":[1,174,2,0],
 "module__ground_detect.html":[1,324],
@@ -248,6 +249,5 @@ var NAVTREEINDEX133 =
 "module__imu_disco.html":[1,214],
 "module__imu_disco.html#configuration__imu_disco":[1,214,1],
 "module__imu_disco.html#functions__imu_disco":[1,214,2],
-"module__imu_disco.html#module_load_example__imu_disco":[1,214,0],
-"module__imu_disco.html#module_xml__imu_disco":[1,214,2,0]
+"module__imu_disco.html#module_load_example__imu_disco":[1,214,0]
 };

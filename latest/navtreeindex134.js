@@ -1,5 +1,6 @@
 var NAVTREEINDEX134 =
 {
+"module__imu_disco.html#module_xml__imu_disco":[1,214,2,0],
 "module__imu_heater.html":[1,215],
 "module__imu_heater.html#configuration__imu_heater":[1,215,1],
 "module__imu_heater.html#functions__imu_heater":[1,215,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX134 =
 "module__lidar_tfmini_i2c.html#configuration__lidar_tfmini_i2c":[1,261,1],
 "module__lidar_tfmini_i2c.html#functions__lidar_tfmini_i2c":[1,261,2],
 "module__lidar_tfmini_i2c.html#module_load_example__lidar_tfmini_i2c":[1,261,0],
-"module__lidar_tfmini_i2c.html#module_xml__lidar_tfmini_i2c":[1,261,2,0],
-"module__lidar_vl53l5cx.html":[1,262]
+"module__lidar_tfmini_i2c.html#module_xml__lidar_tfmini_i2c":[1,261,2,0]
 };

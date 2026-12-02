@@ -1,5 +1,6 @@
 var NAVTREEINDEX171 =
 {
+"pca9685__i2c_8c.html#a5d557232e42f13d3a3dbbfbcb74c30f5":[9,0,1,0,6,52,0,68],
 "pca9685__i2c_8c.html#a66d0189e59d10ea51da415aa3f9481f9":[9,0,1,0,6,52,0,2],
 "pca9685__i2c_8c.html#a674d9f9666ad2bec45dc8bb52970069c":[9,0,1,0,6,52,0,58],
 "pca9685__i2c_8c.html#a6882e1c71a7a8c68a41ec6a417fc56fe":[9,0,1,0,6,52,0,50],
@@ -248,6 +249,5 @@ var NAVTREEINDEX171 =
 "pdec_8h.html#structpdec__tdoa__report":[9,0,1,0,6,16,7,5],
 "pdec_8h.html#structpdec__tdoa__report__event":[9,0,1,0,6,16,7,6],
 "pdec_8h_source.html":[9,0,1,0,6,16,7],
-"peripherals_2mcp355x_8h.html":[9,0,1,0,7,95],
-"peripherals_2mcp355x_8h.html#a329ea6825fdd8dfeab29d6766309a493":[9,0,1,0,7,95,3]
+"peripherals_2mcp355x_8h.html":[9,0,1,0,7,95]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"mateksys_2F765-WING_2board_8h.html#a8c5d3ba35cc76d8c6f69858e6351b090":[9,0,1,0,1,11,0,0,461],
 "mateksys_2F765-WING_2board_8h.html#a8c91f3240413d91d202e16fdcb47614e":[9,0,1,0,1,11,0,0,140],
 "mateksys_2F765-WING_2board_8h.html#a8cd7cb8ab8f2cdf6361177395ed720cb":[9,0,1,0,1,11,0,0,64],
 "mateksys_2F765-WING_2board_8h.html#a8cde079f33594b124a570f0fe78d5cd5":[9,0,1,0,1,11,0,0,481],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "mateksys_2F765-WING_2mcuconf__board_8h.html#a0a7f425a6497d9bc92b54a3c420731fe":[9,0,1,0,1,11,0,2,102],
 "mateksys_2F765-WING_2mcuconf__board_8h.html#a0af6595a246fb86838a9c212d2451f23":[9,0,1,0,1,11,0,2,167],
 "mateksys_2F765-WING_2mcuconf__board_8h.html#a0b3f4734d9855324ef89b57cb9858e49":[9,0,1,0,1,11,0,2,233],
-"mateksys_2F765-WING_2mcuconf__board_8h.html#a0cf68b359bf671f56cd200677a8496a5":[9,0,1,0,1,11,0,2,295],
-"mateksys_2F765-WING_2mcuconf__board_8h.html#a0dbda72da12e54264f4ac3badc6de2df":[9,0,1,0,1,11,0,2,93]
+"mateksys_2F765-WING_2mcuconf__board_8h.html#a0cf68b359bf671f56cd200677a8496a5":[9,0,1,0,1,11,0,2,295]
 };

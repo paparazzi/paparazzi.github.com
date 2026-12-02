@@ -107,6 +107,8 @@ Airframe file section</h2>
 <li><b>section</b> name: <code>IMU</code> prefix: <code>IMU_</code> <ul>
 <li><b>name</b> <code>INTEGRATION</code> <b>value:</b> <em>FALSE</em> <br  />
  Description: Enable gyro/accel integration calculations (enabled for the ekf2)</li>
+<li><b>name</b> <code>RATE_EST_INFO</code> <b>value:</b> <em>FALSE</em> <br  />
+ Description: Send the measured gyro/accel sample rates of the integration once as INFO_MSG (debug, a rejected rate is always sent)</li>
 <li><b>name</b> <code>GYRO_CALIB</code> <b>value:</b> <em>{}</em> <br  />
  Description: Gyroscope calibration structures list (see struct <a class="el" href="imu_8h.html#structimu__gyro__t">imu_gyro_t</a>)</li>
 <li><b>name</b> <code>ACCEL_CALIB</code> <b>value:</b> <em>{}</em> <br  />
@@ -160,6 +162,7 @@ Raw imu_common.xml file:</h2>
 <div class="line">    &lt;/<span class="keywordtype">description</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">section</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;IMU&quot;</span> <span class="keyword">prefix</span>=<span class="stringliteral">&quot;IMU_&quot;</span>&gt;</div>
 <div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;INTEGRATION&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;FALSE&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Enable gyro/accel integration calculations (enabled for the ekf2)&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;RATE_EST_INFO&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;FALSE&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Send the measured gyro/accel sample rates of the integration once as INFO_MSG (debug, a rejected rate is always sent)&quot;</span>/&gt;</div>
 <div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;GYRO_CALIB&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;{}&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Gyroscope calibration structures list (see struct imu_gyro_t)&quot;</span>/&gt;</div>
 <div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;ACCEL_CALIB&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;{}&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Accelerometer calibration structures list (see struct imu_accel_t)&quot;</span>/&gt;</div>
 <div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;MAG_CALIB&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;{}&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Magnetometer calibration structures list (see struct imu_mag_t)&quot;</span>/&gt;</div>

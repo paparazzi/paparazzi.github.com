@@ -1,5 +1,6 @@
 var NAVTREEINDEX170 =
 {
+"paparazzi_messages.html#MODULE_SPECIFIC":[2,0,198],
 "paparazzi_messages.html#MODULE_SPECIFIC_UP":[2,1,61],
 "paparazzi_messages.html#MOTOR_MIXING":[2,0,96],
 "paparazzi_messages.html#MOVE_WAYPOINT":[2,2,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX170 =
 "pca9685__i2c_8c.html#a50663881dbe791c4f47c99aeb0425a63":[9,0,1,0,6,52,0,70],
 "pca9685__i2c_8c.html#a52816310acaf462d02b745a50686483e":[9,0,1,0,6,52,0,66],
 "pca9685__i2c_8c.html#a5542edaf217dbdc49b2a588419908f18":[9,0,1,0,6,52,0,90],
-"pca9685__i2c_8c.html#a56a20271cec17179fc5a8bdef8b1e060":[9,0,1,0,6,52,0,79],
-"pca9685__i2c_8c.html#a5d557232e42f13d3a3dbbfbcb74c30f5":[9,0,1,0,6,52,0,68]
+"pca9685__i2c_8c.html#a56a20271cec17179fc5a8bdef8b1e060":[9,0,1,0,6,52,0,79]
 };

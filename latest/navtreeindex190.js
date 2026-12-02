@@ -1,5 +1,6 @@
 var NAVTREEINDEX190 =
 {
+"rotorcraft_2autopilot__generated_8h.html#aaebd02adde63c5f836bea4ec5fabe997":[9,0,1,0,3,1,11,1],
 "rotorcraft_2autopilot__generated_8h.html#ae22ba131f3568b0ef1e9b5b57bdf74ab":[9,0,1,0,3,1,11,4],
 "rotorcraft_2autopilot__generated_8h.html#af8a88318eb9987a9a42010173dbcf65d":[9,0,1,0,3,1,11,5],
 "rotorcraft_2autopilot__generated_8h_source.html":[9,0,1,0,3,1,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX190 =
 "rotorcraft_2navigation_8c.html#a66999fe9753ffaa9c972ca15d9fc3333":[9,0,1,0,3,1,20,21],
 "rotorcraft_2navigation_8c.html#a683e878e2fc0921b9476d282f5fac23f":[9,0,1,0,3,1,20,23],
 "rotorcraft_2navigation_8c.html#a6db8dffd444086b98f7efd0cb97d3aae":[9,0,1,0,3,1,20,24],
-"rotorcraft_2navigation_8c.html#a7ddd4cbe7a51f4540e2b1fba377c8360":[9,0,1,0,3,1,20,9],
-"rotorcraft_2navigation_8c.html#a814c422380851a898590223433bc30e2":[9,0,1,0,3,1,20,6]
+"rotorcraft_2navigation_8c.html#a7ddd4cbe7a51f4540e2b1fba377c8360":[9,0,1,0,3,1,20,9]
 };

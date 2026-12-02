@@ -1,5 +1,6 @@
 var NAVTREEINDEX135 =
 {
+"module__lidar_vl53l5cx.html":[1,262],
 "module__lidar_vl53l5cx.html#configuration__lidar_vl53l5cx":[1,262,1],
 "module__lidar_vl53l5cx.html#functions__lidar_vl53l5cx":[1,262,2],
 "module__lidar_vl53l5cx.html#module_load_example__lidar_vl53l5cx":[1,262,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX135 =
 "module__nav_skid_landing.html":[1,347],
 "module__nav_skid_landing.html#configuration__nav_skid_landing":[1,347,1],
 "module__nav_skid_landing.html#module_load_example__nav_skid_landing":[1,347,0],
-"module__nav_skid_landing.html#module_xml__nav_skid_landing":[1,347,1,0],
-"module__nav_smooth.html":[1,348]
+"module__nav_skid_landing.html#module_xml__nav_skid_landing":[1,347,1,0]
 };

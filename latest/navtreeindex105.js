@@ -1,5 +1,6 @@
 var NAVTREEINDEX105 =
 {
+"lis302dl__spi_8h.html#a2c38f1d2a84f448dd9f0c7cae80f0a70":[9,0,1,0,7,73,2],
 "lis302dl__spi_8h.html#a37b2f094cb8be4a118827ce3fd72a9fc":[9,0,1,0,7,73,0,5],
 "lis302dl__spi_8h.html#a39cd6e88b50bffbc7762872b609a2c4e":[9,0,1,0,7,73,0,3],
 "lis302dl__spi_8h.html#a4384543978c11a2d3da5c6cfeed94998":[9,0,1,0,7,73,1,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX105 =
 "lisa__mx_2chibios_2v2_81_2board_8h.html#aeca90cc1a13d8f8b04c19bff3f6d4325":[9,0,1,0,1,9,0,0,0,92],
 "lisa__mx_2chibios_2v2_81_2board_8h.html#aeffb1efc9c3b1504553532d99093578a":[9,0,1,0,1,9,0,0,0,18],
 "lisa__mx_2chibios_2v2_81_2board_8h.html#af31fda99a2cc43d62229ac1c47bbe56d":[9,0,1,0,1,9,0,0,0,16],
-"lisa__mx_2chibios_2v2_81_2board_8h.html#af405d486ccb51c99a1252dfa4495363b":[9,0,1,0,1,9,0,0,0,110],
-"lisa__mx_2chibios_2v2_81_2board_8h.html#af754c909b4a07f3a9bfd585238432b00":[9,0,1,0,1,9,0,0,0,23]
+"lisa__mx_2chibios_2v2_81_2board_8h.html#af405d486ccb51c99a1252dfa4495363b":[9,0,1,0,1,9,0,0,0,110]
 };

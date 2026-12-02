@@ -1,5 +1,6 @@
 var NAVTREEINDEX204 =
 {
+"stabilization__attitude__quat__int_8h.html#a637da2b594319dd4881bbbae2d4e4874":[9,0,1,0,3,1,2,22,2],
 "stabilization__attitude__quat__int_8h.html#a68a3b6594478b7d0add193f94b823e83":[9,0,1,0,3,1,2,22,5],
 "stabilization__attitude__quat__int_8h.html#a77a2c3c819140951eaf37efd466dad14":[9,0,1,0,3,1,2,22,1],
 "stabilization__attitude__quat__int_8h.html#ac063c768be8e9a996e5567f16b9d11e4":[9,0,1,0,3,1,2,22,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX204 =
 "stabilization__direct_8h.html#a257ca9578aac0fb579372c62b07ee37a":[9,0,1,0,3,1,2,38,3],
 "stabilization__direct_8h.html#a9c6ac236cb0e9e4aaa757bab18343a88":[9,0,1,0,3,1,2,38,2],
 "stabilization__direct_8h.html#ab87d77a89482fbf4a2008614a6a1d689":[9,0,1,0,3,1,2,38,1],
-"stabilization__direct_8h.html#ac6bc06cdf1f21827a7712b0f6e35b22f":[9,0,1,0,3,1,2,38,0],
-"stabilization__direct_8h.html#afa4915f61e39285824a50d80fc4330eb":[9,0,1,0,3,1,2,38,4]
+"stabilization__direct_8h.html#ac6bc06cdf1f21827a7712b0f6e35b22f":[9,0,1,0,3,1,2,38,0]
 };
