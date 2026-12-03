@@ -150,6 +150,18 @@ Raw ir_mlx.xml file:</h2>
 <div class="line">  &lt;<span class="keywordtype">init</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;ir_mlx_init()&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;ir_mlx_periodic()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;8&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">event</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;ir_mlx_event()&quot;</span>/&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;MLX_STATUS&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;itemp_case&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint16&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;temp_case&quot;</span>  <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;deg_celsius&quot;</span> <span class="keyword">format</span>=<span class="stringliteral">&quot;%.2f&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;itemp_obj&quot;</span>  <span class="keyword">type</span>=<span class="stringliteral">&quot;uint16&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;temp_obj&quot;</span>   <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;deg_celsius&quot;</span> <span class="keyword">format</span>=<span class="stringliteral">&quot;%.2f&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;MLX_SERIAL&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;serial0&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint32&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;serial1&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint32&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span> <span class="keyword">target</span>=<span class="stringliteral">&quot;ap&quot;</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;ir_mlx.c&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">makefile</span>&gt;</div>

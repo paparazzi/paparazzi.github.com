@@ -175,6 +175,11 @@ Raw gps_piksi.xml file:</h2>
 <div class="line">  &lt;<span class="keywordtype">init</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;gps_piksi_init()&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;gps_piksi_periodic_check()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;1.&quot;</span> <span class="keyword">autorun</span>=<span class="stringliteral">&quot;TRUE&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">event</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;gps_piksi_event()&quot;</span>/&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;PIKSI_HEARTBEAT&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;heartbeat&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint32&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span> <span class="keyword">target</span>=<span class="stringliteral">&quot;ap|fbw&quot;</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">configure</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;PIKSI_GPS_PORT&quot;</span> <span class="keyword">default</span>=<span class="stringliteral">&quot;$(GPS_PORT)&quot;</span> <span class="keyword">case</span>=<span class="stringliteral">&quot;upper|lower&quot;</span>/&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">configure</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;PIKSI_GPS_BAUD&quot;</span> <span class="keyword">default</span>=<span class="stringliteral">&quot;B115200&quot;</span>/&gt;</div>

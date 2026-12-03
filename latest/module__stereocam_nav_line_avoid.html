@@ -159,6 +159,11 @@ Raw stereocam_nav_line_avoid.xml file:</h2>
 <div class="line">  &lt;<span class="keywordtype">init</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;stereo_avoid_init()&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;stereo_avoid_run()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;20&quot;</span> <span class="keyword">autorun</span>=<span class="stringliteral">&quot;TRUE&quot;</span>/&gt;</div>
 <div class="line"> </div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;STEREOCAM_NAV_LINE_AVOID&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;stereo_bin&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint8[5]&quot;</span>&gt;<span class="keyword">Stereo</span> <span class="keyword">bins</span>&lt;/<span class="keywordtype">field</span>&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">configure</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;STEREO_UART&quot;</span> <span class="keyword">default</span>=<span class="stringliteral">&quot;uart1&quot;</span> <span class="keyword">case</span>=<span class="stringliteral">&quot;upper|lower&quot;</span>/&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">configure</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;STEREO_BAUD&quot;</span> <span class="keyword">default</span>=<span class="stringliteral">&quot;B9600&quot;</span>/&gt;</div>

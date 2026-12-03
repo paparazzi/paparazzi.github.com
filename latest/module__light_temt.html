@@ -143,6 +143,12 @@ Raw light_temt.xml file:</h2>
 <div class="line">  &lt;/<span class="keywordtype">header</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">init</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;light_temt_init()&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;light_temt_periodic()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;4&quot;</span>/&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;TEMT_STATUS&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;light&quot;</span>  <span class="keyword">type</span>=<span class="stringliteral">&quot;uint16&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;f_light&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;percent&quot;</span> <span class="keyword">format</span>=<span class="stringliteral">&quot;%.2f&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span> <span class="keyword">target</span>=<span class="stringliteral">&quot;ap&quot;</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;light_temt.c&quot;</span>/&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;ADC_CHANNEL_LIGHT_TEMT&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;ADC_4&quot;</span>/&gt;</div>

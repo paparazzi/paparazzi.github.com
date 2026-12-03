@@ -1,108 +1,110 @@
 <map id="sw/airborne/modules/datalink/pprz_dl.h" name="sw/airborne/modules/datalink/pprz_dl.h">
-<area shape="rect" id="Node000001" title="Datalink using PPRZ protocol." alt="" coords="3736,5,3894,50"/>
-<area shape="rect" id="Node000002" href="$downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="3646,98,3803,143"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="3785,60,3747,100,3745,95,3780,62"/>
-<area shape="rect" id="Node000288" href="$pprz__dl_8c.html" title=" " alt="" coords="3827,98,3984,143"/>
-<area shape="poly" id="edge56_Node000001_Node000288" title=" " alt="" coords="3848,59,3887,99,3882,97,3846,64"/>
-<area shape="rect" id="Node000003" href="$lidar__vl53l5cx_8c.html" title=" " alt="" coords="176,199,396,244"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="3628,123,2960,132,1955,146,984,166,626,179,415,193,370,201,369,196,415,188,626,174,984,161,1955,141,2960,127,3633,122"/>
-<area shape="rect" id="Node000004" href="$hx711_8c.html" title="Interface for the HX711 sensor." alt="" coords="5,300,196,345"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="3628,121,2934,123,1900,129,1384,137,937,150,609,168,507,180,454,193,439,206,432,221,425,239,410,255,332,275,197,304,196,299,331,270,407,250,421,236,427,219,435,203,451,188,506,175,609,163,936,145,1384,132,1900,124,2934,118,3633,121"/>
-<area shape="rect" id="Node000005" href="$imu__apogee_8c.html" title="Driver for the IMU on the Apogee board." alt="" coords="956,199,1125,244"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="3628,123,3092,132,2314,146,1571,166,1299,179,1138,193,1103,201,1102,196,1137,188,1298,174,1571,161,2314,141,3092,127,3633,123"/>
-<area shape="rect" id="Node000006" href="$fixedwing_2autopilot__static_8c.html" title=" " alt="" coords="1149,191,1316,252"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="3628,123,3129,133,2410,147,1727,168,1477,180,1329,193,1316,196,1316,190,1328,188,1476,174,1727,162,2410,142,3129,128,3634,123"/>
-<area shape="rect" id="Node000007" href="$rotorcraft_2navigation_8c.html" title="Rotorcraft navigation functions." alt="" coords="1340,199,1509,244"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="3628,121,3205,125,2594,132,2274,141,1974,153,1716,170,1521,193,1487,201,1486,196,1520,188,1715,165,1974,148,2274,135,2594,127,3205,119,3633,121"/>
-<area shape="rect" id="Node000008" href="$rover_2navigation_8c.html" title="Rover navigation functions." alt="" coords="220,300,386,345"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="3627,122,2949,128,1940,138,1436,147,999,159,678,174,577,183,524,193,502,206,488,220,475,237,454,255,407,281,361,302,359,297,405,276,451,250,471,233,484,217,499,201,522,188,576,178,678,169,999,153,1436,141,1940,133,2949,122,3633,122"/>
-<area shape="rect" id="Node000009" href="$main__demo4_8c.html" title=" " alt="" coords="1533,199,1705,244"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="3628,122,3239,127,2685,136,2396,144,2126,156,1893,173,1717,193,1682,201,1682,196,1716,188,1892,167,2125,151,2396,139,2685,130,3239,121,3633,122"/>
-<area shape="rect" id="Node000010" href="$main__demo5_8c.html" title=" " alt="" coords="1729,199,1901,244"/>
-<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="3627,122,3273,128,2776,139,2518,147,2277,159,2070,174,1913,193,1878,201,1878,196,1912,188,2069,169,2277,154,2518,142,2776,133,3272,123,3633,122"/>
-<area shape="rect" id="Node000011" href="$main__demo6_8c.html" title=" " alt="" coords="1925,199,2097,244"/>
-<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="3628,123,3308,130,2869,142,2430,162,2248,176,2110,193,2075,201,2074,196,2109,188,2247,171,2430,157,2869,137,3308,125,3633,123"/>
-<area shape="rect" id="Node000012" href="$actuators__faulhaber_8c.html" title=" " alt="" coords="2122,191,2279,252"/>
-<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="3628,123,3341,131,2954,143,2571,163,2412,177,2292,193,2280,196,2279,190,2291,188,2411,172,2570,158,2954,138,3341,126,3633,123"/>
-<area shape="rect" id="Node000013" href="$adc__generic_8c.html" title="This module can be used to read one or two values from the ADC channels in a generic way." alt="" coords="410,300,567,345"/>
-<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="3627,122,2961,125,1975,133,1483,141,1057,154,745,171,647,181,596,193,564,215,537,244,516,274,500,302,497,298,511,272,533,241,561,211,594,188,646,176,745,165,1057,148,1483,136,1975,128,2961,120,3633,121"/>
-<area shape="rect" id="Node000014" href="$max11040_8c.html" title="Maxim MAX11040 ADC interface." alt="" coords="2303,199,2460,244"/>
-<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="3628,124,3374,133,3040,147,2712,166,2576,179,2473,193,2441,201,2440,196,2472,188,2575,173,2711,161,3040,141,3374,128,3633,124"/>
-<area shape="rect" id="Node000015" href="$air__data_8c.html" title="Air Data interface." alt="" coords="591,300,748,345"/>
-<area shape="poly" id="edge14_Node000002_Node000015" title=" " alt="" coords="3628,122,2949,128,1948,139,1455,148,1034,160,736,175,649,183,613,193,605,204,603,217,610,245,628,274,649,301,644,299,623,277,605,247,597,217,600,202,610,188,648,178,735,169,1033,154,1455,142,1948,134,2949,123,3633,122"/>
-<area shape="rect" id="Node000016" href="$flight__benchmark_8c.html" title=" " alt="" coords="2485,199,2711,244"/>
-<area shape="poly" id="edge15_Node000002_Node000016" title=" " alt="" coords="3628,123,3460,131,3234,142,2980,162,2724,193,2682,201,2681,196,2723,188,2979,157,3234,137,3460,126,3633,123"/>
-<area shape="rect" id="Node000017" href="$cv__georeference_8c.html" title=" " alt="" coords="2735,191,2892,252"/>
-<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="3628,123,3489,130,3307,141,3106,161,2905,193,2894,196,2893,191,2904,188,3105,156,3307,135,3489,124,3633,122"/>
-<area shape="rect" id="Node000018" href="$cv__target__localization_8c.html" title=" " alt="" coords="2916,191,3077,252"/>
-<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="3633,126,3385,149,3237,167,3090,193,3078,196,3077,191,3089,188,3236,162,3384,143,3628,126"/>
-<area shape="rect" id="Node000019" href="$tag__tracking_8c.html" title=" " alt="" coords="3101,191,3260,252"/>
-<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="3633,131,3463,157,3367,173,3272,193,3260,196,3260,191,3271,188,3366,168,3462,151,3628,132"/>
-<area shape="rect" id="Node000020" href="$rtos__mon_8c.html" title=" " alt="" coords="3283,199,3440,244"/>
-<area shape="poly" id="edge19_Node000002_Node000020" title=" " alt="" coords="3633,143,3453,193,3427,201,3426,196,3452,188,3628,144"/>
-<area shape="rect" id="Node000021" href="$sys__mon_8c.html" title="System monitoring for bare metal targets return cpu load, average exec time, ..." alt="" coords="3464,199,3622,244"/>
-<area shape="poly" id="edge20_Node000002_Node000021" title=" " alt="" coords="3674,150,3584,201,3582,196,3669,151"/>
-<area shape="rect" id="Node000022" href="$eff__scheduling__falcon_8c.html" title="Interpolation of control effectivenss matrix of the Falcon hybrid plane." alt="" coords="3646,191,3803,252"/>
-<area shape="poly" id="edge21_Node000002_Node000022" title=" " alt="" coords="3726,156,3726,192,3723,188,3723,160"/>
-<area shape="rect" id="Node000023" href="$datalink_8c.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="3827,199,3984,244"/>
-<area shape="poly" id="edge22_Node000002_Node000023" title=" " alt="" coords="3778,148,3869,199,3864,198,3777,153"/>
-<area shape="rect" id="Node000024" href="$downlink_8c.html" title="Common code for AP and FBW telemetry." alt="" coords="772,300,930,345"/>
-<area shape="poly" id="edge23_Node000002_Node000024" title=" " alt="" coords="3628,123,3009,133,2110,147,1290,167,1022,179,944,186,910,193,887,215,871,244,862,274,855,302,852,298,856,273,867,242,883,212,907,188,943,181,1022,174,1290,162,2110,141,3009,127,3633,122"/>
-<area shape="rect" id="Node000025" href="$telemetry_8c.html" title="Periodic telemetry system utility function." alt="" coords="954,300,1111,345"/>
-<area shape="poly" id="edge24_Node000002_Node000025" title=" " alt="" coords="3627,122,3011,130,2115,142,1675,151,1301,162,1036,176,959,184,927,193,918,206,916,220,920,234,928,251,950,278,981,300,976,299,947,282,924,254,915,236,911,220,913,204,924,188,958,179,1036,171,1301,157,1675,145,2115,136,3011,125,3633,122"/>
-<area shape="rect" id="Node000026" href="$telemetry_8h.html" title="Periodic telemetry system header (includes downlink utility and generated code)." alt="" coords="623,199,780,244"/>
-<area shape="poly" id="edge25_Node000002_Node000026" title=" " alt="" coords="3628,123,3030,131,2146,143,1296,164,983,177,800,193,765,201,764,196,799,188,983,172,1295,159,2145,138,3030,126,3633,122"/>
-<area shape="rect" id="Node000120" href="$gps__ubx__ucenter_8c.html" title="Configure Ublox GPS." alt="" coords="1136,300,1308,345"/>
-<area shape="poly" id="edge46_Node000002_Node000120" title=" " alt="" coords="3628,122,3015,130,2125,142,1689,151,1317,162,1054,176,978,184,946,193,937,207,934,221,937,235,946,250,967,258,1013,271,1138,303,1133,302,1012,276,965,263,943,254,932,237,928,221,932,204,943,188,977,179,1054,171,1317,157,1689,146,2125,136,3015,125,3633,122"/>
-<area shape="rect" id="Node000195" href="$xtend__rssi_8c.html" title="This measures the rssi pwm signal from a Digi XTend radio modem and sends a message with the info." alt="" coords="4008,199,4169,244"/>
-<area shape="poly" id="edge33_Node000002_Node000195" title=" " alt="" coords="3819,141,3997,188,4025,199,4020,198,3996,193,3818,147"/>
-<area shape="rect" id="Node000196" href="$pdec_8c.html" title=" " alt="" coords="4192,199,4350,244"/>
-<area shape="poly" id="edge34_Node000002_Node000196" title=" " alt="" coords="3819,140,3921,155,4002,161,4081,170,4181,188,4213,199,4207,198,4180,193,4081,175,4001,167,3921,160,3818,146"/>
-<area shape="rect" id="Node000197" href="$uwb__positioning_8c.html" title=" " alt="" coords="4374,199,4587,244"/>
-<area shape="poly" id="edge35_Node000002_Node000197" title=" " alt="" coords="3819,140,3972,158,4092,163,4211,169,4362,188,4404,199,4398,198,4361,193,4211,174,4092,169,3971,163,3818,146"/>
-<area shape="rect" id="Node000198" href="$atmega__i2c__cam__ctrl_8c.html" title="Interface with digital camera though AVR AtMega chip." alt="" coords="4611,191,4768,252"/>
-<area shape="poly" id="edge36_Node000002_Node000198" title=" " alt="" coords="3819,140,3937,153,4038,159,4211,158,4295,157,4383,160,4483,169,4600,188,4613,193,4608,193,4599,193,4482,175,4383,166,4294,163,4211,163,4038,164,3937,159,3818,146"/>
-<area shape="rect" id="Node000199" href="$pprzlink__cam__ctrl_8c.html" title=" " alt="" coords="4792,191,4950,252"/>
-<area shape="poly" id="edge37_Node000002_Node000199" title=" " alt="" coords="3818,140,3965,156,4089,161,4199,160,4302,157,4405,154,4514,156,4637,166,4781,188,4795,193,4789,193,4780,193,4636,172,4514,161,4405,159,4302,162,4199,165,4089,166,3964,161,3818,145"/>
-<area shape="rect" id="Node000200" href="$sim__i2c__cam__ctrl_8c.html" title="Simulated Interface with digital camera." alt="" coords="4974,191,5131,252"/>
-<area shape="poly" id="edge38_Node000002_Node000200" title=" " alt="" coords="3819,140,3992,158,4140,163,4271,161,4393,155,4515,151,4645,152,4791,163,4962,188,4976,193,4971,193,4961,193,4790,168,4644,157,4515,156,4393,161,4271,166,4140,168,3992,163,3818,146"/>
-<area shape="rect" id="Node000201" href="$thermal__ctl_8c.html" title=" " alt="" coords="5155,199,5345,244"/>
-<area shape="poly" id="edge39_Node000002_Node000201" title=" " alt="" coords="3819,140,4020,160,4191,167,4342,165,4483,159,4624,154,4774,153,4944,163,5144,188,5184,199,5178,198,5143,193,4944,169,4774,159,4624,159,4483,164,4342,170,4191,172,4020,166,3819,146"/>
-<area shape="rect" id="Node000202" href="$MPPT_8c.html" title="Solar cells MPTT monitoring." alt="" coords="5368,199,5526,244"/>
-<area shape="poly" id="edge40_Node000002_Node000202" title=" " alt="" coords="3819,140,3941,154,4052,162,4251,167,4427,162,4591,152,4754,144,4929,143,5126,156,5237,169,5357,188,5392,199,5387,198,5356,193,5236,174,5126,161,4929,149,4754,149,4591,158,4427,168,4251,173,4052,167,3940,159,3818,146"/>
-<area shape="rect" id="Node000203" href="$sim__MPPT_8c.html" title=" " alt="" coords="5550,199,5707,244"/>
-<area shape="poly" id="edge41_Node000002_Node000203" title=" " alt="" coords="3819,140,3992,153,4204,158,4689,158,4936,157,5168,160,5374,169,5462,177,5538,188,5573,199,5568,198,5537,193,5461,183,5373,175,5168,165,4936,162,4689,163,4204,164,3992,158,3819,145"/>
-<area shape="rect" id="Node000204" href="$esc32_8c.html" title=" " alt="" coords="5731,199,5888,244"/>
-<area shape="poly" id="edge42_Node000002_Node000204" title=" " alt="" coords="3818,140,4010,154,4243,159,4779,157,5053,155,5310,158,5537,168,5635,176,5720,188,5755,199,5749,198,5719,193,5634,182,5537,173,5310,163,5053,161,4779,162,4243,165,4009,159,3818,145"/>
-<area shape="rect" id="Node000205" href="$glide__wing__lock_8c.html" title=" " alt="" coords="5912,191,6078,252"/>
-<area shape="poly" id="edge43_Node000002_Node000205" title=" " alt="" coords="3819,140,4028,155,4283,161,4870,157,5170,155,5452,157,5701,167,5808,176,5901,188,5915,193,5909,193,5900,193,5808,181,5701,172,5452,162,5170,160,4870,163,4283,166,4027,161,3818,145"/>
-<area shape="rect" id="Node000206" href="$gps__datalink_8c.html" title="GPS system based on datalink." alt="" coords="6102,199,6259,244"/>
-<area shape="poly" id="edge44_Node000002_Node000206" title=" " alt="" coords="3818,140,3925,150,4046,156,4324,161,4965,155,5292,152,5600,154,5872,164,5989,174,6090,188,6125,199,6120,198,6089,193,5988,180,5872,170,5600,159,5292,157,4965,161,4324,167,4046,161,3924,155,3818,145"/>
-<area shape="rect" id="Node000207" href="$gps__ubx__i2c_8c.html" title="pprz link device for Ublox over I2C" alt="" coords="6283,199,6440,244"/>
-<area shape="poly" id="edge45_Node000002_Node000207" title=" " alt="" coords="3819,140,3933,150,4064,157,4364,162,4701,160,5056,155,5409,151,5742,152,6036,163,6162,173,6272,188,6307,199,6301,198,6271,193,6162,179,6036,168,5742,157,5409,156,5056,160,4701,166,4364,168,4064,163,3933,156,3819,145"/>
-<area shape="rect" id="Node000208" href="$gsm_8c.html" title=" " alt="" coords="6464,199,6622,244"/>
-<area shape="poly" id="edge47_Node000002_Node000208" title=" " alt="" coords="3818,140,3941,151,4081,158,4404,163,4766,161,5147,154,5526,149,5884,150,6200,161,6335,172,6453,188,6488,199,6483,198,6452,193,6335,178,6199,166,5884,155,5526,154,5147,159,4766,166,4404,169,4081,164,3941,156,3818,145"/>
-<area shape="rect" id="Node000209" href="$guidance__opticflow__hover_8c.html" title="Optical&#45;flow based control for Linux based systems." alt="" coords="6646,191,6851,252"/>
-<area shape="poly" id="edge48_Node000002_Node000209" title=" " alt="" coords="3819,140,3949,152,4099,160,4443,167,4829,166,5236,161,5642,156,6025,156,6363,165,6508,175,6634,188,6649,193,6644,192,6633,193,6508,180,6362,170,6024,161,5642,161,5236,166,4829,171,4443,173,4099,165,3949,157,3818,145"/>
-<area shape="rect" id="Node000210" href="$qr__code__spi__link_8c.html" title=" " alt="" coords="6875,191,7035,252"/>
-<area shape="poly" id="edge49_Node000002_Node000210" title=" " alt="" coords="3819,140,3960,153,4122,161,4494,166,4912,162,5352,153,5791,146,6205,146,6395,150,6570,158,6728,170,6864,188,6877,193,6872,193,6863,193,6727,176,6570,163,6395,155,6205,151,5791,151,5352,158,4912,167,4494,171,4121,166,3960,158,3819,145"/>
-<area shape="rect" id="Node000211" href="$imu__mpu9250_8c.html" title=" " alt="" coords="7060,199,7218,244"/>
-<area shape="poly" id="edge50_Node000002_Node000211" title=" " alt="" coords="3819,140,3968,153,4139,162,4534,167,4977,162,5444,152,5910,144,6349,144,6551,148,6737,156,6903,169,7048,188,7084,199,7078,198,7047,193,6903,175,6736,162,6551,153,6349,149,5910,150,5444,158,4977,167,4534,172,4139,167,3968,159,3818,145"/>
-<area shape="rect" id="Node000212" href="$alt__filter_8c.html" title=" " alt="" coords="7242,199,7399,244"/>
-<area shape="poly" id="edge51_Node000002_Node000212" title=" " alt="" coords="3818,140,3976,154,4157,163,4357,167,4573,168,5042,162,5535,151,6028,142,6492,141,6705,145,6902,154,7078,168,7230,188,7266,199,7260,198,7229,193,7077,173,6901,160,6705,151,6492,146,6028,148,5536,157,5042,167,4573,173,4357,172,4157,168,3976,159,3818,145"/>
-<area shape="rect" id="Node000213" href="$imu__temp__ctrl_8c.html" title="INS temperature control on pwm 6 for Bebop2, pwm 10 for DISCO." alt="" coords="7423,199,7580,244"/>
-<area shape="poly" id="edge52_Node000002_Node000213" title=" " alt="" coords="3818,140,3930,148,4088,153,4518,158,5640,157,6224,157,6750,160,7164,169,7312,177,7412,188,7447,199,7442,198,7411,193,7311,183,7164,175,6750,165,6224,162,5640,163,4518,163,4088,158,3930,153,3818,145"/>
-<area shape="rect" id="Node000214" href="$modules_2ins_2ins__arduimu_8c.html" title=" " alt="" coords="7604,199,7762,244"/>
-<area shape="poly" id="edge53_Node000002_Node000214" title=" " alt="" coords="3818,140,3935,148,4101,153,4552,159,5731,157,6344,156,6897,159,7332,169,7488,177,7593,188,7628,199,7623,198,7592,193,7488,182,7332,174,6897,164,6344,161,5731,162,4552,164,4101,159,3935,153,3818,145"/>
-<area shape="rect" id="Node000215" href="$ins__vn100_8c.html" title=" " alt="" coords="7786,199,7943,244"/>
-<area shape="poly" id="edge54_Node000002_Node000215" title=" " alt="" coords="3818,140,3940,148,4114,154,4586,159,5822,157,6465,155,7045,158,7501,168,7664,176,7774,188,7810,199,7804,198,7773,193,7664,182,7501,173,7045,163,6465,160,5822,162,4586,164,4114,159,3940,154,3818,145"/>
-<area shape="rect" id="Node000216" href="$ins__xsens700_8c.html" title="Xsens700 as a full INS solution." alt="" coords="7967,199,8124,244"/>
-<area shape="poly" id="edge55_Node000002_Node000216" title=" " alt="" coords="3818,140,3945,149,4126,154,4620,160,5912,156,6585,154,7192,157,7670,167,7841,176,7956,188,7991,199,7986,198,7955,193,7840,181,7670,172,7192,162,6585,160,5912,162,4620,165,4126,160,3945,154,3818,145"/>
-<area shape="poly" id="edge26_Node000026_Node000004" title=" " alt="" coords="608,239,209,303,196,305,195,300,208,298,608,234"/>
-<area shape="poly" id="edge27_Node000026_Node000008" title=" " alt="" coords="610,246,387,303,386,298,605,246"/>
-<area shape="poly" id="edge28_Node000026_Node000013" title=" " alt="" coords="644,250,536,302,534,297,639,251"/>
-<area shape="poly" id="edge29_Node000026_Node000015" title=" " alt="" coords="692,257,679,302,675,298,688,260"/>
-<area shape="poly" id="edge30_Node000026_Node000024" title=" " alt="" coords="748,250,821,300,816,299,746,255"/>
-<area shape="poly" id="edge31_Node000026_Node000025" title=" " alt="" coords="789,246,963,300,957,300,789,251"/>
-<area shape="poly" id="edge32_Node000026_Node000120" title=" " alt="" coords="796,237,1124,298,1138,303,1133,303,1123,303,796,242"/>
+<area shape="rect" id="Node000001" title="Datalink using PPRZ protocol." alt="" coords="3618,5,3775,50"/>
+<area shape="rect" id="Node000002" href="$downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="3527,98,3684,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="3667,60,3628,100,3626,95,3662,62"/>
+<area shape="rect" id="Node000288" href="$pprz__dl_8c.html" title=" " alt="" coords="3708,98,3866,143"/>
+<area shape="poly" id="edge58_Node000001_Node000288" title=" " alt="" coords="3730,59,3768,99,3763,97,3728,64"/>
+<area shape="rect" id="Node000003" href="$lidar__vl53l5cx_8c.html" title=" " alt="" coords="318,199,539,244"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="3509,121,2944,124,2089,130,1634,139,1206,151,837,169,684,180,558,193,513,201,511,196,557,188,683,175,836,164,1206,146,1634,133,2089,125,2944,118,3514,121"/>
+<area shape="rect" id="Node000004" href="$hx711_8c.html" title="Interface for the HX711 sensor." alt="" coords="5,309,196,354"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="3509,122,2865,125,1917,132,1445,141,1037,153,738,170,645,181,596,193,582,206,575,222,568,239,553,254,506,278,464,292,425,297,387,297,307,294,261,295,209,303,175,311,174,306,208,298,261,290,307,288,387,292,424,292,463,287,504,274,550,250,564,236,570,220,578,203,594,188,644,176,738,165,1036,148,1445,135,1916,127,2865,119,3514,121"/>
+<area shape="rect" id="Node000005" href="$imu__apogee_8c.html" title="Driver for the IMU on the Apogee board." alt="" coords="1200,199,1369,244"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="3509,121,3082,125,2466,132,2143,141,1840,153,1579,171,1382,193,1348,201,1347,196,1381,188,1578,165,1840,148,2143,136,2466,127,3082,119,3514,121"/>
+<area shape="rect" id="Node000006" href="$fixedwing_2autopilot__static_8c.html" title=" " alt="" coords="1393,191,1560,252"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="3509,122,3115,126,2554,135,2262,143,1987,156,1751,172,1573,193,1560,196,1560,190,1572,188,1751,167,1987,150,2261,138,2554,130,3115,121,3514,121"/>
+<area shape="rect" id="Node000007" href="$rotorcraft_2navigation_8c.html" title="Rotorcraft navigation functions." alt="" coords="1584,199,1753,244"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="3509,122,3150,128,2644,138,2382,147,2136,158,1924,174,1765,193,1731,201,1730,196,1764,188,1924,169,2136,153,2381,141,2644,133,3149,123,3515,122"/>
+<area shape="rect" id="Node000008" href="$rover_2navigation_8c.html" title="Rover navigation functions." alt="" coords="220,309,386,354"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="3509,122,2876,126,1944,135,1481,143,1080,156,787,172,695,182,647,193,631,206,622,222,613,239,597,255,545,279,501,288,455,292,398,303,371,311,370,306,397,298,454,287,500,283,543,274,594,250,609,235,617,219,627,202,645,188,694,177,786,167,1080,150,1481,138,1944,130,2876,121,3514,122"/>
+<area shape="rect" id="Node000009" href="$main__demo4_8c.html" title=" " alt="" coords="1777,199,1949,244"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="3509,123,3184,130,2735,141,2288,162,2102,176,1961,193,1926,201,1926,196,1960,188,2101,171,2287,156,2735,136,3184,125,3514,122"/>
+<area shape="rect" id="Node000010" href="$main__demo5_8c.html" title=" " alt="" coords="1973,199,2145,244"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="3509,123,3219,132,2828,144,2440,164,2279,178,2157,193,2123,201,2122,196,2156,188,2278,172,2439,159,2828,139,3219,127,3514,123"/>
+<area shape="rect" id="Node000011" href="$main__demo6_8c.html" title=" " alt="" coords="2169,199,2341,244"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="3509,124,3256,134,2922,148,2593,167,2457,180,2354,193,2320,201,2319,196,2353,188,2457,174,2593,162,2922,143,3256,129,3514,124"/>
+<area shape="rect" id="Node000012" href="$actuators__faulhaber_8c.html" title=" " alt="" coords="2366,191,2523,252"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="3509,125,3009,150,2735,169,2622,181,2536,193,2524,196,2523,190,2535,188,2621,175,2734,164,3008,145,3514,125"/>
+<area shape="rect" id="Node000013" href="$actuators__sts3032_8c.html" title=" " alt="" coords="410,300,567,362"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="3509,122,2889,129,1980,140,1529,149,1138,160,851,175,761,184,713,193,693,206,680,220,667,237,647,254,605,280,561,302,559,297,602,276,644,250,663,233,676,217,689,201,712,188,760,178,851,170,1138,155,1529,143,1980,134,2889,123,3514,122"/>
+<area shape="rect" id="Node000014" href="$adc__generic_8c.html" title="This module can be used to read one or two values from the ADC channels in a generic way." alt="" coords="591,309,748,354"/>
+<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="3509,122,2902,127,2018,137,1579,145,1199,157,921,173,834,183,788,193,753,217,723,248,699,281,682,311,679,306,695,278,719,245,749,213,786,188,833,177,920,168,1199,152,1578,140,2018,131,2902,122,3514,122"/>
+<area shape="rect" id="Node000015" href="$max11040_8c.html" title="Maxim MAX11040 ADC interface." alt="" coords="2547,199,2704,244"/>
+<area shape="poly" id="edge14_Node000002_Node000015" title=" " alt="" coords="3509,122,3359,128,3160,138,2939,159,2826,174,2717,193,2686,201,2685,196,2716,188,2826,169,2938,154,3160,133,3359,123,3515,122"/>
+<area shape="rect" id="Node000016" href="$air__data_8c.html" title="Air Data interface." alt="" coords="772,309,930,354"/>
+<area shape="poly" id="edge15_Node000002_Node000016" title=" " alt="" coords="3509,122,2891,130,1995,142,1555,151,1180,162,915,176,838,184,806,193,798,205,795,219,800,250,816,281,835,310,830,307,811,283,795,251,789,219,793,203,803,188,837,179,915,171,1180,157,1555,145,1995,136,2891,125,3514,122"/>
+<area shape="rect" id="Node000017" href="$flight__benchmark_8c.html" title=" " alt="" coords="2729,199,2955,244"/>
+<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="3514,128,3265,153,3116,171,2968,193,2928,201,2927,196,2967,188,3115,166,3264,148,3509,128"/>
+<area shape="rect" id="Node000018" href="$mag__calib__ukf_8c.html" title=" " alt="" coords="954,309,1157,354"/>
+<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="3509,122,2965,125,2186,133,1802,141,1471,154,1231,171,1156,181,1118,193,1093,217,1076,249,1066,281,1059,310,1056,306,1061,280,1071,247,1089,214,1115,188,1155,176,1230,166,1471,148,1802,136,2186,128,2965,120,3514,121"/>
+<area shape="rect" id="Node000019" href="$cv__georeference_8c.html" title=" " alt="" coords="2979,191,3136,252"/>
+<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="3514,131,3342,157,3245,173,3149,193,3137,196,3136,191,3148,188,3244,168,3341,151,3509,132"/>
+<area shape="rect" id="Node000020" href="$cv__target__localization_8c.html" title=" " alt="" coords="3160,191,3321,252"/>
+<area shape="poly" id="edge19_Node000002_Node000020" title=" " alt="" coords="3515,144,3335,193,3321,197,3320,192,3333,188,3510,144"/>
+<area shape="rect" id="Node000021" href="$tag__tracking_8c.html" title=" " alt="" coords="3345,191,3504,252"/>
+<area shape="poly" id="edge20_Node000002_Node000021" title=" " alt="" coords="3556,150,3481,193,3479,187,3550,151"/>
+<area shape="rect" id="Node000022" href="$rtos__mon_8c.html" title=" " alt="" coords="3527,199,3684,244"/>
+<area shape="poly" id="edge21_Node000002_Node000022" title=" " alt="" coords="3608,156,3608,201,3604,197,3604,160"/>
+<area shape="rect" id="Node000023" href="$sys__mon_8c.html" title="System monitoring for bare metal targets return cpu load, average exec time, ..." alt="" coords="3708,199,3866,244"/>
+<area shape="poly" id="edge22_Node000002_Node000023" title=" " alt="" coords="3660,148,3750,199,3745,198,3658,153"/>
+<area shape="rect" id="Node000024" href="$eff__scheduling__falcon_8c.html" title="Interpolation of control effectivenss matrix of the Falcon hybrid plane." alt="" coords="3890,191,4047,252"/>
+<area shape="poly" id="edge23_Node000002_Node000024" title=" " alt="" coords="3700,141,3879,188,3892,194,3887,194,3877,193,3699,146"/>
+<area shape="rect" id="Node000025" href="$datalink_8c.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="4071,199,4228,244"/>
+<area shape="poly" id="edge24_Node000002_Node000025" title=" " alt="" coords="3700,140,3802,155,3882,162,3961,170,4060,188,4091,199,4086,198,4059,193,3960,175,3881,167,3801,160,3699,146"/>
+<area shape="rect" id="Node000026" href="$downlink_8c.html" title="Common code for AP and FBW telemetry." alt="" coords="1180,309,1338,354"/>
+<area shape="poly" id="edge25_Node000002_Node000026" title=" " alt="" coords="3509,123,2957,132,2171,145,1460,165,1230,178,1163,185,1135,193,1126,206,1124,220,1128,234,1136,251,1149,268,1164,283,1202,309,1197,308,1161,287,1145,272,1132,254,1123,236,1119,220,1121,204,1132,188,1162,180,1230,173,1460,160,2171,139,2957,126,3514,122"/>
+<area shape="rect" id="Node000027" href="$telemetry_8c.html" title="Periodic telemetry system utility function." alt="" coords="1362,309,1519,354"/>
+<area shape="poly" id="edge26_Node000002_Node000027" title=" " alt="" coords="3509,123,2961,132,2181,145,1476,165,1248,178,1181,185,1154,193,1145,207,1142,221,1145,235,1155,251,1175,272,1196,284,1217,290,1240,291,1290,290,1319,291,1350,298,1379,309,1374,308,1349,303,1318,297,1290,295,1239,296,1216,295,1194,289,1172,276,1150,254,1140,237,1136,221,1140,205,1151,188,1181,180,1247,173,1476,160,2181,139,2961,126,3514,122"/>
+<area shape="rect" id="Node000028" href="$telemetry_8h.html" title="Periodic telemetry system header (includes downlink utility and generated code)." alt="" coords="816,199,974,244"/>
+<area shape="poly" id="edge27_Node000002_Node000028" title=" " alt="" coords="3509,123,2969,132,2182,146,1431,166,1155,179,993,193,958,201,957,196,992,188,1155,174,1431,161,2182,141,2969,127,3514,123"/>
+<area shape="rect" id="Node000120" href="$gps__ubx__ucenter_8c.html" title="Configure Ublox GPS." alt="" coords="1544,309,1716,354"/>
+<area shape="poly" id="edge50_Node000002_Node000120" title=" " alt="" coords="3509,123,2968,132,2200,145,1507,165,1282,178,1217,186,1190,193,1165,223,1161,233,1161,240,1165,245,1175,249,1210,256,1336,267,1426,278,1532,298,1565,309,1560,308,1531,303,1425,283,1335,272,1209,261,1173,254,1162,249,1156,242,1155,232,1161,220,1187,188,1216,180,1282,173,1507,160,2200,140,2968,126,3514,122"/>
+<area shape="rect" id="Node000196" href="$xtend__rssi_8c.html" title="This measures the rssi pwm signal from a Digi XTend radio modem and sends a message with the info." alt="" coords="4252,199,4413,244"/>
+<area shape="poly" id="edge37_Node000002_Node000196" title=" " alt="" coords="3700,140,3782,151,3852,156,3972,160,4091,166,4161,174,4241,188,4274,199,4269,198,4240,193,4160,179,4091,171,3972,165,3852,162,3782,156,3700,146"/>
+<area shape="rect" id="Node000197" href="$pdec_8c.html" title=" " alt="" coords="4436,199,4594,244"/>
+<area shape="poly" id="edge38_Node000002_Node000197" title=" " alt="" coords="3700,140,3810,153,3904,158,4065,158,4142,158,4224,161,4317,170,4425,188,4458,199,4453,198,4424,193,4316,176,4224,167,4142,164,4065,164,3904,164,3810,158,3700,146"/>
+<area shape="rect" id="Node000198" href="$uwb__positioning_8c.html" title=" " alt="" coords="4618,199,4831,244"/>
+<area shape="poly" id="edge39_Node000002_Node000198" title=" " alt="" coords="3700,140,3838,156,3955,162,4155,162,4251,161,4354,163,4470,171,4606,188,4649,199,4644,198,4605,193,4470,177,4354,169,4251,167,4155,168,3954,168,3837,161,3700,146"/>
+<area shape="rect" id="Node000199" href="$atmega__i2c__cam__ctrl_8c.html" title="Interface with digital camera though AVR AtMega chip." alt="" coords="4855,191,5012,252"/>
+<area shape="poly" id="edge40_Node000002_Node000199" title=" " alt="" coords="3700,140,3874,158,4022,163,4152,161,4274,155,4396,151,4526,152,4672,163,4844,188,4857,193,4852,193,4843,193,4672,168,4526,157,4396,156,4275,161,4152,166,4022,168,3873,163,3700,146"/>
+<area shape="rect" id="Node000200" href="$pprzlink__cam__ctrl_8c.html" title=" " alt="" coords="5036,191,5194,252"/>
+<area shape="poly" id="edge41_Node000002_Node000200" title=" " alt="" coords="3700,140,3901,160,4073,165,4224,161,4365,154,4506,148,4657,148,4826,160,5025,188,5039,193,5033,193,5024,193,4826,165,4656,153,4506,153,4365,159,4224,167,4073,170,3901,165,3700,146"/>
+<area shape="rect" id="Node000201" href="$sim__i2c__cam__ctrl_8c.html" title="Simulated Interface with digital camera." alt="" coords="5218,191,5375,252"/>
+<area shape="poly" id="edge42_Node000002_Node000201" title=" " alt="" coords="3700,140,3819,153,3928,162,4123,167,4295,162,4456,153,4616,145,4787,144,4980,156,5088,169,5206,188,5220,193,5215,193,5205,193,5088,175,4980,162,4787,149,4616,150,4456,158,4296,167,4123,172,3928,167,3819,159,3700,145"/>
+<area shape="rect" id="Node000202" href="$thermal__ctl_8c.html" title=" " alt="" coords="5399,199,5589,244"/>
+<area shape="poly" id="edge43_Node000002_Node000202" title=" " alt="" coords="3700,140,3834,155,3956,165,4174,172,4366,167,4546,158,4725,149,4917,147,5133,158,5255,170,5388,188,5428,199,5422,198,5387,193,5254,176,5133,163,4917,152,4725,154,4546,163,4366,173,4174,177,3956,170,3833,160,3700,145"/>
+<area shape="rect" id="Node000203" href="$MPPT_8c.html" title="Solar cells MPTT monitoring." alt="" coords="5612,199,5770,244"/>
+<area shape="poly" id="edge44_Node000002_Node000203" title=" " alt="" coords="3700,140,3891,154,4125,159,4661,157,4934,155,5192,158,5419,168,5516,176,5601,188,5636,199,5631,198,5600,193,5516,182,5418,173,5191,163,4934,161,4661,162,4124,165,3891,159,3700,145"/>
+<area shape="rect" id="Node000204" href="$sim__MPPT_8c.html" title=" " alt="" coords="5794,199,5951,244"/>
+<area shape="poly" id="edge45_Node000002_Node000204" title=" " alt="" coords="3700,140,3798,149,3909,155,4165,160,4752,156,5051,154,5333,156,5582,166,5690,175,5782,188,5817,199,5812,198,5781,193,5689,181,5582,171,5333,161,5051,159,4752,161,4164,166,3909,160,3797,154,3700,145"/>
+<area shape="rect" id="Node000205" href="$esc32_8c.html" title=" " alt="" coords="5975,199,6132,244"/>
+<area shape="poly" id="edge46_Node000002_Node000205" title=" " alt="" coords="3700,140,3806,150,3927,156,4204,161,4843,155,5168,152,5475,154,5746,164,5863,174,5964,188,5999,199,5993,198,5963,193,5862,180,5746,170,5475,159,5168,157,4843,161,4204,167,3927,161,3806,155,3700,145"/>
+<area shape="rect" id="Node000206" href="$glide__wing__lock_8c.html" title=" " alt="" coords="6156,191,6322,252"/>
+<area shape="poly" id="edge47_Node000002_Node000206" title=" " alt="" coords="3700,140,3814,150,3944,157,4244,163,4580,161,4933,156,5285,152,5617,153,5910,164,6036,174,6145,188,6159,193,6153,193,6144,193,6035,179,5910,169,5617,159,5285,157,4933,161,4580,166,4244,168,3944,163,3814,156,3700,145"/>
+<area shape="rect" id="Node000207" href="$gps__datalink_8c.html" title="GPS system based on datalink." alt="" coords="6346,199,6503,244"/>
+<area shape="poly" id="edge48_Node000002_Node000207" title=" " alt="" coords="3700,140,3823,151,3963,158,4285,163,4647,161,5028,154,5407,149,5765,150,6081,161,6217,172,6334,188,6369,199,6364,198,6333,193,6216,178,6081,166,5765,155,5407,154,5028,159,4647,166,4285,169,3962,164,3822,156,3700,145"/>
+<area shape="rect" id="Node000208" href="$gps__ubx__i2c_8c.html" title="pprz link device for Ublox over I2C" alt="" coords="6527,199,6684,244"/>
+<area shape="poly" id="edge49_Node000002_Node000208" title=" " alt="" coords="3700,140,3831,152,3980,159,4325,165,4712,161,5119,153,5525,147,5907,148,6083,152,6245,160,6390,171,6516,188,6551,199,6545,198,6515,193,6389,177,6244,165,6083,157,5907,153,5525,153,5119,159,4712,166,4325,170,3980,165,3830,157,3700,145"/>
+<area shape="rect" id="Node000209" href="$gsm_8c.html" title=" " alt="" coords="6708,199,6866,244"/>
+<area shape="poly" id="edge51_Node000002_Node000209" title=" " alt="" coords="3700,140,3839,152,3998,160,4364,166,4776,161,5209,153,5642,146,6049,146,6236,150,6408,158,6563,170,6697,188,6732,199,6727,198,6696,193,6562,176,6408,163,6236,155,6049,151,5642,151,5210,158,4776,167,4364,171,3998,166,3839,158,3700,145"/>
+<area shape="rect" id="Node000210" href="$guidance__opticflow__hover_8c.html" title="Optical&#45;flow based control for Linux based systems." alt="" coords="6890,191,7095,252"/>
+<area shape="poly" id="edge52_Node000002_Node000210" title=" " alt="" coords="3700,140,3847,153,4015,162,4403,170,4839,167,5299,160,5757,154,6189,153,6571,163,6736,173,6878,188,6893,193,6888,192,6877,193,6735,178,6571,168,6189,158,5757,159,5299,166,4839,173,4403,175,4015,168,3847,159,3700,145"/>
+<area shape="rect" id="Node000211" href="$qr__code__spi__link_8c.html" title=" " alt="" coords="7119,191,7279,252"/>
+<area shape="poly" id="edge53_Node000002_Node000211" title=" " alt="" coords="3700,140,3857,154,4038,163,4238,167,4454,168,4922,162,5415,152,5906,143,6370,142,6583,146,6779,155,6955,168,7108,188,7121,193,7116,193,7107,193,6955,174,6779,160,6583,151,6370,147,5906,148,5415,157,4922,168,4454,173,4238,173,4037,168,3857,159,3699,145"/>
+<area shape="rect" id="Node000212" href="$imu__mpu9250_8c.html" title=" " alt="" coords="7304,199,7462,244"/>
+<area shape="poly" id="edge54_Node000002_Node000212" title=" " alt="" coords="3700,140,3811,148,3969,153,4399,158,5521,158,6104,157,6630,160,7044,170,7192,177,7292,188,7328,199,7322,198,7291,193,7191,183,7044,175,6630,166,6104,162,5521,163,4399,164,3969,158,3811,153,3700,145"/>
+<area shape="rect" id="Node000213" href="$alt__filter_8c.html" title=" " alt="" coords="7486,199,7643,244"/>
+<area shape="poly" id="edge55_Node000002_Node000213" title=" " alt="" coords="3700,140,3817,148,3982,153,4434,159,5612,157,6226,156,6779,159,7214,169,7369,177,7474,188,7510,199,7504,198,7473,193,7369,182,7214,174,6779,164,6226,161,5612,162,4433,164,3982,159,3816,153,3700,145"/>
+<area shape="rect" id="Node000214" href="$imu__temp__ctrl_8c.html" title="INS temperature control on pwm 6 for Bebop2, pwm 10 for DISCO." alt="" coords="7667,199,7824,244"/>
+<area shape="poly" id="edge56_Node000002_Node000214" title=" " alt="" coords="3700,140,3822,148,3995,154,4468,159,5703,157,6346,155,6926,158,7382,168,7546,176,7656,188,7691,199,7686,198,7655,193,7545,182,7382,173,6926,163,6346,160,5703,162,4467,164,3995,159,3821,154,3700,145"/>
+<area shape="rect" id="Node000215" href="$modules_2ins_2ins__arduimu_8c.html" title=" " alt="" coords="7848,199,8006,244"/>
+<area shape="poly" id="edge57_Node000002_Node000215" title=" " alt="" coords="3700,140,3827,149,4008,154,4501,160,5794,156,6467,154,7073,157,7551,167,7722,176,7837,188,7872,199,7867,198,7836,193,7721,181,7551,172,7073,162,6467,160,5794,162,4501,165,4008,160,3826,154,3700,145"/>
+<area shape="poly" id="edge28_Node000028_Node000004" title=" " alt="" coords="799,233,461,272,209,303,174,311,173,306,208,298,461,267,804,232"/>
+<area shape="poly" id="edge29_Node000028_Node000008" title=" " alt="" coords="798,234,614,262,506,281,398,303,369,311,367,306,397,298,505,275,613,257,804,233"/>
+<area shape="poly" id="edge30_Node000028_Node000013" title=" " alt="" coords="804,244,580,303,568,306,567,301,578,298,799,244"/>
+<area shape="poly" id="edge31_Node000028_Node000014" title=" " alt="" coords="839,250,716,311,715,306,834,251"/>
+<area shape="poly" id="edge32_Node000028_Node000016" title=" " alt="" coords="883,257,862,310,858,306,878,260"/>
+<area shape="poly" id="edge33_Node000028_Node000018" title=" " alt="" coords="941,250,1025,309,1020,308,939,256"/>
+<area shape="poly" id="edge34_Node000028_Node000026" title=" " alt="" coords="989,246,1169,298,1197,309,1191,308,1168,303,988,251"/>
+<area shape="poly" id="edge35_Node000028_Node000027" title=" " alt="" coords="990,235,1187,267,1350,298,1381,309,1376,308,1349,303,1186,272,989,240"/>
+<area shape="poly" id="edge36_Node000028_Node000120" title=" " alt="" coords="990,231,1532,298,1566,309,1561,308,1531,303,989,237"/>
 </map>

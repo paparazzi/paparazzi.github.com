@@ -155,6 +155,14 @@ Raw humid_pcap01.xml file:</h2>
 <div class="line">  &lt;<span class="keywordtype">init</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;pcap01_init()&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;pcap01_periodic()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;3&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">event</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;pcap01_event()&quot;</span>/&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;PCAP01_STATUS&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;ihumid&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint32&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;itemp&quot;</span>  <span class="keyword">type</span>=<span class="stringliteral">&quot;uint32&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;humid&quot;</span>  <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;rel_hum&quot;</span> <span class="keyword">format</span>=<span class="stringliteral">&quot;%.2f&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;temp&quot;</span>   <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;deg_celsius&quot;</span> <span class="keyword">format</span>=<span class="stringliteral">&quot;%.2f&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span> <span class="keyword">target</span>=<span class="stringliteral">&quot;ap&quot;</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;humid_pcap01.c&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">makefile</span>&gt;</div>

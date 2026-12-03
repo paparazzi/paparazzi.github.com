@@ -139,6 +139,14 @@ Raw windturbine.xml file:</h2>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;windturbine.h&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">header</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;windturbine_periodic()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;10&quot;</span>/&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;WINDTURBINE_STATUS_&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;ac_id&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint8&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;tb_id&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint8&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;sync_itow&quot;</span>  <span class="keyword">type</span>=<span class="stringliteral">&quot;uint32&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;ms&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;cycle_time&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint32&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;ms&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;windturbine.c&quot;</span>/&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;TURBINE_ID&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;42&quot;</span>/&gt;</div>

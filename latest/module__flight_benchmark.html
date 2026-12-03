@@ -196,6 +196,16 @@ Raw flight_benchmark.xml file:</h2>
 <div class="line">  &lt;<span class="keywordtype">init</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;flight_benchmark_init()&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;flight_benchmark_periodic()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;1&quot;</span> <span class="keyword">autorun</span>=<span class="stringliteral">&quot;TRUE&quot;</span>/&gt;</div>
 <div class="line"> </div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;FLIGHT_BENCHMARK&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;SE_As&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span>&gt;&lt;/<span class="keywordtype">field</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;SE_Alt&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span>&gt;&lt;/<span class="keywordtype">field</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;SE_Pos&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span>&gt;&lt;/<span class="keywordtype">field</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;Err_As&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span>&gt;&lt;/<span class="keywordtype">field</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;Err_Alt&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span>&gt;&lt;/<span class="keywordtype">field</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;Err_Pos&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;float&quot;</span>&gt;&lt;/<span class="keywordtype">field</span>&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span> <span class="keyword">target</span>=<span class="stringliteral">&quot;ap&quot;</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;flight_benchmark.c&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">makefile</span>&gt;</div>

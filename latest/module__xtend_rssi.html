@@ -155,6 +155,13 @@ Raw xtend_rssi.xml file:</h2>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;xtend_rssi.h&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">header</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">periodic</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;xtend_rssi_periodic()&quot;</span> <span class="keyword">freq</span>=<span class="stringliteral">&quot;0.5&quot;</span>/&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">messages</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">message</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;XTEND_RSSI&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;datalink_time&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint16&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;s&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;rssi_fade_margin&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint8&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;dB&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">field</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;duty&quot;</span> <span class="keyword">type</span>=<span class="stringliteral">&quot;uint8&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;%&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">message</span>&gt;</div>
+<div class="line">  &lt;/<span class="keywordtype">messages</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span> <span class="keyword">target</span>=<span class="stringliteral">&quot;ap&quot;</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;xtend_rssi.c&quot;</span>/&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;XTEND_RSSI_PWM_INPUT_CHANNEL&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;$(XTEND_RSSI_PWM_INPUT_CHANNEL)&quot;</span>/&gt; <span class="comment">&lt;!-- configure the pwm input to be used in airframe file --&gt;</span></div>

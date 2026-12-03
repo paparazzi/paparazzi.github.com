@@ -745,36 +745,6 @@ TUNE_ROLL (ID 43)</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">phi_sp  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="CHIRP"></a>
-CHIRP (ID 45)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">active  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Chirp is active  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">percentage_done  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Percentage done  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">current_frequency  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Current frequency  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">axis  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Current chirp axis  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">amplitude  </td><td class="markdownTableBodyNone">int16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Amplitude  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">fstart  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Start frequency  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">fstop  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Stop frequency  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">noise_onaxis_ratio  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Noise ratio onaxis  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">noise_offaxis  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Noise offaxis  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">current_value  </td><td class="markdownTableBodyNone">int16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Current chirp value  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">fade_in  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">bool  </td><td class="markdownTableBodyNone">Fade in feature active  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">exponential  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">bool  </td><td class="markdownTableBodyNone">Exponential chirp active  </td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="EXTERNAL_POSE_DOWN"></a>
 EXTERNAL_POSE_DOWN (ID 46)</h2>
 <p>Position, speed and orientation in local frame from a remote vision system</p>
@@ -818,31 +788,6 @@ WP_MOVED_LLA (ID 47)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">alt  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">mm  </td><td class="markdownTableBodyNone">Height above Mean Sea Level (geoid)  </td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="RLFILTER"></a>
-RLFILTER (ID 48)</h2>
-<p>Relative localization data for other tracked MAVs in terms of x y and z in the body axis</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">trackedID  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">rangearray  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">dB  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">x_tracked  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">y_tracked  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">vx_own  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">vy_own  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">vx_tracked  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">vy_tracked  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">z_pos  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="WP_MOVED_ENU"></a>
 WP_MOVED_ENU (ID 49)</h2>
 <table class="markdownTable">
@@ -856,20 +801,6 @@ WP_MOVED_ENU (ID 49)</h2>
 <td class="markdownTableBodyNone">north  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">2^8m  </td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">up  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">2^8m  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="WINDTURBINE_STATUS_"></a>
-WINDTURBINE_STATUS_ (ID 50)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ac_id  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">tb_id  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">sync_itow  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone">ms  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">cycle_time  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone">ms  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="LINK_STATS"></a>
 LINK_STATS (ID 51)</h2>
@@ -950,29 +881,6 @@ AIRSPEED (ID 54)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">groundspeed_sp  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="METEO_STICK"></a>
-METEO_STICK (ID 55)</h2>
-<p>Data from the MeteoSitck sensor board</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">lat  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">1e7deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">lon  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">1e7deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">hmsl  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">mm  </td><td class="markdownTableBodyNone">Height above Mean Sea Level (geoid)  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">itow  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone">ms  </td><td class="markdownTableBodyNone">GPS time of week  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">pressure  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">Pa  </td><td class="markdownTableBodyNone">absolute static pressure  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">temperature  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg C  </td><td class="markdownTableBodyNone">temperature  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">humidity  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">%  </td><td class="markdownTableBodyNone">relative humidity  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">airspeed  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone">calibrated airspeed  </td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="GPS_LLA"></a>
 GPS_LLA (ID 59)</h2>
 <table class="markdownTable">
@@ -1027,63 +935,6 @@ H_CTL_A (ID 60)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">elevator_sp  </td><td class="markdownTableBodyNone">int16  </td><td class="markdownTableBodyNone">pprz  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="CLOUD_SENSOR"></a>
-CLOUD_SENSOR (ID 61)</h2>
-<p>Geolocalized and timestamped data from the meteo cloud sensor module</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">lat  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">1e7deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">lon  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">1e7deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">hmsl  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">mm  </td><td class="markdownTableBodyNone">Height above Mean Sea Level (geoid)  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">itow  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone">ms  </td><td class="markdownTableBodyNone">GPS time of week  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">coef  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Angstrom coefficient computed on board  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">raw  </td><td class="markdownTableBodyNone">float[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Raw values and extra measurements data  </td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="TURB_PRESSURE_VOLTAGE"></a>
-TURB_PRESSURE_VOLTAGE (ID 62)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ch_1_p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ch_1_t  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ch_2_p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ch_2_t  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ch_3_p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ch_3_t  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ch_4_p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ch_4_t  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ch_5_p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ch_5_t  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ch_6_p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ch_6_t  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ch_7_p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ch_7_t  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">gnd1  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">gnd2  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="CAM_POINT"></a>
 CAM_POINT (ID 63)</h2>
 <table class="markdownTable">
@@ -1132,24 +983,6 @@ DC_INFO (ID 64)</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">shutter  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">decisec  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="FLIGHT_BENCHMARK"></a>
-FLIGHT_BENCHMARK (ID 67)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">SE_As  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">SE_Alt  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">SE_Pos  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Err_As  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Err_Alt  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Err_Pos  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="AOA"></a>
 AOA (ID 69)</h2>
 <table class="markdownTable">
@@ -1159,18 +992,6 @@ AOA (ID 69)</h2>
 <td class="markdownTableBodyNone">raw  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">angle  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="XTEND_RSSI"></a>
-XTEND_RSSI (ID 70)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">datalink_time  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone">s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">rssi_fade_margin  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">dB  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">duty  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">%  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="GVF"></a>
 GVF (ID 71)</h2>
@@ -1287,31 +1108,6 @@ BODY_RATES_ACCEL (ID 76)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">az  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="SWARM_FISH"></a>
-SWARM_FISH (ID 77)</h2>
-<p><a class="el" href="group__state__interface.html#structState" title="Structure holding vehicle state data.">State</a> of the swarm fish navigation</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">heading  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad  </td><td class="markdownTableBodyNone">Current Heading  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">step_size  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone">Current step size  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">rw  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone">Distance to wall  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">fw  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"><a class="el" href="lidar__correction_8h.html#structWall">Wall</a> interaction coef  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">theta_w  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad  </td><td class="markdownTableBodyNone">Angle to wall  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">f_fluct  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Fluctation effect  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">f_wall  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"><a class="el" href="lidar__correction_8h.html#structWall">Wall</a> effect  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">f_ali  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Alignement effect  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">f_att  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Attraction effect  </td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="INV_FILTER"></a>
 INV_FILTER (ID 78)</h2>
 <table class="markdownTable">
@@ -1362,10 +1158,6 @@ MISSION_STATUS (ID 79)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">index_list  </td><td class="markdownTableBodyNone">uint8[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="JEVOIS"></a>
-JEVOIS (ID 80)</h2>
-<p>Debug message for the JeVois smart camera corresponding to the standardized messages</p>
-<p>Field name | Type | Unit/Values | Description | --------&mdash;|---&mdash;|----------&mdash;|----------&mdash;| type | uint8 | | Standardized message type JEVOIS_MSG_[T1|N1|D1|T2|N2|D2|F2|T3|N3|D3|F3] | id | char[] | | Text string describing the reported object | nb | uint8 | | Number of elements in the coordinates array | coord | int16[] | | List of coordinates corresponding to 1D, 2D or 3D messages | dim | uint16[3] | | 1, 2 or 3D dimension | quat | float[4] | | Quaternion that relates the object's frame to the camera's frame, if appropriate |</p>
 <h2 class="doxsection"><a class="anchor" id="GENERIC_COM"></a>
 GENERIC_COM (ID 81)</h2>
 <table class="markdownTable">
@@ -1424,20 +1216,6 @@ FORMATION_STATUS_TM (ID 83)</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">status  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="MLX_STATUS"></a>
-MLX_STATUS (ID 85)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">itemp_case  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">temp_case  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celsius  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">itemp_obj  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">temp_obj  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celsius  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="TMP_STATUS"></a>
 TMP_STATUS (ID 86)</h2>
 <table class="markdownTable">
@@ -1492,20 +1270,6 @@ VISION_POSITION_ESTIMATE (ID 90)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">extra  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">In case the default message does not suit you  </td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="DPICCO_STATUS"></a>
-DPICCO_STATUS (ID 91)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">humid  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">temp  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">fhumid  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rel_hum  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ftemp  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celsius  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="LOGGER_STATUS"></a>
 LOGGER_STATUS (ID 92)</h2>
 <p>Logger status and error id (dependent of the logging system)</p>
@@ -1551,75 +1315,6 @@ MINIMAL_COM (ID 93)</h2>
 <td class="markdownTableBodyNone">gps_mode  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">GPS fix flag  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">flight_time  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Flight time  </td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="TARGET_POS_INFO"></a>
-TARGET_POS_INFO (ID 95)</h2>
-<p>Global position, speed and ID of a target for functions like 'Follow Me'</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">lat  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">1e7deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">lon  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">1e7deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">alt  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">mm  </td><td class="markdownTableBodyNone">Height above Mean Sea Level (geoid)  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">speed  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone">Ground speed  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">climb  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone">Climb speed  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">course  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">heading  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">off_heading  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone">Offset heading  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">off_distance  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone">Offset distance  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">off_height  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone">Offset height  </td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="HIH_STATUS"></a>
-HIH_STATUS (ID 96)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">humid  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">fhumid  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rel_hum  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ftemp  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celsius  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="TEMT_STATUS"></a>
-TEMT_STATUS (ID 97)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">light  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">f_light  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">percent  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="GP2Y_STATUS"></a>
-GP2Y_STATUS (ID 98)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">idensity  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">density  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">mg/m3  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="SHT_I2C_SERIAL"></a>
-SHT_I2C_SERIAL (ID 99)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">serial0  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">serial1  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="PPM"></a>
 PPM (ID 100)</h2>
@@ -1681,40 +1376,6 @@ ACTUATORS_RAW (ID 105)</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">values  </td><td class="markdownTableBodyNone">int16[]  </td><td class="markdownTableBodyNone">none  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="THROTTLE_CURVE"></a>
-THROTTLE_CURVE (ID 107)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">curve  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">throttle  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">collective  </td><td class="markdownTableBodyNone">int16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">rpm_sp  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">rpm_meas  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">rpm_err_sum  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="PIKSI_HEARTBEAT"></a>
-PIKSI_HEARTBEAT (ID 108)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">heartbeat  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="MULTIGAZE_METERS"></a>
-MULTIGAZE_METERS (ID 109)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">multigaze_meters  </td><td class="markdownTableBodyNone">float[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="DC_SHOT"></a>
 DC_SHOT (ID 110)</h2>
 <table class="markdownTable">
@@ -1767,16 +1428,6 @@ MOTOR_MIXING (ID 112)</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">values  </td><td class="markdownTableBodyNone">int16[]  </td><td class="markdownTableBodyNone">none  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="MLX_SERIAL"></a>
-MLX_SERIAL (ID 113)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">serial0  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">serial1  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="PAYLOAD"></a>
 PAYLOAD (ID 114)</h2>
 <table class="markdownTable">
@@ -1798,78 +1449,6 @@ HTM_STATUS (ID 115)</h2>
 <td class="markdownTableBodyNone">humid  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rel_hum  </td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">temp  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celsius  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="ATMOSPHERE_CHARGE"></a>
-ATMOSPHERE_CHARGE (ID 118)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">t0  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">t1  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">t2  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">t3  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">t4  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">t5  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">t6  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">t7  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">t8  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">t9  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="SOLAR_RADIATION"></a>
-SOLAR_RADIATION (ID 119)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t0  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t0  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t1  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t1  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t2  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t2  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t3  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t3  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t4  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t4  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t5  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t5  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t6  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t6  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t7  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t7  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t8  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t8  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">up_t9  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">dn_t9  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="TCAS_TA"></a>
 TCAS_TA (ID 120)</h2>
@@ -1907,22 +1486,6 @@ TCAS_DEBUG (ID 123)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">tau  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="POTENTIAL"></a>
-POTENTIAL (ID 124)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">east  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">north  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">alt  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">speed  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">climb  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="COPILOT_STATUS"></a>
 COPILOT_STATUS (ID 125)</h2>
 <table class="markdownTable">
@@ -1938,58 +1501,6 @@ COPILOT_STATUS (ID 125)</h2>
 <td class="markdownTableBodyNone">status  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">UNKNOWN, INIT, LOGGING, FAULT  </td><td class="markdownTableBodyNone">Mission computer status  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">error_code  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">NONE, IO_ERROR  </td><td class="markdownTableBodyNone">Error codes of the mission computer  </td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="TEMP_TCOUPLE"></a>
-TEMP_TCOUPLE (ID 126)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">fval0  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">fval1  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">fval2  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">fval3  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">fref0  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">fref1  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">fref2  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">fref3  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">val0  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">val1  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">val2  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">val3  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ref0  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ref1  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ref2  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ref3  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="SHT_I2C_STATUS"></a>
-SHT_I2C_STATUS (ID 127)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ihumid  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">itemp  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">humid  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rel_hum  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">temp  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celsius  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="CAMERA_SNAPSHOT"></a>
 CAMERA_SNAPSHOT (ID 128)</h2>
@@ -2193,26 +1704,6 @@ AIRSPEED_RAW (ID 138)</h2>
 <td class="markdownTableBodyNone">temperature  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celcius  </td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">airspeed  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="APPROACH_MOVING_TARGET"></a>
-APPROACH_MOVING_TARGET (ID 139)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ref_pos_x  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ref_pos_y  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ref_pos_z  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ref_vel_x  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ref_vel_y  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ref_vel_z  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">distance  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="STAB_ATTITUDE_INT"></a>
 STAB_ATTITUDE_INT (ID 140)</h2>
@@ -2544,32 +2035,6 @@ INS_Z (ID 151)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">ins_zdd  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="PCAP01_STATUS"></a>
-PCAP01_STATUS (ID 152)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ihumid  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">itemp  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">humid  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rel_hum  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">temp  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg_celsius  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="GEIGER_COUNTER"></a>
-GEIGER_COUNTER (ID 153)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">tube1  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone">events  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">tube2  </td><td class="markdownTableBodyNone">uint32  </td><td class="markdownTableBodyNone">events  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">vsupply  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone">volts  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="INS_REF"></a>
 INS_REF (ID 154)</h2>
 <table class="markdownTable">
@@ -2677,48 +2142,6 @@ AHRS_QUAT_INT (ID 157)</h2>
 <td class="markdownTableBodyNone">body_qz  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">comp_id  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">NONE, GENERIC, IR, ICQ, ICE, FC, DCM, FINV, MLKF, GX3, CHIMU, VN  </td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="INS_FLOW_INFO"></a>
-INS_FLOW_INFO (ID 158)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">vy  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">phi  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">vx  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">theta  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">q  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">z  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">vz  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">vy_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">phi_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">p_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">vx_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">theta_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">q_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">z_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">vz_GT  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">thrust_bias  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">N  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">use_filter  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="ROTORCRAFT_NAV_STATUS"></a>
 ROTORCRAFT_NAV_STATUS (ID 159)</h2>
@@ -3106,39 +2529,6 @@ ROTATING_WING_STATE (ID 181)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">max_airspeed  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone">Maximum airspeed bound for NAV  </td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="GVF_IK"></a>
-GVF_IK (ID 182)</h2>
-<p>Information about the trajectory followed by the Inverse Kinematics Guidance Vector Field (IK-GVF) algorithm and its control-related variables.</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">error  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">GVF-IK error (phi - gamma(t))  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">gamma  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Value of gamma(t)  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">gamma_dot  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Time variation of gamma(t)  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">gamma_A  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Amplitude of gamma(t)  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">gamma_omega  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Angular speed of gamma(t)  </td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="DOUBLET"></a>
-DOUBLET (ID 183)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">active  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Doublet is active  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">axis  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Current doublet axis  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">amplitude  </td><td class="markdownTableBodyNone">int16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Amplitude  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">current_value  </td><td class="markdownTableBodyNone">int16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Current doublet value  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">doublet_mode_3211  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Mode 3211 enabled  </td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="GUIDANCE"></a>
 GUIDANCE (ID 184)</h2>
 <table class="markdownTable">
@@ -3399,44 +2789,6 @@ EFF_MAT_STAB_THRUST (ID 192)</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">G1_z  </td><td class="markdownTableBodyNone">float[]  </td><td class="markdownTableBodyNone">none  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="AHRS_LKF"></a>
-AHRS_LKF (ID 193)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">phi  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">theta  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">psi  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">qi  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">qx  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">qy  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">qz  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">q  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">r  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">rad/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ax  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ay  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">az  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">mx  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">my  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">mz  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="NB_CTRL"></a>
 NB_CTRL (ID 194)</h2>
 <p>One loop nB controller: thrust direction reference (inertial and body frame) and its derivatives</p>
@@ -3478,54 +2830,6 @@ EKF2_INPUT (ID 195)</h2>
 <td class="markdownTableBodyNone">ints  </td><td class="markdownTableBodyNone">int32[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Integer values, depending on the type  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">values  </td><td class="markdownTableBodyNone">float[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Float values, depending on the type  </td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="AIRSPEED_WIND_ESTIMATOR_EKF"></a>
-AIRSPEED_WIND_ESTIMATOR_EKF (ID 196)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">u_est  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">v_est  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">w_est  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">mu_N  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">mu_E  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">mu_D  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">offset_x  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">offset_y  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">offset_z  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">healthy  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">bool  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">crashes_n  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">innov_V_gnd_x  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">innov_V_gnd_y  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">innov_V_gnd_z  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">innov_acc_x  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">innov_acc_y  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">innov_acc_z  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">innov_V_pitot  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">debug_1  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">debug_2  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">debug_3  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="NPS_SENSORS_SCALED"></a>
 NPS_SENSORS_SCALED (ID 197)</h2>
@@ -3727,24 +3031,6 @@ UART_ERRORS (ID 208)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">bus_number  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="WINDTUNNEL_MEAS"></a>
-WINDTUNNEL_MEAS (ID 211)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">aoa  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">deg  </td><td class="markdownTableBodyNone">Angle of attack  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">airspeed  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone">Airspeed measured  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">voltage  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">V  </td><td class="markdownTableBodyNone">Voltage measured  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">current  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">A  </td><td class="markdownTableBodyNone">Current measured  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">power  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">W  </td><td class="markdownTableBodyNone">Calculated power (Voltage * Current)  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">commands  </td><td class="markdownTableBodyNone">int32[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Commands send to actuators  </td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="DRAW"></a>
 DRAW (ID 212)</h2>
 <p>The DRAW message is sent to the ground server to be resent as a SHAPE message. </p><pre class="fragment">    Id, shape, status, radois, latarr, lonarr and text are retransmitted as is.
@@ -3792,48 +3078,6 @@ TUNE_VERT (ID 213)</h2>
 <td class="markdownTableBodyNone">ref_z  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">ref_zd  </td><td class="markdownTableBodyNone">int32  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="MF_DAQ_STATE"></a>
-MF_DAQ_STATE (ID 214)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">flight_time  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone">s  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">p  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">q  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">r  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">phi  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">theta  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">psi  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">ax  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ay  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">az  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ve  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">vn  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">vu  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">lat  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">lon  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">alt  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">we  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">wn  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="INFO_MSG"></a>
 INFO_MSG (ID 215)</h2>
@@ -4013,18 +3257,6 @@ DIVERGENCE (ID 224)</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">front_divergence  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">divergence from front cam  </td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="MODULE_SPECIFIC"></a>
-MODULE_SPECIFIC (ID 225)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">module_id  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Unique module ID defined in Paparazzi  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">reserved  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Reserved for future use  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">data  </td><td class="markdownTableBodyNone">uint8[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Raw data, module-specific  </td></tr>
-</table>
 <h2 class="doxsection"><a class="anchor" id="PERIODIC_TELEMETRY_ERR"></a>
 PERIODIC_TELEMETRY_ERR (ID 226)</h2>
 <table class="markdownTable">
@@ -4070,22 +3302,6 @@ OPTIC_FLOW_EST (ID 228)</h2>
 <td class="markdownTableBodyNone">divergence  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">1/s  </td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">camera_id  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="STEREO_IMG"></a>
-STEREO_IMG (ID 229)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">type  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">DIST_MATRIX, HISTOGRAM, DISPARITY_MAP, RAW  </td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">width  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">height  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">package_nb  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">image_data  </td><td class="markdownTableBodyNone">uint8[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="ROVER_STATUS"></a>
 ROVER_STATUS (ID 230)</h2>
@@ -4429,27 +3645,6 @@ BATTERY_MONITOR (ID 248)</h2>
 <td class="markdownTableBodyNone">bal2_cells  </td><td class="markdownTableBodyNone">uint16[]  </td><td class="markdownTableBodyNone">mV  </td><td class="markdownTableBodyNone">Cell bank 2 voltage  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">safety_plug  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone">mV  </td><td class="markdownTableBodyNone">Safety plug voltage  </td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="GROUND_DETECT"></a>
-GROUND_DETECT (ID 250)</h2>
-<p>Ground detection status.</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ground_detected  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">FALSE, TRUE  </td><td class="markdownTableBodyNone">Bool whether ground is detected or not  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">speed_down  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s  </td><td class="markdownTableBodyNone">Vertical speed in NED frame  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">spec_thrust_down  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">N  </td><td class="markdownTableBodyNone">Specific thrust down  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">accel_filt_down  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m/s^2  </td><td class="markdownTableBodyNone">Filtered vertical acceleration  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">agl_dist_filt  </td><td class="markdownTableBodyNone">float  </td><td class="markdownTableBodyNone">m  </td><td class="markdownTableBodyNone">Filtered AGL distance  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">force_sensor  </td><td class="markdownTableBodyNone">int32[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Measurement of a force sensor  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">triggers  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Bitmask containing status information on the different ground detect triggers  </td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="GPS_RELPOS"></a>
 GPS_RELPOS (ID 251)</h2>
@@ -5613,20 +4808,6 @@ INFO_MSG_UP (ID 160)</h2>
 <td class="markdownTableBodyNone">fd  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone">ALL, FLIGHT_RECORDER, PPRZLOG  </td><td class="markdownTableBodyNone">where the message will be logged  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">msg  </td><td class="markdownTableBodyNone">char[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-</table>
-<h2 class="doxsection"><a class="anchor" id="MODULE_SPECIFIC_UP"></a>
-MODULE_SPECIFIC_UP (ID 161)</h2>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Field name  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Unit/Values  </th><th class="markdownTableHeadNone">Description  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">ac_id  </td><td class="markdownTableBodyNone">uint8  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">module_id  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Unique module ID defined in Paparazzi  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">reserved  </td><td class="markdownTableBodyNone">uint16  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Reserved for future use  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">data  </td><td class="markdownTableBodyNone">uint8[]  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Raw data, module-specific  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="GROUND_CLASS"></a>
 Ground Messages</h1>

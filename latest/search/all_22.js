@@ -104,14 +104,13 @@ var searchData=
   ['xsensuartsend1_101',['XsensUartSend1',['../xsens__parser_8h.html#a94186f5c011013a6547f522974303cec',1,'xsens_parser.h']]],
   ['xsensupdatechecksum_102',['XsensUpdateChecksum',['../xsens__parser_8h.html#af174d6cd94fda273df23563c16e21b57',1,'xsens_parser.h']]],
   ['xtalk_5fdata_103',['xtalk_data',['../vl53l5cx__api_8h.html#a0f8e8fd52534b993f35e49d1e471fef5',1,'VL53L5CX_Configuration']]],
-  ['xtend_5frssi_20id_2070_104',['XTEND_RSSI (ID 70)',['../paparazzi_messages.html#XTEND_RSSI',1,'']]],
-  ['xtend_5frssi_20module_105',['xtend_rssi module',['../module__xtend_rssi.html',1,'onboard_modules']]],
-  ['xtend_5frssi_20xml_20file_3a_106',['Raw xtend_rssi.xml file:',['../module__xtend_rssi.html#module_xml__xtend_rssi',1,'']]],
-  ['xtend_5frssi_2ec_107',['xtend_rssi.c',['../xtend__rssi_8c.html',1,'']]],
-  ['xtend_5frssi_2eh_108',['xtend_rssi.h',['../xtend__rssi_8h.html',1,'']]],
-  ['xtend_5frssi_5fperiodic_109',['xtend_rssi_periodic',['../xtend__rssi_8c.html#aaa55d9916a48b8e26f5e4ddaeca4cac5',1,'xtend_rssi_periodic(void):&#160;xtend_rssi.c'],['../xtend__rssi_8h.html#aaa55d9916a48b8e26f5e4ddaeca4cac5',1,'xtend_rssi_periodic(void):&#160;xtend_rssi.c']]],
-  ['xtend_5frssi_5fpwm_5farray_5findex_110',['XTEND_RSSI_PWM_ARRAY_INDEX',['../xtend__rssi_8c.html#ac1a8e8fba0278c75b157856120bdbe12',1,'xtend_rssi.c']]],
-  ['xtend_5frssi_5fpwm_5fperiod_5fusec_111',['XTEND_RSSI_PWM_PERIOD_USEC',['../xtend__rssi_8c.html#a5939b041a4e8ee6044d5ccde8feee330',1,'xtend_rssi.c']]],
-  ['xx_112',['xx',['../eff__scheduling__rotwing__V2_8h.html#a733fb1313df74720885234d90cba4b54',1,'I']]],
-  ['xy_5fsymmetrical_113',['XY_SYMMETRICAL',['../optical__flow__hover_8c.html#a4025ed0fe863a0578edece6934dd1fbd',1,'optical_flow_hover.c']]]
+  ['xtend_5frssi_20module_104',['xtend_rssi module',['../module__xtend_rssi.html',1,'onboard_modules']]],
+  ['xtend_5frssi_20xml_20file_3a_105',['Raw xtend_rssi.xml file:',['../module__xtend_rssi.html#module_xml__xtend_rssi',1,'']]],
+  ['xtend_5frssi_2ec_106',['xtend_rssi.c',['../xtend__rssi_8c.html',1,'']]],
+  ['xtend_5frssi_2eh_107',['xtend_rssi.h',['../xtend__rssi_8h.html',1,'']]],
+  ['xtend_5frssi_5fperiodic_108',['xtend_rssi_periodic',['../xtend__rssi_8c.html#aaa55d9916a48b8e26f5e4ddaeca4cac5',1,'xtend_rssi_periodic(void):&#160;xtend_rssi.c'],['../xtend__rssi_8h.html#aaa55d9916a48b8e26f5e4ddaeca4cac5',1,'xtend_rssi_periodic(void):&#160;xtend_rssi.c']]],
+  ['xtend_5frssi_5fpwm_5farray_5findex_109',['XTEND_RSSI_PWM_ARRAY_INDEX',['../xtend__rssi_8c.html#ac1a8e8fba0278c75b157856120bdbe12',1,'xtend_rssi.c']]],
+  ['xtend_5frssi_5fpwm_5fperiod_5fusec_110',['XTEND_RSSI_PWM_PERIOD_USEC',['../xtend__rssi_8c.html#a5939b041a4e8ee6044d5ccde8feee330',1,'xtend_rssi.c']]],
+  ['xx_111',['xx',['../eff__scheduling__rotwing__V2_8h.html#a733fb1313df74720885234d90cba4b54',1,'I']]],
+  ['xy_5fsymmetrical_112',['XY_SYMMETRICAL',['../optical__flow__hover_8c.html#a4025ed0fe863a0578edece6934dd1fbd',1,'optical_flow_hover.c']]]
 ];

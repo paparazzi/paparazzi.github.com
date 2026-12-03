@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"gec__dl_8c.html#ac21e5df94c5f3003526266d584fc18d3":[9,0,1,0,6,15,11,6],
 "gec__dl_8c.html#ac948362603178542b0a8c8b7375279cd":[9,0,1,0,6,15,11,2],
 "gec__dl_8c.html#ad4f92ea52a517934ff6b8eab95cfead5":[9,0,1,0,6,15,11,7],
 "gec__dl_8c.html#ad77bf8d1a98ce4634bfe6abdc621e8c7":[9,0,1,0,6,15,11,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "globals_func_s.html":[9,1,1,19],
 "globals_func_t.html":[9,1,1,20],
 "globals_func_u.html":[9,1,1,21],
-"globals_func_v.html":[9,1,1,22],
-"globals_func_w.html":[9,1,1,23]
+"globals_func_v.html":[9,1,1,22]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"module__ahrs_float_mlkf.html#module_xml__ahrs_float_mlkf":[1,30,1,0],
 "module__ahrs_int_cmpl_quat.html":[1,31],
 "module__ahrs_int_cmpl_quat.html#configuration__ahrs_int_cmpl_quat":[1,31,1],
 "module__ahrs_int_cmpl_quat.html#functions__ahrs_int_cmpl_quat":[1,31,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "module__can.html":[1,275],
 "module__can.html#configuration__can":[1,275,1],
 "module__can.html#configure":[1,275,1,0],
-"module__can.html#define":[1,275,1,1],
-"module__can.html#files":[1,275,2]
+"module__can.html#define":[1,275,1,1]
 };

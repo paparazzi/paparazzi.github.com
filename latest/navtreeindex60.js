@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"filter__1euro__imu_8c.html#ac5440f07272979ecc4ceb8b288758320":[9,0,1,0,6,36,0,10],
 "filter__1euro__imu_8c.html#ade4345b837c93a28269d599297a5d03b":[9,0,1,0,6,36,0,20],
 "filter__1euro__imu_8c_source.html":[9,0,1,0,6,36,0],
 "filter__1euro__imu_8h.html":[9,0,1,0,6,36,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "flight__gear_8h.html#a08a2f7fd5f280d008c4cd22c500ce525":[9,0,1,1,2,1,0,39],
 "flight__gear_8h.html#a0a1a51fb02358bfa6d1fba7b99898aa6":[9,0,1,1,2,1,0,16],
 "flight__gear_8h.html#a0a5ee028c8dfc29081ab82c74956b9da":[9,0,1,1,2,1,0,41],
-"flight__gear_8h.html#a0cf007c2a9ce1944dd6fb17c6e5355b5":[9,0,1,1,2,1,0,45],
-"flight__gear_8h.html#a0d2d5299b7392b7d55fdf1839ddaba0b":[9,0,1,1,2,1,1,51]
+"flight__gear_8h.html#a0cf007c2a9ce1944dd6fb17c6e5355b5":[9,0,1,1,2,1,0,45]
 };

@@ -9,9 +9,8 @@ var searchData=
   ['42_6',['42',['../paparazzi_messages.html#AIRCRAFT_REBOOT',1,'AIRCRAFT_REBOOT (ID 42)'],['../paparazzi_messages.html#ESTIMATOR',1,'ESTIMATOR (ID 42)']]],
   ['43_7',['43',['../paparazzi_messages.html#RECORD_STATUS',1,'RECORD_STATUS (ID 43)'],['../paparazzi_messages.html#TUNE_ROLL',1,'TUNE_ROLL (ID 43)']]],
   ['44_8',['RECORD_CMD (ID 44)',['../paparazzi_messages.html#RECORD_CMD',1,'']]],
-  ['45_9',['45',['../paparazzi_messages.html#CHIRP',1,'CHIRP (ID 45)'],['../paparazzi_messages.html#LOG_MARK',1,'LOG_MARK (ID 45)']]],
+  ['45_9',['LOG_MARK (ID 45)',['../paparazzi_messages.html#LOG_MARK',1,'']]],
   ['46_10',['EXTERNAL_POSE_DOWN (ID 46)',['../paparazzi_messages.html#EXTERNAL_POSE_DOWN',1,'']]],
   ['47_11',['WP_MOVED_LLA (ID 47)',['../paparazzi_messages.html#WP_MOVED_LLA',1,'']]],
-  ['48_12',['RLFILTER (ID 48)',['../paparazzi_messages.html#RLFILTER',1,'']]],
-  ['49_13',['WP_MOVED_ENU (ID 49)',['../paparazzi_messages.html#WP_MOVED_ENU',1,'']]]
+  ['49_12',['WP_MOVED_ENU (ID 49)',['../paparazzi_messages.html#WP_MOVED_ENU',1,'']]]
 ];

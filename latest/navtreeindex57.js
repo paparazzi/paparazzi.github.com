@@ -196,10 +196,11 @@ var NAVTREEINDEX57 =
 "electrical_8h.html#structElectrical":[9,0,1,0,6,23,5,0],
 "electrical_8h_source.html":[9,0,1,0,6,23,5],
 "encoder__amt22_8c.html":[9,0,1,0,6,65,53],
+"encoder__amt22_8c.html#a3d7b2b4160c083b627b65d873afb3bbb":[9,0,1,0,6,65,53,2],
 "encoder__amt22_8c.html#a6d03d371b1a37ba475b0cfec28c7a3d8":[9,0,1,0,6,65,53,1],
-"encoder__amt22_8c.html#abe3e0438d8967089a619ad96ea326413":[9,0,1,0,6,65,53,2],
+"encoder__amt22_8c.html#abe3e0438d8967089a619ad96ea326413":[9,0,1,0,6,65,53,3],
 "encoder__amt22_8c.html#ac4e5182131a086c0b1c872a0aa52085f":[9,0,1,0,6,65,53,0],
-"encoder__amt22_8c.html#ac871d13ef4316274d74121754906b918":[9,0,1,0,6,65,53,3],
+"encoder__amt22_8c.html#ac871d13ef4316274d74121754906b918":[9,0,1,0,6,65,53,4],
 "encoder__amt22_8c_source.html":[9,0,1,0,6,65,53],
 "encoder__amt22_8h.html":[9,0,1,0,6,65,54],
 "encoder__amt22_8h.html#a6d03d371b1a37ba475b0cfec28c7a3d8":[9,0,1,0,6,65,54,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX57 =
 "energy__ctrl_8c.html#aa2ed874e8f0a13ebd21b971fd925819b":[9,0,1,0,3,0,0,0,2],
 "energy__ctrl_8c.html#aa4ebe07275990427a055a732e6f37740":[9,0,1,0,3,0,0,0,65],
 "energy__ctrl_8c.html#aa56870347fa24cdb4c6356c21dfa3111":[9,0,1,0,3,0,0,0,1],
-"energy__ctrl_8c.html#aa62b067d4b698006394798b93454c8bf":[9,0,1,0,3,0,0,0,4],
-"energy__ctrl_8c.html#aacd6b1869f263f90a6f1fbe777a87793":[9,0,1,0,3,0,0,0,10]
+"energy__ctrl_8c.html#aa62b067d4b698006394798b93454c8bf":[9,0,1,0,3,0,0,0,4]
 };
