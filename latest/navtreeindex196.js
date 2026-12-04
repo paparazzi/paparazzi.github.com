@@ -1,6 +1,5 @@
 var NAVTREEINDEX196 =
 {
-"sdlog__linux_8c.html#a8a142b187fa8b4f7a55da593f5417ed6":[9,0,1,0,6,42,13,39],
 "sdlog__linux_8c.html#a92e7534ffa98864412caecadea7703a4":[9,0,1,0,6,42,13,32],
 "sdlog__linux_8c.html#a936f5a74e8b8aa15309464eb51b1c1f4":[9,0,1,0,6,42,13,1],
 "sdlog__linux_8c.html#a96e1dc6c6552909bca46901dd5c89c0d":[9,0,1,0,6,42,13,21],
@@ -249,5 +248,6 @@ var NAVTREEINDEX196 =
 "shell_8h_source.html":[9,0,1,0,6,13,13],
 "shell__arch_8c.html":[9,0,1,0,0,0,1,1,3],
 "shell__arch_8c.html#a0d71d20b7713f8ddabd21f854e7ebbc4":[9,0,1,0,0,0,1,1,3,3],
-"shell__arch_8c.html#a2f63715d4417957054da76e9d83340cf":[9,0,1,0,0,0,1,1,3,1]
+"shell__arch_8c.html#a2f63715d4417957054da76e9d83340cf":[9,0,1,0,0,0,1,1,3,1],
+"shell__arch_8c.html#a33466362cf73cff51e1c6a7b8b3a1b12":[9,0,1,0,0,0,1,1,3,4]
 };

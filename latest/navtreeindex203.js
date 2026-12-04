@@ -1,6 +1,5 @@
 var NAVTREEINDEX203 =
 {
-"stabilization__attitude__heli__indi_8c.html#a1d42d4a015d3d6fbd25f90d22dcc4c26":[9,0,1,0,3,1,2,11,33],
 "stabilization__attitude__heli__indi_8c.html#a233b33e7242fb862ab436131bb53d517":[9,0,1,0,3,1,2,11,40],
 "stabilization__attitude__heli__indi_8c.html#a23f862ca823e6fd23fc9c111178be077":[9,0,1,0,3,1,2,11,36],
 "stabilization__attitude__heli__indi_8c.html#a3168f5d7b07ed7d2c1f317ca7c3f25cc":[9,0,1,0,3,1,2,11,44],
@@ -249,5 +248,6 @@ var NAVTREEINDEX203 =
 "stabilization__attitude__rc__setpoint_8c.html#ab9f5ba3325456a41290d1d5cf818783b":[9,0,1,0,3,1,2,25,7],
 "stabilization__attitude__rc__setpoint_8c.html#ad57a6eff5cb4253280fc1fb99fda6b20":[9,0,1,0,3,1,2,25,3],
 "stabilization__attitude__rc__setpoint_8c.html#ae8be1c79f920b2b096dab724be25b2e2":[9,0,1,0,3,1,2,25,18],
-"stabilization__attitude__rc__setpoint_8c.html#aef31d05722347c8213ef503f5c6f1113":[9,0,1,0,3,1,2,25,10]
+"stabilization__attitude__rc__setpoint_8c.html#aef31d05722347c8213ef503f5c6f1113":[9,0,1,0,3,1,2,25,10],
+"stabilization__attitude__rc__setpoint_8c.html#af8845dde398a87c795baaecb5e27e5d6":[9,0,1,0,3,1,2,25,9]
 };

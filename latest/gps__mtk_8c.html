@@ -100,6 +100,7 @@ $(function(){initNavTree('gps__mtk_8c.html','',''); });
 <code>#include &quot;<a class="el" href="abi_8h_source.html">modules/core/abi.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="led_8h_source.html">led.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="sys__time_8h_source.html">mcu_periph/sys_time.h</a>&quot;</code><br />
+<code>#include &lt;math.h&gt;</code><br />
 <code>#include &quot;pprzlink/pprzlink_device.h&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for gps_mtk.c:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -107,83 +108,84 @@ $(function(){initNavTree('gps__mtk_8c.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__mtk_8c__incl.png" border="0" usemap="#asw_2airborne_2modules_2gps_2gps__mtk_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2gps_2gps__mtk_8c" id="asw_2airborne_2modules_2gps_2gps__mtk_8c">
-<area shape="rect" title="Mediatek MT3329 specific code." alt="" coords="507,5,664,50"/>
-<area shape="rect" href="gps__mtk_8h.html" title="Mediatek MT3329 specific code." alt="" coords="452,98,541,126"/>
-<area shape="poly" title=" " alt="" coords="560,52,524,89,520,85,564,49"/>
-<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="469,258,641,286"/>
-<area shape="poly" title=" " alt="" coords="585,48,561,244,556,241,581,52"/>
-<area shape="rect" title=" " alt="" coords="254,258,446,286"/>
-<area shape="poly" title=" " alt="" coords="515,52,478,73,441,100,412,134,389,173,360,244,356,242,385,171,408,131,437,96,475,68,519,49"/>
-<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="742,98,888,126"/>
-<area shape="poly" title=" " alt="" coords="646,48,767,92,762,93,647,53"/>
-<area shape="rect" href="led_8h.html" title="arch independent LED (Light Emitting Diodes) API" alt="" coords="972,98,1026,126"/>
-<area shape="poly" title=" " alt="" coords="665,42,960,101,955,103,665,47"/>
-<area shape="rect" href="gps_8h.html" title="Device independent GPS code (interface)." alt="" coords="673,174,816,201"/>
-<area shape="poly" title=" " alt="" coords="541,124,688,168,683,170,541,129"/>
-<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="166,174,305,201"/>
-<area shape="poly" title=" " alt="" coords="450,128,298,171,296,167,454,124"/>
-<area shape="rect" title=" " alt="" coords="429,174,548,201"/>
-<area shape="poly" title=" " alt="" coords="496,124,494,159,489,157,494,129"/>
-<area shape="rect" title=" " alt="" coords="894,586,947,614"/>
-<area shape="poly" title=" " alt="" coords="780,199,813,219,827,232,839,248,844,271,839,295,826,334,807,368,763,425,746,450,736,477,738,505,753,536,779,562,812,578,847,589,882,597,876,596,845,594,810,583,776,566,749,540,732,506,731,476,741,448,759,422,803,365,822,332,834,293,839,271,834,250,823,236,810,223,779,204"/>
-<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="864,342,1014,387"/>
-<area shape="poly" title=" " alt="" coords="794,199,840,218,882,247,911,286,930,328,925,326,907,288,879,251,837,223,794,205"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="1088,342,1238,387"/>
-<area shape="poly" title=" " alt="" coords="785,199,916,247,1109,335,1103,335,914,252,784,205"/>
-<area shape="rect" href="pprz__geodetic__double_8h.html" title="Paparazzi double&#45;precision floating point math for geodetic calculations." alt="" coords="1157,249,1308,294"/>
-<area shape="poly" title=" " alt="" coords="816,198,1145,254,1140,256,817,204"/>
-<area shape="poly" title=" " alt="" coords="712,203,600,254,598,249,716,201"/>
-<area shape="rect" title=" " alt="" coords="665,258,824,286"/>
-<area shape="poly" title=" " alt="" coords="746,200,747,244,742,241,743,204"/>
-<area shape="poly" title=" " alt="" coords="918,386,900,410,887,436,881,472,886,508,896,543,908,574,904,571,891,544,880,509,876,471,882,434,896,407,914,388"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="1062,435,1187,462"/>
-<area shape="poly" title=" " alt="" coords="989,385,1084,428,1078,428,988,390"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="896,435,1038,462"/>
-<area shape="poly" title=" " alt="" coords="948,385,960,421,955,419,945,389"/>
-<area shape="poly" title=" " alt="" coords="964,461,948,511,930,573,926,569,943,510,960,464"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="1312,510,1468,538"/>
-<area shape="poly" title=" " alt="" coords="1039,459,1302,507,1296,507,1038,465"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="958,510,1110,538"/>
-<area shape="poly" title=" " alt="" coords="980,460,1014,500,1009,498,978,465"/>
-<area shape="rect" title=" " alt="" coords="763,510,832,538"/>
-<area shape="poly" title=" " alt="" coords="939,462,842,506,841,501,934,464"/>
-<area shape="poly" title=" " alt="" coords="1314,538,963,595,962,589,1309,538"/>
-<area shape="rect" title=" " alt="" coords="1532,586,1594,614"/>
-<area shape="poly" title=" " alt="" coords="1421,536,1521,580,1516,579,1420,541"/>
-<area shape="rect" title=" " alt="" coords="1355,586,1425,614"/>
-<area shape="poly" title=" " alt="" coords="1392,537,1392,572,1388,568,1388,540"/>
-<area shape="rect" title=" " alt="" coords="1660,586,1728,614"/>
-<area shape="poly" title=" " alt="" coords="1445,536,1648,587,1642,587,1444,541"/>
-<area shape="poly" title=" " alt="" coords="1016,538,954,580,952,575,1011,539"/>
-<area shape="poly" title=" " alt="" coords="1182,385,1202,422,1205,443,1202,463,1187,491,1171,510,1123,540,1083,560,1040,576,963,595,962,589,1038,571,1081,555,1121,536,1167,506,1183,488,1197,461,1200,443,1197,423,1179,389"/>
-<area shape="poly" title=" " alt="" coords="1155,385,1139,423,1135,418,1151,389"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="1462,435,1616,462"/>
-<area shape="poly" title=" " alt="" coords="1239,379,1466,431,1461,431,1239,385"/>
-<area shape="poly" title=" " alt="" coords="1515,462,1431,506,1429,501,1510,464"/>
-<area shape="poly" title=" " alt="" coords="1594,460,1632,479,1649,492,1663,509,1667,521,1667,532,1656,552,1635,569,1609,583,1608,578,1632,565,1652,549,1662,531,1662,522,1658,512,1645,496,1629,483,1593,465"/>
-<area shape="poly" title=" " alt="" coords="1607,460,1649,479,1668,492,1684,509,1692,523,1697,539,1699,573,1695,569,1692,540,1687,525,1680,512,1664,496,1646,483,1606,466"/>
-<area shape="rect" title=" " alt="" coords="1492,510,1648,538"/>
-<area shape="poly" title=" " alt="" coords="1546,461,1561,497,1556,494,1543,465"/>
-<area shape="poly" title=" " alt="" coords="1242,292,1253,337,1255,362,1252,387,1241,437,1227,476,1203,509,1163,540,1113,566,1059,583,1007,594,963,599,963,594,1007,588,1058,578,1111,561,1160,536,1199,505,1222,474,1236,436,1247,386,1249,362,1247,338,1239,297"/>
-<area shape="poly" title=" " alt="" coords="1159,287,1113,310,1094,325,1079,343,1073,363,1077,383,1088,403,1103,424,1098,422,1084,406,1072,385,1068,362,1074,341,1091,321,1111,306,1154,289"/>
-<area shape="rect" href="pprz__algebra__double_8h.html" title="Paparazzi double precision floating point algebra." alt="" coords="1312,350,1481,378"/>
-<area shape="poly" title=" " alt="" coords="1272,292,1362,343,1357,342,1271,297"/>
-<area shape="poly" title=" " alt="" coords="1398,377,1393,496,1389,493,1394,380"/>
-<area shape="poly" title=" " alt="" coords="1420,376,1506,427,1500,426,1419,381"/>
-<area shape="poly" title=" " alt="" coords="539,284,514,312,494,343,488,365,494,386,528,436,573,477,625,511,680,538,737,559,791,574,881,594,876,594,790,579,735,564,678,543,622,516,569,481,524,439,489,388,482,365,489,341,510,308,535,288"/>
-<area shape="poly" title=" " alt="" coords="610,283,693,309,729,324,753,340,777,377,792,419,799,460,800,497,796,493,793,461,787,420,773,380,749,344,727,329,691,314,610,289"/>
-<area shape="rect" title=" " alt="" coords="503,350,589,378"/>
-<area shape="poly" title=" " alt="" coords="555,284,551,337,546,334,552,288"/>
-<area shape="rect" title=" " alt="" coords="613,350,740,378"/>
-<area shape="poly" title=" " alt="" coords="573,283,649,341,644,341,572,289"/>
-<area shape="poly" title=" " alt="" coords="234,199,225,271,219,363,219,450,225,473,241,493,266,512,299,528,386,554,491,572,602,585,711,592,881,599,876,599,711,597,602,590,490,578,385,559,298,533,263,516,237,497,220,475,214,450,214,363,220,270,232,204"/>
-<area shape="rect" title=" " alt="" coords="5,258,180,286"/>
-<area shape="poly" title=" " alt="" coords="211,204,130,252,127,248,214,200"/>
-<area shape="poly" title=" " alt="" coords="253,199,322,248,317,249,254,205"/>
-<area shape="rect" title=" " alt="" coords="840,174,966,201"/>
-<area shape="poly" title=" " alt="" coords="831,124,879,164,873,164,831,129"/>
-<area shape="rect" title=" " alt="" coords="991,174,1069,201"/>
-<area shape="poly" title=" " alt="" coords="1006,124,1021,160,1016,158,1004,129"/>
+<area shape="rect" title="Mediatek MT3329 specific code." alt="" coords="757,5,915,50"/>
+<area shape="rect" href="gps__mtk_8h.html" title="Mediatek MT3329 specific code." alt="" coords="659,98,749,126"/>
+<area shape="poly" title=" " alt="" coords="799,52,739,92,736,87,803,49"/>
+<area shape="rect" title=" " alt="" coords="22,586,90,614"/>
+<area shape="poly" title=" " alt="" coords="754,37,552,59,304,92,189,113,94,136,30,161,14,174,8,187,8,450,11,483,20,516,44,572,39,573,15,518,6,484,3,450,3,186,9,171,28,156,93,131,188,107,303,87,551,54,759,34"/>
+<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="1126,258,1298,286"/>
+<area shape="poly" title=" " alt="" coords="843,48,857,83,877,123,904,165,939,199,965,210,1014,224,1137,254,1132,254,1013,229,963,215,936,204,900,168,872,126,853,85,841,53"/>
+<area shape="rect" title=" " alt="" coords="91,258,282,286"/>
+<area shape="poly" title=" " alt="" coords="755,52,585,105,484,139,385,176,298,215,225,252,222,248,296,210,383,171,482,134,583,100,759,49"/>
+<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="941,98,1086,126"/>
+<area shape="poly" title=" " alt="" coords="883,48,974,91,968,91,883,53"/>
+<area shape="rect" href="led_8h.html" title="arch independent LED (Light Emitting Diodes) API" alt="" coords="1112,98,1165,126"/>
+<area shape="poly" title=" " alt="" coords="915,46,1099,97,1094,98,915,51"/>
+<area shape="rect" href="gps_8h.html" title="Device independent GPS code (interface)." alt="" coords="722,174,865,201"/>
+<area shape="poly" title=" " alt="" coords="720,124,768,164,763,164,720,129"/>
+<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="396,174,535,201"/>
+<area shape="poly" title=" " alt="" coords="659,128,524,171,521,166,664,125"/>
+<area shape="rect" title=" " alt="" coords="578,174,697,201"/>
+<area shape="poly" title=" " alt="" coords="694,124,661,164,657,160,690,128"/>
+<area shape="rect" title=" " alt="" coords="691,586,744,614"/>
+<area shape="poly" title=" " alt="" coords="865,194,981,213,1031,228,1064,247,1084,274,1092,300,1091,363,1091,450,1088,479,1079,502,1064,521,1040,540,1018,552,988,562,912,578,760,598,759,592,911,573,986,557,1016,547,1037,536,1060,518,1075,500,1083,478,1085,450,1085,363,1086,301,1080,276,1061,251,1029,233,979,218,865,199"/>
+<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="778,342,928,387"/>
+<area shape="poly" title=" " alt="" coords="803,199,830,248,843,288,851,328,846,326,838,290,826,250,801,204"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="554,342,704,387"/>
+<area shape="poly" title=" " alt="" coords="730,203,692,222,673,235,657,251,646,268,639,288,631,328,627,325,633,286,641,266,653,248,669,231,689,218,735,201"/>
+<area shape="rect" href="pprz__geodetic__double_8h.html" title="Paparazzi double&#45;precision floating point math for geodetic calculations." alt="" coords="666,249,816,294"/>
+<area shape="poly" title=" " alt="" coords="787,200,765,238,761,234,783,204"/>
+<area shape="poly" title=" " alt="" coords="862,199,1107,247,1135,254,1130,255,1106,252,862,205"/>
+<area shape="rect" title=" " alt="" coords="891,258,1050,286"/>
+<area shape="poly" title=" " alt="" coords="822,199,931,251,926,251,822,205"/>
+<area shape="poly" title=" " alt="" coords="827,386,772,441,746,474,725,511,718,541,716,572,712,568,713,540,720,509,741,471,768,437,822,388"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="606,435,730,462"/>
+<area shape="poly" title=" " alt="" coords="807,386,712,431,710,426,802,388"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="805,435,947,462"/>
+<area shape="poly" title=" " alt="" coords="861,385,871,421,866,418,858,389"/>
+<area shape="poly" title=" " alt="" coords="824,462,781,484,761,496,745,512,729,541,721,573,717,569,724,539,741,509,758,492,778,479,819,464"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="325,510,480,538"/>
+<area shape="poly" title=" " alt="" coords="803,461,496,511,495,506,808,460"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="754,510,907,538"/>
+<area shape="poly" title=" " alt="" coords="870,461,848,499,845,495,866,464"/>
+<area shape="rect" title=" " alt="" coords="931,510,1000,538"/>
+<area shape="poly" title=" " alt="" coords="893,460,940,501,935,500,891,465"/>
+<area shape="poly" title=" " alt="" coords="460,536,678,588,673,589,459,541"/>
+<area shape="rect" title=" " alt="" coords="198,586,260,614"/>
+<area shape="poly" title=" " alt="" coords="374,538,275,582,273,577,369,539"/>
+<area shape="rect" title=" " alt="" coords="368,586,438,614"/>
+<area shape="poly" title=" " alt="" coords="405,537,405,572,401,569,401,540"/>
+<area shape="poly" title=" " alt="" coords="341,541,105,591,104,586,340,536"/>
+<area shape="poly" title=" " alt="" coords="813,538,751,580,749,575,808,539"/>
+<area shape="poly" title=" " alt="" coords="615,385,597,423,594,442,596,462,612,496,636,527,662,554,688,577,683,576,659,558,632,531,608,499,591,463,588,442,592,421,611,389"/>
+<area shape="poly" title=" " alt="" coords="641,385,658,421,653,420,638,389"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="177,435,330,462"/>
+<area shape="poly" title=" " alt="" coords="551,384,329,433,328,428,556,381"/>
+<area shape="poly" title=" " alt="" coords="280,460,365,503,360,504,280,466"/>
+<area shape="poly" title=" " alt="" coords="197,464,163,483,147,496,134,512,130,522,130,531,141,549,161,565,187,581,182,581,158,569,137,552,125,532,125,521,130,509,143,492,160,479,201,461"/>
+<area shape="poly" title=" " alt="" coords="209,464,167,485,123,512,94,542,73,574,68,571,90,539,120,508,165,480,214,461"/>
+<area shape="rect" title=" " alt="" coords="144,510,301,538"/>
+<area shape="poly" title=" " alt="" coords="250,461,236,497,232,494,246,465"/>
+<area shape="poly" title=" " alt="" coords="817,281,882,302,914,319,942,340,990,387,1010,411,1026,436,1035,460,1038,486,1031,513,1014,540,997,554,970,565,902,582,826,593,759,599,759,594,825,588,901,577,969,560,994,549,1010,536,1026,510,1032,486,1030,462,1021,438,1006,414,986,391,938,344,911,323,880,307,817,287"/>
+<area shape="poly" title=" " alt="" coords="741,292,735,339,718,388,693,425,689,421,714,385,730,337,738,296"/>
+<area shape="rect" href="pprz__algebra__double_8h.html" title="Paparazzi double precision floating point algebra." alt="" coords="312,350,480,378"/>
+<area shape="poly" title=" " alt="" coords="663,294,461,349,460,344,668,292"/>
+<area shape="poly" title=" " alt="" coords="398,377,404,496,399,494,395,380"/>
+<area shape="poly" title=" " alt="" coords="371,380,291,429,288,424,375,377"/>
+<area shape="poly" title=" " alt="" coords="1288,283,1336,304,1358,320,1376,341,1384,364,1376,388,1350,427,1323,456,1294,477,1264,492,1194,515,1107,541,1012,567,915,584,828,595,760,600,760,594,827,589,915,579,1011,562,1106,535,1192,509,1262,487,1291,472,1319,452,1345,423,1371,385,1379,364,1371,343,1354,324,1334,309,1287,289"/>
+<area shape="poly" title=" " alt="" coords="1192,285,1154,313,1115,344,1076,384,1040,426,984,500,981,495,1035,423,1072,380,1112,340,1151,308,1188,287"/>
+<area shape="rect" title=" " alt="" coords="1125,350,1211,378"/>
+<area shape="poly" title=" " alt="" coords="1208,284,1183,339,1179,335,1204,288"/>
+<area shape="rect" title=" " alt="" coords="1236,350,1362,378"/>
+<area shape="poly" title=" " alt="" coords="1225,283,1278,340,1273,339,1224,288"/>
+<area shape="poly" title=" " alt="" coords="473,199,503,269,515,315,520,363,520,450,524,477,536,500,554,521,576,539,627,567,678,588,673,587,625,572,573,544,550,525,532,503,519,478,515,450,515,363,510,316,497,271,471,204"/>
+<area shape="rect" title=" " alt="" coords="306,258,480,286"/>
+<area shape="poly" title=" " alt="" coords="456,200,416,248,413,245,452,204"/>
+<area shape="poly" title=" " alt="" coords="419,204,247,255,245,251,422,200"/>
+<area shape="rect" title=" " alt="" coords="949,174,1075,201"/>
+<area shape="poly" title=" " alt="" coords="1015,124,1015,159,1010,157,1012,128"/>
+<area shape="rect" title=" " alt="" coords="1100,174,1178,201"/>
+<area shape="poly" title=" " alt="" coords="1140,124,1141,159,1136,157,1137,128"/>
 </map>
 </div>
 </div>
@@ -250,9 +252,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00057">57</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00058">58</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>, <a class="el" href="gps__ubx_8c_source.html#l00621">gps_ubx_parse()</a>, and <a class="el" href="rtcm3_8h_source.html#l00405">ubx_process()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>, <a class="el" href="gps__ubx_8c_source.html#l00620">gps_ubx_parse()</a>, and <a class="el" href="rtcm3_8h_source.html#l00405">ubx_process()</a>.</p>
 
 </div>
 </div>
@@ -268,9 +270,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00052">52</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00053">53</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -286,9 +288,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00055">55</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00056">56</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00201">gps_skytraq_parse()</a>, <a class="el" href="gps__ubx_8c_source.html#l00621">gps_ubx_parse()</a>, and <a class="el" href="rtcm3_8h_source.html#l00405">ubx_process()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00200">gps_skytraq_parse()</a>, <a class="el" href="gps__ubx_8c_source.html#l00620">gps_ubx_parse()</a>, and <a class="el" href="rtcm3_8h_source.html#l00405">ubx_process()</a>.</p>
 
 </div>
 </div>
@@ -304,7 +306,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00056">56</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00057">57</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
 </div>
 </div>
@@ -320,9 +322,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00050">50</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00051">51</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -338,9 +340,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00053">53</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00054">54</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -356,9 +358,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00051">51</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00052">52</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -374,9 +376,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00054">54</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00055">55</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -392,9 +394,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00063">63</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00064">64</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -410,7 +412,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00062">62</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00063">63</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
 </div>
 </div>
@@ -426,9 +428,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00060">60</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00061">61</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00111">gps_mtk_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00112">gps_mtk_init()</a>.</p>
 
 </div>
 </div>
@@ -444,9 +446,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00065">65</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00066">66</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -462,9 +464,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00061">61</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00062">62</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -480,9 +482,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00064">64</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00065">65</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>.</p>
 
 </div>
 </div>
@@ -502,9 +504,9 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">((((x)%400)==0) || (!(((x)%100)==0) &amp;&amp; (((x)%4)==0)))</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00079">79</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00080">80</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00163">gps_mtk_time2itow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00164">gps_mtk_time2itow()</a>.</p>
 
 </div>
 </div>
@@ -520,9 +522,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00069">69</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00070">70</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00207">gps_mtk_read_message()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>.</p>
 
 </div>
 </div>
@@ -538,9 +540,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00068">68</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00069">69</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00207">gps_mtk_read_message()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>.</p>
 
 </div>
 </div>
@@ -556,7 +558,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00070">70</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00071">71</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
 </div>
 </div>
@@ -572,7 +574,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00045">45</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00046">46</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
 </div>
 </div>
@@ -588,9 +590,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00046">46</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00047">47</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00207">gps_mtk_read_message()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>.</p>
 
 </div>
 </div>
@@ -606,9 +608,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00076">76</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00077">77</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00163">gps_mtk_time2itow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00164">gps_mtk_time2itow()</a>.</p>
 
 </div>
 </div>
@@ -624,9 +626,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00075">75</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00076">76</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00163">gps_mtk_time2itow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00164">gps_mtk_time2itow()</a>.</p>
 
 </div>
 </div>
@@ -642,9 +644,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00074">74</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00075">75</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00163">gps_mtk_time2itow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00164">gps_mtk_time2itow()</a>.</p>
 
 </div>
 </div>
@@ -660,7 +662,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00077">77</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00078">78</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
 </div>
 </div>
@@ -676,7 +678,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00049">49</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00050">50</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
 </div>
 </div>
@@ -696,9 +698,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00123">123</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00124">124</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="gps__mtk_8c_source.html#l00083">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00136">gps_mtk_msg()</a>, <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>, and <a class="el" href="gps__mtk_8h_source.html#l00085">GpsConfigure</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="gps__mtk_8c_source.html#l00084">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00137">gps_mtk_msg()</a>, <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>, and <a class="el" href="gps__mtk_8h_source.html#l00085">GpsConfigure</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -736,9 +738,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00111">111</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00112">112</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps__mtk_8c_source.html#l00083">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00060">GPS_MTK_ERR_NONE</a>, and <a class="el" href="protocol_8c_source.html#l00011">UNINIT</a>.</p>
+<p class="reference">References <a class="el" href="gps__mtk_8c_source.html#l00084">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00061">GPS_MTK_ERR_NONE</a>, and <a class="el" href="protocol_8c_source.html#l00011">UNINIT</a>.</p>
 
 </div>
 </div>
@@ -757,11 +759,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00136">136</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00137">137</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">References <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="gps_8h_source.html#l00044">GPS_FIX_3D</a>, <a class="el" href="gps__mtk_8c_source.html#l00083">gps_mtk</a>, <a class="el" href="abi__sender__ids_8h_source.html#l00310">GPS_MTK_ID</a>, <a class="el" href="gps__mtk_8c_source.html#l00207">gps_mtk_read_message()</a>, <a class="el" href="sys__time_8h_source.html#l00080">sys_time::nb_sec</a>, and <a class="el" href="sys__time_8h_source.html#l00081">sys_time::nb_sec_rem</a>.</p>
+<p class="reference">References <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="gps_8h_source.html#l00044">GPS_FIX_3D</a>, <a class="el" href="gps__mtk_8c_source.html#l00084">gps_mtk</a>, <a class="el" href="abi__sender__ids_8h_source.html#l00310">GPS_MTK_ID</a>, <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>, <a class="el" href="sys__time_8h_source.html#l00080">sys_time::nb_sec</a>, and <a class="el" href="sys__time_8h_source.html#l00081">sys_time::nb_sec_rem</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00123">gps_mtk_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00124">gps_mtk_event()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -806,11 +808,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00305">305</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00310">310</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps__mtk_8c_source.html#l00057">GOT_CHECKSUM1</a>, <a class="el" href="gps__mtk_8c_source.html#l00052">GOT_CLASS_14</a>, <a class="el" href="gps__mtk_8c_source.html#l00055">GOT_ID</a>, <a class="el" href="protocol_8c_source.html#l00015">GOT_PAYLOAD</a>, <a class="el" href="gps__mtk_8c_source.html#l00050">GOT_SYNC1_14</a>, <a class="el" href="gps__mtk_8c_source.html#l00053">GOT_SYNC1_16</a>, <a class="el" href="gps__mtk_8c_source.html#l00051">GOT_SYNC2_14</a>, <a class="el" href="gps__mtk_8c_source.html#l00054">GOT_SYNC2_16</a>, <a class="el" href="gps__mtk_8c_source.html#l00083">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00063">GPS_MTK_ERR_CHECKSUM</a>, <a class="el" href="gps__mtk_8c_source.html#l00065">GPS_MTK_ERR_OUT_OF_SYNC</a>, <a class="el" href="gps__mtk_8c_source.html#l00061">GPS_MTK_ERR_OVERRUN</a>, <a class="el" href="gps__mtk_8c_source.html#l00064">GPS_MTK_ERR_UNEXPECTED</a>, and <a class="el" href="protocol_8c_source.html#l00011">UNINIT</a>.</p>
+<p class="reference">References <a class="el" href="gps__mtk_8c_source.html#l00058">GOT_CHECKSUM1</a>, <a class="el" href="gps__mtk_8c_source.html#l00053">GOT_CLASS_14</a>, <a class="el" href="gps__mtk_8c_source.html#l00056">GOT_ID</a>, <a class="el" href="protocol_8c_source.html#l00015">GOT_PAYLOAD</a>, <a class="el" href="gps__mtk_8c_source.html#l00051">GOT_SYNC1_14</a>, <a class="el" href="gps__mtk_8c_source.html#l00054">GOT_SYNC1_16</a>, <a class="el" href="gps__mtk_8c_source.html#l00052">GOT_SYNC2_14</a>, <a class="el" href="gps__mtk_8c_source.html#l00055">GOT_SYNC2_16</a>, <a class="el" href="gps__mtk_8c_source.html#l00084">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00064">GPS_MTK_ERR_CHECKSUM</a>, <a class="el" href="gps__mtk_8c_source.html#l00066">GPS_MTK_ERR_OUT_OF_SYNC</a>, <a class="el" href="gps__mtk_8c_source.html#l00062">GPS_MTK_ERR_OVERRUN</a>, <a class="el" href="gps__mtk_8c_source.html#l00065">GPS_MTK_ERR_UNEXPECTED</a>, and <a class="el" href="protocol_8c_source.html#l00011">UNINIT</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00123">gps_mtk_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00124">gps_mtk_event()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -840,11 +842,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00207">207</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00208">208</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8h_source.html#l00043">GPS_FIX_2D</a>, <a class="el" href="gps_8h_source.html#l00044">GPS_FIX_3D</a>, <a class="el" href="gps_8h_source.html#l00042">GPS_FIX_NONE</a>, <a class="el" href="gps__mtk_8c_source.html#l00083">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00163">gps_mtk_time2itow()</a>, <a class="el" href="gps_8h_source.html#l00054">GPS_VALID_COURSE_BIT</a>, <a class="el" href="gps_8h_source.html#l00053">GPS_VALID_HMSL_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00051">LED_ON</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00053">LED_TOGGLE</a>, <a class="el" href="gps__mtk_8c_source.html#l00069">MTK_DIY_FIX_2D</a>, <a class="el" href="gps__mtk_8c_source.html#l00068">MTK_DIY_FIX_3D</a>, <a class="el" href="sys__time_8h_source.html#l00080">sys_time::nb_sec</a>, <a class="el" href="gps__mtk_8c_source.html#l00046">OUTPUT_RATE</a>, and <a class="el" href="sys__time_8h_source.html#l00329">SysTimeTimerStart</a>.</p>
+<p class="reference">References <a class="el" href="gps_8h_source.html#l00043">GPS_FIX_2D</a>, <a class="el" href="gps_8h_source.html#l00044">GPS_FIX_3D</a>, <a class="el" href="gps_8h_source.html#l00042">GPS_FIX_NONE</a>, <a class="el" href="gps__mtk_8c_source.html#l00084">gps_mtk</a>, <a class="el" href="gps__mtk_8c_source.html#l00164">gps_mtk_time2itow()</a>, <a class="el" href="gps_8h_source.html#l00054">GPS_VALID_COURSE_BIT</a>, <a class="el" href="gps_8h_source.html#l00053">GPS_VALID_HMSL_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00052">GPS_VALID_VEL_NED_BIT</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00051">LED_ON</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00053">LED_TOGGLE</a>, <a class="el" href="gps__mtk_8c_source.html#l00070">MTK_DIY_FIX_2D</a>, <a class="el" href="gps__mtk_8c_source.html#l00069">MTK_DIY_FIX_3D</a>, <a class="el" href="sys__time_8h_source.html#l00080">sys_time::nb_sec</a>, <a class="el" href="gps__mtk_8c_source.html#l00047">OUTPUT_RATE</a>, and <a class="el" href="sys__time_8h_source.html#l00329">SysTimeTimerStart</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00136">gps_mtk_msg()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00137">gps_mtk_msg()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -909,11 +911,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00163">163</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00164">164</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps__mtk_8c_source.html#l00081">DAYS_MONTH</a>, <a class="el" href="gps__mtk_8c_source.html#l00079">isleap</a>, <a class="el" href="gps__mtk_8c_source.html#l00076">SECS_DAY</a>, <a class="el" href="gps__mtk_8c_source.html#l00075">SECS_HOUR</a>, and <a class="el" href="gps__mtk_8c_source.html#l00074">SECS_MINUTE</a>.</p>
+<p class="reference">References <a class="el" href="gps__mtk_8c_source.html#l00082">DAYS_MONTH</a>, <a class="el" href="gps__mtk_8c_source.html#l00080">isleap</a>, <a class="el" href="gps__mtk_8c_source.html#l00077">SECS_DAY</a>, <a class="el" href="gps__mtk_8c_source.html#l00076">SECS_HOUR</a>, and <a class="el" href="gps__mtk_8c_source.html#l00075">SECS_MINUTE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00207">gps_mtk_read_message()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -945,9 +947,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00081">81</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00082">82</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00163">gps_mtk_time2itow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00164">gps_mtk_time2itow()</a>.</p>
 
 </div>
 </div>
@@ -963,9 +965,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00083">83</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__mtk_8c_source.html#l00084">84</a> of file <a class="el" href="gps__mtk_8c_source.html">gps_mtk.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00123">gps_mtk_event()</a>, <a class="el" href="gps__mtk_8c_source.html#l00111">gps_mtk_init()</a>, <a class="el" href="gps__mtk_8c_source.html#l00136">gps_mtk_msg()</a>, <a class="el" href="gps__mtk_8c_source.html#l00305">gps_mtk_parse()</a>, and <a class="el" href="gps__mtk_8c_source.html#l00207">gps_mtk_read_message()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__mtk_8c_source.html#l00124">gps_mtk_event()</a>, <a class="el" href="gps__mtk_8c_source.html#l00112">gps_mtk_init()</a>, <a class="el" href="gps__mtk_8c_source.html#l00137">gps_mtk_msg()</a>, <a class="el" href="gps__mtk_8c_source.html#l00310">gps_mtk_parse()</a>, and <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>.</p>
 
 </div>
 </div>

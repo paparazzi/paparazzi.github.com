@@ -1,6 +1,5 @@
 var NAVTREEINDEX192 =
 {
-"rotwing__state_8h.html#af26947109d76643058f648d27a151c62":[9,0,1,0,6,61,1,0,0],
 "rotwing__state_8h.html#aff35d18fe4f20f627b4afe1599d01da4":[9,0,1,0,6,61,1,14],
 "rotwing__state_8h.html#structrotwing__bitmask__t_8____unnamed0____":[9,0,1,0,6,61,1,2],
 "rotwing__state_8h.html#structrotwing__state__t":[9,0,1,0,6,61,1,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX192 =
 "rover__guidance__holonomic_8c.html#a6bfc5d39a496e8a2ddbf5448dd610916":[9,0,1,0,3,2,0,2,2],
 "rover__guidance__holonomic_8c.html#a70e751b339e56d256a5393c443f508ce":[9,0,1,0,3,2,0,2,10],
 "rover__guidance__holonomic_8c.html#a714eebb049eb159d6b28ae3118c7d2c3":[9,0,1,0,3,2,0,2,11],
-"rover__guidance__holonomic_8c.html#aa0cd35f1088f9e822fc414e23e02cab6":[9,0,1,0,3,2,0,2,1]
+"rover__guidance__holonomic_8c.html#aa0cd35f1088f9e822fc414e23e02cab6":[9,0,1,0,3,2,0,2,1],
+"rover__guidance__holonomic_8c.html#aab6d9bed21b8dc4c72bd50d278efdffc":[9,0,1,0,3,2,0,2,5]
 };

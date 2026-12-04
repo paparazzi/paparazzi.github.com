@@ -21,7 +21,6 @@ var gps_8h_structGpsState =
     [ "pdop", "gps_8h.html#a796d3d22856c1865abb3256a64e5b6de", null ],
     [ "reset", "gps_8h.html#ae9f9449dccc1b1f9404d44246245ef7b", null ],
     [ "sacc", "gps_8h.html#a2cad112343a238676da447e83d46f4be", null ],
-    [ "speed_3d", "gps_8h.html#acdba21d6a6cd05006627e7fa78fe2b40", null ],
     [ "svinfos", "gps_8h.html#adfb660c78ce0e28566c6f3dc6ad6202e", null ],
     [ "tow", "gps_8h.html#a0568d6804839a44b26cd61ffd86046ad", null ],
     [ "utm_pos", "gps_8h.html#a2cf3685a890a6200b334b2c399102ffa", null ],

@@ -1,6 +1,5 @@
 var NAVTREEINDEX138 =
 {
-"module__sys_id_auto_doublets.html#functions__sys_id_auto_doublets":[1,469,2],
 "module__sys_id_auto_doublets.html#module_load_example__sys_id_auto_doublets":[1,469,0],
 "module__sys_id_auto_doublets.html#module_xml__sys_id_auto_doublets":[1,469,2,0],
 "module__sys_id_chirp.html":[1,470],
@@ -249,5 +248,6 @@ var NAVTREEINDEX138 =
 "module__wind_estimator.html":[1,308],
 "module__wind_estimator.html#functions__wind_estimator":[1,308,1],
 "module__wind_estimator.html#module_load_example__wind_estimator":[1,308,0],
-"module__wind_estimator.html#module_xml__wind_estimator":[1,308,1,0]
+"module__wind_estimator.html#module_xml__wind_estimator":[1,308,1,0],
+"module__wind_gfi.html":[1,309]
 };

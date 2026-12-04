@@ -1,6 +1,5 @@
 var NAVTREEINDEX73 =
 {
-"group__math__orientation__representation.html#ga4bf5cf32d339495bd9ea2d6ba91ad712":[6,8,0,2],
 "group__math__orientation__representation.html#ga5ca8cd93a67e7ddcd8534f523961edaf":[6,8,0,1],
 "group__math__orientation__representation.html#ga6037b8cf7c0b5d44eeb596ca6804fdc0":[6,8,0,8],
 "group__math__orientation__representation.html#ga7c6b7dc05095bcaba232c62358335d81":[6,8,0,23],
@@ -249,5 +248,6 @@ var NAVTREEINDEX73 =
 "group__state__position.html#gab26ec22ae3c1cc5b701e94417b31f2ef":[6,4,0,42],
 "group__state__position.html#gab32ef3aae5246e773c9fd2817220dab3":[6,4,0,13],
 "group__state__position.html#gab47da1d80c704abab0abecbf679ca0a5":[6,4,0,46],
-"group__state__position.html#gab71b0c08c234cae995f233798803ef37":[6,4,0,23]
+"group__state__position.html#gab71b0c08c234cae995f233798803ef37":[6,4,0,23],
+"group__state__position.html#gab8f6680d3d8c840e42f2994cadfec6f7":[6,4,0,71]
 };

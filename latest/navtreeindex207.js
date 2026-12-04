@@ -1,6 +1,5 @@
 var NAVTREEINDEX207 =
 {
-"switch__uart_8h.html#aca6e2644d3a1608bd8e93c13cb80be7c":[9,0,1,0,6,71,5,2],
 "switch__uart_8h_source.html":[9,0,1,0,6,71,5],
 "sys__id__auto__doublets_8c.html":[9,0,1,0,6,72,6],
 "sys__id__auto__doublets_8c.html#a08e119b165fde1c3671ca29f4afd9a46":[9,0,1,0,6,72,6,13],
@@ -249,5 +248,6 @@ var NAVTREEINDEX207 =
 "sys__time_8h.html#a0583c93a24eed5f81e1f647ca63a652a":[9,0,1,0,5,17,8],
 "sys__time_8h.html#a08a221fc6226e9b3dce3bdd8ef08803c":[9,0,1,0,5,17,1,9],
 "sys__time_8h.html#a0f2d5e1c11d8950e639deada1d33b802":[9,0,1,0,5,17,23],
-"sys__time_8h.html#a10cff0d019d62eafe6033e71f8bbf62f":[9,0,1,0,5,17,1,13]
+"sys__time_8h.html#a10cff0d019d62eafe6033e71f8bbf62f":[9,0,1,0,5,17,1,13],
+"sys__time_8h.html#a16b92e3e15d99fcf7029503763a63b61":[9,0,1,0,5,17,10]
 };
