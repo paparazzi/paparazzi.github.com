@@ -1,5 +1,15 @@
 var NAVTREEINDEX196 =
 {
+"sdlog__linux_8c.html#a5489d7dd927768f032893b18873a5f7d":[9,0,1,0,6,42,13,5],
+"sdlog__linux_8c.html#a5718683acb8a55505ba1c50c48028102":[9,0,1,0,6,42,13,31],
+"sdlog__linux_8c.html#a5d15263bb7d03fceca7aed1dfec8c7ea":[9,0,1,0,6,42,13,3],
+"sdlog__linux_8c.html#a5dbab0fc3aaf5e3d764409bf7ee63283":[9,0,1,0,6,42,13,29],
+"sdlog__linux_8c.html#a6d6d6039a7d735ec71df91793397de63":[9,0,1,0,6,42,13,33],
+"sdlog__linux_8c.html#a6e0212194e97b3ce260678d968a368e9":[9,0,1,0,6,42,13,11],
+"sdlog__linux_8c.html#a6f2735648e3811dabee7dc1e995fb175":[9,0,1,0,6,42,13,7],
+"sdlog__linux_8c.html#a78c6e06dd880486b47ce6f0affae31af":[9,0,1,0,6,42,13,20],
+"sdlog__linux_8c.html#a7a0d7e1310115cab1457b36b0663b9df":[9,0,1,0,6,42,13,4],
+"sdlog__linux_8c.html#a83cecacc1fb35d1270e03c3f7b9a990c":[9,0,1,0,6,42,13,28],
 "sdlog__linux_8c.html#a87a2ac24cd76286a730bc101ed907dc0":[9,0,1,0,6,42,13,42],
 "sdlog__linux_8c.html#a8a142b187fa8b4f7a55da593f5417ed6":[9,0,1,0,6,42,13,39],
 "sdlog__linux_8c.html#a92e7534ffa98864412caecadea7703a4":[9,0,1,0,6,42,13,32],
@@ -239,15 +249,5 @@ var NAVTREEINDEX196 =
 "settings_8h.html#aaaafb969ffa6ec451b6bb2facd5736ee":[9,0,1,0,6,13,11,8],
 "settings_8h.html#abe2013fefe36cd9b1f7e800aa65ee9ea":[9,0,1,0,6,13,11,11],
 "settings_8h.html#ada97d7166aa02d3c945ef0333770f640":[9,0,1,0,6,13,11,9],
-"settings_8h_source.html":[9,0,1,0,6,13,11],
-"shell_8c.html":[9,0,1,0,6,13,12],
-"shell_8c.html#a69b075ef7e4d7bcf5a903d3d75baac02":[9,0,1,0,6,13,12,0],
-"shell_8c_source.html":[9,0,1,0,6,13,12],
-"shell_8h.html":[9,0,1,0,6,13,13],
-"shell_8h.html#a49b1ac8299fab38c15ad0202f5f2938c":[9,0,1,0,6,13,13,0],
-"shell_8h.html#a61cf879e2e341903b7e751694e94b491":[9,0,1,0,6,13,13,1],
-"shell_8h.html#a69b075ef7e4d7bcf5a903d3d75baac02":[9,0,1,0,6,13,13,2],
-"shell_8h_source.html":[9,0,1,0,6,13,13],
-"shell__arch_8c.html":[9,0,1,0,0,0,1,1,3],
-"shell__arch_8c.html#a0d71d20b7713f8ddabd21f854e7ebbc4":[9,0,1,0,0,0,1,1,3,3]
+"settings_8h_source.html":[9,0,1,0,6,13,11]
 };

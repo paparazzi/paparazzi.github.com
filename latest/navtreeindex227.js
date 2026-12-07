@@ -1,5 +1,15 @@
 var NAVTREEINDEX227 =
 {
+"usbStorage_8c.html#a371ec4479045904115b76edead655c0e":[9,0,1,0,6,42,0,8,2],
+"usbStorage_8c.html#a52b935e7f5e8e3245f804878e80a4b1b":[9,0,1,0,6,42,0,8,9],
+"usbStorage_8c.html#a5b3b8bb0c047783b16eb61832ebb76d3":[9,0,1,0,6,42,0,8,0],
+"usbStorage_8c.html#a5d838dcbf84e935691629f3a533ac82d":[9,0,1,0,6,42,0,8,6],
+"usbStorage_8c.html#a61324eacdf529369618ac16356918c47":[9,0,1,0,6,42,0,8,4],
+"usbStorage_8c.html#a92e7534ffa98864412caecadea7703a4":[9,0,1,0,6,42,0,8,5],
+"usbStorage_8c.html#abcf7b8c98320013f8beedd34ec7442cf":[9,0,1,0,6,42,0,8,1],
+"usbStorage_8c.html#af1851f7340f3e0beead91016cb83ceeb":[9,0,1,0,6,42,0,8,8],
+"usbStorage_8c_source.html":[9,0,1,0,6,42,0,8],
+"usbStorage_8h.html":[9,0,1,0,6,42,0,9],
 "usbStorage_8h.html#a2497ff6712447ba1e54620f41d27e856":[9,0,1,0,6,42,0,9,1],
 "usbStorage_8h.html#a92e7534ffa98864412caecadea7703a4":[9,0,1,0,6,42,0,9,0],
 "usbStorage_8h_source.html":[9,0,1,0,6,42,0,9],
@@ -239,15 +249,5 @@ var NAVTREEINDEX227 =
 "usb__serial_8h.html#a4cfafe558a6e594ce0638634e7cec7db":[9,0,1,0,5,22,4],
 "usb__serial_8h.html#a5908a732fe8698361cd95e37322aba63":[9,0,1,0,5,22,9],
 "usb__serial_8h.html#a63226f128f255048cdc4449fc2629d8e":[9,0,1,0,5,22,2],
-"usb__serial_8h.html#a8b2420e6db09b65f1114f8d2260f52d3":[9,0,1,0,5,22,0,0],
-"usb__serial_8h.html#a96a54f28bfc8bc28963cd2fac74609cd":[9,0,1,0,5,22,8],
-"usb__serial_8h.html#aad17c325b3e7623c13d24b25fc42fe3b":[9,0,1,0,5,22,11],
-"usb__serial_8h.html#abaca416be34281b2bfb22ac501e673d9":[9,0,1,0,5,22,3],
-"usb__serial_8h.html#abc4b3966cd1b8b89dd3ca75c431ec850":[9,0,1,0,5,22,0,2],
-"usb__serial_8h.html#ac479b2dfa0b2c36002beb8033c0e3124":[9,0,1,0,5,22,13],
-"usb__serial_8h.html#ac4a5ba4265da3e73b6d4247abe10bc4e":[9,0,1,0,5,22,1],
-"usb__serial_8h.html#ac5174fc12e59c6ad40ac3d471d77cf13":[9,0,1,0,5,22,0,3],
-"usb__serial_8h.html#ac892b8a5e844e5ada0baee4f63325b06":[9,0,1,0,5,22,0,1],
-"usb__serial_8h.html#ae4318c752d87ae9cc59828f07ec04946":[9,0,1,0,5,22,5],
-"usb__serial_8h.html#structusb__serial__periph":[9,0,1,0,5,22,0]
+"usb__serial_8h.html#a8b2420e6db09b65f1114f8d2260f52d3":[9,0,1,0,5,22,0,0]
 };

@@ -208,6 +208,8 @@ Macros</h2></td></tr>
 <tr class="memitem:abb202e6b58d213508879a54bf05251bb" id="r_abb202e6b58d213508879a54bf05251bb"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb202e6b58d213508879a54bf05251bb">SDLOG_START_DELAY</a>&#160;&#160;&#160;30</td></tr>
 <tr class="memitem:a936f5a74e8b8aa15309464eb51b1c1f4" id="r_a936f5a74e8b8aa15309464eb51b1c1f4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a936f5a74e8b8aa15309464eb51b1c1f4">SDLOG_AUTO_FLUSH_PERIOD</a>&#160;&#160;&#160;10</td></tr>
 <tr class="memitem:ad046b524185790197e59a701e851d8d6" id="r_ad046b524185790197e59a701e851d8d6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad046b524185790197e59a701e851d8d6">SDLOG_CONTIGUOUS_STORAGE_MEM</a>&#160;&#160;&#160;50</td></tr>
+<tr class="memitem:a28a8d0761928a0a8384e98991278c252" id="r_a28a8d0761928a0a8384e98991278c252"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28a8d0761928a0a8384e98991278c252">SDLOG_MIN_FREE_SPACE</a>&#160;&#160;&#160;1024</td></tr>
+<tr class="memdesc:a28a8d0761928a0a8384e98991278c252"><td class="mdescLeft">&#160;</td><td class="mdescRight">Free space (in MB) to keep on the sd card for the new logs: the oldest logs are removed at start until it is reached.  <br /></td></tr>
 <tr class="memitem:a3b1d54587c14aa30efccbbb680793bf1" id="r_a3b1d54587c14aa30efccbbb680793bf1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b1d54587c14aa30efccbbb680793bf1">SDLOG_ENABLE_LOWBAT_FLUSH</a>&#160;&#160;&#160;<a class="el" href="std_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a></td></tr>
 <tr class="memitem:aa49fd1aa4c54ff8fa78acee506265c91" id="r_aa49fd1aa4c54ff8fa78acee506265c91"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa49fd1aa4c54ff8fa78acee506265c91">SDLOG_CONF</a>&#160;&#160;&#160;<a class="el" href="std_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a></td></tr>
 <tr class="memdesc:aa49fd1aa4c54ff8fa78acee506265c91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the configuration of the firmware next to the logs (PPRZ/&lt;md5&gt;_&lt;aircraft&gt;.conf.gz), so sd2log can decode them without the var/conf of the computer that built the firmware.  <br /></td></tr>
@@ -252,6 +254,8 @@ Variables</h2></td></tr>
 <tr class="memitem:a3c29aa509b6c26a4ed7d3f0a1749595c" id="r_a3c29aa509b6c26a4ed7d3f0a1749595c"><td class="memItemLeft" align="right" valign="top">static volatile <a class="el" href="vl53l1__types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c29aa509b6c26a4ed7d3f0a1749595c">sdlog_start_fatfs</a> = 0</td></tr>
 <tr class="memitem:a71904ac5af4719f1322da211615df611" id="r_a71904ac5af4719f1322da211615df611"><td class="memItemLeft" align="right" valign="top">static volatile <a class="el" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71904ac5af4719f1322da211615df611">sdlog_error_events</a> = 0</td></tr>
 <tr class="memitem:a9bde64412896601340ccef51b701a23c" id="r_a9bde64412896601340ccef51b701a23c"><td class="memItemLeft" align="right" valign="top">static volatile <a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bde64412896601340ccef51b701a23c">sdlog_error_cause</a> = <a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3a5c4deae284478f4565f1a1707f96f464">SDLOG_OK</a></td></tr>
+<tr class="memitem:ad17e4799b576b6af8220fda35e72becc" id="r_ad17e4799b576b6af8220fda35e72becc"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="sdLog_8h.html#structSdLogRemoved">SdLogRemoved</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad17e4799b576b6af8220fda35e72becc">sdlog_removed_logs</a> = { 0 }</td></tr>
+<tr class="memitem:a2615877db7fb30a4226e233a2d5b2404" id="r_a2615877db7fb30a4226e233a2d5b2404"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="sdLog_8h.html#structSdLogRemoved">SdLogRemoved</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2615877db7fb30a4226e233a2d5b2404">sdlog_removed_fr_logs</a> = { 0 }</td></tr>
 <tr class="memitem:ad116324820ef24ee1595a44cacb96b71" id="r_ad116324820ef24ee1595a44cacb96b71"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad116324820ef24ee1595a44cacb96b71">sdOk</a> = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td></tr>
 <tr class="memitem:aa98230ec7c62b75b008363356fdefb4d" id="r_aa98230ec7c62b75b008363356fdefb4d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="sdLog_8h.html#a5af0a3873249752407b6c26c77c9a46d">FileDes</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa98230ec7c62b75b008363356fdefb4d">pprzLogFile</a> = -1</td></tr>
 <tr class="memitem:a6d6d6039a7d735ec71df91793397de63" id="r_a6d6d6039a7d735ec71df91793397de63"><td class="memItemLeft" align="right" valign="top">struct chibios_sdlog&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d6d6039a7d735ec71df91793397de63">chibios_sdlog</a></td></tr>
@@ -276,7 +280,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00054">54</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00132">sdlog_write()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00132">sdlog_write()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -294,7 +298,7 @@ Variables</h2></td></tr>
 
 <p>Write the configuration of the firmware next to the logs (PPRZ/&lt;md5&gt;_&lt;aircraft&gt;.conf.gz), so sd2log can decode them without the var/conf of the computer that built the firmware. </p>
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00078">78</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00084">84</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 </div>
 </div>
@@ -312,7 +316,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00059">59</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -328,7 +332,28 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00064">64</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00070">70</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+
+</div>
+</div>
+<a id="a28a8d0761928a0a8384e98991278c252" name="a28a8d0761928a0a8384e98991278c252"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28a8d0761928a0a8384e98991278c252">&#9670;&#160;</a></span>SDLOG_MIN_FREE_SPACE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SDLOG_MIN_FREE_SPACE&#160;&#160;&#160;1024</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Free space (in MB) to keep on the sd card for the new logs: the oldest logs are removed at start until it is reached. </p>
+<p>0 disables the removal </p>
+
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00065">65</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -346,7 +371,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00045">45</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -370,7 +395,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="ac41aa33da5988d5d8545c40539bf968ba08a31ba2db7b38b09104ea752c3dbdf6" name="ac41aa33da5988d5d8545c40539bf968ba08a31ba2db7b38b09104ea752c3dbdf6"></a>SDLOG_ERROR&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00114">114</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00123">123</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 </div>
 </div>
@@ -396,11 +421,11 @@ Variables</h2></td></tr>
 
 <p>init <a class="el" href="sdlog__chibios_8h.html#structchibios__sdlog" title="chibios_sdlog structure">chibios_sdlog</a> structure </p>
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00239">239</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00265">265</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">References <a class="el" href="sdlog__chibios_8h_source.html#l00088">chibios_sdlog::device</a>, <a class="el" href="sdlog__chibios_8h_source.html#l00086">chibios_sdlog::file</a>, <a class="el" href="modules_2datalink_2superbitrf_8c_source.html#l00237">null_byte_function()</a>, <a class="el" href="modules_2datalink_2superbitrf_8c_source.html#l00236">null_function()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00203">sdlog_check_free_space()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00230">sdlog_send()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00215">sdlog_transmit()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00223">sdlog_transmit_buffer()</a>.</p>
+<p class="reference">References <a class="el" href="sdlog__chibios_8h_source.html#l00088">chibios_sdlog::device</a>, <a class="el" href="sdlog__chibios_8h_source.html#l00086">chibios_sdlog::file</a>, <a class="el" href="modules_2datalink_2superbitrf_8c_source.html#l00237">null_byte_function()</a>, <a class="el" href="modules_2datalink_2superbitrf_8c_source.html#l00236">null_function()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00229">sdlog_check_free_space()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00256">sdlog_send()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00241">sdlog_transmit()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00249">sdlog_transmit_buffer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="flight__recorder_8c_source.html#l00052">flight_recorder_init()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="flight__recorder_8c_source.html#l00052">flight_recorder_init()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -480,7 +505,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00455">455</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00490">490</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 <p class="reference">References <a class="el" href="sdlog__chibios_8h_source.html#l00048">DEST_INFO_MSG_ALL</a>, <a class="el" href="sdlog__chibios_8h_source.html#l00050">DEST_INFO_MSG_PPRZLOG</a>, <a class="el" href="serial_8c_source.html#l00026">fd</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, <a class="el" href="sdlog__linux_8c_source.html#l00176">sdLogWriteByte()</a>, and <a class="el" href="sdlog__linux_8c_source.html#l00170">sdLogWriteRaw()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -533,7 +558,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00237">237</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00263">263</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 <p class="reference">References <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>.</p>
 
@@ -562,7 +587,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00236">236</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00262">262</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 <p class="reference">References <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>.</p>
 
@@ -600,11 +625,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00203">203</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00229">229</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 <p class="reference">References <a class="el" href="serial_8c_source.html#l00026">fd</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, and <a class="el" href="baro__MS5534A_8c_source.html#l00057">status</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00239">chibios_sdlog_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00265">chibios_sdlog_init()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -640,9 +665,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00274">274</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00300">300</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">References <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00115">SDLOG_STOPPED</a>, and <a class="el" href="sdLog_8c_source.html#l00307">sdLogFinish()</a>.</p>
+<p class="reference">References <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00124">SDLOG_STOPPED</a>, and <a class="el" href="sdLog_8c_source.html#l00307">sdLogFinish()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="usbStorage_8c_source.html#l00100">thdUsbStorage()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -689,121 +714,122 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00254">254</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00280">280</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">References <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00115">SDLOG_STOPPED</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00184">send_sdlog_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>, and <a class="el" href="usbStorage_8c_source.html#l00076">usbStorageStartPolling()</a>.</p>
+<p class="reference">References <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00124">SDLOG_STOPPED</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00210">send_sdlog_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>, and <a class="el" href="usbStorage_8c_source.html#l00076">usbStorageStartPolling()</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-7-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdlog__chibios_8c_aeeba7682db35a9becddc07935f5d256a_cgraph.png" border="0" usemap="#asdlog__chibios_8c_aeeba7682db35a9becddc07935f5d256a_cgraph" loading="lazy" alt=""/></div>
 <map name="asdlog__chibios_8c_aeeba7682db35a9becddc07935f5d256a_cgraph" id="asdlog__chibios_8c_aeeba7682db35a9becddc07935f5d256a_cgraph">
-<area shape="rect" title=" " alt="" coords="5,136,143,164"/>
-<area shape="rect" href="preflight__checks_8c.html#ae94a1bda9186c9cfcde529873ce73550" title="Register a preflight check and add it to the linked list." alt="" coords="203,32,380,60"/>
-<area shape="poly" title=" " alt="" coords="90,134,134,102,190,70,211,63,208,67,192,75,137,106,95,137"/>
-<area shape="rect" href="telemetry_8c.html#a7caab442e31bff660862d3372fd9737c" title="Register a telemetry callback function." alt="" coords="191,84,392,112"/>
-<area shape="poly" title=" " alt="" coords="133,133,217,114,214,118,137,137"/>
-<area shape="rect" href="sdlog__chibios_8c.html#a5718683acb8a55505ba1c50c48028102" title=" " alt="" coords="221,136,362,164"/>
-<area shape="poly" title=" " alt="" coords="142,148,207,148,204,152,145,152"/>
-<area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="242,289,341,317"/>
-<area shape="poly" title=" " alt="" coords="95,162,260,279,255,281,96,167"/>
-<area shape="rect" href="usbStorage_8c.html#a12081a3972cd8a738a527d104c647665" title=" " alt="" coords="207,523,376,550"/>
-<area shape="poly" title=" " alt="" coords="84,162,277,508,272,510,82,167"/>
-<area shape="rect" href="sdlog__chibios_8c.html#a96e1dc6c6552909bca46901dd5c89c0d" title="Tell the GCS in words why the logger does not run (no SD card, card full, ...): at the start and ever..." alt="" coords="465,16,614,44"/>
-<area shape="poly" title=" " alt="" coords="360,136,390,121,406,105,414,88,422,70,438,53,452,47,449,51,442,57,426,73,418,90,410,108,394,125,364,140"/>
-<area shape="rect" href="sdlog__linux_8c.html#ab662963b6e696a6ecd406802c176c947" title=" " alt="" coords="440,68,639,112"/>
-<area shape="poly" title=" " alt="" coords="350,133,432,115,428,118,353,138"/>
-<area shape="rect" href="sdlog__linux_8c.html#aa84bc34dacbe788fcfe0b9e017d1f755" title=" " alt="" coords="453,136,626,164"/>
-<area shape="poly" title=" " alt="" coords="361,148,440,148,435,151,364,152"/>
+<area shape="rect" title=" " alt="" coords="5,135,143,162"/>
+<area shape="rect" href="preflight__checks_8c.html#ae94a1bda9186c9cfcde529873ce73550" title="Register a preflight check and add it to the linked list." alt="" coords="203,31,380,58"/>
+<area shape="poly" title=" " alt="" coords="90,133,134,100,190,69,211,61,208,66,192,74,137,105,95,136"/>
+<area shape="rect" href="telemetry_8c.html#a7caab442e31bff660862d3372fd9737c" title="Register a telemetry callback function." alt="" coords="191,83,392,110"/>
+<area shape="poly" title=" " alt="" coords="133,132,217,112,214,117,137,136"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a5718683acb8a55505ba1c50c48028102" title=" " alt="" coords="221,135,362,162"/>
+<area shape="poly" title=" " alt="" coords="142,146,207,147,204,150,145,151"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="242,323,341,350"/>
+<area shape="poly" title=" " alt="" coords="91,160,265,311,260,314,92,166"/>
+<area shape="rect" href="usbStorage_8c.html#a12081a3972cd8a738a527d104c647665" title=" " alt="" coords="207,581,376,609"/>
+<area shape="poly" title=" " alt="" coords="83,160,279,567,274,568,81,165"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a96e1dc6c6552909bca46901dd5c89c0d" title="Tell the GCS in words why the logger does not run (no SD card, card full, ...): at the start and ever..." alt="" coords="465,15,614,42"/>
+<area shape="poly" title=" " alt="" coords="360,135,390,120,406,104,414,87,422,69,438,52,452,45,449,50,442,56,426,72,418,89,410,107,394,124,364,138"/>
+<area shape="rect" href="sdlog__linux_8c.html#ab662963b6e696a6ecd406802c176c947" title=" " alt="" coords="440,66,639,111"/>
+<area shape="poly" title=" " alt="" coords="350,132,432,113,428,117,353,136"/>
+<area shape="rect" href="sdlog__linux_8c.html#aa84bc34dacbe788fcfe0b9e017d1f755" title=" " alt="" coords="453,135,626,162"/>
+<area shape="poly" title=" " alt="" coords="361,146,440,147,435,150,364,151"/>
 <area shape="rect" href="group__chprintf.html#gabe5c0e0148763ecfd7829f6129f29e0a" title=" " alt="" coords="748,57,835,85"/>
-<area shape="poly" title=" " alt="" coords="614,40,735,60,730,63,616,45"/>
+<area shape="poly" title=" " alt="" coords="614,39,735,60,731,63,616,44"/>
 <area shape="rect" href="sdlog__chibios_8h.html#ac634046a6f16111adb0c93b5b05471b0" title="Human readable cause of a logger error, for the messages to the GCS." alt="" coords="722,5,861,33"/>
-<area shape="poly" title=" " alt="" coords="614,24,709,21,704,24,616,29"/>
+<area shape="poly" title=" " alt="" coords="613,23,709,21,704,24,616,28"/>
 <area shape="rect" href="group__chprintf.html#gaa4e64308af46238224f455c00a4fcf26" title="System formatted output function." alt="" coords="958,57,1060,85"/>
 <area shape="poly" title=" " alt="" coords="834,69,945,70,940,72,836,74"/>
 <area shape="rect" href="group__chprintf.html#ga6407be3b04a9b66588944c87c5a790e9" title=" " alt="" coords="1180,57,1226,85"/>
 <area shape="poly" title=" " alt="" coords="1059,69,1166,70,1161,72,1061,74"/>
 <area shape="rect" href="group__chprintf.html#ga4fd905ab4449a9e1aa9cbb72fcf68450" title=" " alt="" coords="1357,49,1505,94"/>
 <area shape="poly" title=" " alt="" coords="1226,69,1344,70,1339,72,1227,74"/>
-<area shape="poly" title=" " alt="" coords="314,287,370,255,439,223,469,214,496,209,544,206,588,199,612,189,638,173,654,155,661,136,668,115,686,96,708,83,735,76,731,79,710,88,689,100,673,118,666,137,658,158,641,177,614,194,590,204,544,211,497,214,471,219,441,228,373,260,318,291"/>
-<area shape="poly" title=" " alt="" coords="304,287,360,235,398,206,439,179,469,168,465,171,441,184,401,210,364,239,309,290"/>
-<area shape="rect" href="sdlog__chibios_8c.html#ad094fe3bc7f2da71d85d09484e25bfe6" title="init chibios_sdlog structure" alt="" coords="471,289,608,317"/>
-<area shape="poly" title=" " alt="" coords="340,301,457,302,453,305,342,306"/>
-<area shape="rect" href="sdLog_8c.html#a0feebb43817c3a4d97e34f991012932c" title="remove spurious log file left on sd" alt="" coords="468,341,611,369"/>
-<area shape="poly" title=" " alt="" coords="340,311,457,336,453,339,342,316"/>
-<area shape="rect" href="sdlog__chibios_8c.html#aa929387b2d3e59e18ba23d797d5a789f" title="Keep why the start failed (the first failing step only)." alt="" coords="471,412,608,440"/>
-<area shape="poly" title=" " alt="" coords="319,315,441,378,495,404,489,406,439,383,319,320"/>
-<area shape="rect" href="sdLog_8c.html#a598888320386c21f975d32d68f29bcf3" title="initialise sdLog" alt="" coords="500,489,580,517"/>
-<area shape="poly" title=" " alt="" coords="304,315,362,377,400,415,442,449,494,482,489,483,438,453,396,419,358,381,305,320"/>
-<area shape="rect" href="sdLog_8c.html#ac3bf8dcae7c305f07f6b957814932726" title="write a whole file, if it does not exist yet" alt="" coords="481,237,598,265"/>
-<area shape="poly" title=" " alt="" coords="340,291,467,265,464,268,343,295"/>
-<area shape="rect" href="usbStorage_8c.html#a5d838dcbf84e935691629f3a533ac82d" title=" " alt="" coords="456,541,623,569"/>
-<area shape="poly" title=" " alt="" coords="298,315,318,358,347,415,389,475,414,503,442,526,452,534,446,535,438,531,410,506,384,479,343,418,313,360,298,320"/>
-<area shape="rect" href="modules_2datalink_2superbitrf_8c.html#a85466bd720c4b4526b51ee2a42501e49" title=" " alt="" coords="721,109,862,137"/>
-<area shape="poly" title=" " alt="" coords="607,292,638,274,650,260,657,245,661,213,665,180,672,164,686,148,709,135,705,139,689,152,676,167,670,182,666,213,662,246,655,263,641,279,610,296"/>
-<area shape="rect" href="modules_2datalink_2superbitrf_8c.html#a8f4467bfe6fde05aa3f86bc87c6aa13f" title=" " alt="" coords="739,161,844,189"/>
-<area shape="poly" title=" " alt="" coords="607,290,638,274,653,257,661,238,669,219,686,200,726,183,722,186,689,204,673,221,666,240,658,260,641,279,610,294"/>
-<area shape="rect" href="sdlog__chibios_8c.html#a6e0212194e97b3ce260678d968a368e9" title=" " alt="" coords="702,213,881,241"/>
-<area shape="poly" title=" " alt="" coords="599,287,638,274,686,251,715,244,710,247,688,256,640,279,602,291"/>
-<area shape="rect" href="sdlog__chibios_8c.html#a0cbad7189fd56c4cf283bd9609efa119" title=" " alt="" coords="744,265,839,293"/>
-<area shape="poly" title=" " alt="" coords="607,294,731,284,727,286,609,299"/>
-<area shape="rect" href="sdlog__chibios_8c.html#aa260ab24a61a46e8e9b30e3203f7e9e9" title=" " alt="" coords="732,317,851,345"/>
-<area shape="poly" title=" " alt="" coords="608,308,720,322,715,324,609,313"/>
-<area shape="rect" href="sdlog__chibios_8c.html#aebcb13d7628135e3381399568c2cf421" title=" " alt="" coords="710,369,873,397"/>
-<area shape="poly" title=" " alt="" coords="603,315,640,327,665,341,688,354,712,364,707,365,686,359,662,346,638,332,604,320"/>
-<area shape="rect" href="sdLog_8c.html#a6c0c9f98d0a6d19c5d06e01c224efd5d" title=" " alt="" coords="714,421,869,449"/>
-<area shape="poly" title=" " alt="" coords="608,426,701,431,696,433,609,431"/>
-<area shape="rect" href="sdLog_8c.html#a5d5a7a3600abbe05c7d46369eaf8846c" title="Keep the FatFS result of a failed start step." alt="" coords="750,473,833,501"/>
-<area shape="poly" title=" " alt="" coords="580,498,737,490,733,492,581,503"/>
-<area shape="rect" href="msg__queue_8c.html#a8cbe13f6801caa6bd92498e5772eb3df" title="initialise MsgQueue" alt="" coords="733,525,850,553"/>
-<area shape="poly" title=" " alt="" coords="580,506,720,528,715,530,581,512"/>
-<area shape="rect" href="sdio__arch_8c.html#a2c7a19d188134c5cc92b8384d9c5328e" title="Connect a SD card on SDIO peripheral." alt="" coords="738,629,845,657"/>
-<area shape="poly" title=" " alt="" coords="580,504,612,512,641,528,659,550,666,572,672,594,689,614,726,634,721,634,686,619,668,597,661,574,654,552,638,532,610,517,581,509"/>
-<area shape="rect" href="sdio__arch_8c.html#af6dbef3fa5acad94ac78155c3dea1782" title="Disconnect a SD card on SDIO peripheral." alt="" coords="729,577,854,605"/>
-<area shape="poly" title=" " alt="" coords="580,508,641,527,665,545,689,562,717,575,711,575,686,567,662,549,638,532,581,513"/>
-<area shape="poly" title=" " alt="" coords="597,239,619,230,638,217,649,203,656,188,660,158,665,127,672,111,686,96,708,82,735,75,731,78,710,87,689,100,677,114,670,128,666,158,661,190,654,206,641,221,622,235,600,244"/>
-<area shape="rect" href="usbStorage_8c.html#a03e36a472f457f472fc7031d798eac45" title=" " alt="" coords="481,759,598,786"/>
-<area shape="poly" title=" " alt="" coords="309,548,515,747,510,749,307,553"/>
-<area shape="poly" title=" " alt="" coords="556,756,611,712,648,688,686,667,726,656,721,658,688,672,650,693,614,717,559,760"/>
-<area shape="rect" href="usb__msd_8c.html#af6995e11a18decb9478ad798000d60ca" title=" " alt="" coords="722,681,861,709"/>
-<area shape="poly" title=" " alt="" coords="579,756,687,719,719,713,714,714,688,724,581,761"/>
-<area shape="rect" href="usb__msd_8c.html#a2c07ac4c24d02f56c726c38477e98b01" title=" " alt="" coords="730,733,853,761"/>
-<area shape="poly" title=" " alt="" coords="598,764,718,754,713,755,599,769"/>
-<area shape="rect" href="group__mcu__periph.html#ga4c4b3d4809e69cc0f0ee9b2882081caa" title="Reboot the MCU." alt="" coords="742,785,841,813"/>
-<area shape="poly" title=" " alt="" coords="599,776,729,792,724,793,599,781"/>
-<area shape="rect" href="usb__msd_8c.html#a9ad360964cf29c17ffda4847ea88c2f3" title="register connected event source in local event mask" alt="" coords="687,837,896,865"/>
-<area shape="poly" title=" " alt="" coords="579,784,688,822,719,833,713,833,687,827,578,790"/>
-<area shape="rect" href="main__chibios_8c.html#ab187dc37cfd9ba19180b8d99905dd2e3" title="Terminate all autopilot threads Wait until proper stop." alt="" coords="699,889,884,934"/>
-<area shape="poly" title=" " alt="" coords="558,784,615,828,689,874,703,883,697,882,686,879,612,832,557,789"/>
-<area shape="rect" href="sdlog__chibios_8c.html#a9f9b049b6368d8306e16bad97dd30b91" title=" " alt="" coords="716,957,867,985"/>
-<area shape="poly" title=" " alt="" coords="550,784,571,818,602,861,642,906,689,944,704,954,699,953,686,948,638,910,598,865,567,821,548,789"/>
-<area shape="rect" href="usb__msd_8c.html#aaa1c1d04bba912b3ae2b6806f8ed4fdc" title="Stops a USB mass storage driver." alt="" coords="970,656,1048,684"/>
-<area shape="poly" title=" " alt="" coords="860,685,957,675,952,677,861,690"/>
-<area shape="rect" href="usb__msd_8c.html#a9030d48fbe74f8689d41984bd08edf51" title="Initializse a USB mass storage driver." alt="" coords="974,708,1044,736"/>
-<area shape="poly" title=" " alt="" coords="853,737,961,727,956,728,854,743"/>
-<area shape="rect" href="usb__msd_8c.html#a7889b266f8bf0e0063afd3546cd02439" title="Starts a USB mass storage driver." alt="" coords="969,760,1049,788"/>
-<area shape="poly" title=" " alt="" coords="853,752,956,767,951,767,853,757"/>
-<area shape="rect" href="usb__msd_8c.html#a218498e8fe29b8470ad71b25f61ca783" title=" " alt="" coords="1138,708,1268,736"/>
-<area shape="poly" title=" " alt="" coords="1044,719,1124,721,1119,722,1045,724"/>
-<area shape="rect" href="usb__msd_8c.html#afae8af1112e8706a2abac1033b431d1a" title="Mass storage thread that processes commands." alt="" coords="1122,760,1283,788"/>
-<area shape="poly" title=" " alt="" coords="1049,771,1109,774,1104,774,1050,776"/>
-<area shape="rect" href="usb__msd_8c.html#aae86072280e1c9c74809a1657712bc8b" title="Reads a newly received command block." alt="" coords="1331,735,1531,762"/>
-<area shape="poly" title=" " alt="" coords="1283,762,1319,761,1313,762,1284,768"/>
-<area shape="rect" href="usb__msd_8c.html#a9eccc1c15eed8fd3b53c7692c2b359b1" title="Changes the SCSI sense information." alt="" coords="1817,684,1970,712"/>
-<area shape="poly" title=" " alt="" coords="1250,757,1282,745,1306,732,1330,721,1392,705,1456,694,1584,682,1703,681,1804,689,1799,689,1703,687,1584,688,1457,699,1393,710,1332,726,1308,737,1284,750,1251,762"/>
-<area shape="rect" href="usb__msd_8c.html#a3b8762ec274b71960bc00505e3668ed5" title="Wait until the end&#45;point interrupt handler has been called." alt="" coords="1608,787,1740,814"/>
-<area shape="poly" title=" " alt="" coords="1283,776,1595,796,1589,796,1284,781"/>
-<area shape="rect" href="usb__msd_8c.html#aa1850fad33df3daf4aee4757e87be5b3" title="Waits for a new command block." alt="" coords="1340,837,1522,882"/>
-<area shape="poly" title=" " alt="" coords="1243,786,1358,831,1352,831,1242,791"/>
-<area shape="rect" href="usb__msd_8c.html#a48c18c077f1b99cd4f0530f8b02007fc" title="Processes an INQUIRY SCSI command." alt="" coords="1579,735,1769,762"/>
-<area shape="poly" title=" " alt="" coords="1531,746,1565,748,1560,749,1531,751"/>
-<area shape="poly" title=" " alt="" coords="1508,731,1578,721,1694,708,1804,703,1799,703,1695,714,1579,726,1509,737"/>
-<area shape="poly" title=" " alt="" coords="1499,760,1595,783,1590,783,1499,766"/>
-<area shape="poly" title=" " alt="" coords="1736,731,1813,716,1818,715,1737,737"/>
-<area shape="rect" href="chibios_2mcu__arch_8c.html#a1296057f718ade4eeb9674b9c3550cb8" title="Put MCU into deep sleep mode." alt="" coords="944,812,1074,840"/>
-<area shape="poly" title=" " alt="" coords="841,802,931,816,926,816,841,808"/>
-<area shape="rect" href="sdLog_8c.html#a03326adcb90b1cc07d684a6abaff2051" title="unmount filesystem" alt="" coords="960,957,1058,985"/>
-<area shape="poly" title=" " alt="" coords="867,969,947,971,942,971,867,974"/>
+<area shape="poly" title=" " alt="" coords="305,321,361,272,398,245,439,222,468,210,495,204,541,200,587,194,611,186,638,172,653,158,662,143,670,128,686,112,736,87,732,90,689,116,674,131,666,146,657,161,641,176,613,191,588,200,542,205,495,209,470,215,441,227,401,250,364,276,309,324"/>
+<area shape="poly" title=" " alt="" coords="300,321,354,253,393,213,439,178,466,166,462,170,441,183,397,217,358,256,305,324"/>
+<area shape="rect" href="sdlog__chibios_8c.html#ad094fe3bc7f2da71d85d09484e25bfe6" title="init chibios_sdlog structure" alt="" coords="471,357,608,385"/>
+<area shape="poly" title=" " alt="" coords="340,341,458,358,453,361,342,346"/>
+<area shape="rect" href="sdLog_8c.html#a0feebb43817c3a4d97e34f991012932c" title="remove spurious log file left on sd" alt="" coords="468,409,611,437"/>
+<area shape="poly" title=" " alt="" coords="324,348,441,394,468,404,463,406,439,399,325,353"/>
+<area shape="rect" href="sdLog_8c.html#ad8148d068b36ed2cbace716b4257086d" title="remove the oldest log files until there is enough free space on the sd card" alt="" coords="478,288,601,316"/>
+<area shape="poly" title=" " alt="" coords="340,327,465,311,461,314,343,332"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aa929387b2d3e59e18ba23d797d5a789f" title="Keep why the start failed (the first failing step only)." alt="" coords="471,884,608,912"/>
+<area shape="poly" title=" " alt="" coords="300,348,346,440,372,503,395,569,404,616,405,658,399,732,398,766,402,799,416,833,442,869,460,885,454,884,438,873,411,836,397,801,392,766,393,731,400,658,398,616,389,571,367,505,341,442,300,353"/>
+<area shape="rect" href="sdLog_8c.html#a598888320386c21f975d32d68f29bcf3" title="initialise sdLog" alt="" coords="500,624,580,652"/>
+<area shape="poly" title=" " alt="" coords="305,348,520,611,514,612,303,353"/>
+<area shape="rect" href="sdLog_8c.html#ac3bf8dcae7c305f07f6b957814932726" title="write a whole file, if it does not exist yet" alt="" coords="481,236,598,264"/>
+<area shape="poly" title=" " alt="" coords="323,320,439,274,468,267,464,270,441,279,326,324"/>
+<area shape="rect" href="usbStorage_8c.html#a5d838dcbf84e935691629f3a533ac82d" title=" " alt="" coords="456,936,623,964"/>
+<area shape="poly" title=" " alt="" coords="300,348,347,440,373,503,395,569,401,604,404,649,407,753,416,853,426,893,442,922,446,927,441,926,438,925,421,895,411,854,402,753,398,649,395,605,389,570,368,505,342,442,300,353"/>
+<area shape="rect" href="modules_2datalink_2superbitrf_8c.html#a85466bd720c4b4526b51ee2a42501e49" title=" " alt="" coords="721,263,862,290"/>
+<area shape="poly" title=" " alt="" coords="572,355,638,325,686,301,713,294,709,297,688,306,640,330,576,359"/>
+<area shape="rect" href="modules_2datalink_2superbitrf_8c.html#a8f4467bfe6fde05aa3f86bc87c6aa13f" title=" " alt="" coords="739,315,844,342"/>
+<area shape="poly" title=" " alt="" coords="607,357,726,338,722,341,610,362"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a6e0212194e97b3ce260678d968a368e9" title=" " alt="" coords="702,367,881,394"/>
+<area shape="poly" title=" " alt="" coords="607,371,689,375,684,378,609,376"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a0cbad7189fd56c4cf283bd9609efa119" title=" " alt="" coords="744,419,839,446"/>
+<area shape="poly" title=" " alt="" coords="599,383,732,416,727,419,600,388"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aa260ab24a61a46e8e9b30e3203f7e9e9" title=" " alt="" coords="732,471,851,498"/>
+<area shape="poly" title=" " alt="" coords="608,381,641,396,657,411,666,427,674,442,689,456,720,471,715,472,686,460,670,445,661,429,653,414,638,400,609,386"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aebcb13d7628135e3381399568c2cf421" title=" " alt="" coords="710,523,873,550"/>
+<area shape="poly" title=" " alt="" coords="608,378,641,396,654,410,661,425,666,453,671,482,677,495,689,508,699,516,694,517,686,512,673,498,666,483,661,454,656,426,649,413,638,400,609,383"/>
+<area shape="poly" title=" " alt="" coords="600,294,621,285,637,273,653,253,660,232,661,190,662,146,669,123,685,101,707,85,735,77,731,80,710,90,689,105,674,126,667,147,666,190,665,233,658,255,641,277,623,290,603,298"/>
+<area shape="rect" href="sdLog_8c.html#a5d5a7a3600abbe05c7d46369eaf8846c" title="Keep the FatFS result of a failed start step." alt="" coords="968,159,1050,186"/>
+<area shape="poly" title=" " alt="" coords="600,293,620,285,638,273,650,258,656,242,659,209,663,175,671,159,686,145,719,127,755,117,793,114,831,116,904,130,965,152,960,153,902,135,831,121,793,119,756,123,721,132,689,149,675,163,668,177,664,209,661,243,655,261,641,277,623,289,603,297"/>
+<area shape="rect" href="sdLog_8c.html#aed3144eda71c1e626697adbaea207baf" title=" " alt="" coords="737,159,846,186"/>
+<area shape="poly" title=" " alt="" coords="600,291,638,273,654,255,661,236,668,216,686,197,724,181,720,184,689,201,673,219,666,238,658,258,641,277,604,295"/>
+<area shape="rect" href="sdLog_8c.html#a4fbab9a978291b87726867c0dcb05b81" title=" " alt="" coords="715,211,868,238"/>
+<area shape="poly" title=" " alt="" coords="600,285,638,273,686,249,713,242,709,245,688,254,640,278,603,290"/>
+<area shape="poly" title=" " alt="" coords="845,170,954,171,949,174,847,175"/>
+<area shape="rect" href="sdLog_8c.html#a6c0c9f98d0a6d19c5d06e01c224efd5d" title=" " alt="" coords="714,1108,869,1136"/>
+<area shape="poly" title=" " alt="" coords="609,904,627,912,641,923,658,944,665,966,666,1010,667,1053,674,1073,689,1093,703,1106,698,1105,685,1097,669,1076,661,1054,661,1010,660,967,653,947,637,926,624,916,609,909"/>
+<area shape="poly" title=" " alt="" coords="580,628,767,591,853,572,894,560,929,520,955,473,975,423,989,372,1003,275,1007,204,1010,200,1009,275,994,373,980,425,960,476,933,523,897,564,855,577,768,597,581,633"/>
+<area shape="rect" href="msg__queue_8c.html#a8cbe13f6801caa6bd92498e5772eb3df" title="initialise MsgQueue" alt="" coords="733,624,850,652"/>
+<area shape="poly" title=" " alt="" coords="580,635,719,637,715,639,581,640"/>
+<area shape="rect" href="sdio__arch_8c.html#a2c7a19d188134c5cc92b8384d9c5328e" title="Connect a SD card on SDIO peripheral." alt="" coords="738,728,845,756"/>
+<area shape="poly" title=" " alt="" coords="564,650,620,681,688,713,726,727,721,727,686,718,618,686,564,655"/>
+<area shape="rect" href="sdio__arch_8c.html#af6dbef3fa5acad94ac78155c3dea1782" title="Disconnect a SD card on SDIO peripheral." alt="" coords="729,676,854,704"/>
+<area shape="poly" title=" " alt="" coords="580,643,717,673,711,675,581,649"/>
+<area shape="poly" title=" " alt="" coords="597,238,619,229,638,216,649,202,656,189,661,160,666,131,673,116,686,101,708,86,735,78,731,81,710,91,689,105,677,119,671,132,666,161,661,190,654,205,641,220,622,233,601,242"/>
+<area shape="rect" href="usbStorage_8c.html#a03e36a472f457f472fc7031d798eac45" title=" " alt="" coords="481,832,598,860"/>
+<area shape="poly" title=" " alt="" coords="307,607,517,820,512,822,306,612"/>
+<area shape="poly" title=" " alt="" coords="563,829,618,798,686,766,726,756,721,758,688,771,620,803,565,834"/>
+<area shape="rect" href="usb__msd_8c.html#af6995e11a18decb9478ad798000d60ca" title=" " alt="" coords="722,780,861,808"/>
+<area shape="poly" title=" " alt="" coords="598,831,710,810,705,812,600,836"/>
+<area shape="rect" href="usb__msd_8c.html#a2c07ac4c24d02f56c726c38477e98b01" title=" " alt="" coords="730,832,853,860"/>
+<area shape="poly" title=" " alt="" coords="598,843,718,845,713,847,599,848"/>
+<area shape="rect" href="group__mcu__periph.html#ga4c4b3d4809e69cc0f0ee9b2882081caa" title="Reboot the MCU." alt="" coords="742,884,841,912"/>
+<area shape="poly" title=" " alt="" coords="599,855,730,884,725,885,599,861"/>
+<area shape="rect" href="usb__msd_8c.html#a9ad360964cf29c17ffda4847ea88c2f3" title="register connected event source in local event mask" alt="" coords="687,936,896,964"/>
+<area shape="poly" title=" " alt="" coords="599,853,641,870,656,883,665,896,674,909,689,921,703,930,698,930,686,925,670,913,661,899,652,887,638,875,599,859"/>
+<area shape="rect" href="main__chibios_8c.html#ab187dc37cfd9ba19180b8d99905dd2e3" title="Terminate all autopilot threads Wait until proper stop." alt="" coords="699,988,884,1032"/>
+<area shape="poly" title=" " alt="" coords="599,850,621,858,641,870,653,883,660,897,666,923,672,949,678,961,689,973,694,979,689,978,685,977,674,964,667,950,661,924,655,898,649,886,638,875,619,863,599,855"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a9f9b049b6368d8306e16bad97dd30b91" title=" " alt="" coords="716,1056,867,1084"/>
+<area shape="poly" title=" " alt="" coords="599,849,622,857,641,871,658,892,665,915,666,959,666,1002,674,1022,689,1043,704,1056,699,1055,685,1046,669,1025,661,1003,660,959,660,916,653,895,637,874,619,862,599,854"/>
+<area shape="rect" href="usb__msd_8c.html#aaa1c1d04bba912b3ae2b6806f8ed4fdc" title="Stops a USB mass storage driver." alt="" coords="970,753,1048,781"/>
+<area shape="poly" title=" " alt="" coords="860,783,957,773,952,774,861,788"/>
+<area shape="rect" href="usb__msd_8c.html#a9030d48fbe74f8689d41984bd08edf51" title="Initializse a USB mass storage driver." alt="" coords="974,805,1044,833"/>
+<area shape="poly" title=" " alt="" coords="853,836,961,825,956,826,854,841"/>
+<area shape="rect" href="usb__msd_8c.html#a7889b266f8bf0e0063afd3546cd02439" title="Starts a USB mass storage driver." alt="" coords="969,857,1049,885"/>
+<area shape="poly" title=" " alt="" coords="853,850,956,864,951,865,853,856"/>
+<area shape="rect" href="usb__msd_8c.html#a218498e8fe29b8470ad71b25f61ca783" title=" " alt="" coords="1138,805,1268,833"/>
+<area shape="poly" title=" " alt="" coords="1044,817,1124,819,1119,820,1045,822"/>
+<area shape="rect" href="usb__msd_8c.html#afae8af1112e8706a2abac1033b431d1a" title="Mass storage thread that processes commands." alt="" coords="1122,857,1283,885"/>
+<area shape="poly" title=" " alt="" coords="1049,869,1109,871,1104,872,1050,874"/>
+<area shape="rect" href="usb__msd_8c.html#aae86072280e1c9c74809a1657712bc8b" title="Reads a newly received command block." alt="" coords="1331,883,1531,910"/>
+<area shape="poly" title=" " alt="" coords="1283,877,1319,884,1313,884,1284,883"/>
+<area shape="rect" href="usb__msd_8c.html#a9eccc1c15eed8fd3b53c7692c2b359b1" title="Changes the SCSI sense information." alt="" coords="1579,857,1732,885"/>
+<area shape="poly" title=" " alt="" coords="1284,869,1565,871,1560,872,1284,874"/>
+<area shape="poly" title=" " alt="" coords="1530,883,1566,881,1561,882,1531,888"/>
+<area shape="rect" href="chibios_2mcu__arch_8c.html#a1296057f718ade4eeb9674b9c3550cb8" title="Put MCU into deep sleep mode." alt="" coords="944,909,1074,937"/>
+<area shape="poly" title=" " alt="" coords="841,901,931,914,926,914,841,906"/>
+<area shape="rect" href="sdLog_8c.html#a03326adcb90b1cc07d684a6abaff2051" title="unmount filesystem" alt="" coords="960,1056,1058,1084"/>
+<area shape="poly" title=" " alt="" coords="867,1067,947,1070,942,1070,867,1072"/>
 </map>
 </div>
 
@@ -839,11 +865,11 @@ Variables</h2></td></tr>
 <p>Tell the GCS in words why the logger does not run (no SD card, card full, ...): at the start and every time it goes into error later, and when the configuration could not be written. </p>
 <p>A normal start is not reported. Sent with the LOGGER_STATUS message, from the main thread. </p>
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00152">152</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00161">161</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">References <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00084">sdlog_conf_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00092">sdlog_error_cause</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00091">sdlog_error_events</a>, <a class="el" href="sdlog__chibios_8h_source.html#l00063">sdlog_error_string()</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00086">sdlog_start_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00088">sdlog_start_fatfs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00087">sdlog_start_step</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00115">SDLOG_STOPPED</a>.</p>
+<p class="reference">References <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00090">sdlog_conf_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00098">sdlog_error_cause</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00097">sdlog_error_events</a>, <a class="el" href="sdlog__chibios_8h_source.html#l00063">sdlog_error_string()</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00101">sdlog_removed_fr_logs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00100">sdlog_removed_logs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00092">sdlog_start_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00094">sdlog_start_fatfs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00093">sdlog_start_step</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00124">SDLOG_STOPPED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00184">send_sdlog_status()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00210">send_sdlog_status()</a>.</p>
 <div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
@@ -906,11 +932,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00230">230</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00256">256</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 <p class="reference">References <a class="el" href="serial_8c_source.html#l00026">fd</a>, and <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00239">chibios_sdlog_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00265">chibios_sdlog_init()</a>.</p>
 <div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary" style="display:block;">
 </div>
@@ -960,11 +986,11 @@ Variables</h2></td></tr>
 
 <p>Keep why the start failed (the first failing step only). </p>
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00353">353</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00379">379</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">References <a class="el" href="sdlog__chibios_8c_source.html#l00092">sdlog_error_cause</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00086">sdlog_start_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00088">sdlog_start_fatfs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00087">sdlog_start_step</a>, <a class="el" href="sdLog_8c_source.html#l00227">sdLogGetFatfsResult()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00100">sdOk</a>, and <a class="el" href="max7456_8c_source.html#l00140">step</a>.</p>
+<p class="reference">References <a class="el" href="sdlog__chibios_8c_source.html#l00098">sdlog_error_cause</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00092">sdlog_start_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00094">sdlog_start_fatfs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00093">sdlog_start_step</a>, <a class="el" href="sdLog_8c_source.html#l00227">sdLogGetFatfsResult()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00109">sdOk</a>, and <a class="el" href="max7456_8c_source.html#l00140">step</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 <div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1024,11 +1050,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00215">215</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00241">241</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 <p class="reference">References <a class="el" href="serial_8c_source.html#l00026">fd</a>, and <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00239">chibios_sdlog_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00265">chibios_sdlog_init()</a>.</p>
 <div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1086,11 +1112,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00223">223</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00249">249</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 <p class="reference">References <a class="el" href="serial_8c_source.html#l00026">fd</a>, and <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00239">chibios_sdlog_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00265">chibios_sdlog_init()</a>.</p>
 <div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-14-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1138,11 +1164,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00184">184</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00210">210</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">References <a class="el" href="sdlog__chibios_8c_source.html#l00122">chibios_sdlog_filenames</a>, <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00123">NO_FILE_NAME</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00201">sdLogGetNbBytesWrittenToStorage()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00206">sdLogGetStorageStatus()</a>, and <a class="el" href="baro__MS5534A_8c_source.html#l00057">status</a>.</p>
+<p class="reference">References <a class="el" href="sdlog__chibios_8c_source.html#l00131">chibios_sdlog_filenames</a>, <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00132">NO_FILE_NAME</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00201">sdLogGetNbBytesWrittenToStorage()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00206">sdLogGetStorageStatus()</a>, and <a class="el" href="baro__MS5534A_8c_source.html#l00057">status</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00254">sdlog_chibios_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00280">sdlog_chibios_init()</a>.</p>
 <div id="dynsection-15" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-15-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1205,34 +1231,36 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00364">364</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00390">390</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">References <a class="el" href="sdlog__chibios_8c_source.html#l00122">chibios_sdlog_filenames</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00239">chibios_sdlog_init()</a>, <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00053">LED_TOGGLE</a>, <a class="el" href="sdLog_8h_source.html#l00105">LOG_APPEND_TAG_AT_CLOSE_DISABLED</a>, <a class="el" href="sdLog_8h_source.html#l00103">LOG_PREALLOCATION_DISABLED</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00073">PPRZ_LOG_DIR</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00072">PPRZ_LOG_NAME</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, <a class="el" href="sdLog_8c_source.html#l00837">removeEmptyLogs()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00054">SDLOG_AUTO_FLUSH_PERIOD</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00084">sdlog_conf_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00059">SDLOG_CONTIGUOUS_STORAGE_MEM</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00117">SDLOG_ERROR</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00092">sdlog_error_cause</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00091">sdlog_error_events</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00116">SDLOG_RUNNING</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00045">SDLOG_START_DELAY</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00086">sdlog_start_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00353">sdlog_start_failed()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00206">sdLogGetStorageStatus()</a>, <a class="el" href="sdLog_8c_source.html#l00245">sdLogInit()</a>, <a class="el" href="sdLog_8c_source.html#l00882">sdLogWriteFile()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00100">sdOk</a>, and <a class="el" href="usbStorage_8c_source.html#l00163">usbStorageIsItRunning()</a>.</p>
+<p class="reference">References <a class="el" href="sdlog__chibios_8c_source.html#l00131">chibios_sdlog_filenames</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00265">chibios_sdlog_init()</a>, <a class="el" href="#a23e6d8c2cffd9d0a2d1c6ce7a60740bc">chibios_sdlog_status</a>, <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00053">LED_TOGGLE</a>, <a class="el" href="sdLog_8h_source.html#l00105">LOG_APPEND_TAG_AT_CLOSE_DISABLED</a>, <a class="el" href="sdLog_8h_source.html#l00103">LOG_PREALLOCATION_DISABLED</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00079">PPRZ_LOG_DIR</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00078">PPRZ_LOG_NAME</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, <a class="el" href="sdLog_8c_source.html#l00911">removeEmptyLogs()</a>, <a class="el" href="sdLog_8c_source.html#l00850">removeOldLogs()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00054">SDLOG_AUTO_FLUSH_PERIOD</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00090">sdlog_conf_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00059">SDLOG_CONTIGUOUS_STORAGE_MEM</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00126">SDLOG_ERROR</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00098">sdlog_error_cause</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00097">sdlog_error_events</a>, <a class="el" href="sdLog_8h_source.html#l00116">SDLOG_FSFULL</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00065">SDLOG_MIN_FREE_SPACE</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00101">sdlog_removed_fr_logs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00100">sdlog_removed_logs</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00125">SDLOG_RUNNING</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00045">SDLOG_START_DELAY</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00092">sdlog_start_error</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00379">sdlog_start_failed()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00206">sdLogGetStorageStatus()</a>, <a class="el" href="sdLog_8c_source.html#l00245">sdLogInit()</a>, <a class="el" href="sdLog_8c_source.html#l00956">sdLogWriteFile()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00109">sdOk</a>, and <a class="el" href="usbStorage_8c_source.html#l00163">usbStorageIsItRunning()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00254">sdlog_chibios_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00280">sdlog_chibios_init()</a>.</p>
 <div id="dynsection-17" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-17-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-17-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdlog__chibios_8c_a7cf4c749454b496e749b47e614750109_cgraph.png" border="0" usemap="#asdlog__chibios_8c_a7cf4c749454b496e749b47e614750109_cgraph" loading="lazy" alt=""/></div>
 <map name="asdlog__chibios_8c_a7cf4c749454b496e749b47e614750109_cgraph" id="asdlog__chibios_8c_a7cf4c749454b496e749b47e614750109_cgraph">
-<area shape="rect" title=" " alt="" coords="5,344,105,372"/>
+<area shape="rect" title=" " alt="" coords="5,521,105,549"/>
 <area shape="rect" href="sdlog__chibios_8c.html#ad094fe3bc7f2da71d85d09484e25bfe6" title="init chibios_sdlog structure" alt="" coords="171,161,308,189"/>
-<area shape="poly" title=" " alt="" coords="60,343,92,279,119,241,151,208,176,194,173,198,154,212,123,244,97,282,65,345"/>
+<area shape="poly" title=" " alt="" coords="59,520,95,431,150,311,185,251,221,200,218,205,189,254,155,314,100,433,64,522"/>
 <area shape="rect" href="group__chprintf.html#gabe5c0e0148763ecfd7829f6129f29e0a" title=" " alt="" coords="420,317,507,345"/>
-<area shape="poly" title=" " alt="" coords="62,342,96,295,121,270,151,251,199,234,239,228,280,234,327,251,344,263,353,276,361,290,375,302,408,318,403,319,373,307,357,293,349,279,340,267,325,256,278,239,239,234,200,239,154,256,125,274,100,298,67,345"/>
-<area shape="rect" href="sdLog_8c.html#a0feebb43817c3a4d97e34f991012932c" title="remove spurious log file left on sd" alt="" coords="168,265,311,293"/>
-<area shape="poly" title=" " alt="" coords="78,342,152,303,174,297,170,300,154,308,82,345"/>
-<area shape="rect" href="sdlog__chibios_8c.html#aa929387b2d3e59e18ba23d797d5a789f" title="Keep why the start failed (the first failing step only)." alt="" coords="171,421,308,449"/>
-<area shape="poly" title=" " alt="" coords="80,370,154,406,175,415,170,417,152,411,81,375"/>
-<area shape="rect" href="sdlog__linux_8c.html#aa84bc34dacbe788fcfe0b9e017d1f755" title=" " alt="" coords="153,369,326,397"/>
-<area shape="poly" title=" " alt="" coords="104,362,139,368,135,371,106,367"/>
-<area shape="rect" href="sdLog_8c.html#a598888320386c21f975d32d68f29bcf3" title="initialise sdLog" alt="" coords="199,473,280,501"/>
-<area shape="poly" title=" " alt="" coords="66,370,103,414,127,438,154,458,187,474,182,476,151,463,124,442,99,418,66,375"/>
-<area shape="rect" href="sdLog_8c.html#ac3bf8dcae7c305f07f6b957814932726" title="write a whole file, if it does not exist yet" alt="" coords="181,317,298,345"/>
-<area shape="poly" title=" " alt="" coords="104,348,167,340,163,344,106,353"/>
-<area shape="rect" href="usbStorage_8c.html#a5d838dcbf84e935691629f3a533ac82d" title=" " alt="" coords="156,525,323,553"/>
-<area shape="poly" title=" " alt="" coords="62,370,95,438,121,477,154,510,164,518,158,518,151,515,117,480,90,441,61,375"/>
+<area shape="poly" title=" " alt="" coords="57,520,66,485,84,439,112,392,130,371,151,354,182,338,214,326,282,314,349,313,408,319,403,322,348,318,283,319,216,331,184,343,154,359,134,375,116,395,89,442,71,487,62,522"/>
+<area shape="rect" href="sdLog_8c.html#a0feebb43817c3a4d97e34f991012932c" title="remove spurious log file left on sd" alt="" coords="168,573,311,601"/>
+<area shape="poly" title=" " alt="" coords="105,546,176,567,171,570,105,552"/>
+<area shape="rect" href="sdLog_8c.html#ad8148d068b36ed2cbace716b4257086d" title="remove the oldest log files until there is enough free space on the sd card" alt="" coords="178,420,301,448"/>
+<area shape="poly" title=" " alt="" coords="80,519,200,453,198,458,84,523"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aa929387b2d3e59e18ba23d797d5a789f" title="Keep why the start failed (the first failing step only)." alt="" coords="171,625,308,653"/>
+<area shape="poly" title=" " alt="" coords="70,546,107,579,154,610,170,619,164,620,151,615,104,583,70,552"/>
+<area shape="rect" href="sdlog__linux_8c.html#aa84bc34dacbe788fcfe0b9e017d1f755" title=" " alt="" coords="153,677,326,705"/>
+<area shape="poly" title=" " alt="" coords="64,547,99,604,124,635,154,662,165,670,159,670,151,667,120,639,94,607,63,552"/>
+<area shape="rect" href="sdLog_8c.html#a598888320386c21f975d32d68f29bcf3" title="initialise sdLog" alt="" coords="199,521,280,549"/>
+<area shape="poly" title=" " alt="" coords="104,533,186,533,182,537,106,538"/>
+<area shape="rect" href="sdLog_8c.html#ac3bf8dcae7c305f07f6b957814932726" title="write a whole file, if it does not exist yet" alt="" coords="181,368,298,396"/>
+<area shape="poly" title=" " alt="" coords="61,520,95,465,121,433,151,406,168,398,165,403,154,411,124,437,99,468,66,522"/>
+<area shape="rect" href="usbStorage_8c.html#a5d838dcbf84e935691629f3a533ac82d" title=" " alt="" coords="156,729,323,757"/>
+<area shape="poly" title=" " alt="" coords="60,547,73,582,91,627,118,674,154,715,162,722,157,721,151,718,114,677,86,630,68,584,60,552"/>
 <area shape="rect" href="modules_2datalink_2superbitrf_8c.html#a85466bd720c4b4526b51ee2a42501e49" title=" " alt="" coords="393,5,534,33"/>
 <area shape="poly" title=" " alt="" coords="249,159,299,103,334,71,373,44,389,37,385,41,375,48,337,75,302,107,254,162"/>
 <area shape="rect" href="modules_2datalink_2superbitrf_8c.html#a8f4467bfe6fde05aa3f86bc87c6aa13f" title=" " alt="" coords="411,57,516,85"/>
@@ -1240,28 +1268,35 @@ Variables</h2></td></tr>
 <area shape="rect" href="sdlog__chibios_8c.html#a6e0212194e97b3ce260678d968a368e9" title=" " alt="" coords="374,109,553,137"/>
 <area shape="poly" title=" " alt="" coords="301,158,388,139,384,143,304,163"/>
 <area shape="rect" href="sdlog__chibios_8c.html#a0cbad7189fd56c4cf283bd9609efa119" title=" " alt="" coords="416,161,511,189"/>
-<area shape="poly" title=" " alt="" coords="307,173,403,174,398,177,309,178"/>
+<area shape="poly" title=" " alt="" coords="307,173,403,174,399,177,310,178"/>
 <area shape="rect" href="sdlog__chibios_8c.html#aa260ab24a61a46e8e9b30e3203f7e9e9" title=" " alt="" coords="404,213,523,241"/>
 <area shape="poly" title=" " alt="" coords="302,187,392,209,387,211,303,192"/>
 <area shape="rect" href="sdlog__chibios_8c.html#aebcb13d7628135e3381399568c2cf421" title=" " alt="" coords="382,265,545,293"/>
-<area shape="poly" title=" " alt="" coords="284,187,327,208,352,230,361,240,375,250,391,259,385,260,373,255,358,244,348,233,325,212,285,192"/>
+<area shape="poly" title=" " alt="" coords="261,187,313,218,375,250,396,259,391,261,373,255,311,223,263,192"/>
 <area shape="rect" href="group__chprintf.html#gaa4e64308af46238224f455c00a4fcf26" title="System formatted output function." alt="" coords="601,317,703,345"/>
-<area shape="poly" title=" " alt="" coords="507,329,588,330,583,332,508,334"/>
+<area shape="poly" title=" " alt="" coords="506,329,588,330,583,332,508,334"/>
 <area shape="rect" href="group__chprintf.html#ga6407be3b04a9b66588944c87c5a790e9" title=" " alt="" coords="751,317,797,345"/>
-<area shape="poly" title=" " alt="" coords="703,329,737,331,732,332,704,334"/>
+<area shape="poly" title=" " alt="" coords="703,329,737,330,732,332,704,334"/>
 <area shape="rect" href="group__chprintf.html#ga4fd905ab4449a9e1aa9cbb72fcf68450" title=" " alt="" coords="845,309,993,354"/>
-<area shape="poly" title=" " alt="" coords="797,329,832,331,827,332,798,334"/>
-<area shape="rect" href="sdLog_8c.html#a6c0c9f98d0a6d19c5d06e01c224efd5d" title=" " alt="" coords="386,369,541,397"/>
-<area shape="poly" title=" " alt="" coords="302,418,388,400,383,402,303,423"/>
-<area shape="rect" href="sdLog_8c.html#a5d5a7a3600abbe05c7d46369eaf8846c" title="Keep the FatFS result of a failed start step." alt="" coords="422,421,505,449"/>
-<area shape="poly" title=" " alt="" coords="279,475,410,447,405,449,281,481"/>
-<area shape="rect" href="msg__queue_8c.html#a8cbe13f6801caa6bd92498e5772eb3df" title="initialise MsgQueue" alt="" coords="405,473,522,501"/>
-<area shape="poly" title=" " alt="" coords="279,485,392,486,387,488,280,490"/>
-<area shape="rect" href="sdio__arch_8c.html#a2c7a19d188134c5cc92b8384d9c5328e" title="Connect a SD card on SDIO peripheral." alt="" coords="410,525,517,553"/>
-<area shape="poly" title=" " alt="" coords="280,494,398,523,393,524,280,499"/>
-<area shape="rect" href="sdio__arch_8c.html#af6dbef3fa5acad94ac78155c3dea1782" title="Disconnect a SD card on SDIO peripheral." alt="" coords="401,577,526,605"/>
-<area shape="poly" title=" " alt="" coords="280,492,304,500,327,512,343,525,352,538,361,550,375,562,389,572,384,571,373,567,357,554,348,541,339,528,325,516,302,505,280,498"/>
-<area shape="poly" title=" " alt="" coords="298,329,407,330,402,332,299,334"/>
+<area shape="poly" title=" " alt="" coords="797,329,832,330,827,332,798,334"/>
+<area shape="poly" title=" " alt="" coords="298,417,325,405,339,394,348,384,358,372,373,361,408,346,404,349,375,365,361,376,352,387,342,398,327,409,301,422"/>
+<area shape="rect" href="sdLog_8c.html#a5d5a7a3600abbe05c7d46369eaf8846c" title="Keep the FatFS result of a failed start step." alt="" coords="611,419,693,446"/>
+<area shape="poly" title=" " alt="" coords="299,417,374,405,464,398,554,405,599,415,593,416,553,410,464,403,374,410,301,422"/>
+<area shape="rect" href="sdLog_8c.html#aed3144eda71c1e626697adbaea207baf" title=" " alt="" coords="409,419,518,446"/>
+<area shape="poly" title=" " alt="" coords="300,431,396,432,391,434,302,436"/>
+<area shape="rect" href="sdLog_8c.html#a4fbab9a978291b87726867c0dcb05b81" title=" " alt="" coords="387,471,540,498"/>
+<area shape="poly" title=" " alt="" coords="301,445,387,466,382,468,302,450"/>
+<area shape="poly" title=" " alt="" coords="518,430,598,432,593,433,519,435"/>
+<area shape="rect" href="sdLog_8c.html#a6c0c9f98d0a6d19c5d06e01c224efd5d" title=" " alt="" coords="386,728,541,756"/>
+<area shape="poly" title=" " alt="" coords="300,651,327,664,343,676,352,689,361,701,375,713,389,722,384,721,373,717,357,705,348,692,339,680,325,668,300,656"/>
+<area shape="poly" title=" " alt="" coords="279,536,335,539,404,537,480,528,552,507,593,484,625,459,629,456,596,489,554,512,481,533,405,543,335,544,280,542"/>
+<area shape="rect" href="msg__queue_8c.html#a8cbe13f6801caa6bd92498e5772eb3df" title="initialise MsgQueue" alt="" coords="405,572,522,600"/>
+<area shape="poly" title=" " alt="" coords="280,541,392,568,387,570,280,547"/>
+<area shape="rect" href="sdio__arch_8c.html#a2c7a19d188134c5cc92b8384d9c5328e" title="Connect a SD card on SDIO peripheral." alt="" coords="410,624,517,652"/>
+<area shape="poly" title=" " alt="" coords="279,540,304,548,327,560,343,572,352,585,361,597,375,609,399,622,393,622,373,613,357,601,348,588,339,576,325,564,302,553,280,546"/>
+<area shape="rect" href="sdio__arch_8c.html#af6dbef3fa5acad94ac78155c3dea1782" title="Disconnect a SD card on SDIO peripheral." alt="" coords="401,676,526,704"/>
+<area shape="poly" title=" " alt="" coords="280,538,305,546,328,560,339,573,347,586,353,612,358,637,365,649,376,661,390,673,384,672,372,665,360,652,353,639,347,613,342,588,335,576,324,564,303,551,280,543"/>
+<area shape="poly" title=" " alt="" coords="297,366,407,343,403,346,300,371"/>
 </map>
 </div>
 <div id="dynsection-18" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
@@ -1291,7 +1326,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00104">104</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00113">113</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 </div>
 </div>
@@ -1317,9 +1352,9 @@ Variables</h2></td></tr>
 
 <p>sdlog filenames </p>
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00122">122</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00131">131</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00184">send_sdlog_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00210">send_sdlog_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1337,7 +1372,7 @@ Variables</h2></td></tr>
 
 <p>sdlog status </p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00274">sdlog_chibios_finish()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00254">sdlog_chibios_init()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00184">send_sdlog_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00300">sdlog_chibios_finish()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00280">sdlog_chibios_init()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00210">send_sdlog_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1361,9 +1396,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00123">123</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00132">132</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00184">send_sdlog_status()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00210">send_sdlog_status()</a>.</p>
 
 </div>
 </div>
@@ -1387,9 +1422,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00073">73</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00079">79</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00455">sdlog_chibios_init()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00455">sdlog_chibios_init()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1413,9 +1448,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00072">72</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00078">78</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00455">sdlog_chibios_init()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00455">sdlog_chibios_init()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1431,7 +1466,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00102">102</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00111">111</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
 </div>
 </div>
@@ -1457,9 +1492,9 @@ Variables</h2></td></tr>
 
 <p>Result of writing the configuration, reported to the GCS. </p>
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00084">84</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00090">90</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00455">sdlog_chibios_init()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00411">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__linux_8c_source.html#l00455">sdlog_chibios_init()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, <a class="el" href="sdlog__linux_8c_source.html#l00411">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1483,9 +1518,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00092">92</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00098">98</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00353">sdlog_start_failed()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00379">sdlog_start_failed()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1509,9 +1544,61 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00091">91</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00097">97</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
+
+</div>
+</div>
+<a id="a2615877db7fb30a4226e233a2d5b2404" name="a2615877db7fb30a4226e233a2d5b2404"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2615877db7fb30a4226e233a2d5b2404">&#9670;&#160;</a></span>sdlog_removed_fr_logs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="sdLog_8h.html#structSdLogRemoved">SdLogRemoved</a> sdlog_removed_fr_logs = { 0 }</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00101">101</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
+
+</div>
+</div>
+<a id="ad17e4799b576b6af8220fda35e72becc" name="ad17e4799b576b6af8220fda35e72becc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad17e4799b576b6af8220fda35e72becc">&#9670;&#160;</a></span>sdlog_removed_logs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="sdLog_8h.html#structSdLogRemoved">SdLogRemoved</a> sdlog_removed_logs = { 0 }</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00100">100</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1535,9 +1622,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00086">86</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00092">92</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00353">sdlog_start_failed()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, <a class="el" href="sdlog__chibios_8c_source.html#l00379">sdlog_start_failed()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>
@@ -1561,9 +1648,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00088">88</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00094">94</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00353">sdlog_start_failed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00379">sdlog_start_failed()</a>.</p>
 
 </div>
 </div>
@@ -1587,9 +1674,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00087">87</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00093">93</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00152">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00353">sdlog_start_failed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00161">sdlog_report_status()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00379">sdlog_start_failed()</a>.</p>
 
 </div>
 </div>
@@ -1605,9 +1692,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00100">100</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdlog__chibios_8c_source.html#l00109">109</a> of file <a class="el" href="sdlog__chibios_8c_source.html">sdlog_chibios.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00353">sdlog_start_failed()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00379">sdlog_start_failed()</a>, and <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
 
 </div>
 </div>

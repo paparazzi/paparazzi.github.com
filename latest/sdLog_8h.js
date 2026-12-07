@@ -1,5 +1,10 @@
 var sdLog_8h =
 [
+    [ "SdLogRemoved", "sdLog_8h.html#structSdLogRemoved", [
+      [ "count", "sdLog_8h.html#aea88359370b22c8008e293f196f93b55", null ],
+      [ "first", "sdLog_8h.html#a115c7fc4084f74e22a723685e73f501a", null ],
+      [ "last", "sdLog_8h.html#a93834adacfaddaa60f7e7014ccbb8814", null ]
+    ] ],
     [ "LOG_APPEND_TAG_AT_CLOSE_DISABLED", "sdLog_8h.html#a8a8eaec6ea22d75b6caaeb09df68a8d3", null ],
     [ "LOG_APPEND_TAG_AT_CLOSE_ENABLED", "sdLog_8h.html#a34cec0cb8902d0f343cd6ad965db356d", null ],
     [ "LOG_PREALLOCATION_DISABLED", "sdLog_8h.html#afb81100a0eb9003efebef09173b5a217", null ],
@@ -26,6 +31,7 @@ var sdLog_8h =
     ] ],
     [ "getFileName", "sdLog_8h.html#a510de29d16898e7e402fe7ea2dc7b992", null ],
     [ "removeEmptyLogs", "sdLog_8h.html#a0feebb43817c3a4d97e34f991012932c", null ],
+    [ "removeOldLogs", "sdLog_8h.html#ad8148d068b36ed2cbace716b4257086d", null ],
     [ "sdLogFinish", "sdLog_8h.html#a03326adcb90b1cc07d684a6abaff2051", null ],
     [ "sdLogInit", "sdLog_8h.html#a598888320386c21f975d32d68f29bcf3", null ],
     [ "sdLogWriteFile", "sdLog_8h.html#ac3bf8dcae7c305f07f6b957814932726", null ]

@@ -1050,6 +1050,7 @@ var hierarchy =
     [ "scoutector_t", "scout__detector_8h.html#structscoutector__t", null ],
     [ "SDCard", "sdcard__spi_8h.html#structSDCard", null ],
     [ "sdlog_msg", "sdlog__linux_8c.html#structsdlog__msg", null ],
+    [ "SdLogRemoved", "sdLog_8h.html#structSdLogRemoved", null ],
     [ "search_map_t", "search__map_8h.html#structsearch__map__t", null ],
     [ "SecondOrderComplementary", "complementary__filter_8h.html#structSecondOrderComplementary", null ],
     [ "SecondOrderLowPass", "low__pass__filter_8h.html#structSecondOrderLowPass", null ],

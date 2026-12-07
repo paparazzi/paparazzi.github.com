@@ -1,6 +1,5 @@
 var NAVTREEINDEX132 =
 {
-"module__eff_scheduling_falcon.html":[1,91],
 "module__eff_scheduling_falcon.html#functions__eff_scheduling_falcon":[1,91,1],
 "module__eff_scheduling_falcon.html#module_load_example__eff_scheduling_falcon":[1,91,0],
 "module__eff_scheduling_falcon.html#module_xml__eff_scheduling_falcon":[1,91,1,0],
@@ -157,9 +156,10 @@ var NAVTREEINDEX132 =
 "module__gimbal_caddx_gm3.html#module_xml__gimbal_caddx_gm3":[1,47,1,0],
 "module__glide_wing_lock.html":[1,495],
 "module__glide_wing_lock.html#configuration__glide_wing_lock":[1,495,1],
+"module__glide_wing_lock.html#event_functions":[1,495,2,0],
 "module__glide_wing_lock.html#functions__glide_wing_lock":[1,495,2],
 "module__glide_wing_lock.html#module_load_example__glide_wing_lock":[1,495,0],
-"module__glide_wing_lock.html#module_xml__glide_wing_lock":[1,495,2,0],
+"module__glide_wing_lock.html#module_xml__glide_wing_lock":[1,495,2,1],
 "module__gpio_ext_common.html":[1,155],
 "module__gpio_ext_common.html#module_load_example__gpio_ext_common":[1,155,0],
 "module__gpio_ext_common.html#module_xml__gpio_ext_common":[1,155,0,0],

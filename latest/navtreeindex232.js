@@ -1,5 +1,15 @@
 var NAVTREEINDEX232 =
 {
+"wedgebug_8c.html#a0a5c6dd8eaeca9f1b5cb411237f66215":[9,0,1,0,6,77,0,12],
+"wedgebug_8c.html#a0b2c9240838a0def215cc5cdf0265887":[9,0,1,0,6,77,0,55],
+"wedgebug_8c.html#a0c18ae7d0b7a7e2d1983a6529bced941":[9,0,1,0,6,77,0,50],
+"wedgebug_8c.html#a0c1912ebcfb077fafe14f5ec9c2abe12":[9,0,1,0,6,77,0,100],
+"wedgebug_8c.html#a0ce49e1065825a3ff143788ff9eb4444":[9,0,1,0,6,77,0,1],
+"wedgebug_8c.html#a0e2b9eecc290f6306468701ad0668821":[9,0,1,0,6,77,0,28],
+"wedgebug_8c.html#a0f1e3b08a7b966a92fba527b2da7b0e2":[9,0,1,0,6,77,0,69],
+"wedgebug_8c.html#a10a37e5143fc9e8022dd4cc9b10f532b":[9,0,1,0,6,77,0,60],
+"wedgebug_8c.html#a1217d6c64b1c4ad100340b413afc8f8a":[9,0,1,0,6,77,0,99],
+"wedgebug_8c.html#a125277ca16372d55364589a658cc0eed":[9,0,1,0,6,77,0,98],
 "wedgebug_8c.html#a12bcb5b0a367f4aff91697103ca2393c":[9,0,1,0,6,77,0,16],
 "wedgebug_8c.html#a1479483e5369a1cd183e7b84d283cb09":[9,0,1,0,6,77,0,113],
 "wedgebug_8c.html#a1650379869d267642d2ca2af94200b5a":[9,0,1,0,6,77,0,141],
@@ -239,15 +249,5 @@ var NAVTREEINDEX232 =
 "wind__estimation__quadrotor_8c.html#a27a8b2124df6710add8b1451fa004457":[9,0,1,0,6,44,51,22],
 "wind__estimation__quadrotor_8c.html#a2f06977e97694d42bbc2382225214a39":[9,0,1,0,6,44,51,14],
 "wind__estimation__quadrotor_8c.html#a346b41efb1754ac498f4ae751b98607f":[9,0,1,0,6,44,51,0,1],
-"wind__estimation__quadrotor_8c.html#a469befc4aade5bcf7aa3fa6ffe9e19f5":[9,0,1,0,6,44,51,26],
-"wind__estimation__quadrotor_8c.html#a48777347d9f748efa492c0f6c2efe58b":[9,0,1,0,6,44,51,19],
-"wind__estimation__quadrotor_8c.html#a51e176ab29e9d1dc49e88486a73eca42":[9,0,1,0,6,44,51,1],
-"wind__estimation__quadrotor_8c.html#a56838dcbb7ab17640e23bfbcfa6052d6":[9,0,1,0,6,44,51,10],
-"wind__estimation__quadrotor_8c.html#a5f027a6eacf02672bb320c90f1b76afd":[9,0,1,0,6,44,51,18],
-"wind__estimation__quadrotor_8c.html#a642bb12e45a1325023b682a35174d639":[9,0,1,0,6,44,51,12],
-"wind__estimation__quadrotor_8c.html#a677f6eb1e2c4f6f4593a141057831f66":[9,0,1,0,6,44,51,16],
-"wind__estimation__quadrotor_8c.html#a69e5354dadf7a28bf66c409348e0dfca":[9,0,1,0,6,44,51,13],
-"wind__estimation__quadrotor_8c.html#a6a372dcd8d80a9739703f3396b88265a":[9,0,1,0,6,44,51,6],
-"wind__estimation__quadrotor_8c.html#a6ac1c0d33257c23e0a16ea914e8625f0":[9,0,1,0,6,44,51,9],
-"wind__estimation__quadrotor_8c.html#a82892c192e3c664402c271863f83201f":[9,0,1,0,6,44,51,7]
+"wind__estimation__quadrotor_8c.html#a469befc4aade5bcf7aa3fa6ffe9e19f5":[9,0,1,0,6,44,51,26]
 };

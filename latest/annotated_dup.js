@@ -1049,6 +1049,7 @@ var annotated_dup =
     [ "scoutector_t", "scout__detector_8h.html#structscoutector__t", "scout__detector_8h_structscoutector__t" ],
     [ "SDCard", "sdcard__spi_8h.html#structSDCard", "sdcard__spi_8h_structSDCard" ],
     [ "sdlog_msg", "sdlog__linux_8c.html#structsdlog__msg", "sdlog__linux_8c_structsdlog__msg" ],
+    [ "SdLogRemoved", "sdLog_8h.html#structSdLogRemoved", "sdLog_8h_structSdLogRemoved" ],
     [ "search_map_t", "search__map_8h.html#structsearch__map__t", "search__map_8h_structsearch__map__t" ],
     [ "SecondOrderComplementary", "complementary__filter_8h.html#structSecondOrderComplementary", "complementary__filter_8h_structSecondOrderComplementary" ],
     [ "SecondOrderLowPass", "low__pass__filter_8h.html#structSecondOrderLowPass", "low__pass__filter_8h_structSecondOrderLowPass" ],

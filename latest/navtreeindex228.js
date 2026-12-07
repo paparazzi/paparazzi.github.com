@@ -1,5 +1,15 @@
 var NAVTREEINDEX228 =
 {
+"usb__serial_8h.html#a96a54f28bfc8bc28963cd2fac74609cd":[9,0,1,0,5,22,8],
+"usb__serial_8h.html#aad17c325b3e7623c13d24b25fc42fe3b":[9,0,1,0,5,22,11],
+"usb__serial_8h.html#abaca416be34281b2bfb22ac501e673d9":[9,0,1,0,5,22,3],
+"usb__serial_8h.html#abc4b3966cd1b8b89dd3ca75c431ec850":[9,0,1,0,5,22,0,2],
+"usb__serial_8h.html#ac479b2dfa0b2c36002beb8033c0e3124":[9,0,1,0,5,22,13],
+"usb__serial_8h.html#ac4a5ba4265da3e73b6d4247abe10bc4e":[9,0,1,0,5,22,1],
+"usb__serial_8h.html#ac5174fc12e59c6ad40ac3d471d77cf13":[9,0,1,0,5,22,0,3],
+"usb__serial_8h.html#ac892b8a5e844e5ada0baee4f63325b06":[9,0,1,0,5,22,0,1],
+"usb__serial_8h.html#ae4318c752d87ae9cc59828f07ec04946":[9,0,1,0,5,22,5],
+"usb__serial_8h.html#structusb__serial__periph":[9,0,1,0,5,22,0],
 "usb__serial_8h_source.html":[9,0,1,0,5,22],
 "uwb__positioning_8c.html":[9,0,1,0,6,16,10],
 "uwb__positioning_8c.html#a01df31ad138f29aec91b0e9a64fad72d":[9,0,1,0,6,16,10,15],
@@ -239,15 +249,5 @@ var NAVTREEINDEX228 =
 "video__cam__ctrl_8h_source.html":[9,0,1,0,6,19,25],
 "video__capture_8c.html":[9,0,1,0,6,12,42],
 "video__capture_8c.html#a094eec051d3289b666bd62222c0158c4":[9,0,1,0,6,12,42,9],
-"video__capture_8c.html#a1d2ee39da5ba1ea298b0b3fdbff66b19":[9,0,1,0,6,12,42,11],
-"video__capture_8c.html#a245e0adaa9f9a2408024ca7850a35f4c":[9,0,1,0,6,12,42,12],
-"video__capture_8c.html#a2ec59c58cd67a4ce5b0fde3a5314529f":[9,0,1,0,6,12,42,1],
-"video__capture_8c.html#a3c4152bdd4c5b12cdde44336d0a7517e":[9,0,1,0,6,12,42,2],
-"video__capture_8c.html#a3e437d208a036f18893d795ea51bad16":[9,0,1,0,6,12,42,3],
-"video__capture_8c.html#a72d04169c84ddb910df6b21096ea479a":[9,0,1,0,6,12,42,0],
-"video__capture_8c.html#a827eff900b2ec2115c0098701f7a2706":[9,0,1,0,6,12,42,5],
-"video__capture_8c.html#a92d5bb1d45cf2d62c0ff27d821ca6eb3":[9,0,1,0,6,12,42,7],
-"video__capture_8c.html#a95ae7579c1e30c31e247d651c0ae7c8b":[9,0,1,0,6,12,42,10],
-"video__capture_8c.html#a9ebbaf9c67b83210bb47c6d61bd067e3":[9,0,1,0,6,12,42,8],
-"video__capture_8c.html#ad6a280260d0b493fe232e1655a932182":[9,0,1,0,6,12,42,6]
+"video__capture_8c.html#a1d2ee39da5ba1ea298b0b3fdbff66b19":[9,0,1,0,6,12,42,11]
 };

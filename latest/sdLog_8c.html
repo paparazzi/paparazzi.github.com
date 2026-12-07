@@ -167,6 +167,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:a03326adcb90b1cc07d684a6abaff2051"><td class="mdescLeft">&#160;</td><td class="mdescRight">unmount filesystem  <br /></td></tr>
 <tr class="memitem:a510de29d16898e7e402fe7ea2dc7b992" id="r_a510de29d16898e7e402fe7ea2dc7b992"><td class="memItemLeft" align="right" valign="top"><a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a510de29d16898e7e402fe7ea2dc7b992">getFileName</a> (const char *prefix, const char *directoryName, char *nextFileName, const size_t nameLength, const int indexOffset)</td></tr>
 <tr class="memdesc:a510de29d16898e7e402fe7ea2dc7b992"><td class="mdescLeft">&#160;</td><td class="mdescRight">get last used name for a pattern, then add offset and return valid filename  <br /></td></tr>
+<tr class="memitem:aed3144eda71c1e626697adbaea207baf" id="r_aed3144eda71c1e626697adbaea207baf"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed3144eda71c1e626697adbaea207baf">getFreeSpace</a> (<a class="el" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *freeSpaceInKo, <a class="el" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *totalSpaceInKo)</td></tr>
+<tr class="memitem:ad8148d068b36ed2cbace716b4257086d" id="r_ad8148d068b36ed2cbace716b4257086d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8148d068b36ed2cbace716b4257086d">removeOldLogs</a> (const char *directoryName, const char *prefix, const <a class="el" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> minFreeSpaceInKo, <a class="el" href="sdLog_8h.html#structSdLogRemoved">SdLogRemoved</a> *removed)</td></tr>
+<tr class="memdesc:ad8148d068b36ed2cbace716b4257086d"><td class="mdescLeft">&#160;</td><td class="mdescRight">remove the oldest log files until there is enough free space on the sd card  <br /></td></tr>
 <tr class="memitem:a0feebb43817c3a4d97e34f991012932c" id="r_a0feebb43817c3a4d97e34f991012932c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0feebb43817c3a4d97e34f991012932c">removeEmptyLogs</a> (const char *directoryName, const char *prefix, const size_t sizeConsideredEmpty)</td></tr>
 <tr class="memdesc:a0feebb43817c3a4d97e34f991012932c"><td class="mdescLeft">&#160;</td><td class="mdescRight">remove spurious log file left on sd  <br /></td></tr>
 <tr class="memitem:ac3bf8dcae7c305f07f6b957814932726" id="r_ac3bf8dcae7c305f07f6b957814932726"><td class="memItemLeft" align="right" valign="top"><a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3bf8dcae7c305f07f6b957814932726">sdLogWriteFile</a> (const char *directoryName, const char *fileName, const <a class="el" href="vl53l1__types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *data, const size_t len)</td></tr>
@@ -262,7 +265,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00039">39</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdLog_8c_source.html#l00776">getFileName()</a>, <a class="el" href="cc2500__rx_8c_source.html#l00263">rxInit()</a>, and <a class="el" href="sdLog_8c_source.html#l00882">sdLogWriteFile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdLog_8c_source.html#l00776">getFileName()</a>, <a class="el" href="sdLog_8c_source.html#l00850">removeOldLogs()</a>, <a class="el" href="cc2500__rx_8c_source.html#l00263">rxInit()</a>, and <a class="el" href="sdLog_8c_source.html#l00956">sdLogWriteFile()</a>.</p>
 
 </div>
 </div>
@@ -313,22 +316,28 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="sdLog_8c_source.html#l00225">lastFatfsResult</a>, <a class="el" href="sdLog_8h_source.html#l00114">SDLOG_FATFS_ERROR</a>, and <a class="el" href="sdLog_8h_source.html#l00113">SDLOG_NOCARD</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdLog_8c_source.html#l00776">getFileName()</a>, and <a class="el" href="sdLog_8c_source.html#l00245">sdLogInit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="sdLog_8c_source.html#l00776">getFileName()</a>, <a class="el" href="sdLog_8c_source.html#l00837">getFreeSpace()</a>, <a class="el" href="sdLog_8c_source.html#l00850">removeOldLogs()</a>, and <a class="el" href="sdLog_8c_source.html#l00245">sdLogInit()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-1-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_a5d5a7a3600abbe05c7d46369eaf8846c_icgraph.png" border="0" usemap="#asdLog_8c_a5d5a7a3600abbe05c7d46369eaf8846c_icgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_a5d5a7a3600abbe05c7d46369eaf8846c_icgraph" id="asdLog_8c_a5d5a7a3600abbe05c7d46369eaf8846c_icgraph">
-<area shape="rect" title="Keep the FatFS result of a failed start step." alt="" coords="490,32,573,60"/>
-<area shape="rect" href="sdLog_8c.html#a510de29d16898e7e402fe7ea2dc7b992" title="get last used name for a pattern, then add offset and return valid filename" alt="" coords="338,5,442,33"/>
-<area shape="poly" title=" " alt="" coords="472,35,443,32,443,26,477,35"/>
-<area shape="rect" href="sdLog_8c.html#a598888320386c21f975d32d68f29bcf3" title="initialise sdLog" alt="" coords="350,57,430,85"/>
-<area shape="poly" title=" " alt="" coords="477,56,431,67,431,61,472,56"/>
-<area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="191,57,290,85"/>
-<area shape="poly" title=" " alt="" coords="332,71,290,74,290,69,337,71"/>
-<area shape="rect" href="sdlog__chibios_8c.html#aeeba7682db35a9becddc07935f5d256a" title=" " alt="" coords="5,57,143,85"/>
-<area shape="poly" title=" " alt="" coords="173,71,143,74,143,69,178,71"/>
+<area shape="rect" title="Keep the FatFS result of a failed start step." alt="" coords="667,83,749,110"/>
+<area shape="rect" href="sdLog_8c.html#a510de29d16898e7e402fe7ea2dc7b992" title="get last used name for a pattern, then add offset and return valid filename" alt="" coords="512,5,616,33"/>
+<area shape="poly" title=" " alt="" coords="667,74,617,48,594,36,595,31,620,43,672,75"/>
+<area shape="rect" href="sdLog_8c.html#aed3144eda71c1e626697adbaea207baf" title=" " alt="" coords="509,57,619,85"/>
+<area shape="poly" title=" " alt="" coords="648,87,619,83,619,78,654,87"/>
+<area shape="rect" href="sdLog_8c.html#ad8148d068b36ed2cbace716b4257086d" title="remove the oldest log files until there is enough free space on the sd card" alt="" coords="338,107,461,134"/>
+<area shape="poly" title=" " alt="" coords="649,101,462,118,461,113,654,100"/>
+<area shape="rect" href="sdLog_8c.html#a598888320386c21f975d32d68f29bcf3" title="initialise sdLog" alt="" coords="360,159,440,186"/>
+<area shape="poly" title=" " alt="" coords="655,110,441,165,440,160,649,110"/>
+<area shape="poly" title=" " alt="" coords="504,89,449,109,447,104,498,91"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="191,133,290,161"/>
+<area shape="poly" title=" " alt="" coords="325,133,291,141,290,136,320,134"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aeeba7682db35a9becddc07935f5d256a" title=" " alt="" coords="5,133,143,161"/>
+<area shape="poly" title=" " alt="" coords="173,148,143,150,143,145,178,147"/>
+<area shape="poly" title=" " alt="" coords="342,164,290,158,291,152,347,164"/>
 </map>
 </div>
 
@@ -410,7 +419,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00776">776</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
 
-<p class="reference">References <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="shift__tracking_8c_source.html#l00091">dir</a>, <a class="el" href="sdLog_8c_source.html#l00236">fatfsError()</a>, <a class="el" href="sdLog_8c_source.html#l00042">MAX</a>, <a class="el" href="sdLog_8c_source.html#l00039">MIN</a>, <a class="el" href="sdLog_8h_source.html#l00036">NUMBERFMF</a>, <a class="el" href="sdLog_8h_source.html#l00035">NUMBERMAX</a>, <a class="el" href="sdLog_8h_source.html#l00123">SDLOG_LOGNUM_ERROR</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, and <a class="el" href="sdLog_8c_source.html#l00948">uiGetIndexOfLogFile()</a>.</p>
+<p class="reference">References <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="shift__tracking_8c_source.html#l00091">dir</a>, <a class="el" href="sdLog_8c_source.html#l00236">fatfsError()</a>, <a class="el" href="sdLog_8c_source.html#l00042">MAX</a>, <a class="el" href="sdLog_8c_source.html#l00039">MIN</a>, <a class="el" href="sdLog_8h_source.html#l00036">NUMBERFMF</a>, <a class="el" href="sdLog_8h_source.html#l00035">NUMBERMAX</a>, <a class="el" href="sdLog_8h_source.html#l00123">SDLOG_LOGNUM_ERROR</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, and <a class="el" href="sdLog_8c_source.html#l01022">uiGetIndexOfLogFile()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -430,6 +439,67 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="461,25,495,27,490,28,461,30"/>
 <area shape="rect" href="group__chprintf.html#ga4fd905ab4449a9e1aa9cbb72fcf68450" title=" " alt="" coords="603,5,751,50"/>
 <area shape="poly" title=" " alt="" coords="555,25,590,27,584,28,555,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aed3144eda71c1e626697adbaea207baf" name="aed3144eda71c1e626697adbaea207baf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed3144eda71c1e626697adbaea207baf">&#9670;&#160;</a></span>getFreeSpace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a> getFreeSpace </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *</td>          <td class="paramname"><span class="paramname"><em>freeSpaceInKo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> *</td>          <td class="paramname"><span class="paramname"><em>totalSpaceInKo</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00837">837</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
+
+<p class="reference">References <a class="el" href="sdLog_8c_source.html#l00236">fatfsError()</a>, and <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="sdLog_8c_source.html#l00850">removeOldLogs()</a>.</p>
+<div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-3-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-3-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="sdLog_8c_aed3144eda71c1e626697adbaea207baf_cgraph.png" border="0" usemap="#asdLog_8c_aed3144eda71c1e626697adbaea207baf_cgraph" loading="lazy" alt=""/></div>
+<map name="asdLog_8c_aed3144eda71c1e626697adbaea207baf_cgraph" id="asdLog_8c_aed3144eda71c1e626697adbaea207baf_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,115,33"/>
+<area shape="rect" href="sdLog_8c.html#a5d5a7a3600abbe05c7d46369eaf8846c" title="Keep the FatFS result of a failed start step." alt="" coords="163,5,245,33"/>
+<area shape="poly" title=" " alt="" coords="115,17,149,19,144,19,115,22"/>
+</map>
+</div>
+<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-4-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="sdLog_8c_aed3144eda71c1e626697adbaea207baf_icgraph.png" border="0" usemap="#asdLog_8c_aed3144eda71c1e626697adbaea207baf_icgraph" loading="lazy" alt=""/></div>
+<map name="asdLog_8c_aed3144eda71c1e626697adbaea207baf_icgraph" id="asdLog_8c_aed3144eda71c1e626697adbaea207baf_icgraph">
+<area shape="rect" title=" " alt="" coords="509,5,619,33"/>
+<area shape="rect" href="sdLog_8c.html#ad8148d068b36ed2cbace716b4257086d" title="remove the oldest log files until there is enough free space on the sd card" alt="" coords="338,5,461,33"/>
+<area shape="poly" title=" " alt="" coords="491,19,462,22,462,17,496,19"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="191,5,290,33"/>
+<area shape="poly" title=" " alt="" coords="320,19,290,22,290,17,325,19"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aeeba7682db35a9becddc07935f5d256a" title=" " alt="" coords="5,5,143,33"/>
+<area shape="poly" title=" " alt="" coords="173,19,143,22,143,17,178,19"/>
 </map>
 </div>
 
@@ -498,18 +568,105 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>status (always check status) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00837">837</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00911">911</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
 
 <p class="reference">References <a class="el" href="shift__tracking_8c_source.html#l00091">dir</a>, <a class="el" href="sdLog_8h_source.html#l00114">SDLOG_FATFS_ERROR</a>, <a class="el" href="sdLog_8h_source.html#l00115">SDLOG_FATFS_NOENT</a>, and <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
-<div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-3-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
+<div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-3-content" class="dyncontent" style="display:none;">
+<div id="dynsection-5-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_a0feebb43817c3a4d97e34f991012932c_icgraph.png" border="0" usemap="#asdLog_8c_a0feebb43817c3a4d97e34f991012932c_icgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_a0feebb43817c3a4d97e34f991012932c_icgraph" id="asdLog_8c_a0feebb43817c3a4d97e34f991012932c_icgraph">
 <area shape="rect" title="remove spurious log file left on sd" alt="" coords="338,5,481,33"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="191,5,290,33"/>
+<area shape="poly" title=" " alt="" coords="320,19,290,22,290,17,325,19"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aeeba7682db35a9becddc07935f5d256a" title=" " alt="" coords="5,5,143,33"/>
+<area shape="poly" title=" " alt="" coords="173,19,143,22,143,17,178,19"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad8148d068b36ed2cbace716b4257086d" name="ad8148d068b36ed2cbace716b4257086d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8148d068b36ed2cbace716b4257086d">&#9670;&#160;</a></span>removeOldLogs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="sdLog_8h.html#ae9361ce95c5a174983481365e90d87b3">SdioError</a> removeOldLogs </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>directoryName</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>prefix</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>minFreeSpaceInKo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="sdLog_8h.html#structSdLogRemoved">SdLogRemoved</a> *</td>          <td class="paramname"><span class="paramname"><em>removed</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>remove the oldest log files until there is enough free space on the sd card </p>
+<p>the log with the lowest index is the oldest one, since the index always goes up. Only files beginning with the prefix and followed by an index are removed. The free space to reach is limited to half of the card, so a small card keeps logs. To be called before the logs are opened.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">directoryName</td><td>: directory of the logs </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prefix</td><td>: the pattern for the file : example LOG_ </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">minFreeSpaceInKo</td><td>: free space to reach, in KiB (at most half of the card) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">removed</td><td>: the removed files, updated for each removed file (can be NULL) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>SDLOG_OK when the free space is reached, SDLOG_FSFULL when no log is left to remove (the storage status is not changed then, logging can go on with the space left) </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00850">850</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
+
+<p class="reference">References <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="sdLog_8h_source.html#l00181">SdLogRemoved::count</a>, <a class="el" href="shift__tracking_8c_source.html#l00091">dir</a>, <a class="el" href="sdLog_8c_source.html#l00236">fatfsError()</a>, <a class="el" href="sdLog_8h_source.html#l00182">SdLogRemoved::first</a>, <a class="el" href="sdLog_8c_source.html#l00837">getFreeSpace()</a>, <a class="el" href="sdLog_8h_source.html#l00183">SdLogRemoved::last</a>, <a class="el" href="sdLog_8c_source.html#l00039">MIN</a>, <a class="el" href="sdLog_8h_source.html#l00035">NUMBERMAX</a>, <a class="el" href="sdLog_8h_source.html#l00116">SDLOG_FSFULL</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, and <a class="el" href="sdLog_8c_source.html#l01022">uiGetIndexOfLogFile()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
+<div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-6-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-6-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="sdLog_8c_ad8148d068b36ed2cbace716b4257086d_cgraph.png" border="0" usemap="#asdLog_8c_ad8148d068b36ed2cbace716b4257086d_cgraph" loading="lazy" alt=""/></div>
+<map name="asdLog_8c_ad8148d068b36ed2cbace716b4257086d_cgraph" id="asdLog_8c_ad8148d068b36ed2cbace716b4257086d_cgraph">
+<area shape="rect" title="remove the oldest log files until there is enough free space on the sd card" alt="" coords="5,90,129,118"/>
+<area shape="rect" href="group__chprintf.html#gabe5c0e0148763ecfd7829f6129f29e0a" title=" " alt="" coords="210,14,296,42"/>
+<area shape="poly" title=" " alt="" coords="102,87,205,46,202,50,105,92"/>
+<area shape="rect" href="sdLog_8c.html#a5d5a7a3600abbe05c7d46369eaf8846c" title="Keep the FatFS result of a failed start step." alt="" coords="388,90,470,118"/>
+<area shape="poly" title=" " alt="" coords="129,101,373,101,371,106,129,106"/>
+<area shape="rect" href="sdLog_8c.html#aed3144eda71c1e626697adbaea207baf" title=" " alt="" coords="199,115,308,143"/>
+<area shape="poly" title=" " alt="" coords="129,109,186,119,181,121,129,115"/>
+<area shape="rect" href="sdLog_8c.html#a4fbab9a978291b87726867c0dcb05b81" title=" " alt="" coords="177,167,330,195"/>
+<area shape="poly" title=" " alt="" coords="98,115,178,152,197,162,192,161,176,157,96,121"/>
+<area shape="rect" href="group__chprintf.html#gaa4e64308af46238224f455c00a4fcf26" title="System formatted output function." alt="" coords="378,14,479,42"/>
+<area shape="poly" title=" " alt="" coords="296,25,365,27,360,29,297,30"/>
+<area shape="rect" href="group__chprintf.html#ga6407be3b04a9b66588944c87c5a790e9" title=" " alt="" coords="527,14,574,42"/>
+<area shape="poly" title=" " alt="" coords="479,25,514,27,509,28,480,30"/>
+<area shape="rect" href="group__chprintf.html#ga4fd905ab4449a9e1aa9cbb72fcf68450" title=" " alt="" coords="622,5,770,50"/>
+<area shape="poly" title=" " alt="" coords="574,25,609,27,603,28,574,30"/>
+<area shape="poly" title=" " alt="" coords="308,118,375,111,369,112,309,124"/>
+</map>
+</div>
+<div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-7-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-7-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="sdLog_8c_ad8148d068b36ed2cbace716b4257086d_icgraph.png" border="0" usemap="#asdLog_8c_ad8148d068b36ed2cbace716b4257086d_icgraph" loading="lazy" alt=""/></div>
+<map name="asdLog_8c_ad8148d068b36ed2cbace716b4257086d_icgraph" id="asdLog_8c_ad8148d068b36ed2cbace716b4257086d_icgraph">
+<area shape="rect" title="remove the oldest log files until there is enough free space on the sd card" alt="" coords="338,5,461,33"/>
 <area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="191,5,290,33"/>
 <area shape="poly" title=" " alt="" coords="320,19,290,22,290,17,325,19"/>
 <area shape="rect" href="sdlog__chibios_8c.html#aeeba7682db35a9becddc07935f5d256a" title=" " alt="" coords="5,5,143,33"/>
@@ -541,11 +698,11 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="sdLog_8h_source.html#l00114">SDLOG_FATFS_ERROR</a>, and <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00274">sdlog_chibios_finish()</a>.</p>
-<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00300">sdlog_chibios_finish()</a>.</p>
+<div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-4-content" class="dyncontent" style="display:none;">
+<div id="dynsection-8-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_a03326adcb90b1cc07d684a6abaff2051_icgraph.png" border="0" usemap="#asdLog_8c_a03326adcb90b1cc07d684a6abaff2051_icgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_a03326adcb90b1cc07d684a6abaff2051_icgraph" id="asdLog_8c_a03326adcb90b1cc07d684a6abaff2051_icgraph">
 <area shape="rect" title="unmount filesystem" alt="" coords="773,5,870,33"/>
@@ -581,11 +738,11 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="sdLog_8c_source.html#l00225">lastFatfsResult</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00353">sdlog_start_failed()</a>.</p>
-<div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-5-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00379">sdlog_start_failed()</a>.</p>
+<div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-5-content" class="dyncontent" style="display:none;">
+<div id="dynsection-9-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_a6c0c9f98d0a6d19c5d06e01c224efd5d_icgraph.png" border="0" usemap="#asdLog_8c_a6c0c9f98d0a6d19c5d06e01c224efd5d_icgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_a6c0c9f98d0a6d19c5d06e01c224efd5d_icgraph" id="asdLog_8c_a6c0c9f98d0a6d19c5d06e01c224efd5d_icgraph">
 <area shape="rect" title=" " alt="" coords="523,5,678,33"/>
@@ -628,11 +785,11 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="std_8h_source.html#l00005">FALSE</a>, <a class="el" href="sdLog_8c_source.html#l00236">fatfsError()</a>, <a class="el" href="tlsf__malloc__arch_8h_source.html#l00044">HEAP_DEFAULT</a>, <a class="el" href="sdLog_8c_source.html#l00225">lastFatfsResult</a>, <a class="el" href="msg__queue_8c_source.html#l00042">msgqueue_init()</a>, <a class="el" href="sdio__arch_8c_source.html#l00048">sdio_connect()</a>, <a class="el" href="sdio__arch_8c_source.html#l00073">sdio_disconnect()</a>, <a class="el" href="sdLog_8h_source.html#l00113">SDLOG_NOCARD</a>, <a class="el" href="mcuconf__h7_8h_source.html#l00692">SDLOG_NUM_FILES</a>, <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>, <a class="el" href="mcuconf__h7_8h_source.html#l00690">SDLOG_QUEUE_BUCKETS</a>, and <a class="el" href="sdLog_8h_source.html#l00124">SDLOG_WAS_LAUNCHED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
-<div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-6-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
+<div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-10-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-6-content" class="dyncontent" style="display:none;">
+<div id="dynsection-10-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_a598888320386c21f975d32d68f29bcf3_cgraph.png" border="0" usemap="#asdLog_8c_a598888320386c21f975d32d68f29bcf3_cgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_a598888320386c21f975d32d68f29bcf3_cgraph" id="asdLog_8c_a598888320386c21f975d32d68f29bcf3_cgraph">
 <area shape="rect" title="initialise sdLog" alt="" coords="5,84,86,112"/>
@@ -646,10 +803,10 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="70,110,135,146,149,155,144,155,132,151,69,115"/>
 </map>
 </div>
-<div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-7-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-7-content" class="dyncontent" style="display:none;">
+<div id="dynsection-11-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_a598888320386c21f975d32d68f29bcf3_icgraph.png" border="0" usemap="#asdLog_8c_a598888320386c21f975d32d68f29bcf3_icgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_a598888320386c21f975d32d68f29bcf3_icgraph" id="asdLog_8c_a598888320386c21f975d32d68f29bcf3_icgraph">
 <area shape="rect" title="initialise sdLog" alt="" coords="338,5,418,33"/>
@@ -704,15 +861,15 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>status (always check status) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00882">882</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00956">956</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
 
 <p class="reference">References <a class="el" href="printf_8c_source.html#l00377">chsnprintf()</a>, <a class="el" href="sdLog_8c_source.html#l00039">MIN</a>, <a class="el" href="sdLog_8h_source.html#l00114">SDLOG_FATFS_ERROR</a>, <a class="el" href="sdLog_8h_source.html#l00116">SDLOG_FSFULL</a>, <a class="el" href="sdLog_8h_source.html#l00121">SDLOG_INTERNAL_ERROR</a>, and <a class="el" href="sdLog_8h_source.html#l00112">SDLOG_OK</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00364">thd_startlog()</a>.</p>
-<div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-8-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="sdlog__chibios_8c_source.html#l00390">thd_startlog()</a>.</p>
+<div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-12-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-8-content" class="dyncontent" style="display:none;">
+<div id="dynsection-12-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_ac3bf8dcae7c305f07f6b957814932726_cgraph.png" border="0" usemap="#asdLog_8c_ac3bf8dcae7c305f07f6b957814932726_cgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_ac3bf8dcae7c305f07f6b957814932726_cgraph" id="asdLog_8c_ac3bf8dcae7c305f07f6b957814932726_cgraph">
 <area shape="rect" title="write a whole file, if it does not exist yet" alt="" coords="5,14,123,42"/>
@@ -726,10 +883,10 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="501,25,536,28,530,28,501,30"/>
 </map>
 </div>
-<div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-9-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-9-content" class="dyncontent" style="display:none;">
+<div id="dynsection-13-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_ac3bf8dcae7c305f07f6b957814932726_icgraph.png" border="0" usemap="#asdLog_8c_ac3bf8dcae7c305f07f6b957814932726_icgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_ac3bf8dcae7c305f07f6b957814932726_icgraph" id="asdLog_8c_ac3bf8dcae7c305f07f6b957814932726_icgraph">
 <area shape="rect" title="write a whole file, if it does not exist yet" alt="" coords="338,5,455,33"/>
@@ -769,18 +926,24 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l00948">948</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sdLog_8c_source.html#l01022">1022</a> of file <a class="el" href="sdLog_8c_source.html">sdLog.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="sdLog_8c_source.html#l00776">getFileName()</a>.</p>
-<div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-10-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="sdLog_8c_source.html#l00776">getFileName()</a>, and <a class="el" href="sdLog_8c_source.html#l00850">removeOldLogs()</a>.</p>
+<div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-14-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-10-content" class="dyncontent" style="display:none;">
+<div id="dynsection-14-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="sdLog_8c_a4fbab9a978291b87726867c0dcb05b81_icgraph.png" border="0" usemap="#asdLog_8c_a4fbab9a978291b87726867c0dcb05b81_icgraph" loading="lazy" alt=""/></div>
 <map name="asdLog_8c_a4fbab9a978291b87726867c0dcb05b81_icgraph" id="asdLog_8c_a4fbab9a978291b87726867c0dcb05b81_icgraph">
-<area shape="rect" title=" " alt="" coords="158,5,311,33"/>
-<area shape="rect" href="sdLog_8c.html#a510de29d16898e7e402fe7ea2dc7b992" title="get last used name for a pattern, then add offset and return valid filename" alt="" coords="5,5,110,33"/>
-<area shape="poly" title=" " alt="" coords="139,19,110,22,110,17,145,19"/>
+<area shape="rect" title=" " alt="" coords="509,32,663,60"/>
+<area shape="rect" href="sdLog_8c.html#a510de29d16898e7e402fe7ea2dc7b992" title="get last used name for a pattern, then add offset and return valid filename" alt="" coords="348,5,452,33"/>
+<area shape="poly" title=" " alt="" coords="491,33,452,29,452,24,497,33"/>
+<area shape="rect" href="sdLog_8c.html#ad8148d068b36ed2cbace716b4257086d" title="remove the oldest log files until there is enough free space on the sd card" alt="" coords="338,57,461,85"/>
+<area shape="poly" title=" " alt="" coords="497,58,462,65,461,60,491,59"/>
+<area shape="rect" href="sdlog__chibios_8c.html#a7cf4c749454b496e749b47e614750109" title=" " alt="" coords="191,57,290,85"/>
+<area shape="poly" title=" " alt="" coords="320,71,290,74,290,69,325,71"/>
+<area shape="rect" href="sdlog__chibios_8c.html#aeeba7682db35a9becddc07935f5d256a" title=" " alt="" coords="5,57,143,85"/>
+<area shape="poly" title=" " alt="" coords="173,71,143,74,143,69,178,71"/>
 </map>
 </div>
 

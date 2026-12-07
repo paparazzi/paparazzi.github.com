@@ -15,7 +15,7 @@ var searchData=
   ['pca9685_20xml_20file_3a_12',['Raw pca9685.xml file:',['../module__pca9685.html#module_xml__pca9685',1,'']]],
   ['pdec_20module_13',['pdec module',['../module__pdec.html',1,'onboard_modules']]],
   ['pdec_20xml_20file_3a_14',['Raw pdec.xml file:',['../module__pdec.html#module_xml__pdec',1,'']]],
-  ['periodic_20functions_15',['Periodic Functions',['../module__humid_sht_i2c.html#periodic_functions',1,'']]],
+  ['periodic_20functions_15',['Periodic Functions',['../module__px4_gimbal.html#periodic_functions',1,'']]],
   ['periodic_5ftelemetry_5ferr_20id_20226_16',['PERIODIC_TELEMETRY_ERR (ID 226)',['../paparazzi_messages.html#PERIODIC_TELEMETRY_ERR',1,'']]],
   ['pfc_5factuators_20module_17',['pfc_actuators module',['../module__pfc_actuators.html',1,'onboard_modules']]],
   ['pfc_5factuators_20xml_20file_3a_18',['Raw pfc_actuators.xml file:',['../module__pfc_actuators.html#module_xml__pfc_actuators',1,'']]],
