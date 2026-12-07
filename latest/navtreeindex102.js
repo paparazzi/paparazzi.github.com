@@ -1,5 +1,7 @@
 var NAVTREEINDEX102 =
 {
+"lia_2chibios_2v1_81_2mcuconf__board_8h.html#a09f92055e4901d4dc7613422ff8ca83e":[9,0,1,0,1,8,0,0,1,15],
+"lia_2chibios_2v1_81_2mcuconf__board_8h.html#a0b209febf2d61ba32600c35654ba1bfc":[9,0,1,0,1,8,0,0,1,116],
 "lia_2chibios_2v1_81_2mcuconf__board_8h.html#a0b3f4734d9855324ef89b57cb9858e49":[9,0,1,0,1,8,0,0,1,95],
 "lia_2chibios_2v1_81_2mcuconf__board_8h.html#a11ecef34dc3af18a62f81e90b34dde00":[9,0,1,0,1,8,0,0,1,46],
 "lia_2chibios_2v1_81_2mcuconf__board_8h.html#a12385bdf4411e5e3f9df2d0fc03f9873":[9,0,1,0,1,8,0,0,1,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX102 =
 "lidar__lite_8c.html#af612b76cc7d462f3c82151ecdfe84a87":[9,0,1,0,6,40,1,0],
 "lidar__lite_8c.html#af963b51aa16d3dd51fb442fe423bc3c6":[9,0,1,0,6,40,1,7],
 "lidar__lite_8c_source.html":[9,0,1,0,6,40,1],
-"lidar__lite_8h.html":[9,0,1,0,6,40,2],
-"lidar__lite_8h.html#a1d3828547612582516524c05c2f3e76c":[9,0,1,0,6,40,2,0,3],
-"lidar__lite_8h.html#a352b41ef5be6a2eed1f05b592dac2d8b":[9,0,1,0,6,40,2,1]
+"lidar__lite_8h.html":[9,0,1,0,6,40,2]
 };

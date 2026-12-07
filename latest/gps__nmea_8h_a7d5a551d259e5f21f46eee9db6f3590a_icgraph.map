@@ -1,5 +1,11 @@
 <map id="nmea_calc_crc" name="nmea_calc_crc">
-<area shape="rect" id="Node000001" title="Calculate control sum of binary buffer." alt="" coords="179,5,296,33"/>
-<area shape="rect" id="Node000002" href="$gps__furuno_8c.html#afbe97e63de2729cff1ef3ba45148f48f" title="Configure furuno GPS." alt="" coords="5,5,131,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,19,131,22,131,17,166,19"/>
+<area shape="rect" id="Node000001" title="Calculate control sum of binary buffer." alt="" coords="547,32,665,60"/>
+<area shape="rect" id="Node000002" href="$gps__nmea_8c.html#ad95d61c989344c1b56e8b554b2bbcb5b" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="370,5,499,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="529,34,500,32,500,27,535,34"/>
+<area shape="rect" id="Node000005" href="$gps__furuno_8c.html#afbe97e63de2729cff1ef3ba45148f48f" title="Configure furuno GPS." alt="" coords="372,57,497,85"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="535,56,498,65,498,59,530,57"/>
+<area shape="rect" id="Node000003" href="$gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,5,322,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="352,19,322,22,322,17,357,19"/>
+<area shape="rect" id="Node000004" href="$gps__nmea_8c.html#a9c374269a14c7e2a806a594c9f9ec9ff" title=" " alt="" coords="5,5,138,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="167,20,139,22,138,17,172,18"/>
 </map>

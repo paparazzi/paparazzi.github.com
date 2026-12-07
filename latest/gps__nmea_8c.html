@@ -226,6 +226,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a7ada001a707e893acb124d3668cb901e" id="r_a7ada001a707e893acb124d3668cb901e"><td class="memItemLeft" align="right" valign="top">bool WEAK&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ada001a707e893acb124d3668cb901e">nmea_parse_prop_msg</a> (void)</td></tr>
 <tr class="memitem:a5effdb9e315da2f7fb8259839a57050e" id="r_a5effdb9e315da2f7fb8259839a57050e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5effdb9e315da2f7fb8259839a57050e">nmea_parse_msg</a> (void)</td></tr>
 <tr class="memdesc:a5effdb9e315da2f7fb8259839a57050e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser.">nmea_parse_char()</a> has a complete line.  <br /></td></tr>
+<tr class="memitem:ab055610a67886934b86875281cd49b20" id="r_ab055610a67886934b86875281cd49b20"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab055610a67886934b86875281cd49b20">nmea_hex_digit</a> (char c)</td></tr>
+<tr class="memitem:ad95d61c989344c1b56e8b554b2bbcb5b" id="r_ad95d61c989344c1b56e8b554b2bbcb5b"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad95d61c989344c1b56e8b554b2bbcb5b">nmea_check_crc</a> (void)</td></tr>
+<tr class="memdesc:ad95d61c989344c1b56e8b554b2bbcb5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check the checksum of the sentence in gps_nmea.msg_buf (without the '$'): it ends with '<em>' and two hex digits, the XOR of all the characters before the '</em>'.  <br /></td></tr>
 <tr class="memitem:af2c40746dbb1a1371e3411033e64239a" id="r_af2c40746dbb1a1371e3411033e64239a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2c40746dbb1a1371e3411033e64239a">nmea_parse_char</a> (<a class="el" href="vl53l1__types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> c)</td></tr>
 <tr class="memdesc:af2c40746dbb1a1371e3411033e64239a"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is the actual parser.  <br /></td></tr>
 <tr class="memitem:a7d5a551d259e5f21f46eee9db6f3590a" id="r_a7d5a551d259e5f21f46eee9db6f3590a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="vl53l1__types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d5a551d259e5f21f46eee9db6f3590a">nmea_calc_crc</a> (const char *buff, int buff_sz)</td></tr>
@@ -255,7 +258,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00056">56</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__skytraq_8c_source.html#l00200">gps_skytraq_parse()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00174">nmea_parse_char()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__skytraq_8c_source.html#l00200">gps_skytraq_parse()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>.</p>
 
 </div>
 </div>
@@ -273,7 +276,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00057">57</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00174">nmea_parse_char()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>.</p>
 
 </div>
 </div>
@@ -291,7 +294,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00055">55</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00174">nmea_parse_char()</a>, and <a class="el" href="xsens__parser_8c_source.html#l00045">xsens_parser_func()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>, and <a class="el" href="xsens__parser_8c_source.html#l00045">xsens_parser_func()</a>.</p>
 
 </div>
 </div>
@@ -313,7 +316,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00046">46</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00174">nmea_parse_char()</a>, <a class="el" href="gps__nmea_8c_source.html#l00380">nmea_parse_GGA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00261">nmea_parse_GSA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00498">nmea_parse_GSV()</a>, <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00330">nmea_parse_RMC()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>, <a class="el" href="gps__nmea_8c_source.html#l00406">nmea_parse_GGA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00287">nmea_parse_GSA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00524">nmea_parse_GSV()</a>, <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00356">nmea_parse_RMC()</a>.</p>
 
 </div>
 </div>
@@ -331,7 +334,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00054">54</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00174">nmea_parse_char()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
 
 </div>
 </div>
@@ -353,41 +356,47 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00078">78</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00113">nmea_configure()</a>, <a class="el" href="gps__nmea_8c_source.html#l00095">nmea_gps_msg()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00174">nmea_parse_char()</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00113">nmea_configure()</a>, <a class="el" href="gps__nmea_8c_source.html#l00095">nmea_gps_msg()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-1-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a9c374269a14c7e2a806a594c9f9ec9ff_cgraph.png" border="0" usemap="#agps__nmea_8c_a9c374269a14c7e2a806a594c9f9ec9ff_cgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a9c374269a14c7e2a806a594c9f9ec9ff_cgraph" id="agps__nmea_8c_a9c374269a14c7e2a806a594c9f9ec9ff_cgraph">
-<area shape="rect" title=" " alt="" coords="5,83,138,110"/>
-<area shape="rect" href="gps__nmea_8c.html#ae8d3eab1077bcc022180d58fc1aa7980" title="The function to be called when a characted from the device is available." alt="" coords="191,31,316,58"/>
-<area shape="poly" title=" " alt="" coords="122,80,190,61,186,65,124,84"/>
-<area shape="rect" href="gps__nmea_8c.html#ac4895fd95dc0cb8f5bb47a5ad64c3aee" title=" " alt="" coords="192,83,316,110"/>
-<area shape="poly" title=" " alt="" coords="137,94,179,95,174,98,139,99"/>
-<area shape="rect" href="gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,135,322,162"/>
-<area shape="poly" title=" " alt="" coords="123,108,191,129,186,131,123,114"/>
-<area shape="rect" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="370,57,515,85"/>
-<area shape="poly" title=" " alt="" coords="315,86,357,82,352,84,317,91"/>
-<area shape="rect" href="gps__nmea_8c.html#a5effdb9e315da2f7fb8259839a57050e" title="nmea_parse_char() has a complete line." alt="" coords="374,109,511,137"/>
-<area shape="poly" title=" " alt="" coords="316,103,362,111,357,112,316,108"/>
+<area shape="rect" title=" " alt="" coords="5,136,138,164"/>
+<area shape="rect" href="gps__nmea_8c.html#ae8d3eab1077bcc022180d58fc1aa7980" title="The function to be called when a characted from the device is available." alt="" coords="191,84,316,112"/>
+<area shape="poly" title=" " alt="" coords="122,133,190,115,186,118,124,138"/>
+<area shape="rect" href="gps__nmea_8c.html#ac4895fd95dc0cb8f5bb47a5ad64c3aee" title=" " alt="" coords="192,136,316,164"/>
+<area shape="poly" title=" " alt="" coords="137,147,179,148,174,151,139,152"/>
+<area shape="rect" href="gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,213,322,241"/>
+<area shape="poly" title=" " alt="" coords="106,162,207,205,203,208,106,167"/>
+<area shape="rect" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="370,84,515,112"/>
+<area shape="poly" title=" " alt="" coords="306,133,378,115,373,117,308,138"/>
+<area shape="rect" href="gps__nmea_8c.html#a5effdb9e315da2f7fb8259839a57050e" title="nmea_parse_char() has a complete line." alt="" coords="374,136,511,164"/>
+<area shape="poly" title=" " alt="" coords="316,147,362,149,357,151,317,152"/>
 <area shape="rect" href="gps__nmea_8c.html#afc502793fd8bcb919f0f34298ae4c0eb" title="Parse GGA NMEA messages." alt="" coords="581,5,718,33"/>
-<area shape="poly" title=" " alt="" coords="491,106,514,94,528,82,537,69,546,56,562,44,572,41,577,38,565,48,550,60,541,72,532,85,517,99,493,111"/>
+<area shape="poly" title=" " alt="" coords="494,133,514,121,529,102,537,83,544,63,562,44,569,42,574,39,565,48,549,66,542,85,534,105,517,125,497,138"/>
 <area shape="rect" href="gps__nmea_8c.html#a981e852925b15d4eafff5d582547fba0" title="Parse GSA NMEA messages." alt="" coords="581,57,718,85"/>
-<area shape="poly" title=" " alt="" coords="500,106,579,89,574,90,502,111"/>
+<area shape="poly" title=" " alt="" coords="484,133,514,121,562,95,585,89,580,91,564,100,516,126,487,138"/>
 <area shape="rect" href="gps__nmea_8c.html#a79f4e0b7097506dfef23b8a49cea0e64" title="Parse GSV&#45;nmea&#45;messages." alt="" coords="582,109,717,137"/>
-<area shape="poly" title=" " alt="" coords="511,121,569,123,564,124,512,126"/>
+<area shape="poly" title=" " alt="" coords="511,138,569,133,564,135,512,144"/>
 <area shape="rect" href="gps__nmea_8c.html#a7ada001a707e893acb124d3668cb901e" title=" " alt="" coords="563,161,736,189"/>
-<area shape="poly" title=" " alt="" coords="501,135,579,157,574,157,501,140"/>
+<area shape="poly" title=" " alt="" coords="511,156,551,162,545,163,512,161"/>
 <area shape="rect" href="gps__nmea_8c.html#a2c37d1bda841cd78aa1deacb850311bf" title="Parse RMC NMEA messages." alt="" coords="580,213,719,241"/>
-<area shape="poly" title=" " alt="" coords="463,135,509,166,565,198,583,208,577,207,562,203,506,171,462,140"/>
+<area shape="poly" title=" " alt="" coords="476,162,564,198,588,208,583,208,562,203,475,167"/>
 <area shape="rect" href="pprz__geodetic__float_8c.html#a65bc5ba8b61d014ca659035759cc001c" title=" " alt="" coords="797,5,901,33"/>
 <area shape="poly" title=" " alt="" coords="718,17,784,19,779,20,719,22"/>
 <area shape="rect" href="gps__nmea_8h.html#a456be6466eb8510b09df4d6996519647" title="Read until a certain character, placed here for proprietary includes." alt="" coords="784,83,914,110"/>
 <area shape="poly" title=" " alt="" coords="700,31,737,43,808,76,802,76,735,48,700,36"/>
-<area shape="poly" title=" " alt="" coords="718,77,771,86,766,86,718,82"/>
+<area shape="poly" title=" " alt="" coords="718,77,771,86,766,87,718,82"/>
 <area shape="poly" title=" " alt="" coords="717,112,772,107,766,108,718,117"/>
 <area shape="poly" title=" " alt="" coords="708,210,734,198,785,160,824,123,829,121,788,164,737,203,710,215"/>
+<area shape="rect" href="gps__nmea_8c.html#ad95d61c989344c1b56e8b554b2bbcb5b" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="378,265,507,293"/>
+<area shape="poly" title=" " alt="" coords="307,239,378,260,373,261,307,244"/>
+<area shape="rect" href="gps__nmea_8c.html#a7d5a551d259e5f21f46eee9db6f3590a" title="Calculate control sum of binary buffer." alt="" coords="591,265,708,293"/>
+<area shape="poly" title=" " alt="" coords="507,277,578,279,573,279,508,282"/>
+<area shape="rect" href="gps__nmea_8c.html#ab055610a67886934b86875281cd49b20" title=" " alt="" coords="587,317,712,345"/>
+<area shape="poly" title=" " alt="" coords="501,291,579,313,574,313,501,296"/>
 </map>
 </div>
 
@@ -448,18 +457,83 @@ Variables</h2></td></tr>
 
 <p>Calculate control sum of binary buffer. </p>
 
-<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00243">243</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00269">269</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__furuno_8c_source.html#l00066">nmea_configure()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00180">nmea_check_crc()</a>, and <a class="el" href="gps__furuno_8c_source.html#l00066">nmea_configure()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-3-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a7d5a551d259e5f21f46eee9db6f3590a_icgraph.png" border="0" usemap="#agps__nmea_8c_a7d5a551d259e5f21f46eee9db6f3590a_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a7d5a551d259e5f21f46eee9db6f3590a_icgraph" id="agps__nmea_8c_a7d5a551d259e5f21f46eee9db6f3590a_icgraph">
-<area shape="rect" title="Calculate control sum of binary buffer." alt="" coords="179,5,296,33"/>
-<area shape="rect" href="gps__furuno_8c.html#afbe97e63de2729cff1ef3ba45148f48f" title="Configure furuno GPS." alt="" coords="5,5,131,33"/>
-<area shape="poly" title=" " alt="" coords="160,19,131,22,131,17,166,19"/>
+<area shape="rect" title="Calculate control sum of binary buffer." alt="" coords="547,32,665,60"/>
+<area shape="rect" href="gps__nmea_8c.html#ad95d61c989344c1b56e8b554b2bbcb5b" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="370,5,499,33"/>
+<area shape="poly" title=" " alt="" coords="529,34,500,32,500,27,535,34"/>
+<area shape="rect" href="gps__furuno_8c.html#afbe97e63de2729cff1ef3ba45148f48f" title="Configure furuno GPS." alt="" coords="372,57,497,85"/>
+<area shape="poly" title=" " alt="" coords="535,56,498,65,498,59,530,57"/>
+<area shape="rect" href="gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,5,322,33"/>
+<area shape="poly" title=" " alt="" coords="352,19,322,22,322,17,357,19"/>
+<area shape="rect" href="gps__nmea_8c.html#a9c374269a14c7e2a806a594c9f9ec9ff" title=" " alt="" coords="5,5,138,33"/>
+<area shape="poly" title=" " alt="" coords="167,20,139,22,138,17,172,18"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad95d61c989344c1b56e8b554b2bbcb5b" name="ad95d61c989344c1b56e8b554b2bbcb5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad95d61c989344c1b56e8b554b2bbcb5b">&#9670;&#160;</a></span>nmea_check_crc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool nmea_check_crc </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check the checksum of the sentence in gps_nmea.msg_buf (without the '$'): it ends with '<em>' and two hex digits, the XOR of all the characters before the '</em>'. </p>
+
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00180">180</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+
+<p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00269">nmea_calc_crc()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00168">nmea_hex_digit()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>.</p>
+<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-4-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="gps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_cgraph.png" border="0" usemap="#agps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_cgraph" loading="lazy" alt=""/></div>
+<map name="agps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_cgraph" id="agps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_cgraph">
+<area shape="rect" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="5,32,135,60"/>
+<area shape="rect" href="gps__nmea_8c.html#a7d5a551d259e5f21f46eee9db6f3590a" title="Calculate control sum of binary buffer." alt="" coords="187,5,304,33"/>
+<area shape="poly" title=" " alt="" coords="135,33,174,30,169,31,136,39"/>
+<area shape="rect" href="gps__nmea_8c.html#ab055610a67886934b86875281cd49b20" title=" " alt="" coords="183,57,308,85"/>
+<area shape="poly" title=" " alt="" coords="135,53,170,60,165,60,135,58"/>
+</map>
+</div>
+<div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-5-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-5-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="gps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_icgraph.png" border="0" usemap="#agps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_icgraph" loading="lazy" alt=""/></div>
+<map name="agps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_icgraph" id="agps__nmea_8c_ad95d61c989344c1b56e8b554b2bbcb5b_icgraph">
+<area shape="rect" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="370,5,499,33"/>
+<area shape="rect" href="gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,5,322,33"/>
+<area shape="poly" title=" " alt="" coords="352,19,322,22,322,17,357,19"/>
+<area shape="rect" href="gps__nmea_8c.html#a9c374269a14c7e2a806a594c9f9ec9ff" title=" " alt="" coords="5,5,138,33"/>
+<area shape="poly" title=" " alt="" coords="167,19,138,22,138,17,172,19"/>
 </map>
 </div>
 
@@ -489,10 +563,10 @@ Variables</h2></td></tr>
 <p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00078">gps_nmea_event()</a>, and <a class="el" href="gps__nmea_8c_source.html#l00066">gps_nmea_init()</a>.</p>
-<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-4-content" class="dyncontent" style="display:none;">
+<div id="dynsection-6-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_ae8d3eab1077bcc022180d58fc1aa7980_icgraph.png" border="0" usemap="#agps__nmea_8c_ae8d3eab1077bcc022180d58fc1aa7980_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_ae8d3eab1077bcc022180d58fc1aa7980_icgraph" id="agps__nmea_8c_ae8d3eab1077bcc022180d58fc1aa7980_icgraph">
 <area shape="rect" title="The function to be called when a characted from the device is available." alt="" coords="186,32,311,60"/>
@@ -525,10 +599,10 @@ Variables</h2></td></tr>
 <p class="reference">References <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="gps_8h_source.html#l00044">GPS_FIX_3D</a>, <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="abi__sender__ids_8h_source.html#l00298">GPS_NMEA_ID</a>, <a class="el" href="sys__time_8h_source.html#l00080">sys_time::nb_sec</a>, <a class="el" href="sys__time_8h_source.html#l00081">sys_time::nb_sec_rem</a>, and <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00078">gps_nmea_event()</a>.</p>
-<div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-5-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-5-content" class="dyncontent" style="display:none;">
+<div id="dynsection-7-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_cgraph.png" border="0" usemap="#agps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_cgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_cgraph" id="agps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_cgraph">
 <area shape="rect" title=" " alt="" coords="5,84,129,112"/>
@@ -555,15 +629,59 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="515,210,541,198,592,160,631,123,635,121,595,164,544,203,516,215"/>
 </map>
 </div>
-<div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-6-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-6-content" class="dyncontent" style="display:none;">
+<div id="dynsection-8-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_icgraph.png" border="0" usemap="#agps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_icgraph" id="agps__nmea_8c_ac4895fd95dc0cb8f5bb47a5ad64c3aee_icgraph">
 <area shape="rect" title=" " alt="" coords="186,5,309,33"/>
 <area shape="rect" href="gps__nmea_8c.html#a9c374269a14c7e2a806a594c9f9ec9ff" title=" " alt="" coords="5,5,138,33"/>
 <area shape="poly" title=" " alt="" coords="168,19,138,22,138,17,173,19"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab055610a67886934b86875281cd49b20" name="ab055610a67886934b86875281cd49b20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab055610a67886934b86875281cd49b20">&#9670;&#160;</a></span>nmea_hex_digit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int nmea_hex_digit </td>
+          <td>(</td>
+          <td class="paramtype">char</td>          <td class="paramname"><span class="paramname"><em>c</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00168">168</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00180">nmea_check_crc()</a>.</p>
+<div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-9-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-9-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="gps__nmea_8c_ab055610a67886934b86875281cd49b20_icgraph.png" border="0" usemap="#agps__nmea_8c_ab055610a67886934b86875281cd49b20_icgraph" loading="lazy" alt=""/></div>
+<map name="agps__nmea_8c_ab055610a67886934b86875281cd49b20_icgraph" id="agps__nmea_8c_ab055610a67886934b86875281cd49b20_icgraph">
+<area shape="rect" title=" " alt="" coords="547,5,673,33"/>
+<area shape="rect" href="gps__nmea_8c.html#ad95d61c989344c1b56e8b554b2bbcb5b" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="370,5,499,33"/>
+<area shape="poly" title=" " alt="" coords="529,19,500,22,500,17,534,19"/>
+<area shape="rect" href="gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,5,322,33"/>
+<area shape="poly" title=" " alt="" coords="352,19,322,22,322,17,357,19"/>
+<area shape="rect" href="gps__nmea_8c.html#a9c374269a14c7e2a806a594c9f9ec9ff" title=" " alt="" coords="5,5,138,33"/>
+<area shape="poly" title=" " alt="" coords="167,19,138,22,138,17,172,19"/>
 </map>
 </div>
 
@@ -587,15 +705,30 @@ Variables</h2></td></tr>
 <p>This is the actual parser. </p>
 <p>It reads one character at a time setting gps_nmea.msg_available to TRUE after a full line. </p>
 
-<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00174">174</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00197">197</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00056">GOT_CHECKSUM</a>, <a class="el" href="gps__nmea_8c_source.html#l00057">GOT_END</a>, <a class="el" href="gps__nmea_8c_source.html#l00055">GOT_START</a>, <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8h_source.html#l00037">NMEA_MAXLEN</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, and <a class="el" href="gps__nmea_8c_source.html#l00054">WAIT</a>.</p>
+<p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00056">GOT_CHECKSUM</a>, <a class="el" href="gps__nmea_8c_source.html#l00057">GOT_END</a>, <a class="el" href="gps__nmea_8c_source.html#l00055">GOT_START</a>, <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00180">nmea_check_crc()</a>, <a class="el" href="gps__nmea_8h_source.html#l00037">NMEA_MAXLEN</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, and <a class="el" href="gps__nmea_8c_source.html#l00054">WAIT</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00078">gps_nmea_event()</a>.</p>
-<div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-7-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-10-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-7-content" class="dyncontent" style="display:none;">
+<div id="dynsection-10-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="gps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_cgraph.png" border="0" usemap="#agps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_cgraph" loading="lazy" alt=""/></div>
+<map name="agps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_cgraph" id="agps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_cgraph">
+<area shape="rect" title="This is the actual parser." alt="" coords="5,32,142,60"/>
+<area shape="rect" href="gps__nmea_8c.html#ad95d61c989344c1b56e8b554b2bbcb5b" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="190,32,319,60"/>
+<area shape="poly" title=" " alt="" coords="142,43,176,45,171,46,142,48"/>
+<area shape="rect" href="gps__nmea_8c.html#a7d5a551d259e5f21f46eee9db6f3590a" title="Calculate control sum of binary buffer." alt="" coords="371,5,488,33"/>
+<area shape="poly" title=" " alt="" coords="319,33,358,30,353,31,320,39"/>
+<area shape="rect" href="gps__nmea_8c.html#ab055610a67886934b86875281cd49b20" title=" " alt="" coords="367,57,492,85"/>
+<area shape="poly" title=" " alt="" coords="320,53,354,60,349,60,319,58"/>
+</map>
+</div>
+<div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-11-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-11-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_icgraph.png" border="0" usemap="#agps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_icgraph" id="agps__nmea_8c_af2c40746dbb1a1371e3411033e64239a_icgraph">
 <area shape="rect" title="This is the actual parser." alt="" coords="186,5,322,33"/>
@@ -632,15 +765,15 @@ Variables</h2></td></tr>
 <p>Parse GGA NMEA messages. </p>
 <p>GGA has essential fix data providing 3D location and HDOP. Msg stored in gps_nmea.msg_buf. </p><dl class="section return"><dt>Returns</dt><dd>true if msg was valid and gps_nmea.state updated </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00380">380</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00406">406</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
 <p class="reference">References <a class="el" href="pprz__geodetic__float_8h_source.html#l00057">LlaCoor_f::alt</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00241">ecef_of_lla_f()</a>, <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps_8h_source.html#l00053">GPS_VALID_HMSL_BIT</a>, <a class="el" href="gps_8h_source.html#l00048">GPS_VALID_POS_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00055">LlaCoor_f::lat</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00056">LlaCoor_f::lon</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, <a class="el" href="gps__nmea_8h_source.html#l00079">nmea_read_until()</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00046">EcefCoor_f::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00047">EcefCoor_f::y</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00048">EcefCoor_f::z</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
-<div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-8-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-12-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-8-content" class="dyncontent" style="display:none;">
+<div id="dynsection-12-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_cgraph.png" border="0" usemap="#agps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_cgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_cgraph" id="agps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_cgraph">
 <area shape="rect" title="Parse GGA NMEA messages." alt="" coords="5,32,143,60"/>
@@ -650,10 +783,10 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="143,53,178,60,173,60,143,58"/>
 </map>
 </div>
-<div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-9-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-9-content" class="dyncontent" style="display:none;">
+<div id="dynsection-13-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_icgraph.png" border="0" usemap="#agps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_icgraph" id="agps__nmea_8c_afc502793fd8bcb919f0f34298ae4c0eb_icgraph">
 <area shape="rect" title="Parse GGA NMEA messages." alt="" coords="541,5,679,33"/>
@@ -694,15 +827,15 @@ Variables</h2></td></tr>
 <p>Parse GSA NMEA messages. </p>
 <p>GPS DOP and active satellites. Msg stored in gps_nmea.msg_buf. </p><dl class="section return"><dt>Returns</dt><dd>true if msg was valid and gps_nmea.state updated </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00261">261</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00287">287</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
 <p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, and <a class="el" href="gps__nmea_8h_source.html#l00079">nmea_read_until()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
-<div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-10-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-14-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-10-content" class="dyncontent" style="display:none;">
+<div id="dynsection-14-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a981e852925b15d4eafff5d582547fba0_cgraph.png" border="0" usemap="#agps__nmea_8c_a981e852925b15d4eafff5d582547fba0_cgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a981e852925b15d4eafff5d582547fba0_cgraph" id="agps__nmea_8c_a981e852925b15d4eafff5d582547fba0_cgraph">
 <area shape="rect" title="Parse GSA NMEA messages." alt="" coords="5,5,142,33"/>
@@ -710,10 +843,10 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="142,17,177,19,171,19,142,22"/>
 </map>
 </div>
-<div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-11-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-15" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-15-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-11-content" class="dyncontent" style="display:none;">
+<div id="dynsection-15-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a981e852925b15d4eafff5d582547fba0_icgraph.png" border="0" usemap="#agps__nmea_8c_a981e852925b15d4eafff5d582547fba0_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a981e852925b15d4eafff5d582547fba0_icgraph" id="agps__nmea_8c_a981e852925b15d4eafff5d582547fba0_icgraph">
 <area shape="rect" title="Parse GSA NMEA messages." alt="" coords="541,5,678,33"/>
@@ -754,15 +887,15 @@ Variables</h2></td></tr>
 <p>Parse GSV-nmea-messages. </p>
 <p>Msg stored in gps_nmea.msg_buf. </p><dl class="section return"><dt>Returns</dt><dd>true if msg was valid and gps_nmea.state updated </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00498">498</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00524">524</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
 <p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, and <a class="el" href="gps__nmea_8h_source.html#l00079">nmea_read_until()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
-<div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-12-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-16" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-16-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-12-content" class="dyncontent" style="display:none;">
+<div id="dynsection-16-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_cgraph.png" border="0" usemap="#agps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_cgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_cgraph" id="agps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_cgraph">
 <area shape="rect" title="Parse GSV&#45;nmea&#45;messages." alt="" coords="5,5,141,33"/>
@@ -770,10 +903,10 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="141,17,176,19,170,19,141,22"/>
 </map>
 </div>
-<div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-13-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-17" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-17-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-13-content" class="dyncontent" style="display:none;">
+<div id="dynsection-17-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_icgraph.png" border="0" usemap="#agps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_icgraph" id="agps__nmea_8c_a79f4e0b7097506dfef23b8a49cea0e64_icgraph">
 <area shape="rect" title="Parse GSV&#45;nmea&#45;messages." alt="" coords="541,5,677,33"/>
@@ -808,13 +941,13 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00133">133</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00380">nmea_parse_GGA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00261">nmea_parse_GSA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00498">nmea_parse_GSV()</a>, <a class="el" href="gps__nmea_8c_source.html#l00122">nmea_parse_prop_msg()</a>, <a class="el" href="gps__nmea_8c_source.html#l00330">nmea_parse_RMC()</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, and <a class="el" href="gps__nmea_8c_source.html#l00054">WAIT</a>.</p>
+<p class="reference">References <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps__nmea_8c_source.html#l00406">nmea_parse_GGA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00287">nmea_parse_GSA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00524">nmea_parse_GSV()</a>, <a class="el" href="gps__nmea_8c_source.html#l00122">nmea_parse_prop_msg()</a>, <a class="el" href="gps__nmea_8c_source.html#l00356">nmea_parse_RMC()</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, and <a class="el" href="gps__nmea_8c_source.html#l00054">WAIT</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00095">nmea_gps_msg()</a>.</p>
-<div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-14-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-18" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-18-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-14-content" class="dyncontent" style="display:none;">
+<div id="dynsection-18-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_cgraph.png" border="0" usemap="#agps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_cgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_cgraph" id="agps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_cgraph">
 <area shape="rect" title="nmea_parse_char() has a complete line." alt="" coords="5,109,142,137"/>
@@ -837,10 +970,10 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="334,210,361,198,411,160,450,123,455,121,415,164,363,203,336,215"/>
 </map>
 </div>
-<div id="dynsection-15" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-15-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-19" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-19-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-15-content" class="dyncontent" style="display:none;">
+<div id="dynsection-19-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_icgraph.png" border="0" usemap="#agps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_icgraph" id="agps__nmea_8c_a5effdb9e315da2f7fb8259839a57050e_icgraph">
 <area shape="rect" title="nmea_parse_char() has a complete line." alt="" coords="357,5,493,33"/>
@@ -871,10 +1004,10 @@ Variables</h2></td></tr>
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00118">118</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00066">gps_nmea_init()</a>.</p>
-<div id="dynsection-16" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-16-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-20" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-20-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-16-content" class="dyncontent" style="display:none;">
+<div id="dynsection-20-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_abd01a58a789d46fa43e0979f9c00c73b_icgraph.png" border="0" usemap="#agps__nmea_8c_abd01a58a789d46fa43e0979f9c00c73b_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_abd01a58a789d46fa43e0979f9c00c73b_icgraph" id="agps__nmea_8c_abd01a58a789d46fa43e0979f9c00c73b_icgraph">
 <area shape="rect" title=" " alt="" coords="170,5,335,33"/>
@@ -903,10 +1036,10 @@ Variables</h2></td></tr>
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00122">122</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
-<div id="dynsection-17" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-17-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-21" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-21-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-17-content" class="dyncontent" style="display:none;">
+<div id="dynsection-21-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a7ada001a707e893acb124d3668cb901e_icgraph.png" border="0" usemap="#agps__nmea_8c_a7ada001a707e893acb124d3668cb901e_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a7ada001a707e893acb124d3668cb901e_icgraph" id="agps__nmea_8c_a7ada001a707e893acb124d3668cb901e_icgraph">
 <area shape="rect" title=" " alt="" coords="541,5,714,33"/>
@@ -947,15 +1080,15 @@ Variables</h2></td></tr>
 <p>Parse RMC NMEA messages. </p>
 <p>Recommended minimum GPS sentence. Msg stored in gps_nmea.msg_buf. </p><dl class="section return"><dt>Returns</dt><dd>true if msg was valid and gps_nmea.state updated </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00330">330</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00356">356</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
 <p class="reference">References <a class="el" href="airspeed__uADC_8c_source.html#l00058">course</a>, <a class="el" href="gps__nmea_8c_source.html#l00059">gps_nmea</a>, <a class="el" href="gps_8h_source.html#l00054">GPS_VALID_COURSE_BIT</a>, <a class="el" href="gps__nmea_8c_source.html#l00046">NMEA_PRINT</a>, and <a class="el" href="gps__nmea_8h_source.html#l00079">nmea_read_until()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>.</p>
-<div id="dynsection-18" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-18-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-22" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-22-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-18-content" class="dyncontent" style="display:none;">
+<div id="dynsection-22-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_cgraph.png" border="0" usemap="#agps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_cgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_cgraph" id="agps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_cgraph">
 <area shape="rect" title="Parse RMC NMEA messages." alt="" coords="5,5,144,33"/>
@@ -963,10 +1096,10 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="144,17,179,19,173,19,144,22"/>
 </map>
 </div>
-<div id="dynsection-19" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-19-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-23" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-23-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-19-content" class="dyncontent" style="display:none;">
+<div id="dynsection-23-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="gps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_icgraph.png" border="0" usemap="#agps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_icgraph" loading="lazy" alt=""/></div>
 <map name="agps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_icgraph" id="agps__nmea_8c_a2c37d1bda841cd78aa1deacb850311bf_icgraph">
 <area shape="rect" title="Parse RMC NMEA messages." alt="" coords="541,5,680,33"/>
@@ -996,7 +1129,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps__nmea_8c_source.html#l00059">59</a> of file <a class="el" href="gps__nmea_8c_source.html">gps_nmea.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00078">gps_nmea_event()</a>, <a class="el" href="gps__nmea_8c_source.html#l00066">gps_nmea_init()</a>, <a class="el" href="gps__furuno_8c_source.html#l00066">nmea_configure()</a>, <a class="el" href="gps__nmea_8c_source.html#l00095">nmea_gps_msg()</a>, <a class="el" href="gps__nmea_8c_source.html#l00174">nmea_parse_char()</a>, <a class="el" href="gps__nmea_8c_source.html#l00380">nmea_parse_GGA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00261">nmea_parse_GSA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00498">nmea_parse_GSV()</a>, <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>, <a class="el" href="gps__furuno_8c_source.html#l00104">nmea_parse_perdcrv()</a>, <a class="el" href="gps__furuno_8c_source.html#l00096">nmea_parse_prop_msg()</a>, <a class="el" href="gps__nmea_8c_source.html#l00330">nmea_parse_RMC()</a>, and <a class="el" href="gps__nmea_8h_source.html#l00079">nmea_read_until()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__nmea_8c_source.html#l00078">gps_nmea_event()</a>, <a class="el" href="gps__nmea_8c_source.html#l00066">gps_nmea_init()</a>, <a class="el" href="gps__nmea_8c_source.html#l00180">nmea_check_crc()</a>, <a class="el" href="gps__furuno_8c_source.html#l00066">nmea_configure()</a>, <a class="el" href="gps__nmea_8c_source.html#l00095">nmea_gps_msg()</a>, <a class="el" href="gps__nmea_8c_source.html#l00197">nmea_parse_char()</a>, <a class="el" href="gps__nmea_8c_source.html#l00406">nmea_parse_GGA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00287">nmea_parse_GSA()</a>, <a class="el" href="gps__nmea_8c_source.html#l00524">nmea_parse_GSV()</a>, <a class="el" href="gps__nmea_8c_source.html#l00133">nmea_parse_msg()</a>, <a class="el" href="gps__furuno_8c_source.html#l00104">nmea_parse_perdcrv()</a>, <a class="el" href="gps__furuno_8c_source.html#l00096">nmea_parse_prop_msg()</a>, <a class="el" href="gps__nmea_8c_source.html#l00356">nmea_parse_RMC()</a>, and <a class="el" href="gps__nmea_8h_source.html#l00079">nmea_read_until()</a>.</p>
 
 </div>
 </div>

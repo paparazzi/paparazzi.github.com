@@ -1,30 +1,36 @@
 <map id="gps_nmea_event" name="gps_nmea_event">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,83,138,110"/>
-<area shape="rect" id="Node000002" href="$gps__nmea_8c.html#ae8d3eab1077bcc022180d58fc1aa7980" title="The function to be called when a characted from the device is available." alt="" coords="191,31,316,58"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,80,190,61,186,65,124,84"/>
-<area shape="rect" id="Node000003" href="$gps__nmea_8c.html#ac4895fd95dc0cb8f5bb47a5ad64c3aee" title=" " alt="" coords="192,83,316,110"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="137,94,179,95,174,98,139,99"/>
-<area shape="rect" id="Node000013" href="$gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,135,322,162"/>
-<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="123,108,191,129,186,131,123,114"/>
-<area shape="rect" id="Node000004" href="$chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="370,57,515,85"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="315,86,357,82,352,84,317,91"/>
-<area shape="rect" id="Node000005" href="$gps__nmea_8c.html#a5effdb9e315da2f7fb8259839a57050e" title="nmea_parse_char() has a complete line." alt="" coords="374,109,511,137"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="316,103,362,111,357,112,316,108"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,136,138,164"/>
+<area shape="rect" id="Node000002" href="$gps__nmea_8c.html#ae8d3eab1077bcc022180d58fc1aa7980" title="The function to be called when a characted from the device is available." alt="" coords="191,84,316,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,133,190,115,186,118,124,138"/>
+<area shape="rect" id="Node000003" href="$gps__nmea_8c.html#ac4895fd95dc0cb8f5bb47a5ad64c3aee" title=" " alt="" coords="192,136,316,164"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="137,147,179,148,174,151,139,152"/>
+<area shape="rect" id="Node000013" href="$gps__nmea_8c.html#af2c40746dbb1a1371e3411033e64239a" title="This is the actual parser." alt="" coords="186,213,322,241"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="106,162,207,205,203,208,106,167"/>
+<area shape="rect" id="Node000004" href="$chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="370,84,515,112"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="306,133,378,115,373,117,308,138"/>
+<area shape="rect" id="Node000005" href="$gps__nmea_8c.html#a5effdb9e315da2f7fb8259839a57050e" title="nmea_parse_char() has a complete line." alt="" coords="374,136,511,164"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="316,147,362,149,357,151,317,152"/>
 <area shape="rect" id="Node000006" href="$gps__nmea_8c.html#afc502793fd8bcb919f0f34298ae4c0eb" title="Parse GGA NMEA messages." alt="" coords="581,5,718,33"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="491,106,514,94,528,82,537,69,546,56,562,44,572,41,577,38,565,48,550,60,541,72,532,85,517,99,493,111"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="494,133,514,121,529,102,537,83,544,63,562,44,569,42,574,39,565,48,549,66,542,85,534,105,517,125,497,138"/>
 <area shape="rect" id="Node000009" href="$gps__nmea_8c.html#a981e852925b15d4eafff5d582547fba0" title="Parse GSA NMEA messages." alt="" coords="581,57,718,85"/>
-<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="500,106,579,89,574,90,502,111"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="484,133,514,121,562,95,585,89,580,91,564,100,516,126,487,138"/>
 <area shape="rect" id="Node000010" href="$gps__nmea_8c.html#a79f4e0b7097506dfef23b8a49cea0e64" title="Parse GSV&#45;nmea&#45;messages." alt="" coords="582,109,717,137"/>
-<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="511,121,569,123,564,124,512,126"/>
+<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="511,138,569,133,564,135,512,144"/>
 <area shape="rect" id="Node000011" href="$gps__nmea_8c.html#a7ada001a707e893acb124d3668cb901e" title=" " alt="" coords="563,161,736,189"/>
-<area shape="poly" id="edge12_Node000005_Node000011" title=" " alt="" coords="501,135,579,157,574,157,501,140"/>
+<area shape="poly" id="edge12_Node000005_Node000011" title=" " alt="" coords="511,156,551,162,545,163,512,161"/>
 <area shape="rect" id="Node000012" href="$gps__nmea_8c.html#a2c37d1bda841cd78aa1deacb850311bf" title="Parse RMC NMEA messages." alt="" coords="580,213,719,241"/>
-<area shape="poly" id="edge13_Node000005_Node000012" title=" " alt="" coords="463,135,509,166,565,198,583,208,577,207,562,203,506,171,462,140"/>
+<area shape="poly" id="edge13_Node000005_Node000012" title=" " alt="" coords="476,162,564,198,588,208,583,208,562,203,475,167"/>
 <area shape="rect" id="Node000007" href="$pprz__geodetic__float_8c.html#a65bc5ba8b61d014ca659035759cc001c" title=" " alt="" coords="797,5,901,33"/>
 <area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="718,17,784,19,779,20,719,22"/>
 <area shape="rect" id="Node000008" href="$gps__nmea_8h.html#a456be6466eb8510b09df4d6996519647" title="Read until a certain character, placed here for proprietary includes." alt="" coords="784,83,914,110"/>
 <area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="700,31,737,43,808,76,802,76,735,48,700,36"/>
-<area shape="poly" id="edge9_Node000009_Node000008" title=" " alt="" coords="718,77,771,86,766,86,718,82"/>
+<area shape="poly" id="edge9_Node000009_Node000008" title=" " alt="" coords="718,77,771,86,766,87,718,82"/>
 <area shape="poly" id="edge11_Node000010_Node000008" title=" " alt="" coords="717,112,772,107,766,108,718,117"/>
 <area shape="poly" id="edge14_Node000012_Node000008" title=" " alt="" coords="708,210,734,198,785,160,824,123,829,121,788,164,737,203,710,215"/>
+<area shape="rect" id="Node000014" href="$gps__nmea_8c.html#ad95d61c989344c1b56e8b554b2bbcb5b" title="Check the checksum of the sentence in gps_nmea.msg_buf (without the &#39;$&#39;): it ends with &#39;&#39; and two hex..." alt="" coords="378,265,507,293"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="307,239,378,260,373,261,307,244"/>
+<area shape="rect" id="Node000015" href="$gps__nmea_8c.html#a7d5a551d259e5f21f46eee9db6f3590a" title="Calculate control sum of binary buffer." alt="" coords="591,265,708,293"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="507,277,578,279,573,279,508,282"/>
+<area shape="rect" id="Node000016" href="$gps__nmea_8c.html#ab055610a67886934b86875281cd49b20" title=" " alt="" coords="587,317,712,345"/>
+<area shape="poly" id="edge18_Node000014_Node000016" title=" " alt="" coords="501,291,579,313,574,313,501,296"/>
 </map>

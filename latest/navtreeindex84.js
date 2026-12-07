@@ -1,5 +1,7 @@
 var NAVTREEINDEX84 =
 {
+"holybro__kakute__f7_8h.html#a1102abe6725b0ff8c4c4a248dd46e976":[9,0,1,0,1,7,0,1,36],
+"holybro__kakute__f7_8h.html#a133a8bd30af31224040168c0edacb37d":[9,0,1,0,1,7,0,1,90],
 "holybro__kakute__f7_8h.html#a1365ea029b2ef8463ee8c0865b81749b":[9,0,1,0,1,7,0,1,22],
 "holybro__kakute__f7_8h.html#a158135e7a139f5c1dfa1c1cfc09c780b":[9,0,1,0,1,7,0,1,1],
 "holybro__kakute__f7_8h.html#a192437e223012d0a12e92c878e3c2877":[9,0,1,0,1,7,0,1,65],
@@ -247,7 +249,5 @@ var NAVTREEINDEX84 =
 "humid__dpicco_8c.html#aa5d92a1b06d3b655cc24cf681c8530a0":[9,0,1,0,6,44,15,3],
 "humid__dpicco_8c.html#ab64952001108c919639688798891aeb5":[9,0,1,0,6,44,15,5],
 "humid__dpicco_8c.html#ac6926cbcd5906d08ed738bdf698bfb01":[9,0,1,0,6,44,15,4],
-"humid__dpicco_8c_source.html":[9,0,1,0,6,44,15],
-"humid__dpicco_8h.html":[9,0,1,0,6,44,16],
-"humid__dpicco_8h.html#a21d3360f2dd2927961136f5a596a7c6f":[9,0,1,0,6,44,16,5]
+"humid__dpicco_8c_source.html":[9,0,1,0,6,44,15]
 };

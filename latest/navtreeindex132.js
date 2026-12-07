@@ -1,5 +1,7 @@
 var NAVTREEINDEX132 =
 {
+"module__eff_scheduling_falcon.html#functions__eff_scheduling_falcon":[1,91,1],
+"module__eff_scheduling_falcon.html#module_load_example__eff_scheduling_falcon":[1,91,0],
 "module__eff_scheduling_falcon.html#module_xml__eff_scheduling_falcon":[1,91,1,0],
 "module__eff_scheduling_generic.html":[1,92],
 "module__eff_scheduling_generic.html#functions__eff_scheduling_generic":[1,92,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX132 =
 "module__gps_ubx_ucenter.html#configuration__gps_ubx_ucenter":[1,173,1],
 "module__gps_ubx_ucenter.html#functions__gps_ubx_ucenter":[1,173,2],
 "module__gps_ubx_ucenter.html#module_load_example__gps_ubx_ucenter":[1,173,0],
-"module__gps_ubx_ucenter.html#module_xml__gps_ubx_ucenter":[1,173,2,0],
-"module__gps_udp.html":[1,174],
-"module__gps_udp.html#configuration__gps_udp":[1,174,1]
+"module__gps_ubx_ucenter.html#module_xml__gps_ubx_ucenter":[1,173,2,0]
 };

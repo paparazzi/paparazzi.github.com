@@ -1,5 +1,7 @@
 var NAVTREEINDEX197 =
 {
+"shell__arch_8c.html#a2f63715d4417957054da76e9d83340cf":[9,0,1,0,0,0,1,1,3,1],
+"shell__arch_8c.html#a33466362cf73cff51e1c6a7b8b3a1b12":[9,0,1,0,0,0,1,1,3,4],
 "shell__arch_8c.html#a478c47dc57833d570ee21412e97c11c0":[9,0,1,0,0,0,1,1,3,5],
 "shell__arch_8c.html#a61cf879e2e341903b7e751694e94b491":[9,0,1,0,0,0,1,1,3,2],
 "shell__arch_8c.html#ae96cb88b7db05439ce2524ce5c571002":[9,0,1,0,0,0,1,1,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX197 =
 "sim_2mcu__periph_2udp__arch_8c.html#ad7dd12c29ed509bae996e4df2683920e":[9,0,1,0,0,2,0,16,0,1],
 "sim_2mcu__periph_2udp__arch_8c.html#af68639bd0145e82a1dcbb69bedc19a6c":[9,0,1,0,0,2,0,16,3],
 "sim_2mcu__periph_2udp__arch_8c.html#structUdpArch":[9,0,1,0,0,1,0,18,1],
-"sim_2mcu__periph_2udp__arch_8c.html#structUdpArch":[9,0,1,0,0,2,0,16,1],
-"sim_2mcu__periph_2udp__arch_8c.html#structUdpAuto":[9,0,1,0,0,1,0,18,0],
-"sim_2mcu__periph_2udp__arch_8c.html#structUdpAuto":[9,0,1,0,0,2,0,16,0]
+"sim_2mcu__periph_2udp__arch_8c.html#structUdpArch":[9,0,1,0,0,2,0,16,1]
 };

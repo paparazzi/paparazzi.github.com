@@ -1,5 +1,7 @@
 var NAVTREEINDEX170 =
 {
+"paparazzi_messages.html#OPTIC_FLOW_EST":[2,0,163],
+"paparazzi_messages.html#PAYLOAD":[2,0,77],
 "paparazzi_messages.html#PAYLOAD_COMMAND":[2,1,46],
 "paparazzi_messages.html#PAYLOAD_FLOAT":[2,0,171],
 "paparazzi_messages.html#PERIODIC_TELEMETRY_ERR":[2,0,162],
@@ -247,7 +249,5 @@ var NAVTREEINDEX170 =
 "pca9685__i2c_8c.html#ac199a3d9e6345d931e56c9934559b761":[9,0,1,0,6,52,0,7],
 "pca9685__i2c_8c.html#ac2c276feacd1e89609506f46c82cf20d":[9,0,1,0,6,52,0,67],
 "pca9685__i2c_8c.html#ac54d0f74686306310ca0270f5c7d093d":[9,0,1,0,6,52,0,72],
-"pca9685__i2c_8c.html#ac612c5c4b72f37bcac43a3e6f02048a3":[9,0,1,0,6,52,0,56],
-"pca9685__i2c_8c.html#ac7733b91808e78d802b2590a4ffbfeac":[9,0,1,0,6,52,0,69],
-"pca9685__i2c_8c.html#ac88b8d9c4ae3e248e3ac8ee93f92251a":[9,0,1,0,6,52,0,77]
+"pca9685__i2c_8c.html#ac612c5c4b72f37bcac43a3e6f02048a3":[9,0,1,0,6,52,0,56]
 };

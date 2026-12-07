@@ -1,5 +1,7 @@
 var NAVTREEINDEX198 =
 {
+"sim_2mcu__periph_2udp__arch_8c.html#structUdpAuto":[9,0,1,0,0,1,0,18,0],
+"sim_2mcu__periph_2udp__arch_8c.html#structUdpAuto":[9,0,1,0,0,2,0,16,0],
 "sim_2mcu__periph_2udp__arch_8c_source.html":[9,0,1,0,0,2,0,16],
 "sim_2mcu__periph_2udp__arch_8h.html":[9,0,1,0,0,2,0,17],
 "sim_2mcu__periph_2udp__arch_8h.html#a4be35a8b5d4506ed8be6f018dcef46e4":[9,0,1,0,0,2,0,17,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX198 =
 "snake__gate__detection_8h.html#a90a0f78cf0f8818dab080e7730206fe7":[9,0,1,0,6,12,35,0,5],
 "snake__gate__detection_8h.html#aa1c88ef00b5577d170eeb4188e3511e6":[9,0,1,0,6,12,35,0,4],
 "snake__gate__detection_8h.html#aad7ca927df9bf665e0b7e563999cb448":[9,0,1,0,6,12,35,0,7],
-"snake__gate__detection_8h.html#aaea667ba25897bf3e74ae601112a5558":[9,0,1,0,6,12,35,0,6],
-"snake__gate__detection_8h.html#ab8c72cf9993935e358c258374c2a1857":[9,0,1,0,6,12,35,9],
-"snake__gate__detection_8h.html#ab91652886737bcd921e3293a9a953aef":[9,0,1,0,6,12,35,0,8]
+"snake__gate__detection_8h.html#aaea667ba25897bf3e74ae601112a5558":[9,0,1,0,6,12,35,0,6]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"gps__ubx__ucenter_8c.html#acfcac8bbd38cddc52c8eddeef319e145":[9,0,1,0,6,29,30,44],
+"gps__ubx__ucenter_8c.html#ad0bbbfc9dec7878b6f5e0eecc5707928":[9,0,1,0,6,29,30,19],
 "gps__ubx__ucenter_8c.html#ada3a15a43447b9a942c59c7488723b36":[9,0,1,0,6,29,30,72],
 "gps__ubx__ucenter_8c.html#ada44e94c8939b49533535f26af388379":[9,0,1,0,6,29,30,27],
 "gps__ubx__ucenter_8c.html#adcd39684a67ffe7bfcfaec9577ebf9d2":[9,0,1,0,6,29,30,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "group__ac__info.html#ga2696f46ef83417abc0528b1f4fdb1169":[6,2,47],
 "group__ac__info.html#ga274f9df7c231a1995397bad6e86a7c86":[6,2,34],
 "group__ac__info.html#ga283338bccf5d69a86446720c3b697f68":[6,2,19],
-"group__ac__info.html#ga28a0bba0ad958e6354e8f6474dd2e632":[6,2,29],
-"group__ac__info.html#ga29e4bb2f49637f576849131db325e377":[6,2,36],
-"group__ac__info.html#ga2a133fb9c4c130dc9702bdf2a9f9b56d":[6,2,7]
+"group__ac__info.html#ga28a0bba0ad958e6354e8f6474dd2e632":[6,2,29]
 };
