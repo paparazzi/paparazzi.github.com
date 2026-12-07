@@ -103,8 +103,16 @@ var onboard_modules =
     ] ],
     [ "actuators_md25 module", "module__actuators_md25.html", [
       [ "Example for airframe file", "module__actuators_md25.html#module_load_example__actuators_md25", null ],
-      [ "Module configuration options", "module__actuators_md25.html#configuration__actuators_md25", null ],
+      [ "Module configuration options", "module__actuators_md25.html#configuration__actuators_md25", [
+        [ "Configure Options", "module__actuators_md25.html#configure", null ]
+      ] ],
       [ "Module functions", "module__actuators_md25.html#functions__actuators_md25", [
+        [ "Event Functions", "module__actuators_md25.html#event_functions", null ],
+        [ "Periodic Functions", "module__actuators_md25.html#periodic_functions", null ]
+      ] ],
+      [ "Files", "module__actuators_md25.html#files", [
+        [ "Header Files", "module__actuators_md25.html#headers", null ],
+        [ "Source Files", "module__actuators_md25.html#sources", null ],
         [ "Raw actuators_md25.xml file:", "module__actuators_md25.html#module_xml__actuators_md25", null ]
       ] ]
     ] ],
@@ -688,9 +696,7 @@ var onboard_modules =
     ] ],
     [ "object_tracking module", "module__object_tracking.html", [
       [ "Example for airframe file", "module__object_tracking.html#module_load_example__object_tracking", null ],
-      [ "Module configuration options", "module__object_tracking.html#configuration__object_tracking", [
-        [ "Airframe file section", "module__object_tracking.html#af_section", null ]
-      ] ],
+      [ "Module configuration options", "module__object_tracking.html#configuration__object_tracking", null ],
       [ "Module functions", "module__object_tracking.html#functions__object_tracking", [
         [ "Raw object_tracking.xml file:", "module__object_tracking.html#module_xml__object_tracking", null ]
       ] ]
@@ -1361,12 +1367,12 @@ var onboard_modules =
       [ "Example for airframe file", "module__imu_aspirin_v1_5.html#module_load_example__imu_aspirin_v1_5", null ]
     ] ],
     [ "imu_aspirin_v2.1 module", "module__imu_aspirin_v2_1.html", [
-      [ "Example for airframe file", "module__imu_aspirin_v2_1.html#module_load_example__imu_aspirin_v2_1", [
-        [ ".1 Raw imu_aspirin_v2.1.xml file:", "module__imu_aspirin_v2_1.html#module_xml__imu_aspirin_v2", null ]
-      ] ]
+      [ "Example for airframe file", "module__imu_aspirin_v2_1.html#module_load_example__imu_aspirin_v2_1", null ]
     ] ],
     [ "imu_aspirin_v2.2 module", "module__imu_aspirin_v2_2.html", [
-      [ "Example for airframe file", "module__imu_aspirin_v2_2.html#module_load_example__imu_aspirin_v2_2", null ]
+      [ "Example for airframe file", "module__imu_aspirin_v2_2.html#module_load_example__imu_aspirin_v2_2", [
+        [ ".2 Raw imu_aspirin_v2.2.xml file:", "module__imu_aspirin_v2_2.html#module_xml__imu_aspirin_v2", null ]
+      ] ]
     ] ],
     [ "imu_aspirin_v2_common module", "module__imu_aspirin_v2_common.html", [
       [ "Example for airframe file", "module__imu_aspirin_v2_common.html#module_load_example__imu_aspirin_v2_common", null ],
@@ -1501,7 +1507,9 @@ var onboard_modules =
     ] ],
     [ "imu_px4fmu_v1.7 module", "module__imu_px4fmu_v1_7.html", [
       [ "Example for airframe file", "module__imu_px4fmu_v1_7.html#module_load_example__imu_px4fmu_v1_7", null ],
-      [ "Module configuration options", "module__imu_px4fmu_v1_7.html#configuration__imu_px4fmu_v1_7", null ],
+      [ "Module configuration options", "module__imu_px4fmu_v1_7.html#configuration__imu_px4fmu_v1_7", [
+        [ "Define Options", "module__imu_px4fmu_v1_7.html#define", null ]
+      ] ],
       [ "Module functions", "module__imu_px4fmu_v1_7.html#functions__imu_px4fmu_v1_7", [
         [ ".7 Raw imu_px4fmu_v1.7.xml file:", "module__imu_px4fmu_v1_7.html#module_xml__imu_px4fmu_v1", null ]
       ] ]
@@ -1815,12 +1823,6 @@ var onboard_modules =
     [ "can module", "module__can.html", [
       [ "Example for airframe file", "module__can.html#module_load_example__can", null ],
       [ "Module configuration options", "module__can.html#configuration__can", [
-        [ "Configure Options", "module__can.html#configure", null ],
-        [ "Define Options", "module__can.html#define", null ]
-      ] ],
-      [ "Files", "module__can.html#files", [
-        [ "Header Files", "module__can.html#headers", null ],
-        [ "Source Files", "module__can.html#sources", null ],
         [ "Raw can.xml file:", "module__can.html#module_xml__can", null ]
       ] ]
     ] ],
@@ -3256,7 +3258,6 @@ var onboard_modules =
       [ "Example for airframe file", "module__glide_wing_lock.html#module_load_example__glide_wing_lock", null ],
       [ "Module configuration options", "module__glide_wing_lock.html#configuration__glide_wing_lock", null ],
       [ "Module functions", "module__glide_wing_lock.html#functions__glide_wing_lock", [
-        [ "Event Functions", "module__glide_wing_lock.html#event_functions", null ],
         [ "Raw glide_wing_lock.xml file:", "module__glide_wing_lock.html#module_xml__glide_wing_lock", null ]
       ] ]
     ] ],
@@ -3377,8 +3378,11 @@ var onboard_modules =
     ] ],
     [ "parachute module", "module__parachute.html", [
       [ "Example for airframe file", "module__parachute.html#module_load_example__parachute", null ],
-      [ "Module configuration options", "module__parachute.html#configuration__parachute", null ],
+      [ "Module configuration options", "module__parachute.html#configuration__parachute", [
+        [ "Airframe file section", "module__parachute.html#af_section", null ]
+      ] ],
       [ "Module functions", "module__parachute.html#functions__parachute", [
+        [ "Init Functions", "module__parachute.html#init_functions", null ],
         [ "Raw parachute.xml file:", "module__parachute.html#module_xml__parachute", null ]
       ] ]
     ] ],
@@ -3465,8 +3469,6 @@ var onboard_modules =
       [ "Example for airframe file", "module__time_countdown.html#module_load_example__time_countdown", null ],
       [ "Module configuration options", "module__time_countdown.html#configuration__time_countdown", null ],
       [ "Module functions", "module__time_countdown.html#functions__time_countdown", [
-        [ "Init Functions", "module__time_countdown.html#init_functions", null ],
-        [ "Periodic Functions", "module__time_countdown.html#periodic_functions", null ],
         [ "Raw time_countdown.xml file:", "module__time_countdown.html#module_xml__time_countdown", null ]
       ] ]
     ] ],
