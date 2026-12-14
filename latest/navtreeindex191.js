@@ -1,8 +1,5 @@
 var NAVTREEINDEX191 =
 {
-"rotorcraft_2navigation_8h.html#a1886ff619a5c03dc6c54729f301fa62e":[9,0,1,0,3,1,21,77],
-"rotorcraft_2navigation_8h.html#a18caecce5b2e553ae943492383483f80":[9,0,1,0,3,1,21,74],
-"rotorcraft_2navigation_8h.html#a1a75c90b1e5cef01ae9b2ddf15886232":[9,0,1,0,3,1,21,0,22],
 "rotorcraft_2navigation_8h.html#a1b58af4e8c7d8f13f39c63a25570ccd6":[9,0,1,0,3,1,21,43],
 "rotorcraft_2navigation_8h.html#a206d573ce2ca1d37d70cbe4febdd99b3":[9,0,1,0,3,1,21,80],
 "rotorcraft_2navigation_8h.html#a22da387f3c2a55e610a3b73fecd7c29e":[9,0,1,0,3,1,21,18],
@@ -249,5 +246,8 @@ var NAVTREEINDEX191 =
 "rotwing__state_8h.html#ae046087f644a3e732de4bd9a920dd5d5":[9,0,1,0,6,61,1,7],
 "rotwing__state_8h.html#ae078da8e946677dc95eb1339de4967a8":[9,0,1,0,6,61,1,5],
 "rotwing__state_8h.html#ae1f91e813cdc0fd4e4c491e3d166b687":[9,0,1,0,6,61,1,6],
-"rotwing__state_8h.html#ae1f91e813cdc0fd4e4c491e3d166b687a42093eb92562371445e2f83242c49d95":[9,0,1,0,6,61,1,6,4]
+"rotwing__state_8h.html#ae1f91e813cdc0fd4e4c491e3d166b687a42093eb92562371445e2f83242c49d95":[9,0,1,0,6,61,1,6,4],
+"rotwing__state_8h.html#ae1f91e813cdc0fd4e4c491e3d166b687acbdc3aa235d3f566b420db28b3d0a959":[9,0,1,0,6,61,1,6,1],
+"rotwing__state_8h.html#ae1f91e813cdc0fd4e4c491e3d166b687ad6c622dd4ecf1dcdf2e16d0bcfcb54c3":[9,0,1,0,6,61,1,6,2],
+"rotwing__state_8h.html#ae1f91e813cdc0fd4e4c491e3d166b687af0ff99cfb65510a0ae85c4b204a86763":[9,0,1,0,6,61,1,6,0]
 };

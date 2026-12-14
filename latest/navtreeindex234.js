@@ -1,8 +1,5 @@
 var NAVTREEINDEX234 =
 {
-"xsens700_8h.html#structXsens":[9,0,1,0,6,37,56,1],
-"xsens700_8h.html#structXsensTime":[9,0,1,0,6,37,54,0],
-"xsens700_8h.html#structXsensTime":[9,0,1,0,6,37,56,0],
 "xsens700_8h_source.html":[9,0,1,0,6,37,56],
 "xsens_8c.html":[9,0,1,0,6,37,53],
 "xsens_8c.html#a05acf815522ac351803010e46bdd0630":[9,0,1,0,6,37,53,13],

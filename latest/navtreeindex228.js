@@ -1,8 +1,5 @@
 var NAVTREEINDEX228 =
 {
-"usb__serial_8h.html#a15c895e4456578b3ca2818c1e17c832a":[9,0,1,0,5,22,6],
-"usb__serial_8h.html#a184633f63ad351d8e70857d9e5ba4a3e":[9,0,1,0,5,22,7],
-"usb__serial_8h.html#a19a213d00cf249a4d4d60dbf1a9907d3":[9,0,1,0,5,22,10],
 "usb__serial_8h.html#a232e0a48a72bd60ce99340a53e6649ca":[9,0,1,0,5,22,0,4],
 "usb__serial_8h.html#a284d5c98bc74fad4e34a70b16963f811":[9,0,1,0,5,22,12],
 "usb__serial_8h.html#a4cfafe558a6e594ce0638634e7cec7db":[9,0,1,0,5,22,4],
@@ -249,5 +246,8 @@ var NAVTREEINDEX228 =
 "vf__float_8h_source.html":[9,0,1,0,6,37,51],
 "video__cam__ctrl_8c.html":[9,0,1,0,6,19,24],
 "video__cam__ctrl_8c.html#a310b6b4208930b49883ed0abccce0e87":[9,0,1,0,6,19,24,2],
-"video__cam__ctrl_8c.html#a833f16388be36136f5d7d173200d5e95":[9,0,1,0,6,19,24,0]
+"video__cam__ctrl_8c.html#a833f16388be36136f5d7d173200d5e95":[9,0,1,0,6,19,24,0],
+"video__cam__ctrl_8c.html#ad98a8a746444240334dd83a35c6cde80":[9,0,1,0,6,19,24,1],
+"video__cam__ctrl_8c_source.html":[9,0,1,0,6,19,24],
+"video__cam__ctrl_8h.html":[9,0,1,0,6,19,25]
 };

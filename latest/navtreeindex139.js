@@ -1,8 +1,5 @@
 var NAVTREEINDEX139 =
 {
-"module__wind_estimation_quadrotor.html#functions__wind_estimation_quadrotor":[1,307,2],
-"module__wind_estimation_quadrotor.html#module_load_example__wind_estimation_quadrotor":[1,307,0],
-"module__wind_estimation_quadrotor.html#module_xml__wind_estimation_quadrotor":[1,307,2,0],
 "module__wind_estimator.html":[1,308],
 "module__wind_estimator.html#functions__wind_estimator":[1,308,1],
 "module__wind_estimator.html#module_load_example__wind_estimator":[1,308,0],
@@ -249,5 +246,8 @@ var NAVTREEINDEX139 =
 "modules_2ins_2ins__arduimu_8c.html#aac18cc3d324b605dd90d56321d413455":[9,0,1,0,6,37,12,18],
 "modules_2ins_2ins__arduimu_8c.html#aaee9ddbcf2cef114764f3b37cda3cf38":[9,0,1,0,6,37,12,2],
 "modules_2ins_2ins__arduimu_8c.html#abe0462b4909223132122a278dc640329":[9,0,1,0,6,37,12,9],
-"modules_2ins_2ins__arduimu_8c.html#ac5803b6353ae28ae52ab9284d222d8d5":[9,0,1,0,6,37,12,14]
+"modules_2ins_2ins__arduimu_8c.html#ac5803b6353ae28ae52ab9284d222d8d5":[9,0,1,0,6,37,12,14],
+"modules_2ins_2ins__arduimu_8c.html#acf3d10cd62cbe0aa339544370506c7f4":[9,0,1,0,6,37,12,8],
+"modules_2ins_2ins__arduimu_8c.html#ad14a8d61af1149c06d36d19a4d6a9c12":[9,0,1,0,6,37,12,1],
+"modules_2ins_2ins__arduimu_8c.html#ae31b9398d0a602349add7dff0b46e32e":[9,0,1,0,6,37,12,6]
 };

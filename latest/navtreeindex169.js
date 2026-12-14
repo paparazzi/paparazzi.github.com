@@ -1,8 +1,5 @@
 var NAVTREEINDEX169 =
 {
-"pano__unwrap_8c.html#a8211df47f3da92f7ac1c794b961c2058":[9,0,1,0,6,51,0,7],
-"pano__unwrap_8c.html#a830da9bbb44ec93a5e027d51bfd3e2ad":[9,0,1,0,6,51,0,22],
-"pano__unwrap_8c.html#a8dfc9f820dd405b4c3026b19ac1f0ef2":[9,0,1,0,6,51,0,15],
 "pano__unwrap_8c.html#a9e46ddee0e821f8e4cd1d893f5c2b0ce":[9,0,1,0,6,51,0,32],
 "pano__unwrap_8c.html#aa648e775c1e342ecb731d18c28d26c73":[9,0,1,0,6,51,0,9],
 "pano__unwrap_8c.html#aa8b96fca0896104feceee1594ba73289":[9,0,1,0,6,51,0,11],
@@ -249,5 +246,8 @@ var NAVTREEINDEX169 =
 "paparazzi_messages.html#NEW_AIRCRAFT":[2,2,0],
 "paparazzi_messages.html#NEXT_MISSION":[2,1,27],
 "paparazzi_messages.html#NPS_GYRO_BIAS":[2,0,176],
-"paparazzi_messages.html#NPS_POS_LLH":[2,0,172]
+"paparazzi_messages.html#NPS_POS_LLH":[2,0,172],
+"paparazzi_messages.html#NPS_RATE_ATTITUDE":[2,0,175],
+"paparazzi_messages.html#NPS_SENSORS_SCALED":[2,0,138],
+"paparazzi_messages.html#NPS_SPEED_POS":[2,0,174]
 };

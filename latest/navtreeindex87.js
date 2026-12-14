@@ -1,8 +1,5 @@
 var NAVTREEINDEX87 =
 {
-"image_8h.html#a74a32006a620503a7ca62e5b2a86abd1":[9,0,1,0,6,12,1,3,8,28],
-"image_8h.html#a74fb58c952beb85277ebce7a74e6c9f7":[9,0,1,0,6,12,1,3,8,5,3],
-"image_8h.html#a7778908dd0a40a33f1fe20080d49f99c":[9,0,1,0,6,12,1,3,8,30],
 "image_8h.html#a80f418915de01685d364a9ce7038eae7":[9,0,1,0,6,12,1,3,8,1,3],
 "image_8h.html#a8bcdc857e2b3c08194113808ca2af345":[9,0,1,0,6,12,1,3,8,0,4],
 "image_8h.html#a946e57aea5ff8c79adee46cb2c72dd80":[9,0,1,0,6,12,1,3,8,13],
@@ -249,5 +246,8 @@ var NAVTREEINDEX87 =
 "imu__aspirin__2__spi_8c.html#a2bd978d7cced1a6ac2c30b1cea574917":[9,0,1,0,6,36,6,1],
 "imu__aspirin__2__spi_8c.html#a311d873b12127e6c97d4915fbb491c78":[9,0,1,0,6,36,6,0],
 "imu__aspirin__2__spi_8c.html#a37f4036eb3a74b5ecfdb8ecfb08bd82c":[9,0,1,0,6,36,6,7],
-"imu__aspirin__2__spi_8c.html#a38d2652d2dc20c0dccb14c60e15fbebc":[9,0,1,0,6,36,6,19]
+"imu__aspirin__2__spi_8c.html#a38d2652d2dc20c0dccb14c60e15fbebc":[9,0,1,0,6,36,6,19],
+"imu__aspirin__2__spi_8c.html#a39cf7c1941c077d34a6606ac27f8e804":[9,0,1,0,6,36,6,5],
+"imu__aspirin__2__spi_8c.html#a3c56a9582419d8793d126fee919e97de":[9,0,1,0,6,36,6,6],
+"imu__aspirin__2__spi_8c.html#a7223761de0cabf70ad3961ac1764d621":[9,0,1,0,6,36,6,18]
 };

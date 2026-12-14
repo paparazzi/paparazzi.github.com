@@ -1,8 +1,5 @@
 var NAVTREEINDEX127 =
 {
-"mcuconf__h7_8h.html#a80da013c10db3a737cd8e05bfee694b7":[9,0,1,0,0,0,11,168],
-"mcuconf__h7_8h.html#a82292d66a44fde79e42fa1415e8970d8":[9,0,1,0,0,0,11,126],
-"mcuconf__h7_8h.html#a82f843d7cc191d089060ce8c9cf2a36b":[9,0,1,0,0,0,11,123],
 "mcuconf__h7_8h.html#a8307c6c43bf456405efe19e5908d5a25":[9,0,1,0,0,0,11,275],
 "mcuconf__h7_8h.html#a836b06331ed123d7742dd7aba7db02fd":[9,0,1,0,0,0,11,153],
 "mcuconf__h7_8h.html#a84197e5ed8ac37628137ae10b1e55a80":[9,0,1,0,0,0,11,64],
@@ -249,5 +246,8 @@ var NAVTREEINDEX127 =
 "meteo__stick_8c.html#a44fbda9e381c4ee6cc86d1fb914c7d6b":[9,0,1,0,6,44,37,21],
 "meteo__stick_8c.html#a45a1630fe3450253efeca588d2a271b3":[9,0,1,0,6,44,37,2],
 "meteo__stick_8c.html#a4e7f4148f67d50997efb2349984e3a61":[9,0,1,0,6,44,37,7],
-"meteo__stick_8c.html#a62b03a019029bd92128494bea2b7c4d9":[9,0,1,0,6,44,37,15]
+"meteo__stick_8c.html#a62b03a019029bd92128494bea2b7c4d9":[9,0,1,0,6,44,37,15],
+"meteo__stick_8c.html#a691b609a40be0367a7314fa72694726a":[9,0,1,0,6,44,37,14],
+"meteo__stick_8c.html#a6cbdc6734705855fe3654fe595c0b30d":[9,0,1,0,6,44,37,8],
+"meteo__stick_8c.html#a718f042907e206d918d2f5bf448dc3ff":[9,0,1,0,6,44,37,3]
 };

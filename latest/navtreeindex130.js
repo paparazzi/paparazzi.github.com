@@ -1,8 +1,5 @@
 var NAVTREEINDEX130 =
 {
-"module__ahrs_float_invariant.html#functions__ahrs_float_invariant":[1,29,2],
-"module__ahrs_float_invariant.html#module_load_example__ahrs_float_invariant":[1,29,0],
-"module__ahrs_float_invariant.html#module_xml__ahrs_float_invariant":[1,29,2,0],
 "module__ahrs_float_mlkf.html":[1,30],
 "module__ahrs_float_mlkf.html#configuration__ahrs_float_mlkf":[1,30,1],
 "module__ahrs_float_mlkf.html#module_load_example__ahrs_float_mlkf":[1,30,0],
@@ -249,5 +246,8 @@ var NAVTREEINDEX130 =
 "module__buzzer_tunes.html#module_load_example__buzzer_tunes":[1,480,0],
 "module__buzzer_tunes.html#module_xml__buzzer_tunes":[1,480,2,0],
 "module__cam_gimbal.html":[1,46],
-"module__cam_gimbal.html#functions__cam_gimbal":[1,46,1]
+"module__cam_gimbal.html#functions__cam_gimbal":[1,46,1],
+"module__cam_gimbal.html#module_load_example__cam_gimbal":[1,46,0],
+"module__cam_gimbal.html#module_xml__cam_gimbal":[1,46,1,0],
+"module__can.html":[1,275]
 };

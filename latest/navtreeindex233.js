@@ -1,8 +1,5 @@
 var NAVTREEINDEX233 =
 {
-"wind__estimation__quadrotor_8c.html#a0281d0365f19af9978073f12d48cd049":[9,0,1,0,6,44,51,11],
-"wind__estimation__quadrotor_8c.html#a12628282e6072bb4bae58d9ba1363053":[9,0,1,0,6,44,51,23],
-"wind__estimation__quadrotor_8c.html#a15f51b61543a3bf63e3d33ce21d5cb36":[9,0,1,0,6,44,51,24],
 "wind__estimation__quadrotor_8c.html#a1a51ee96e2d65f6f7986aba14209781c":[9,0,1,0,6,44,51,17],
 "wind__estimation__quadrotor_8c.html#a20c68042d8e46c485c52c129ef7543d0":[9,0,1,0,6,44,51,21],
 "wind__estimation__quadrotor_8c.html#a27a8b2124df6710add8b1451fa004457":[9,0,1,0,6,44,51,22],
@@ -249,5 +246,8 @@ var NAVTREEINDEX233 =
 "xsens700_8h.html#af2210367217941d33d316d53ef31fb2f":[9,0,1,0,6,37,56,1,11],
 "xsens700_8h.html#af6524b6c15cf5ae3354648d281847f53":[9,0,1,0,6,37,54,1,8],
 "xsens700_8h.html#af6524b6c15cf5ae3354648d281847f53":[9,0,1,0,6,37,56,1,8],
-"xsens700_8h.html#structXsens":[9,0,1,0,6,37,54,1]
+"xsens700_8h.html#structXsens":[9,0,1,0,6,37,54,1],
+"xsens700_8h.html#structXsens":[9,0,1,0,6,37,56,1],
+"xsens700_8h.html#structXsensTime":[9,0,1,0,6,37,54,0],
+"xsens700_8h.html#structXsensTime":[9,0,1,0,6,37,56,0]
 };

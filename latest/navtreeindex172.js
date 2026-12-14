@@ -1,8 +1,5 @@
 var NAVTREEINDEX172 =
 {
-"pfc__actuators_8c.html#a89b2aa0cd059d517953b75926d6a209fa12ce528b1f6a1aed9cf5e110951619bf":[9,0,1,0,6,10,2,6,0],
-"pfc__actuators_8c.html#a89b2aa0cd059d517953b75926d6a209fa6a997272594618d4719b904eed60d9f3":[9,0,1,0,6,10,2,6,2],
-"pfc__actuators_8c.html#a89b2aa0cd059d517953b75926d6a209fad66d91a3678ce6eb1526ce2ee73b57d4":[9,0,1,0,6,10,2,6,1],
 "pfc__actuators_8c.html#a8f9aefca464ecfa41a80f33873e73cfe":[9,0,1,0,6,10,2,10],
 "pfc__actuators_8c.html#a962fff75939af767b589176e9c29ae2c":[9,0,1,0,6,10,2,0,5],
 "pfc__actuators_8c.html#a97de5926f0cb41a22764516df6ac7b61":[9,0,1,0,6,10,2,5],
@@ -249,5 +246,8 @@ var NAVTREEINDEX172 =
 "power__uavcan_8c.html#ae43c9710b0104b5aa76337852526459c":[9,0,1,0,6,65,78,0,1],
 "power__uavcan_8c.html#af50ec8985fd575dcb1dec28a30c886ec":[9,0,1,0,6,65,78,13],
 "power__uavcan_8c.html#af8c53a54939d3724e3545b39ef8681b7":[9,0,1,0,6,65,78,1,1],
-"power__uavcan_8c.html#structbattery__info":[9,0,1,0,6,65,78,0]
+"power__uavcan_8c.html#structbattery__info":[9,0,1,0,6,65,78,0],
+"power__uavcan_8c.html#structcircuit__status":[9,0,1,0,6,65,78,1],
+"power__uavcan_8c.html#structuavcan__circuit__battery__t":[9,0,1,0,6,65,78,2],
+"power__uavcan_8c_source.html":[9,0,1,0,6,65,78]
 };
