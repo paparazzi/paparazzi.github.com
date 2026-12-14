@@ -1,6 +1,5 @@
 var NAVTREEINDEX136 =
 {
-"module__nav_skid_landing.html#configuration__nav_skid_landing":[1,347,1],
 "module__nav_skid_landing.html#module_load_example__nav_skid_landing":[1,347,0],
 "module__nav_skid_landing.html#module_xml__nav_skid_landing":[1,347,1,0],
 "module__nav_smooth.html":[1,348],
@@ -61,6 +60,7 @@ var NAVTREEINDEX136 =
 "module__nps_hitl_sensors.html#module_load_example__nps_hitl_sensors":[1,429,0],
 "module__nps_hitl_sensors.html#module_xml__nps_hitl_sensors":[1,429,0,0],
 "module__object_tracking.html":[1,101],
+"module__object_tracking.html#af_section":[1,101,1,0],
 "module__object_tracking.html#configuration__object_tracking":[1,101,1],
 "module__object_tracking.html#functions__object_tracking":[1,101,2],
 "module__object_tracking.html#module_load_example__object_tracking":[1,101,0],
@@ -131,12 +131,10 @@ var NAVTREEINDEX136 =
 "module__pano_unwrap.html#module_load_example__pano_unwrap":[1,513,0],
 "module__pano_unwrap.html#module_xml__pano_unwrap":[1,513,2,0],
 "module__parachute.html":[1,514],
-"module__parachute.html#af_section":[1,514,1,0],
 "module__parachute.html#configuration__parachute":[1,514,1],
 "module__parachute.html#functions__parachute":[1,514,2],
-"module__parachute.html#init_functions":[1,514,2,0],
 "module__parachute.html#module_load_example__parachute":[1,514,0],
-"module__parachute.html#module_xml__parachute":[1,514,2,1],
+"module__parachute.html#module_xml__parachute":[1,514,2,0],
 "module__pca9685.html":[1,515],
 "module__pca9685.html#functions__pca9685":[1,515,1],
 "module__pca9685.html#module_load_example__pca9685":[1,515,0],
@@ -249,5 +247,7 @@ var NAVTREEINDEX136 =
 "module__radio_control_sbus.html#configuration__radio_control_sbus":[1,377,1],
 "module__radio_control_sbus.html#functions__radio_control_sbus":[1,377,2],
 "module__radio_control_sbus.html#module_load_example__radio_control_sbus":[1,377,0],
-"module__radio_control_sbus.html#module_xml__radio_control_sbus":[1,377,2,0]
+"module__radio_control_sbus.html#module_xml__radio_control_sbus":[1,377,2,0],
+"module__radio_control_sbus_dual.html":[1,378],
+"module__radio_control_sbus_dual.html#configuration__radio_control_sbus_dual":[1,378,1]
 };
