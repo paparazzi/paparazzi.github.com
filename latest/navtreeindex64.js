@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"globals_func_v.html":[9,1,1,22],
 "globals_func_w.html":[9,1,1,23],
 "globals_func_x.html":[9,1,1,24],
 "globals_func_y.html":[9,1,1,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "gps_8h.html#a3081afe8b82d023c748c40dfc49ff2f7":[9,0,1,0,6,29,2,25],
 "gps_8h.html#a3665e85487519aef462c0c44cb8e3b40":[9,0,1,0,6,29,2,1,2],
 "gps_8h.html#a36bdae78da6e3c513f7a5aec65ae6416":[9,0,1,0,6,29,2,2,2],
-"gps_8h.html#a397c5f9c39e3335eb3b77927925841ec":[9,0,1,0,6,29,2,26],
-"gps_8h.html#a43f1fa070e4a5ab9c05f5e8d34eaa4fd":[9,0,1,0,6,29,2,24]
+"gps_8h.html#a397c5f9c39e3335eb3b77927925841ec":[9,0,1,0,6,29,2,26]
 };

@@ -26,8 +26,9 @@ var NAVTREEINDEX34 =
 "chibios_2modules_2core_2rtos__mon__arch_8c.html#structrtos__mon__cpu__window":[9,0,1,0,0,0,1,1,1,0],
 "chibios_2modules_2core_2rtos__mon__arch_8c_source.html":[9,0,1,0,0,0,1,1,1],
 "chibios_2modules_2core_2settings__arch_8c.html":[9,0,1,0,0,0,1,1,2],
-"chibios_2modules_2core_2settings__arch_8c.html#a069b2bcf8fcf2d115466efa163c7583e":[9,0,1,0,0,0,1,1,2,1],
-"chibios_2modules_2core_2settings__arch_8c.html#a6d60026540670a5fc2ac03dee06c791e":[9,0,1,0,0,0,1,1,2,0],
+"chibios_2modules_2core_2settings__arch_8c.html#a069b2bcf8fcf2d115466efa163c7583e":[9,0,1,0,0,0,1,1,2,2],
+"chibios_2modules_2core_2settings__arch_8c.html#a6d60026540670a5fc2ac03dee06c791e":[9,0,1,0,0,0,1,1,2,1],
+"chibios_2modules_2core_2settings__arch_8c.html#a96bbf08af032ab9c1e7c15c66eb2d513":[9,0,1,0,0,0,1,1,2,0],
 "chibios_2modules_2core_2settings__arch_8c_source.html":[9,0,1,0,0,0,1,1,2],
 "chibios_2modules_2core_2threads__arch_8c.html":[9,0,1,0,0,0,1,1,5],
 "chibios_2modules_2core_2threads__arch_8c.html#a19f57a363b1619fd28f004861975cb59":[9,0,1,0,0,0,1,1,5,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "chimera_2chibios_2v1_80_2board_8h.html#a54b1b8b62ad4d56d1e2b192c04381f2f":[9,0,1,0,1,3,0,0,0,248],
 "chimera_2chibios_2v1_80_2board_8h.html#a54d1a960b26a142dba05d5cd54902c4f":[9,0,1,0,1,3,0,0,0,403],
 "chimera_2chibios_2v1_80_2board_8h.html#a54e67429590d7e68241f7329fea7a0cd":[9,0,1,0,1,3,0,0,0,266],
-"chimera_2chibios_2v1_80_2board_8h.html#a54f53a9492509a75ec599eee5dd7bd7a":[9,0,1,0,1,3,0,0,0,244],
-"chimera_2chibios_2v1_80_2board_8h.html#a54fc240187d9ad4ab5f7e900c049fdf7":[9,0,1,0,1,3,0,0,0,397]
+"chimera_2chibios_2v1_80_2board_8h.html#a54f53a9492509a75ec599eee5dd7bd7a":[9,0,1,0,1,3,0,0,0,244]
 };

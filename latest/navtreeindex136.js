@@ -1,5 +1,6 @@
 var NAVTREEINDEX136 =
 {
+"module__nav_shakestart.html#module_xml__nav_shakestart":[1,346,1,0],
 "module__nav_skid_landing.html":[1,347],
 "module__nav_skid_landing.html#configuration__nav_skid_landing":[1,347,1],
 "module__nav_skid_landing.html#module_load_example__nav_skid_landing":[1,347,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX136 =
 "module__radio_control_sbus.html":[1,377],
 "module__radio_control_sbus.html#configuration__radio_control_sbus":[1,377,1],
 "module__radio_control_sbus.html#functions__radio_control_sbus":[1,377,2],
-"module__radio_control_sbus.html#module_load_example__radio_control_sbus":[1,377,0],
-"module__radio_control_sbus.html#module_xml__radio_control_sbus":[1,377,2,0]
+"module__radio_control_sbus.html#module_load_example__radio_control_sbus":[1,377,0]
 };

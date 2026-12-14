@@ -1,5 +1,6 @@
 var NAVTREEINDEX129 =
 {
+"mission__common_8h.html#a510760f3d21dc907aadb9ea842773e6a":[9,0,1,0,6,45,5,2,1],
 "mission__common_8h.html#a579c34ab3dadc6a01eeb6851772a0051":[9,0,1,0,6,45,5,5,0],
 "mission__common_8h.html#a64f46ea1c53b7a5677d078814b7b4752":[9,0,1,0,6,45,5,17],
 "mission__common_8h.html#a64f46ea1c53b7a5677d078814b7b4752a2cd3753f9cd84674fcd6e205618dcce9":[9,0,1,0,6,45,5,17,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX129 =
 "module__ahrs_float_invariant.html":[1,29],
 "module__ahrs_float_invariant.html#configuration__ahrs_float_invariant":[1,29,1],
 "module__ahrs_float_invariant.html#functions__ahrs_float_invariant":[1,29,2],
-"module__ahrs_float_invariant.html#module_load_example__ahrs_float_invariant":[1,29,0],
-"module__ahrs_float_invariant.html#module_xml__ahrs_float_invariant":[1,29,2,0]
+"module__ahrs_float_invariant.html#module_load_example__ahrs_float_invariant":[1,29,0]
 };

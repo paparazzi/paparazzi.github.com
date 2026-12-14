@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"gps__nmea__send_8h.html#structgps__nmea__send__msg__t":[9,0,1,0,6,29,13,0],
 "gps__nmea__send_8h_source.html":[9,0,1,0,6,29,13],
 "gps__piksi_8c.html":[9,0,1,0,6,29,14],
 "gps__piksi_8c.html#a0d069b34ba061322d213039fcd99a669":[9,0,1,0,6,29,14,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "gps__skytraq_8h.html#ac1bd9d7f19aed868e8f05341c6fd0676a479053d4be1765ed1cd9a8384d2f48df":[9,0,1,0,6,29,23,5,2],
 "gps__skytraq_8h.html#ac1bd9d7f19aed868e8f05341c6fd0676a89e4721177166577261efb715f9ef506":[9,0,1,0,6,29,23,5,3],
 "gps__skytraq_8h.html#ac1bd9d7f19aed868e8f05341c6fd0676abb783b4476f28a739f018ff71792b046":[9,0,1,0,6,29,23,5,1],
-"gps__skytraq_8h.html#ac1bd9d7f19aed868e8f05341c6fd0676ad1ea9856918ec7f411ee0c8e4dc947fa":[9,0,1,0,6,29,23,5,4],
-"gps__skytraq_8h.html#ada32e6bdf968ea13294278923764ed3b":[9,0,1,0,6,29,23,8]
+"gps__skytraq_8h.html#ac1bd9d7f19aed868e8f05341c6fd0676ad1ea9856918ec7f411ee0c8e4dc947fa":[9,0,1,0,6,29,23,5,4]
 };

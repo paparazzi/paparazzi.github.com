@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"halconf_8h.html":[9,0,1,0,0,0,6],
 "halconf_8h_source.html":[9,0,1,0,0,0,6],
 "hf__float_8c.html":[9,0,1,0,6,37,2],
 "hf__float_8c.html#a02893cc16448cb0a24286ea22c27163a":[9,0,1,0,6,37,2,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "holybro_2kakute__f7_2board_8h.html#a0dae655e00097db2f5737cef9f1fe1e6":[9,0,1,0,1,7,0,0,332],
 "holybro_2kakute__f7_2board_8h.html#a0dc451bda5062cde685b36075f3954d6":[9,0,1,0,1,7,0,0,96],
 "holybro_2kakute__f7_2board_8h.html#a0e2f3f9186e6e9f4e2fbc19d93b2ed58":[9,0,1,0,1,7,0,0,82],
-"holybro_2kakute__f7_2board_8h.html#a0ea72811af3c3964000de07b6b092def":[9,0,1,0,1,7,0,0,285],
-"holybro_2kakute__f7_2board_8h.html#a0f5d50c45d8d3cc39e6e54ae99061fd4":[9,0,1,0,1,7,0,0,168]
+"holybro_2kakute__f7_2board_8h.html#a0ea72811af3c3964000de07b6b092def":[9,0,1,0,1,7,0,0,285]
 };

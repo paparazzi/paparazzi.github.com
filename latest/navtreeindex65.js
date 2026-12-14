@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"gps_8h.html#a43f1fa070e4a5ab9c05f5e8d34eaa4fd":[9,0,1,0,6,29,2,24],
 "gps_8h.html#a44ba829d5293a0bdac16d9a92a93c47f":[9,0,1,0,6,29,2,21],
 "gps_8h.html#a4531ee774c9d527018070ea34331b6ca":[9,0,1,0,6,29,2,22],
 "gps_8h.html#a45a257f1d4283019da07e927683e70a1":[9,0,1,0,6,29,2,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "gps__nmea__send_8h.html#abdcca4b3df946040c6537caf1c55d404":[9,0,1,0,6,29,13,0,3],
 "gps__nmea__send_8h.html#ae6624f9940833d3cc8c721c19d18aaa0":[9,0,1,0,6,29,13,0,5],
 "gps__nmea__send_8h.html#afd0e78a5c8b41c97c7ea228247ab3749":[9,0,1,0,6,29,13,3],
-"gps__nmea__send_8h.html#structGps__Nmea__Send":[9,0,1,0,6,29,13,1],
-"gps__nmea__send_8h.html#structgps__nmea__send__msg__t":[9,0,1,0,6,29,13,0]
+"gps__nmea__send_8h.html#structGps__Nmea__Send":[9,0,1,0,6,29,13,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"gps__ubx__ucenter_8c.html#acd6485533b263576c50113d02715d554":[9,0,1,0,6,29,30,85],
 "gps__ubx__ucenter_8c.html#acfcac8bbd38cddc52c8eddeef319e145":[9,0,1,0,6,29,30,44],
 "gps__ubx__ucenter_8c.html#ad0bbbfc9dec7878b6f5e0eecc5707928":[9,0,1,0,6,29,30,19],
 "gps__ubx__ucenter_8c.html#ada3a15a43447b9a942c59c7488723b36":[9,0,1,0,6,29,30,72],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "group__ac__info.html#ga2696f46ef83417abc0528b1f4fdb1169":[6,2,44],
 "group__ac__info.html#ga274f9df7c231a1995397bad6e86a7c86":[6,2,33],
 "group__ac__info.html#ga283338bccf5d69a86446720c3b697f68":[6,2,18],
-"group__ac__info.html#ga28a0bba0ad958e6354e8f6474dd2e632":[6,2,28],
-"group__ac__info.html#ga29e4bb2f49637f576849131db325e377":[6,2,35]
+"group__ac__info.html#ga28a0bba0ad958e6354e8f6474dd2e632":[6,2,28]
 };

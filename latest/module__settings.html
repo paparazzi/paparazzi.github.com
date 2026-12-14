@@ -106,6 +106,12 @@ Init Functions</h2>
 <ul>
 <li><a class="el" href="settings_8c.html#a5f9a5a2e826aec11c77548f2a541fb9e">settings_init()</a></li>
 </ul>
+<h2 class="doxsection"><a class="anchor" id="event_functions"></a>
+Event Functions</h2>
+<p>These event functions are called in each cycle of the module event loop.</p>
+<ul>
+<li><a class="el" href="settings_8c.html#a7ed444b21150c766babaf6a1e6319c00" title="Apply the stored settings at the first event, after all module inits: the init functions of the other...">settings_event()</a></li>
+</ul>
 <h1 class="doxsection"><a class="anchor" id="datalink_functions__settings"></a>
 Datalink Functions</h1>
 <p>Whenever the specified datalink message is received, the corresponing handler function is called.</p>
@@ -144,6 +150,7 @@ Raw settings.xml file:</h2>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;settings.h&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">header</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">init</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;settings_init()&quot;</span>/&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">event</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;settings_event()&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">datalink</span> <span class="keyword">message</span>=<span class="stringliteral">&quot;SETTING&quot;</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;settings_parse_msg_SETTING(dev,trans,buf)&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">datalink</span> <span class="keyword">message</span>=<span class="stringliteral">&quot;GET_SETTING&quot;</span> <span class="keyword">fun</span>=<span class="stringliteral">&quot;settings_parse_msg_GET_SETTING(dev,trans,buf)&quot;</span>/&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">makefile</span> <span class="keyword">target</span>=<span class="stringliteral">&quot;!fbw&quot;</span>&gt;</div>

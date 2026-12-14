@@ -1,5 +1,6 @@
 var NAVTREEINDEX152 =
 {
+"nav__spiral__3D_8c.html#a7e3c899dd04bcd36fd6a002aec20336d":[9,0,1,0,6,47,58,6],
 "nav__spiral__3D_8c.html#a83c6f9f9ff0dbbd80866c62fbab7f4b4":[9,0,1,0,6,47,58,9],
 "nav__spiral__3D_8c.html#a873dce35270207ba0f11a3345a10ec33":[9,0,1,0,6,47,58,0,3],
 "nav__spiral__3D_8c.html#abd2eed9d21325682d7b568db5264ec55":[9,0,1,0,6,47,58,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX152 =
 "nav__survey__polygon_8h.html#a04f0e76aec79c7d8e3cc2ab44b3ae332":[9,0,1,0,6,47,69,0,13],
 "nav__survey__polygon_8h.html#a0ac83f7d8227575d91cece0a9b574518":[9,0,1,0,6,47,69,0,11],
 "nav__survey__polygon_8h.html#a17f18422ef4795276fea5e55fdaca0d0":[9,0,1,0,6,47,69,0,2],
-"nav__survey__polygon_8h.html#a4232446d72d280654bd753911e698e88":[9,0,1,0,6,47,69,0,17],
-"nav__survey__polygon_8h.html#a4cef297052d7883214df893f2fd18db5":[9,0,1,0,6,47,69,0,15]
+"nav__survey__polygon_8h.html#a4232446d72d280654bd753911e698e88":[9,0,1,0,6,47,69,0,17]
 };

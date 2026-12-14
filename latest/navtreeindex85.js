@@ -1,5 +1,6 @@
 var NAVTREEINDEX85 =
 {
+"humid__dpicco_8c.html#ab64952001108c919639688798891aeb5":[9,0,1,0,6,44,15,5],
 "humid__dpicco_8c.html#ac6926cbcd5906d08ed738bdf698bfb01":[9,0,1,0,6,44,15,4],
 "humid__dpicco_8c_source.html":[9,0,1,0,6,44,15],
 "humid__dpicco_8h.html":[9,0,1,0,6,44,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX85 =
 "humid__sht__uart_8h.html#a7b6fc59372ea31117d7b57053986f3bc":[9,0,1,0,6,44,28,12],
 "humid__sht__uart_8h.html#a8675393909571b5504905409b7e1c990":[9,0,1,0,6,44,28,14],
 "humid__sht__uart_8h.html#a8c80d4c735b00cea3fa682112f517579":[9,0,1,0,6,44,28,5],
-"humid__sht__uart_8h.html#aa337ffbe8cf37b9f56824c1fe9037641":[9,0,1,0,6,44,28,7],
-"humid__sht__uart_8h.html#aa4ce83df68841849008efac36a05e478":[9,0,1,0,6,44,28,3]
+"humid__sht__uart_8h.html#aa337ffbe8cf37b9f56824c1fe9037641":[9,0,1,0,6,44,28,7]
 };

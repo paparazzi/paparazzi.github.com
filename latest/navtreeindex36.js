@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"chimera_2chibios_2v1_80_2board_8h.html#ae69109bc9429eb5b7b2852aadd0cf21f":[9,0,1,0,1,3,0,0,0,342],
 "chimera_2chibios_2v1_80_2board_8h.html#ae80f7b91ef83e45b8120e5450ba85f60":[9,0,1,0,1,3,0,0,0,460],
 "chimera_2chibios_2v1_80_2board_8h.html#ae8e46a9000e7b8d980ba9e31eb41a4ca":[9,0,1,0,1,3,0,0,0,41],
 "chimera_2chibios_2v1_80_2board_8h.html#ae955cf2c9a52746f5532894ad4de9399":[9,0,1,0,1,3,0,0,0,144],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "chimera_2chibios_2v1_80_2mcuconf__board_8h.html#a9f72e7206a6300a9d86bccf73f85279a":[9,0,1,0,1,3,0,0,2,227],
 "chimera_2chibios_2v1_80_2mcuconf__board_8h.html#aa2179285dbf70d5d5a370c3353737813":[9,0,1,0,1,3,0,0,2,154],
 "chimera_2chibios_2v1_80_2mcuconf__board_8h.html#aa2b58d4e2c9e019ecd077794231a0a17":[9,0,1,0,1,3,0,0,2,39],
-"chimera_2chibios_2v1_80_2mcuconf__board_8h.html#aa2f70df5cf087cd6960d96a88fa9a8dc":[9,0,1,0,1,3,0,0,2,33],
-"chimera_2chibios_2v1_80_2mcuconf__board_8h.html#aa499e5a7c6352b58178e0651483d88ee":[9,0,1,0,1,3,0,0,2,230]
+"chimera_2chibios_2v1_80_2mcuconf__board_8h.html#aa2f70df5cf087cd6960d96a88fa9a8dc":[9,0,1,0,1,3,0,0,2,33]
 };

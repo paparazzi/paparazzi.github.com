@@ -1,5 +1,6 @@
 var NAVTREEINDEX133 =
 {
+"module__gps_ubx_ucenter.html#functions__gps_ubx_ucenter":[1,173,2],
 "module__gps_ubx_ucenter.html#module_load_example__gps_ubx_ucenter":[1,173,0],
 "module__gps_ubx_ucenter.html#module_xml__gps_ubx_ucenter":[1,173,2,0],
 "module__gps_udp.html":[1,174],
@@ -248,6 +249,5 @@ var NAVTREEINDEX133 =
 "module__imu_common.html#module_xml__imu_common":[1,212,2,0],
 "module__imu_cube.html":[1,213],
 "module__imu_cube.html#functions__imu_cube":[1,213,1],
-"module__imu_cube.html#module_load_example__imu_cube":[1,213,0],
-"module__imu_cube.html#module_xml__imu_cube":[1,213,1,0]
+"module__imu_cube.html#module_load_example__imu_cube":[1,213,0]
 };
