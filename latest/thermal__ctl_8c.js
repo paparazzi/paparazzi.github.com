@@ -16,9 +16,12 @@ var thermal__ctl_8c =
     [ "thermal_clusters_cb", "thermal__ctl_8c.html#a7c27f0dcd0c67b204bf3e326ace2ecf1", null ],
     [ "thermal_ctl_thermal_ctl_handler", "thermal__ctl_8c.html#a29c61a772ef25619965fa165ff9aa349", null ],
     [ "thermal_ctl_thermal_threshold_handler", "thermal__ctl_8c.html#a84005f8e6878c073e6c117c07e4e2a05", null ],
+    [ "thermal_is_better", "thermal__ctl_8c.html#a8dced5febc9ec04a5f0c0b861f716ff0", null ],
+    [ "thermal_search_hot", "thermal__ctl_8c.html#a031b13cfbde6355b32427bc2f320dab0", null ],
+    [ "thermal_send_delete", "thermal__ctl_8c.html#a8dd7cc3657757035b8ee660abc29907b", null ],
     [ "thermal_send_draw", "thermal__ctl_8c.html#a86d5c48f2b626714fe1ed4d7b2d7da2b", null ],
     [ "update_hottests", "thermal__ctl_8c.html#a72e6fb795bc626f75b4afae4a3c0f2f1", null ],
-    [ "hottest_spots", "thermal__ctl_8c.html#a98d4626b55b7c5da0c462eb9935bc42e", null ],
+    [ "hottest_spots", "thermal__ctl_8c.html#ac98fa0cc5906fac66c1f1c578483d773", null ],
     [ "thermal_ctl", "thermal__ctl_8c.html#a9d939d6f7dd45b3e2da8ab4efdc514c5", null ],
     [ "thermal_threshold", "thermal__ctl_8c.html#af194d432ac707c5403fe424ec5349a2a", null ]
 ];

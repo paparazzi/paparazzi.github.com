@@ -1,5 +1,11 @@
 var NAVTREEINDEX173 =
 {
+"power__uavcan_8c.html#structcircuit__status":[9,0,1,0,6,65,78,1],
+"power__uavcan_8c.html#structuavcan__circuit__battery__t":[9,0,1,0,6,65,78,2],
+"power__uavcan_8c_source.html":[9,0,1,0,6,65,78],
+"power__uavcan_8h.html":[9,0,1,0,6,65,79],
+"power__uavcan_8h.html#ab60b03d993c38a9d0971869eb04aca30":[9,0,1,0,6,65,79,0],
+"power__uavcan_8h_source.html":[9,0,1,0,6,65,79],
 "ppm_8c.html":[9,0,1,0,6,57,5],
 "ppm_8c.html#a571f5404ba9f1f7f138fcc3945d9202b":[9,0,1,0,6,57,5,9],
 "ppm_8c.html#a742fc8b769b44928b55a174fead974b0":[9,0,1,0,6,57,5,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX173 =
 "pprz__matrix__decomp__float_8h.html":[9,0,1,0,4,24],
 "pprz__matrix__decomp__float_8h.html#a232890252a145ccc1a0dd849bf13cb67":[9,0,1,0,4,24,5],
 "pprz__matrix__decomp__float_8h.html#a54d06c0137ebee41d0d006d2889ae643":[9,0,1,0,4,24,0],
-"pprz__matrix__decomp__float_8h.html#a9ef015d22c1f50265978a23b21d13e8a":[9,0,1,0,4,24,4],
-"pprz__matrix__decomp__float_8h.html#abe87f03fe29ec347d308f15c6dccfe9b":[9,0,1,0,4,24,1],
-"pprz__matrix__decomp__float_8h.html#ad4f442e8bd54d74ee9437a738788e186":[9,0,1,0,4,24,3],
-"pprz__matrix__decomp__float_8h.html#af9d29d8c0da1d82530a5ed4f240e969a":[9,0,1,0,4,24,2],
-"pprz__matrix__decomp__float_8h_source.html":[9,0,1,0,4,24],
-"pprz__orientation__conversion_8c.html":[9,0,1,0,4,25],
-"pprz__orientation__conversion_8c_source.html":[9,0,1,0,4,25]
+"pprz__matrix__decomp__float_8h.html#a9ef015d22c1f50265978a23b21d13e8a":[9,0,1,0,4,24,4]
 };

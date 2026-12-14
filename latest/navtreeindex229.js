@@ -1,5 +1,14 @@
 var NAVTREEINDEX229 =
 {
+"video__cam__ctrl_8c.html#ad98a8a746444240334dd83a35c6cde80":[9,0,1,0,6,19,24,1],
+"video__cam__ctrl_8c_source.html":[9,0,1,0,6,19,24],
+"video__cam__ctrl_8h.html":[9,0,1,0,6,19,25],
+"video__cam__ctrl_8h.html#a310b6b4208930b49883ed0abccce0e87":[9,0,1,0,6,19,25,1],
+"video__cam__ctrl_8h.html#ad98a8a746444240334dd83a35c6cde80":[9,0,1,0,6,19,25,0],
+"video__cam__ctrl_8h_source.html":[9,0,1,0,6,19,25],
+"video__capture_8c.html":[9,0,1,0,6,12,42],
+"video__capture_8c.html#a094eec051d3289b666bd62222c0158c4":[9,0,1,0,6,12,42,9],
+"video__capture_8c.html#a1d2ee39da5ba1ea298b0b3fdbff66b19":[9,0,1,0,6,12,42,11],
 "video__capture_8c.html#a245e0adaa9f9a2408024ca7850a35f4c":[9,0,1,0,6,12,42,12],
 "video__capture_8c.html#a2ec59c58cd67a4ce5b0fde3a5314529f":[9,0,1,0,6,12,42,1],
 "video__capture_8c.html#a3c4152bdd4c5b12cdde44336d0a7517e":[9,0,1,0,6,12,42,2],
@@ -240,14 +249,5 @@ var NAVTREEINDEX229 =
 "vl53l1x__api_8h.html#a095d61baf5e40ecde589a5dbf17b391a":[9,0,1,0,7,144,31],
 "vl53l1x__api_8h.html#a09f0e0407aa544559216b42f6745d5fa":[9,0,1,0,7,144,75],
 "vl53l1x__api_8h.html#a0b554c56b9617df6b957f26e407ce54d":[9,0,1,0,7,144,42],
-"vl53l1x__api_8h.html#a0fac06ee1759ea014072d7974ab9273c":[9,0,1,0,7,144,55],
-"vl53l1x__api_8h.html#a0ffa189d040e33c3cadcf997a6475db1":[9,0,1,0,7,144,53],
-"vl53l1x__api_8h.html#a16cf31b3d24f20e85321bcfef7ecb5b7":[9,0,1,0,7,144,1,3],
-"vl53l1x__api_8h.html#a18bc9ac87e860bbc9106f09d8f35491e":[9,0,1,0,7,144,17],
-"vl53l1x__api_8h.html#a1bed9923a29d7a7521d8c8e9a96cf97d":[9,0,1,0,7,144,76],
-"vl53l1x__api_8h.html#a22490fbe5f4d08c51b1b420c3fd38341":[9,0,1,0,7,144,78],
-"vl53l1x__api_8h.html#a22c5366f94ec9329038f4690a9899b83":[9,0,1,0,7,144,81],
-"vl53l1x__api_8h.html#a23ecdffefa85822a03fdad882408165d":[9,0,1,0,7,144,1,1],
-"vl53l1x__api_8h.html#a24042216e0c01b994e52b248aa60f145":[9,0,1,0,7,144,73],
-"vl53l1x__api_8h.html#a25a78b1dc1070a5e72e19645f8f52d33":[9,0,1,0,7,144,4]
+"vl53l1x__api_8h.html#a0fac06ee1759ea014072d7974ab9273c":[9,0,1,0,7,144,55]
 };

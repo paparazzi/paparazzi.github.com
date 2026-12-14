@@ -1,5 +1,11 @@
 var NAVTREEINDEX141 =
 {
+"mpu60x0__i2c_8h.html#ac45f59044e30e1a4ee17083ba692fba0":[9,0,1,0,7,101,0,0],
+"mpu60x0__i2c_8h.html#ae03612ca963953282ddecf3026cbd0be":[9,0,1,0,7,101,0,4],
+"mpu60x0__i2c_8h.html#af4a339056cedb3db951f3d042a509866":[9,0,1,0,7,101,8],
+"mpu60x0__i2c_8h.html#structMpu60x0__I2c":[9,0,1,0,7,101,0],
+"mpu60x0__i2c_8h.html#unionMpu60x0__I2c_8data__accel":[9,0,1,0,7,101,1],
+"mpu60x0__i2c_8h.html#unionMpu60x0__I2c_8data__rates":[9,0,1,0,7,101,2],
 "mpu60x0__i2c_8h_source.html":[9,0,1,0,7,101],
 "mpu60x0__regs_8h.html":[9,0,1,0,7,102],
 "mpu60x0__regs_8h.html#a013de3f9f2adc6db252ae7f4ae379d7e":[9,0,1,0,7,102,69],
@@ -243,11 +249,5 @@ var NAVTREEINDEX141 =
 "mpu9250__i2c_8c.html#ae7e949d1dd6f5a5a814fac0cd6936966":[9,0,1,0,7,107,0],
 "mpu9250__i2c_8c_source.html":[9,0,1,0,7,107],
 "mpu9250__i2c_8h.html":[9,0,1,0,7,108],
-"mpu9250__i2c_8h.html#a0b753109039b6cd0d61e63f8ab61a8d4":[9,0,1,0,7,108,0,1],
-"mpu9250__i2c_8h.html#a0dae39bc87a61581cbe1e8a8a3138c0f":[9,0,1,0,7,108,6],
-"mpu9250__i2c_8h.html#a4384543978c11a2d3da5c6cfeed94998":[9,0,1,0,7,108,1,1],
-"mpu9250__i2c_8h.html#a60ee9af304f1be7e063760c4fdb54cb5":[9,0,1,0,7,108,0,5],
-"mpu9250__i2c_8h.html#a6259fc2242f5d82b27fe308814646558":[9,0,1,0,7,108,0,4],
-"mpu9250__i2c_8h.html#a64969bf12980c6f6a338452f2552fc91":[9,0,1,0,7,108,9],
-"mpu9250__i2c_8h.html#a669366219fc12d51b872bebd1ad7e52a":[9,0,1,0,7,108,0,7]
+"mpu9250__i2c_8h.html#a0b753109039b6cd0d61e63f8ab61a8d4":[9,0,1,0,7,108,0,1]
 };

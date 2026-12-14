@@ -99,8 +99,21 @@ $(function(){initNavTree('module__thermal_ctl.html','',''); });
 <p>Payload is controlled via PAYLOAD_COMMAND messages. Designed for IMAV2026 competition.</p>
 <h1 class="doxsection"><a class="anchor" id="module_load_example__thermal_ctl"></a>
 Example for airframe file</h1>
-<p>Add to your firmware section: </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;thermal_ctl&quot;</span>/&gt;</div>
-</div><!-- fragment --> <h1 class="doxsection"><a class="anchor" id="functions__thermal_ctl"></a>
+<p>Add to your firmware section: This example contains all possible configuration options, not all of them are mandatory! </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;thermal_ctl&quot;</span>&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;NB_SPOTS&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;3&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;THERMAL_WP&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;WP_xxx&quot;</span> /&gt;</div>
+<div class="line">&lt;/<span class="keywordtype">module</span>&gt;</div>
+</div><!-- fragment --> <h1 class="doxsection"><a class="anchor" id="configuration__thermal_ctl"></a>
+Module configuration options</h1>
+<h2 class="doxsection"><a class="anchor" id="define"></a>
+Define Options</h2>
+<ul>
+<li><b>name:</b> <code>NB_SPOTS</code> <b>value:</b> <em>3</em> <br  />
+ Description: number of best (hottest or coldest) spots kept and redrawn</li>
+<li><b>name:</b> <code>THERMAL_WP</code> <b>value:</b> <em>WP_xxx</em> <br  />
+ Description: if defined, this waypoint is moved to the best spot (altitude kept), WP_MOVED sent immediately</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="functions__thermal_ctl"></a>
 Module functions</h1>
 <h2 class="doxsection"><a class="anchor" id="periodic_functions"></a>
 Periodic Functions</h2>
@@ -146,6 +159,8 @@ Raw thermal_ctl.xml file:</h2>
 <div class="line">      <span class="keyword">Payload</span> <span class="keyword">is</span> <span class="keyword">controlled</span> <span class="keyword">via</span> <span class="keyword">PAYLOAD_COMMAND</span> <span class="keyword">messages.</span></div>
 <div class="line">      <span class="keyword">Designed</span> <span class="keyword">for</span> <span class="keyword">IMAV2026</span> <span class="keyword">competition.</span></div>
 <div class="line">    &lt;/<span class="keywordtype">description</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;NB_SPOTS&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;3&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;number of best (hottest or coldest) spots kept and redrawn&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;THERMAL_WP&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;WP_xxx&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;if defined, this waypoint is moved to the best spot (altitude kept), WP_MOVED sent immediately&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">doc</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">settings</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">dl_settings</span>&gt;</div>

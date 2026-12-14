@@ -477,7 +477,7 @@ var searchData=
   ['hott_5ftext_5fmode_5frequest_5fid_474',['HOTT_TEXT_MODE_REQUEST_ID',['../hott_2hott_8c.html#a30a84272738595e61de9e52166a175cf',1,'hott.c']]],
   ['hott_5fupdate_5feam_5fmsg_475',['hott_update_eam_msg',['../hott__eam_8h.html#a35e5d6a8530dfc81c2402694e03ea334',1,'hott_eam.h']]],
   ['hott_5fupdate_5fgam_5fmsg_476',['hott_update_gam_msg',['../hott__gam_8h.html#ac14007f36a1aa731606054e52dc3e783',1,'hott_gam.h']]],
-  ['hottest_5fspots_477',['hottest_spots',['../thermal__ctl_8c.html#a98d4626b55b7c5da0c462eb9935bc42e',1,'thermal_ctl.c']]],
+  ['hottest_5fspots_477',['hottest_spots',['../thermal__ctl_8c.html#ac98fa0cc5906fac66c1f1c578483d773',1,'thermal_ctl.c']]],
   ['hour_478',['hour',['../gps__sirf_8c.html#a5e1bdc6f2cd7a53646241f5538680cc1',1,'sirf_msg_41::hour'],['../xsens700_8h.html#a875a41fc7f76ec63724b7efd54264029',1,'XsensTime::hour']]],
   ['hover_479',['hover',['../ekf__aw_8cpp.html#a608b4f5ab90df64f726397eaefe71b28',1,'ekfAwForces']]],
   ['hover_5fforce_480',['hover_force',['../ekf__aw__wrapper_8h.html#a3abd482a60d8a8f0f0d5e8a0db792795',1,'ekfAw']]],

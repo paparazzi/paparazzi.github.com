@@ -1,5 +1,10 @@
 var NAVTREEINDEX138 =
 {
+"module__switch_uart.html":[1,468],
+"module__switch_uart.html#functions__switch_uart":[1,468,1],
+"module__switch_uart.html#module_load_example__switch_uart":[1,468,0],
+"module__switch_uart.html#module_xml__switch_uart":[1,468,1,0],
+"module__sys_id_auto_doublets.html":[1,469],
 "module__sys_id_auto_doublets.html#configuration__sys_id_auto_doublets":[1,469,1],
 "module__sys_id_auto_doublets.html#functions__sys_id_auto_doublets":[1,469,2],
 "module__sys_id_auto_doublets.html#module_load_example__sys_id_auto_doublets":[1,469,0],
@@ -152,10 +157,11 @@ var NAVTREEINDEX138 =
 "module__thd_test.html#module_load_example__thd_test":[1,436,0],
 "module__thd_test.html#module_xml__thd_test":[1,436,1,0],
 "module__thermal_ctl.html":[1,145],
-"module__thermal_ctl.html#datalink_functions__thermal_ctl":[1,145,2],
-"module__thermal_ctl.html#functions__thermal_ctl":[1,145,1],
+"module__thermal_ctl.html#configuration__thermal_ctl":[1,145,1],
+"module__thermal_ctl.html#datalink_functions__thermal_ctl":[1,145,3],
+"module__thermal_ctl.html#functions__thermal_ctl":[1,145,2],
 "module__thermal_ctl.html#module_load_example__thermal_ctl":[1,145,0],
-"module__thermal_ctl.html#module_xml__thermal_ctl":[1,145,2,0],
+"module__thermal_ctl.html#module_xml__thermal_ctl":[1,145,3,0],
 "module__threads.html":[1,83],
 "module__threads.html#configuration__threads":[1,83,1],
 "module__threads.html#functions__threads":[1,83,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX138 =
 "module__wedgebug.html#module_load_example__wedgebug":[1,531,0],
 "module__wedgebug.html#module_xml__wedgebug":[1,531,2,0],
 "module__wind_estimation_quadrotor.html":[1,307],
-"module__wind_estimation_quadrotor.html#configuration__wind_estimation_quadrotor":[1,307,1],
-"module__wind_estimation_quadrotor.html#functions__wind_estimation_quadrotor":[1,307,2],
-"module__wind_estimation_quadrotor.html#module_load_example__wind_estimation_quadrotor":[1,307,0],
-"module__wind_estimation_quadrotor.html#module_xml__wind_estimation_quadrotor":[1,307,2,0],
-"module__wind_estimator.html":[1,308],
-"module__wind_estimator.html#functions__wind_estimator":[1,308,1],
-"module__wind_estimator.html#module_load_example__wind_estimator":[1,308,0]
+"module__wind_estimation_quadrotor.html#configuration__wind_estimation_quadrotor":[1,307,1]
 };

@@ -982,6 +982,7 @@ var onboard_modules =
     ] ],
     [ "thermal_ctl module", "module__thermal_ctl.html", [
       [ "Example for airframe file", "module__thermal_ctl.html#module_load_example__thermal_ctl", null ],
+      [ "Module configuration options", "module__thermal_ctl.html#configuration__thermal_ctl", null ],
       [ "Module functions", "module__thermal_ctl.html#functions__thermal_ctl", null ],
       [ "Datalink Functions", "module__thermal_ctl.html#datalink_functions__thermal_ctl", [
         [ "Raw thermal_ctl.xml file:", "module__thermal_ctl.html#module_xml__thermal_ctl", null ]

@@ -96,7 +96,9 @@ $(function(){initNavTree('thermal__ctl_8c.html','',''); });
 <div class="textblock"><code>#include &quot;<a class="el" href="thermal__ctl_8h_source.html">modules/digital_cam/thermal_ctl.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="downlink_8h_source.html">modules/datalink/downlink.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="extra__pprz__dl_8h_source.html">modules/datalink/extra_pprz_dl.h</a>&quot;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;math.h&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for thermal_ctl.c:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -104,17 +106,21 @@ $(function(){initNavTree('thermal__ctl_8c.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="thermal__ctl_8c__incl.png" border="0" usemap="#asw_2airborne_2modules_2digital__cam_2thermal__ctl_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2digital__cam_2thermal__ctl_8c" id="asw_2airborne_2modules_2digital__cam_2thermal__ctl_8c">
-<area shape="rect" title=" " alt="" coords="888,5,1078,50"/>
+<area shape="rect" title=" " alt="" coords="1039,5,1229,50"/>
 <area shape="rect" href="thermal__ctl_8h.html" title=" " alt="" coords="219,98,376,143"/>
-<area shape="poly" title=" " alt="" coords="886,44,392,109,391,104,889,39"/>
+<area shape="poly" title=" " alt="" coords="1038,42,392,112,391,106,1039,37"/>
 <area shape="rect" href="downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="658,106,868,134"/>
-<area shape="poly" title=" " alt="" coords="933,50,810,103,808,98,928,51"/>
+<area shape="poly" title=" " alt="" coords="1042,51,833,105,831,100,1048,50"/>
 <area shape="rect" href="extra__pprz__dl_8h.html" title="Extra datalink and telemetry using PPRZ protocol." alt="" coords="897,98,1069,143"/>
-<area shape="poly" title=" " alt="" coords="985,48,985,84,981,81,982,52"/>
-<area shape="rect" title=" " alt="" coords="1093,106,1158,134"/>
-<area shape="poly" title=" " alt="" coords="1018,48,1095,98,1090,98,1017,53"/>
-<area shape="rect" title=" " alt="" coords="1183,106,1253,134"/>
-<area shape="poly" title=" " alt="" coords="1046,48,1172,96,1178,100,1173,100,1170,100,1045,53"/>
+<area shape="poly" title=" " alt="" coords="1100,50,1033,92,1031,88,1095,52"/>
+<area shape="rect" title=" " alt="" coords="1093,106,1174,134"/>
+<area shape="poly" title=" " alt="" coords="1136,48,1136,92,1132,89,1132,52"/>
+<area shape="rect" title=" " alt="" coords="1198,106,1264,134"/>
+<area shape="poly" title=" " alt="" coords="1158,48,1208,96,1203,95,1156,53"/>
+<area shape="rect" title=" " alt="" coords="1288,106,1356,134"/>
+<area shape="poly" title=" " alt="" coords="1179,48,1283,100,1278,99,1178,53"/>
+<area shape="rect" title=" " alt="" coords="1380,106,1450,134"/>
+<area shape="poly" title=" " alt="" coords="1216,48,1368,95,1376,101,1371,100,1366,101,1216,53"/>
 <area shape="rect" title=" " alt="" coords="5,191,76,218"/>
 <area shape="poly" title=" " alt="" coords="228,146,92,190,89,185,231,141"/>
 <area shape="rect" title=" " alt="" coords="867,191,953,218"/>
@@ -164,7 +170,12 @@ Macros</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a86d5c48f2b626714fe1ed4d7b2d7da2b" id="r_a86d5c48f2b626714fe1ed4d7b2d7da2b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86d5c48f2b626714fe1ed4d7b2d7da2b">thermal_send_draw</a> (struct <a class="el" href="#structthermal__spot">thermal_spot</a> *spot)</td></tr>
+<tr class="memitem:a8dd7cc3657757035b8ee660abc29907b" id="r_a8dd7cc3657757035b8ee660abc29907b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dd7cc3657757035b8ee660abc29907b">thermal_send_delete</a> (struct <a class="el" href="#structthermal__spot">thermal_spot</a> *spot)</td></tr>
 <tr class="memitem:a72e6fb795bc626f75b4afae4a3c0f2f1" id="r_a72e6fb795bc626f75b4afae4a3c0f2f1"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72e6fb795bc626f75b4afae4a3c0f2f1">update_hottests</a> (struct <a class="el" href="#structthermal__spot">thermal_spot</a> *spot)</td></tr>
+<tr class="memitem:a031b13cfbde6355b32427bc2f320dab0" id="r_a031b13cfbde6355b32427bc2f320dab0"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a031b13cfbde6355b32427bc2f320dab0">thermal_search_hot</a> (void)</td></tr>
+<tr class="memdesc:a031b13cfbde6355b32427bc2f320dab0"><td class="mdescLeft">&#160;</td><td class="mdescRight">true when looking for hot spots (threshold &gt;= 0), false for cold spots  <br /></td></tr>
+<tr class="memitem:a8dced5febc9ec04a5f0c0b861f716ff0" id="r_a8dced5febc9ec04a5f0c0b861f716ff0"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dced5febc9ec04a5f0c0b861f716ff0">thermal_is_better</a> (float a, float <a class="el" href="wedgebug_8c.html#a83fc1af92e29717b4513d121b0c72c7d">b</a>)</td></tr>
+<tr class="memdesc:a8dced5febc9ec04a5f0c0b861f716ff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if temperature a is "better" than b (hotter in hot mode, colder in cold mode)  <br /></td></tr>
 <tr class="memitem:a29c61a772ef25619965fa165ff9aa349" id="r_a29c61a772ef25619965fa165ff9aa349"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29c61a772ef25619965fa165ff9aa349">thermal_ctl_thermal_ctl_handler</a> (float value)</td></tr>
 <tr class="memitem:a84005f8e6878c073e6c117c07e4e2a05" id="r_a84005f8e6878c073e6c117c07e4e2a05"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84005f8e6878c073e6c117c07e4e2a05">thermal_ctl_thermal_threshold_handler</a> (float value)</td></tr>
 <tr class="memitem:a7c27f0dcd0c67b204bf3e326ace2ecf1" id="r_a7c27f0dcd0c67b204bf3e326ace2ecf1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c27f0dcd0c67b204bf3e326ace2ecf1">thermal_clusters_cb</a> (<a class="el" href="vl53l1__types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *buf)</td></tr>
@@ -174,7 +185,7 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:a9d939d6f7dd45b3e2da8ab4efdc514c5" id="r_a9d939d6f7dd45b3e2da8ab4efdc514c5"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d939d6f7dd45b3e2da8ab4efdc514c5">thermal_ctl</a> = 0</td></tr>
 <tr class="memitem:af194d432ac707c5403fe424ec5349a2a" id="r_af194d432ac707c5403fe424ec5349a2a"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af194d432ac707c5403fe424ec5349a2a">thermal_threshold</a> = 50</td></tr>
-<tr class="memitem:a98d4626b55b7c5da0c462eb9935bc42e" id="r_a98d4626b55b7c5da0c462eb9935bc42e"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="#structthermal__spot">thermal_spot</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98d4626b55b7c5da0c462eb9935bc42e">hottest_spots</a> [3] = {0}</td></tr>
+<tr class="memitem:ac98fa0cc5906fac66c1f1c578483d773" id="r_ac98fa0cc5906fac66c1f1c578483d773"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="#structthermal__spot">thermal_spot</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac98fa0cc5906fac66c1f1c578483d773">hottest_spots</a> [<a class="el" href="#a2f1e2338857fa202a718c7cf8d33745e">NB_SPOTS</a>] = {0}</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><dl class="section author"><dt>Author</dt><dd>Fabien-B <a href="#" onclick="location.href='mai'+'lto:'+'fab'+'ie'+'n-b'+'@g'+'ith'+'ub'+'.co'+'m'; return false;">fabie<span class="obfuscator">.nosp@m.</span>n-b@<span class="obfuscator">.nosp@m.</span>githu<span class="obfuscator">.nosp@m.</span>b.co<span class="obfuscator">.nosp@m.</span>m</a></dd></dl>
@@ -196,7 +207,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00050">50</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00058">58</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -246,9 +257,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00048">48</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00055">55</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00163">thermal_cluster_periodic()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00121">update_hottests()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00253">thermal_cluster_periodic()</a>, <a class="el" href="thermal__ctl_8c_source.html#l00107">thermal_ctl_thermal_threshold_handler()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00153">update_hottests()</a>.</p>
 
 </div>
 </div>
@@ -264,7 +275,7 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00043">43</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00049">49</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
 </div>
 </div>
@@ -280,9 +291,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00044">44</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00050">50</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00066">thermal_ctl_thermal_ctl_handler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00086">thermal_ctl_thermal_ctl_handler()</a>.</p>
 
 </div>
 </div>
@@ -298,9 +309,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00046">46</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00052">52</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00066">thermal_ctl_thermal_ctl_handler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00086">thermal_ctl_thermal_ctl_handler()</a>.</p>
 
 </div>
 </div>
@@ -316,9 +327,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00045">45</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00051">51</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00066">thermal_ctl_thermal_ctl_handler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00086">thermal_ctl_thermal_ctl_handler()</a>.</p>
 
 </div>
 </div>
@@ -338,9 +349,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00163">163</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00253">253</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00052">thermal_spot::cluster_idx</a>, <a class="el" href="thermal__ctl_8c_source.html#l00060">hottest_spots</a>, <a class="el" href="thermal__ctl_8c_source.html#l00048">NB_SPOTS</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00148">thermal_send_draw()</a>.</p>
+<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00068">hottest_spots</a>, <a class="el" href="thermal__ctl_8c_source.html#l00055">NB_SPOTS</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00222">thermal_send_draw()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -370,9 +381,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00095">95</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00124">124</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wedgebug_8c_source.html#l00202">b</a>, <a class="el" href="thermal__ctl_8c_source.html#l00148">thermal_send_draw()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00121">update_hottests()</a>.</p>
+<p class="reference">References <a class="el" href="wedgebug_8c_source.html#l00202">b</a>, <a class="el" href="thermal__ctl_8c_source.html#l00222">thermal_send_draw()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00153">update_hottests()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -384,6 +395,10 @@ temp</td>
 <area shape="poly" title=" " alt="" coords="158,33,193,31,188,32,159,38"/>
 <area shape="rect" href="thermal__ctl_8c.html#a72e6fb795bc626f75b4afae4a3c0f2f1" title=" " alt="" coords="217,57,344,85"/>
 <area shape="poly" title=" " alt="" coords="158,53,205,61,200,61,158,58"/>
+<area shape="rect" href="thermal__ctl_8c.html#a8dced5febc9ec04a5f0c0b861f716ff0" title="true if temperature a is &quot;better&quot; than b (hotter in hot mode, colder in cold mode)" alt="" coords="403,57,539,85"/>
+<area shape="poly" title=" " alt="" coords="344,69,390,71,385,71,344,74"/>
+<area shape="rect" href="thermal__ctl_8c.html#a031b13cfbde6355b32427bc2f320dab0" title="true when looking for hot spots (threshold &gt;= 0), false for cold spots" alt="" coords="587,57,738,85"/>
+<area shape="poly" title=" " alt="" coords="540,69,575,71,569,71,540,74"/>
 </map>
 </div>
 
@@ -404,9 +419,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00066">66</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00086">86</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">References <a class="el" href="extra__pprz__dl_8c_source.html#l00057">extra_pprz_tp</a>, <a class="el" href="thermal__ctl_8c_source.html#l00044">THERMAL_CTL_PWR_OFF</a>, <a class="el" href="thermal__ctl_8c_source.html#l00046">THERMAL_CTL_REC_OFF</a>, <a class="el" href="thermal__ctl_8c_source.html#l00045">THERMAL_CTL_REC_ON</a>, and <a class="el" href="temp__tcouple__adc_8c_source.html#l00049">val</a>.</p>
+<p class="reference">References <a class="el" href="extra__pprz__dl_8c_source.html#l00057">extra_pprz_tp</a>, <a class="el" href="thermal__ctl_8c_source.html#l00050">THERMAL_CTL_PWR_OFF</a>, <a class="el" href="thermal__ctl_8c_source.html#l00052">THERMAL_CTL_REC_OFF</a>, <a class="el" href="thermal__ctl_8c_source.html#l00051">THERMAL_CTL_REC_ON</a>, and <a class="el" href="temp__tcouple__adc_8c_source.html#l00049">val</a>.</p>
 
 </div>
 </div>
@@ -425,9 +440,175 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00087">87</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00107">107</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">References <a class="el" href="extra__pprz__dl_8c_source.html#l00057">extra_pprz_tp</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00041">thermal_threshold</a>.</p>
+<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00060">thermal_spot::cluster_idx</a>, <a class="el" href="extra__pprz__dl_8c_source.html#l00057">extra_pprz_tp</a>, <a class="el" href="thermal__ctl_8c_source.html#l00068">hottest_spots</a>, <a class="el" href="thermal__ctl_8c_source.html#l00055">NB_SPOTS</a>, <a class="el" href="thermal__ctl_8c_source.html#l00078">thermal_search_hot()</a>, <a class="el" href="thermal__ctl_8c_source.html#l00240">thermal_send_delete()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00047">thermal_threshold</a>.</p>
+<div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-3-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-3-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="thermal__ctl_8c_a84005f8e6878c073e6c117c07e4e2a05_cgraph.png" border="0" usemap="#athermal__ctl_8c_a84005f8e6878c073e6c117c07e4e2a05_cgraph" loading="lazy" alt=""/></div>
+<map name="athermal__ctl_8c_a84005f8e6878c073e6c117c07e4e2a05_cgraph" id="athermal__ctl_8c_a84005f8e6878c073e6c117c07e4e2a05_cgraph">
+<area shape="rect" title=" " alt="" coords="5,24,159,68"/>
+<area shape="rect" href="thermal__ctl_8c.html#a031b13cfbde6355b32427bc2f320dab0" title="true when looking for hot spots (threshold &gt;= 0), false for cold spots" alt="" coords="211,5,361,33"/>
+<area shape="poly" title=" " alt="" coords="158,33,198,30,193,32,159,38"/>
+<area shape="rect" href="thermal__ctl_8c.html#a8dd7cc3657757035b8ee660abc29907b" title=" " alt="" coords="207,57,365,85"/>
+<area shape="poly" title=" " alt="" coords="159,53,194,59,188,60,159,58"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8dced5febc9ec04a5f0c0b861f716ff0" name="a8dced5febc9ec04a5f0c0b861f716ff0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dced5febc9ec04a5f0c0b861f716ff0">&#9670;&#160;</a></span>thermal_is_better()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool thermal_is_better </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>true if temperature a is "better" than b (hotter in hot mode, colder in cold mode) </p>
+
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00081">81</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+
+<p class="reference">References <a class="el" href="wedgebug_8c_source.html#l00202">b</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00078">thermal_search_hot()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00153">update_hottests()</a>.</p>
+<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-4-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="thermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_cgraph.png" border="0" usemap="#athermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_cgraph" loading="lazy" alt=""/></div>
+<map name="athermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_cgraph" id="athermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_cgraph">
+<area shape="rect" title="true if temperature a is &quot;better&quot; than b (hotter in hot mode, colder in cold mode)" alt="" coords="5,5,142,33"/>
+<area shape="rect" href="thermal__ctl_8c.html#a031b13cfbde6355b32427bc2f320dab0" title="true when looking for hot spots (threshold &gt;= 0), false for cold spots" alt="" coords="190,5,340,33"/>
+<area shape="poly" title=" " alt="" coords="142,17,177,19,172,19,142,22"/>
+</map>
+</div>
+<div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-5-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-5-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="thermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_icgraph.png" border="0" usemap="#athermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_icgraph" loading="lazy" alt=""/></div>
+<map name="athermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_icgraph" id="athermal__ctl_8c_a8dced5febc9ec04a5f0c0b861f716ff0_icgraph">
+<area shape="rect" title="true if temperature a is &quot;better&quot; than b (hotter in hot mode, colder in cold mode)" alt="" coords="380,5,516,33"/>
+<area shape="rect" href="thermal__ctl_8c.html#a72e6fb795bc626f75b4afae4a3c0f2f1" title=" " alt="" coords="206,5,332,33"/>
+<area shape="poly" title=" " alt="" coords="362,19,333,22,333,17,367,19"/>
+<area shape="rect" href="thermal__ctl_8c.html#a7c27f0dcd0c67b204bf3e326ace2ecf1" title=" " alt="" coords="5,5,158,33"/>
+<area shape="poly" title=" " alt="" coords="188,19,158,22,158,17,193,19"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a031b13cfbde6355b32427bc2f320dab0" name="a031b13cfbde6355b32427bc2f320dab0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a031b13cfbde6355b32427bc2f320dab0">&#9670;&#160;</a></span>thermal_search_hot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool thermal_search_hot </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>true when looking for hot spots (threshold &gt;= 0), false for cold spots </p>
+
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00078">78</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+
+<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00047">thermal_threshold</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00107">thermal_ctl_thermal_threshold_handler()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00081">thermal_is_better()</a>.</p>
+<div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-6-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-6-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="thermal__ctl_8c_a031b13cfbde6355b32427bc2f320dab0_icgraph.png" border="0" usemap="#athermal__ctl_8c_a031b13cfbde6355b32427bc2f320dab0_icgraph" loading="lazy" alt=""/></div>
+<map name="athermal__ctl_8c_a031b13cfbde6355b32427bc2f320dab0_icgraph" id="athermal__ctl_8c_a031b13cfbde6355b32427bc2f320dab0_icgraph">
+<area shape="rect" title="true when looking for hot spots (threshold &gt;= 0), false for cold spots" alt="" coords="581,44,732,72"/>
+<area shape="rect" href="thermal__ctl_8c.html#a84005f8e6878c073e6c117c07e4e2a05" title=" " alt="" coords="380,5,533,50"/>
+<area shape="poly" title=" " alt="" coords="563,44,534,42,534,37,569,45"/>
+<area shape="rect" href="thermal__ctl_8c.html#a8dced5febc9ec04a5f0c0b861f716ff0" title="true if temperature a is &quot;better&quot; than b (hotter in hot mode, colder in cold mode)" alt="" coords="388,74,525,102"/>
+<area shape="poly" title=" " alt="" coords="569,71,526,80,525,75,564,72"/>
+<area shape="rect" href="thermal__ctl_8c.html#a72e6fb795bc626f75b4afae4a3c0f2f1" title=" " alt="" coords="206,74,332,102"/>
+<area shape="poly" title=" " alt="" coords="370,88,332,90,332,85,375,88"/>
+<area shape="rect" href="thermal__ctl_8c.html#a7c27f0dcd0c67b204bf3e326ace2ecf1" title=" " alt="" coords="5,74,158,102"/>
+<area shape="poly" title=" " alt="" coords="188,88,158,90,158,85,193,88"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8dd7cc3657757035b8ee660abc29907b" name="a8dd7cc3657757035b8ee660abc29907b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dd7cc3657757035b8ee660abc29907b">&#9670;&#160;</a></span>thermal_send_delete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void thermal_send_delete </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="#structthermal__spot">thermal_spot</a> *</td>          <td class="paramname"><span class="paramname"><em>spot</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00240">240</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+
+<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00060">thermal_spot::cluster_idx</a>, <a class="el" href="downlink_8h_source.html#l00041">DefaultChannel</a>, <a class="el" href="downlink_8h_source.html#l00045">DefaultDevice</a>, <a class="el" href="thermal__ctl_8c_source.html#l00061">thermal_spot::lat</a>, <a class="el" href="thermal__ctl_8c_source.html#l00062">thermal_spot::lon</a>, and <a class="el" href="baro__MS5534A_8c_source.html#l00057">status</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00107">thermal_ctl_thermal_threshold_handler()</a>.</p>
+<div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-7-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-7-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="thermal__ctl_8c_a8dd7cc3657757035b8ee660abc29907b_icgraph.png" border="0" usemap="#athermal__ctl_8c_a8dd7cc3657757035b8ee660abc29907b_icgraph" loading="lazy" alt=""/></div>
+<map name="athermal__ctl_8c_a8dd7cc3657757035b8ee660abc29907b_icgraph" id="athermal__ctl_8c_a8dd7cc3657757035b8ee660abc29907b_icgraph">
+<area shape="rect" title=" " alt="" coords="207,14,365,42"/>
+<area shape="rect" href="thermal__ctl_8c.html#a84005f8e6878c073e6c117c07e4e2a05" title=" " alt="" coords="5,5,159,50"/>
+<area shape="poly" title=" " alt="" coords="188,28,159,30,159,25,194,27"/>
+</map>
+</div>
 
 </div>
 </div>
@@ -454,15 +635,15 @@ temp</td>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00148">148</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00222">222</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00052">thermal_spot::cluster_idx</a>, <a class="el" href="thermal__ctl_8c_source.html#l00056">thermal_spot::count</a>, <a class="el" href="downlink_8h_source.html#l00041">DefaultChannel</a>, <a class="el" href="downlink_8h_source.html#l00045">DefaultDevice</a>, <a class="el" href="thermal__ctl_8c_source.html#l00053">thermal_spot::lat</a>, <a class="el" href="thermal__ctl_8c_source.html#l00054">thermal_spot::lon</a>, <a class="el" href="baro__MS5534A_8c_source.html#l00057">status</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00055">thermal_spot::temp</a>.</p>
+<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00060">thermal_spot::cluster_idx</a>, <a class="el" href="thermal__ctl_8c_source.html#l00064">thermal_spot::count</a>, <a class="el" href="downlink_8h_source.html#l00041">DefaultChannel</a>, <a class="el" href="downlink_8h_source.html#l00045">DefaultDevice</a>, <a class="el" href="thermal__ctl_8c_source.html#l00061">thermal_spot::lat</a>, <a class="el" href="thermal__ctl_8c_source.html#l00062">thermal_spot::lon</a>, <a class="el" href="baro__MS5534A_8c_source.html#l00057">status</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00063">thermal_spot::temp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00163">thermal_cluster_periodic()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00095">thermal_clusters_cb()</a>.</p>
-<div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-3-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00253">thermal_cluster_periodic()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00124">thermal_clusters_cb()</a>.</p>
+<div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-3-content" class="dyncontent" style="display:none;">
+<div id="dynsection-8-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="thermal__ctl_8c_a86d5c48f2b626714fe1ed4d7b2d7da2b_icgraph.png" border="0" usemap="#athermal__ctl_8c_a86d5c48f2b626714fe1ed4d7b2d7da2b_icgraph" loading="lazy" alt=""/></div>
 <map name="athermal__ctl_8c_a86d5c48f2b626714fe1ed4d7b2d7da2b_icgraph" id="athermal__ctl_8c_a86d5c48f2b626714fe1ed4d7b2d7da2b_icgraph">
 <area shape="rect" title=" " alt="" coords="236,32,385,60"/>
@@ -498,15 +679,28 @@ temp</td>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00121">121</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00153">153</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00052">thermal_spot::cluster_idx</a>, <a class="el" href="thermal__ctl_8c_source.html#l00060">hottest_spots</a>, <a class="el" href="thermal__ctl_8c_source.html#l00048">NB_SPOTS</a>, <a class="el" href="thermal__ctl_8c_source.html#l00055">thermal_spot::temp</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00041">thermal_threshold</a>.</p>
+<p class="reference">References <a class="el" href="thermal__ctl_8c_source.html#l00060">thermal_spot::cluster_idx</a>, <a class="el" href="thermal__ctl_8c_source.html#l00068">hottest_spots</a>, <a class="el" href="thermal__ctl_8c_source.html#l00055">NB_SPOTS</a>, <a class="el" href="thermal__ctl_8c_source.html#l00063">thermal_spot::temp</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00081">thermal_is_better()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00095">thermal_clusters_cb()</a>.</p>
-<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00124">thermal_clusters_cb()</a>.</p>
+<div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-4-content" class="dyncontent" style="display:none;">
+<div id="dynsection-9-content" class="dyncontent" style="display:none;">
+<div class="center"><img src="thermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_cgraph.png" border="0" usemap="#athermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_cgraph" loading="lazy" alt=""/></div>
+<map name="athermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_cgraph" id="athermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,132,33"/>
+<area shape="rect" href="thermal__ctl_8c.html#a8dced5febc9ec04a5f0c0b861f716ff0" title="true if temperature a is &quot;better&quot; than b (hotter in hot mode, colder in cold mode)" alt="" coords="180,5,316,33"/>
+<area shape="poly" title=" " alt="" coords="132,17,167,19,162,19,132,22"/>
+<area shape="rect" href="thermal__ctl_8c.html#a031b13cfbde6355b32427bc2f320dab0" title="true when looking for hot spots (threshold &gt;= 0), false for cold spots" alt="" coords="364,5,514,33"/>
+<area shape="poly" title=" " alt="" coords="316,17,351,19,346,19,316,22"/>
+</map>
+</div>
+<div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-10-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-10-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="thermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_icgraph.png" border="0" usemap="#athermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_icgraph" loading="lazy" alt=""/></div>
 <map name="athermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_icgraph" id="athermal__ctl_8c_a72e6fb795bc626f75b4afae4a3c0f2f1_icgraph">
 <area shape="rect" title=" " alt="" coords="206,5,332,33"/>
@@ -518,21 +712,21 @@ temp</td>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
-<a id="a98d4626b55b7c5da0c462eb9935bc42e" name="a98d4626b55b7c5da0c462eb9935bc42e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98d4626b55b7c5da0c462eb9935bc42e">&#9670;&#160;</a></span>hottest_spots</h2>
+<a id="ac98fa0cc5906fac66c1f1c578483d773" name="ac98fa0cc5906fac66c1f1c578483d773"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac98fa0cc5906fac66c1f1c578483d773">&#9670;&#160;</a></span>hottest_spots</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">struct <a class="el" href="#structthermal__spot">thermal_spot</a> hottest_spots[3] = {0}</td>
+          <td class="memname">struct <a class="el" href="#structthermal__spot">thermal_spot</a> hottest_spots[<a class="el" href="#a2f1e2338857fa202a718c7cf8d33745e">NB_SPOTS</a>] = {0}</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00060">60</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00068">68</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00163">thermal_cluster_periodic()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00121">update_hottests()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00253">thermal_cluster_periodic()</a>, <a class="el" href="thermal__ctl_8c_source.html#l00107">thermal_ctl_thermal_threshold_handler()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00153">update_hottests()</a>.</p>
 
 </div>
 </div>
@@ -548,7 +742,7 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00040">40</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00046">46</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
 </div>
 </div>
@@ -564,9 +758,9 @@ temp</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00041">41</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="thermal__ctl_8c_source.html#l00047">47</a> of file <a class="el" href="thermal__ctl_8c_source.html">thermal_ctl.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00087">thermal_ctl_thermal_threshold_handler()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00121">update_hottests()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="thermal__ctl_8c_source.html#l00107">thermal_ctl_thermal_threshold_handler()</a>, and <a class="el" href="thermal__ctl_8c_source.html#l00078">thermal_search_hot()</a>.</p>
 
 </div>
 </div>

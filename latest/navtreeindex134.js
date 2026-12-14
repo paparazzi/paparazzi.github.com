@@ -1,5 +1,10 @@
 var NAVTREEINDEX134 =
 {
+"module__imu_cube.html#functions__imu_cube":[1,213,1],
+"module__imu_cube.html#module_load_example__imu_cube":[1,213,0],
+"module__imu_cube.html#module_xml__imu_cube":[1,213,1,0],
+"module__imu_disco.html":[1,214],
+"module__imu_disco.html#configuration__imu_disco":[1,214,1],
 "module__imu_disco.html#functions__imu_disco":[1,214,2],
 "module__imu_disco.html#module_load_example__imu_disco":[1,214,0],
 "module__imu_disco.html#module_xml__imu_disco":[1,214,2,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX134 =
 "module__lidar_sf11.html#module_xml__lidar_sf11":[1,259,2,0],
 "module__lidar_tfmini.html":[1,260],
 "module__lidar_tfmini.html#configuration__lidar_tfmini":[1,260,1],
-"module__lidar_tfmini.html#functions__lidar_tfmini":[1,260,2],
-"module__lidar_tfmini.html#module_load_example__lidar_tfmini":[1,260,0],
-"module__lidar_tfmini.html#module_xml__lidar_tfmini":[1,260,2,0],
-"module__lidar_tfmini_i2c.html":[1,261],
-"module__lidar_tfmini_i2c.html#configuration__lidar_tfmini_i2c":[1,261,1],
-"module__lidar_tfmini_i2c.html#functions__lidar_tfmini_i2c":[1,261,2]
+"module__lidar_tfmini.html#functions__lidar_tfmini":[1,260,2]
 };

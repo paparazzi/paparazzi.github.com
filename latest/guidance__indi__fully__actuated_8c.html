@@ -283,6 +283,9 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:af873a8eac154937cd8bd8b13c07e9ba4" id="r_af873a8eac154937cd8bd8b13c07e9ba4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af873a8eac154937cd8bd8b13c07e9ba4">guidance_indi_max_h_thrust</a> = <a class="el" href="#a0cef8eee934bde1b097f8330c5626f78">GUIDANCE_INDI_MAX_H_THRUST</a></td></tr>
 <tr class="memitem:a91fd11a1c6d47b74ea6e11861b68bb50" id="r_a91fd11a1c6d47b74ea6e11861b68bb50"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91fd11a1c6d47b74ea6e11861b68bb50">guidance_indi_max_v_thrust</a> = <a class="el" href="#a62d7c6d597050e040fa63120e8b43ca8">GUIDANCE_INDI_MAX_V_THRUST</a></td></tr>
+<tr class="memitem:a75b81c697b85b2d632232d01d3134954" id="r_a75b81c697b85b2d632232d01d3134954"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75b81c697b85b2d632232d01d3134954">guidance_indi_phi_sp</a> = 0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a></td></tr>
+<tr class="memdesc:a75b81c697b85b2d632232d01d3134954"><td class="mdescLeft">&#160;</td><td class="mdescRight">Roll and pitch setpoints (rad) when not set from RC, e.g.  <br /></td></tr>
+<tr class="memitem:abc90e555b5337801b0c4618b7a3bfa3f" id="r_abc90e555b5337801b0c4618b7a3bfa3f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc90e555b5337801b0c4618b7a3bfa3f">guidance_indi_theta_sp</a> = 0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Fully actuated plateform can be achieve with hexa-copter with tilted propellers for example. </p>
@@ -349,7 +352,7 @@ Variables</h2></td></tr>
 </dl>
 <p>Calculate the matrix of partial derivatives of the pitch, roll and thrust. w.r.t. the NED accelerations for YXZ eulers ddx = G*[dphi,dtheta,dpsi,dTx,dTy,dTz] </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00058">58</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00062">62</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
 
 <p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00730">float_eulers_of_quat_yxz()</a>, <a class="el" href="guidance__indi_8c_source.html#l00104">Gmat</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="stabilization__indi_8c_source.html#l00245">stab_thrust_filt</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -390,9 +393,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00106">106</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00110">110</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00730">float_eulers_of_quat_yxz()</a>, <a class="el" href="guidance__indi_8c_source.html#l00149">guidance_indi_max_bank</a>, <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00048">guidance_indi_max_h_thrust</a>, <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00049">guidance_indi_max_v_thrust</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="radio__control_8h_source.html#l00094">radio_control_get()</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization__indi_8c_source.html#l00245">stab_thrust_filt</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="wls__alloc_8h_source.html#l00076">WLS_t::u_max</a>, <a class="el" href="wls__alloc_8h_source.html#l00075">WLS_t::u_min</a>, and <a class="el" href="wls__alloc_8h_source.html#l00074">WLS_t::u_pref</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00730">float_eulers_of_quat_yxz()</a>, <a class="el" href="guidance__indi_8c_source.html#l00149">guidance_indi_max_bank</a>, <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00048">guidance_indi_max_h_thrust</a>, <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00049">guidance_indi_max_v_thrust</a>, <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00052">guidance_indi_phi_sp</a>, <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00053">guidance_indi_theta_sp</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="radio__control_8h_source.html#l00094">radio_control_get()</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization__indi_8c_source.html#l00245">stab_thrust_filt</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="wls__alloc_8h_source.html#l00076">WLS_t::u_max</a>, <a class="el" href="wls__alloc_8h_source.html#l00075">WLS_t::u_min</a>, and <a class="el" href="wls__alloc_8h_source.html#l00074">WLS_t::u_pref</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="guidance__indi_8c_source.html#l00235">guidance_indi_run()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -445,11 +448,11 @@ Variables</h2></td></tr>
 
 <p>Set flat attitude setpoint from RC Heading setpoint is kept. </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00152">152</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00159">159</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00152">guidance_set_rc_h_att()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="stabilization_8c_source.html#l00638">stab_sp_from_eulers_f()</a>, <a class="el" href="stabilization_8c_source.html#l00454">stab_sp_to_eulers_f()</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00159">guidance_set_rc_h_att()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="stabilization_8c_source.html#l00638">stab_sp_from_eulers_f()</a>, <a class="el" href="stabilization_8c_source.html#l00454">stab_sp_to_eulers_f()</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00152">guidance_set_rc_h_att()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00159">guidance_set_rc_h_att()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -523,11 +526,11 @@ Variables</h2></td></tr>
 
 <p>Set horizontal thrust from RC Horizontal is passed as an argument. </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00143">143</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00150">150</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00143">guidance_set_rc_h_thrust()</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="radio__control_8h_source.html#l00094">radio_control_get()</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization_8c_source.html#l00742">th_sp_from_thrust_vect_f()</a>, <a class="el" href="stabilization_8c_source.html#l00544">th_sp_to_thrust_f()</a>, and <a class="el" href="stabilization_8h_source.html#l00174">THRUST_AXIS_Z</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00150">guidance_set_rc_h_thrust()</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="radio__control_8h_source.html#l00094">radio_control_get()</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization_8c_source.html#l00742">th_sp_from_thrust_vect_f()</a>, <a class="el" href="stabilization_8c_source.html#l00544">th_sp_to_thrust_f()</a>, and <a class="el" href="stabilization_8h_source.html#l00174">THRUST_AXIS_Z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00143">guidance_set_rc_h_thrust()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00150">guidance_set_rc_h_thrust()</a>.</p>
 <div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
@@ -573,7 +576,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00048">48</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00106">guidance_indi_set_wls_settings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00110">guidance_indi_set_wls_settings()</a>.</p>
 
 </div>
 </div>
@@ -591,7 +594,47 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00049">49</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00106">guidance_indi_set_wls_settings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00110">guidance_indi_set_wls_settings()</a>.</p>
+
+</div>
+</div>
+<a id="a75b81c697b85b2d632232d01d3134954" name="a75b81c697b85b2d632232d01d3134954"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75b81c697b85b2d632232d01d3134954">&#9670;&#160;</a></span>guidance_indi_phi_sp</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float guidance_indi_phi_sp = 0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Roll and pitch setpoints (rad) when not set from RC, e.g. </p>
+<p>Roll and pitch setpoints (rad) used when GUIDANCE_INDI_RC_SWITCH_EULER is not set.</p>
+<p>from the flight plan </p>
+
+<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00052">52</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00110">guidance_indi_set_wls_settings()</a>.</p>
+
+</div>
+</div>
+<a id="abc90e555b5337801b0c4618b7a3bfa3f" name="abc90e555b5337801b0c4618b7a3bfa3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc90e555b5337801b0c4618b7a3bfa3f">&#9670;&#160;</a></span>guidance_indi_theta_sp</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float guidance_indi_theta_sp = 0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00053">53</a> of file <a class="el" href="guidance__indi__fully__actuated_8c_source.html">guidance_indi_fully_actuated.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00110">guidance_indi_set_wls_settings()</a>.</p>
 
 </div>
 </div>
