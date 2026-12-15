@@ -1,15 +1,14 @@
 var NAVTREEINDEX131 =
 {
-"module__buzzer_tunes.html#module_load_example__buzzer_tunes":[1,480,0],
-"module__buzzer_tunes.html#module_xml__buzzer_tunes":[1,480,2,0],
-"module__cam_gimbal.html":[1,46],
-"module__cam_gimbal.html#functions__cam_gimbal":[1,46,1],
-"module__cam_gimbal.html#module_load_example__cam_gimbal":[1,46,0],
-"module__cam_gimbal.html#module_xml__cam_gimbal":[1,46,1,0],
 "module__can.html":[1,275],
 "module__can.html#configuration__can":[1,275,1],
+"module__can.html#configure":[1,275,1,0],
+"module__can.html#define":[1,275,1,1],
+"module__can.html#files":[1,275,2],
+"module__can.html#headers":[1,275,2,0],
 "module__can.html#module_load_example__can":[1,275,0],
-"module__can.html#module_xml__can":[1,275,1,0],
+"module__can.html#module_xml__can":[1,275,2,2],
+"module__can.html#sources":[1,275,2,1],
 "module__can_fuelcell.html":[1,148],
 "module__can_fuelcell.html#functions__can_fuelcell":[1,148,1],
 "module__can_fuelcell.html#module_load_example__can_fuelcell":[1,148,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX131 =
 "module__e_identification_fr.html#functions__e_identification_fr":[1,489,2],
 "module__e_identification_fr.html#module_load_example__e_identification_fr":[1,489,0],
 "module__e_identification_fr.html#module_xml__e_identification_fr":[1,489,2,0],
-"module__eff_scheduling_cyfoam.html":[1,90]
+"module__eff_scheduling_cyfoam.html":[1,90],
+"module__eff_scheduling_cyfoam.html#functions__eff_scheduling_cyfoam":[1,90,1]
 };

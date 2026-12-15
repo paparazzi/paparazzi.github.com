@@ -67,7 +67,6 @@ var NAVTREEINDEX134 =
 "module__imu_pixhawk6x.html#module_xml__imu_pixhawk6x":[1,227,2,0],
 "module__imu_px4fmu_v1_7.html":[1,228],
 "module__imu_px4fmu_v1_7.html#configuration__imu_px4fmu_v1_7":[1,228,1],
-"module__imu_px4fmu_v1_7.html#define":[1,228,1,0],
 "module__imu_px4fmu_v1_7.html#functions__imu_px4fmu_v1_7":[1,228,2],
 "module__imu_px4fmu_v1_7.html#module_load_example__imu_px4fmu_v1_7":[1,228,0],
 "module__imu_px4fmu_v1_7.html#module_xml__imu_px4fmu_v1":[1,228,2,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX134 =
 "module__lidar_tfmini.html":[1,260],
 "module__lidar_tfmini.html#configuration__lidar_tfmini":[1,260,1],
 "module__lidar_tfmini.html#functions__lidar_tfmini":[1,260,2],
-"module__lidar_tfmini.html#module_load_example__lidar_tfmini":[1,260,0]
+"module__lidar_tfmini.html#module_load_example__lidar_tfmini":[1,260,0],
+"module__lidar_tfmini.html#module_xml__lidar_tfmini":[1,260,2,0]
 };
