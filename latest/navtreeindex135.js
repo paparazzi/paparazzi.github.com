@@ -1,5 +1,6 @@
 var NAVTREEINDEX135 =
 {
+"module__lidar_tfmini.html#module_xml__lidar_tfmini":[1,260,2,0],
 "module__lidar_tfmini_i2c.html":[1,261],
 "module__lidar_tfmini_i2c.html#configuration__lidar_tfmini_i2c":[1,261,1],
 "module__lidar_tfmini_i2c.html#functions__lidar_tfmini_i2c":[1,261,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX135 =
 "module__nav_rover_base.html#module_load_example__nav_rover_base":[1,345,0],
 "module__nav_rover_base.html#module_xml__nav_rover_base":[1,345,2,0],
 "module__nav_shakestart.html":[1,346],
-"module__nav_shakestart.html#functions__nav_shakestart":[1,346,1],
-"module__nav_shakestart.html#module_load_example__nav_shakestart":[1,346,0]
+"module__nav_shakestart.html#functions__nav_shakestart":[1,346,1]
 };
