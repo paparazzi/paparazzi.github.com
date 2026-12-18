@@ -1,5 +1,6 @@
 var NAVTREEINDEX139 =
 {
+"module__wind_estimation_quadrotor.html#module_xml__wind_estimation_quadrotor":[1,307,2,0],
 "module__wind_estimator.html":[1,308],
 "module__wind_estimator.html#functions__wind_estimator":[1,308,1],
 "module__wind_estimator.html#module_load_example__wind_estimator":[1,308,0],
@@ -23,9 +24,8 @@ var NAVTREEINDEX139 =
 "module__wing_rotation_controller_servo.html#module_xml__wing_rotation_controller_servo":[1,387,1,0],
 "module__wls.html":[1,532],
 "module__wls.html#configuration__wls":[1,532,1],
-"module__wls.html#define":[1,532,1,0],
 "module__wls.html#module_load_example__wls":[1,532,0],
-"module__wls.html#module_xml__wls":[1,532,1,1],
+"module__wls.html#module_xml__wls":[1,532,1,0],
 "module__xtend_rssi.html":[1,128],
 "module__xtend_rssi.html#configuration__xtend_rssi":[1,128,1],
 "module__xtend_rssi.html#functions__xtend_rssi":[1,128,2],

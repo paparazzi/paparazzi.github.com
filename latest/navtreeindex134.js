@@ -48,9 +48,11 @@ var NAVTREEINDEX134 =
 "module__imu_mpu9250_i2c.html#module_xml__imu_mpu9250_i2c":[1,224,2,0],
 "module__imu_mpu9250_spi.html":[1,225],
 "module__imu_mpu9250_spi.html#configuration__imu_mpu9250_spi":[1,225,1],
+"module__imu_mpu9250_spi.html#event_functions":[1,225,2,0],
 "module__imu_mpu9250_spi.html#functions__imu_mpu9250_spi":[1,225,2],
 "module__imu_mpu9250_spi.html#module_load_example__imu_mpu9250_spi":[1,225,0],
-"module__imu_mpu9250_spi.html#module_xml__imu_mpu9250_spi":[1,225,2,0],
+"module__imu_mpu9250_spi.html#module_xml__imu_mpu9250_spi":[1,225,2,2],
+"module__imu_mpu9250_spi.html#periodic_functions":[1,225,2,1],
 "module__imu_nps.html":[1,226],
 "module__imu_nps.html#functions__imu_nps":[1,226,1],
 "module__imu_nps.html#module_load_example__imu_nps":[1,226,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX134 =
 "module__lidar_tfmini.html#module_xml__lidar_tfmini":[1,260,2,0],
 "module__lidar_tfmini_i2c.html":[1,261],
 "module__lidar_tfmini_i2c.html#configuration__lidar_tfmini_i2c":[1,261,1],
-"module__lidar_tfmini_i2c.html#functions__lidar_tfmini_i2c":[1,261,2],
-"module__lidar_tfmini_i2c.html#module_load_example__lidar_tfmini_i2c":[1,261,0],
-"module__lidar_tfmini_i2c.html#module_xml__lidar_tfmini_i2c":[1,261,2,0]
+"module__lidar_tfmini_i2c.html#functions__lidar_tfmini_i2c":[1,261,2]
 };
