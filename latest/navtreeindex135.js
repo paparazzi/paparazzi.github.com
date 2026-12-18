@@ -1,10 +1,5 @@
 var NAVTREEINDEX135 =
 {
-"module__lidar_tfmini_i2c.html":[1,261],
-"module__lidar_tfmini_i2c.html#configuration__lidar_tfmini_i2c":[1,261,1],
-"module__lidar_tfmini_i2c.html#functions__lidar_tfmini_i2c":[1,261,2],
-"module__lidar_tfmini_i2c.html#module_load_example__lidar_tfmini_i2c":[1,261,0],
-"module__lidar_tfmini_i2c.html#module_xml__lidar_tfmini_i2c":[1,261,2,0],
 "module__lidar_vl53l5cx.html":[1,262],
 "module__lidar_vl53l5cx.html#configuration__lidar_vl53l5cx":[1,262,1],
 "module__lidar_vl53l5cx.html#functions__lidar_vl53l5cx":[1,262,2],
@@ -249,5 +244,10 @@ var NAVTREEINDEX135 =
 "module__nav_rover_base.html#module_xml__nav_rover_base":[1,345,2,0],
 "module__nav_shakestart.html":[1,346],
 "module__nav_shakestart.html#functions__nav_shakestart":[1,346,1],
-"module__nav_shakestart.html#module_load_example__nav_shakestart":[1,346,0]
+"module__nav_shakestart.html#module_load_example__nav_shakestart":[1,346,0],
+"module__nav_shakestart.html#module_xml__nav_shakestart":[1,346,1,0],
+"module__nav_skid_landing.html":[1,347],
+"module__nav_skid_landing.html#configuration__nav_skid_landing":[1,347,1],
+"module__nav_skid_landing.html#module_load_example__nav_skid_landing":[1,347,0],
+"module__nav_skid_landing.html#module_xml__nav_skid_landing":[1,347,1,0]
 };

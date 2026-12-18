@@ -526,8 +526,14 @@ var onboard_modules =
     ] ],
     [ "settings module", "module__settings.html", [
       [ "Example for airframe file", "module__settings.html#module_load_example__settings", null ],
-      [ "Module functions", "module__settings.html#functions__settings", null ],
-      [ "Datalink Functions", "module__settings.html#datalink_functions__settings", [
+      [ "Module functions", "module__settings.html#functions__settings", [
+        [ "Init Functions", "module__settings.html#init_functions", null ],
+        [ "Event Functions", "module__settings.html#event_functions", null ]
+      ] ],
+      [ "Datalink Functions", "module__settings.html#datalink_functions__settings", null ],
+      [ "Files", "module__settings.html#files", [
+        [ "Header Files", "module__settings.html#headers", null ],
+        [ "Source Files", "module__settings.html#sources", null ],
         [ "Raw settings.xml file:", "module__settings.html#module_xml__settings", null ]
       ] ]
     ] ],
@@ -688,9 +694,7 @@ var onboard_modules =
     ] ],
     [ "object_tracking module", "module__object_tracking.html", [
       [ "Example for airframe file", "module__object_tracking.html#module_load_example__object_tracking", null ],
-      [ "Module configuration options", "module__object_tracking.html#configuration__object_tracking", [
-        [ "Airframe file section", "module__object_tracking.html#af_section", null ]
-      ] ],
+      [ "Module configuration options", "module__object_tracking.html#configuration__object_tracking", null ],
       [ "Module functions", "module__object_tracking.html#functions__object_tracking", [
         [ "Raw object_tracking.xml file:", "module__object_tracking.html#module_xml__object_tracking", null ]
       ] ]
@@ -1218,6 +1222,7 @@ var onboard_modules =
     [ "guidance_indi_fully_actuated module", "module__guidance_indi_fully_actuated.html", [
       [ "Example for airframe file", "module__guidance_indi_fully_actuated.html#module_load_example__guidance_indi_fully_actuated", null ],
       [ "Module configuration options", "module__guidance_indi_fully_actuated.html#configuration__guidance_indi_fully_actuated", [
+        [ "Airframe file section", "module__guidance_indi_fully_actuated.html#af_section", null ],
         [ "Raw guidance_indi_fully_actuated.xml file:", "module__guidance_indi_fully_actuated.html#module_xml__guidance_indi_fully_actuated", null ]
       ] ]
     ] ],
@@ -1816,12 +1821,6 @@ var onboard_modules =
     [ "can module", "module__can.html", [
       [ "Example for airframe file", "module__can.html#module_load_example__can", null ],
       [ "Module configuration options", "module__can.html#configuration__can", [
-        [ "Configure Options", "module__can.html#configure", null ],
-        [ "Define Options", "module__can.html#define", null ]
-      ] ],
-      [ "Files", "module__can.html#files", [
-        [ "Header Files", "module__can.html#headers", null ],
-        [ "Source Files", "module__can.html#sources", null ],
         [ "Raw can.xml file:", "module__can.html#module_xml__can", null ]
       ] ]
     ] ],
@@ -2392,8 +2391,11 @@ var onboard_modules =
     ] ],
     [ "px4flow_i2c module", "module__px4flow_i2c.html", [
       [ "Example for airframe file", "module__px4flow_i2c.html#module_load_example__px4flow_i2c", null ],
-      [ "Module configuration options", "module__px4flow_i2c.html#configuration__px4flow_i2c", null ],
+      [ "Module configuration options", "module__px4flow_i2c.html#configuration__px4flow_i2c", [
+        [ "Configure Options", "module__px4flow_i2c.html#configure", null ]
+      ] ],
       [ "Module functions", "module__px4flow_i2c.html#functions__px4flow_i2c", [
+        [ "Periodic Functions", "module__px4flow_i2c.html#periodic_functions", null ],
         [ "Raw px4flow_i2c.xml file:", "module__px4flow_i2c.html#module_xml__px4flow_i2c", null ]
       ] ]
     ] ],
@@ -3257,7 +3259,6 @@ var onboard_modules =
       [ "Example for airframe file", "module__glide_wing_lock.html#module_load_example__glide_wing_lock", null ],
       [ "Module configuration options", "module__glide_wing_lock.html#configuration__glide_wing_lock", null ],
       [ "Module functions", "module__glide_wing_lock.html#functions__glide_wing_lock", [
-        [ "Event Functions", "module__glide_wing_lock.html#event_functions", null ],
         [ "Raw glide_wing_lock.xml file:", "module__glide_wing_lock.html#module_xml__glide_wing_lock", null ]
       ] ]
     ] ],
@@ -3466,8 +3467,6 @@ var onboard_modules =
       [ "Example for airframe file", "module__time_countdown.html#module_load_example__time_countdown", null ],
       [ "Module configuration options", "module__time_countdown.html#configuration__time_countdown", null ],
       [ "Module functions", "module__time_countdown.html#functions__time_countdown", [
-        [ "Init Functions", "module__time_countdown.html#init_functions", null ],
-        [ "Periodic Functions", "module__time_countdown.html#periodic_functions", null ],
         [ "Raw time_countdown.xml file:", "module__time_countdown.html#module_xml__time_countdown", null ]
       ] ]
     ] ],
@@ -3502,6 +3501,7 @@ var onboard_modules =
     [ "wls module", "module__wls.html", [
       [ "Example for airframe file", "module__wls.html#module_load_example__wls", null ],
       [ "Module configuration options", "module__wls.html#configuration__wls", [
+        [ "Define Options", "module__wls.html#define", null ],
         [ "Raw wls.xml file:", "module__wls.html#module_xml__wls", null ]
       ] ]
     ] ]

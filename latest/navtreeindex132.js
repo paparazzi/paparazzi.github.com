@@ -1,10 +1,5 @@
 var NAVTREEINDEX132 =
 {
-"module__eff_scheduling_cyfoam.html#module_load_example__eff_scheduling_cyfoam":[1,90,0],
-"module__eff_scheduling_cyfoam.html#module_xml__eff_scheduling_cyfoam":[1,90,1,0],
-"module__eff_scheduling_falcon.html":[1,91],
-"module__eff_scheduling_falcon.html#functions__eff_scheduling_falcon":[1,91,1],
-"module__eff_scheduling_falcon.html#module_load_example__eff_scheduling_falcon":[1,91,0],
 "module__eff_scheduling_falcon.html#module_xml__eff_scheduling_falcon":[1,91,1,0],
 "module__eff_scheduling_generic.html":[1,92],
 "module__eff_scheduling_generic.html#functions__eff_scheduling_generic":[1,92,1],
@@ -159,10 +154,9 @@ var NAVTREEINDEX132 =
 "module__gimbal_caddx_gm3.html#module_xml__gimbal_caddx_gm3":[1,47,1,0],
 "module__glide_wing_lock.html":[1,495],
 "module__glide_wing_lock.html#configuration__glide_wing_lock":[1,495,1],
-"module__glide_wing_lock.html#event_functions":[1,495,2,0],
 "module__glide_wing_lock.html#functions__glide_wing_lock":[1,495,2],
 "module__glide_wing_lock.html#module_load_example__glide_wing_lock":[1,495,0],
-"module__glide_wing_lock.html#module_xml__glide_wing_lock":[1,495,2,1],
+"module__glide_wing_lock.html#module_xml__glide_wing_lock":[1,495,2,0],
 "module__gpio_ext_common.html":[1,155],
 "module__gpio_ext_common.html#module_load_example__gpio_ext_common":[1,155,0],
 "module__gpio_ext_common.html#module_xml__gpio_ext_common":[1,155,0,0],
@@ -249,5 +243,11 @@ var NAVTREEINDEX132 =
 "module__gps_ubx_i2c.html#module_load_example__gps_ubx_i2c":[1,172,0],
 "module__gps_ubx_i2c.html#module_xml__gps_ubx_i2c":[1,172,2,0],
 "module__gps_ubx_ucenter.html":[1,173],
-"module__gps_ubx_ucenter.html#configuration__gps_ubx_ucenter":[1,173,1]
+"module__gps_ubx_ucenter.html#configuration__gps_ubx_ucenter":[1,173,1],
+"module__gps_ubx_ucenter.html#functions__gps_ubx_ucenter":[1,173,2],
+"module__gps_ubx_ucenter.html#module_load_example__gps_ubx_ucenter":[1,173,0],
+"module__gps_ubx_ucenter.html#module_xml__gps_ubx_ucenter":[1,173,2,0],
+"module__gps_udp.html":[1,174],
+"module__gps_udp.html#configuration__gps_udp":[1,174,1],
+"module__gps_udp.html#functions__gps_udp":[1,174,2]
 };

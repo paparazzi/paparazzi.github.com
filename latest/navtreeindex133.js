@@ -1,11 +1,5 @@
 var NAVTREEINDEX133 =
 {
-"module__gps_ubx_ucenter.html#functions__gps_ubx_ucenter":[1,173,2],
-"module__gps_ubx_ucenter.html#module_load_example__gps_ubx_ucenter":[1,173,0],
-"module__gps_ubx_ucenter.html#module_xml__gps_ubx_ucenter":[1,173,2,0],
-"module__gps_udp.html":[1,174],
-"module__gps_udp.html#configuration__gps_udp":[1,174,1],
-"module__gps_udp.html#functions__gps_udp":[1,174,2],
 "module__gps_udp.html#module_load_example__gps_udp":[1,174,0],
 "module__gps_udp.html#module_xml__gps_udp":[1,174,2,0],
 "module__ground_detect.html":[1,324],
@@ -44,9 +38,10 @@ var NAVTREEINDEX133 =
 "module__guidance_indi_base.html#module_load_example__guidance_indi_base":[1,180,0],
 "module__guidance_indi_base.html#module_xml__guidance_indi_base":[1,180,1,0],
 "module__guidance_indi_fully_actuated.html":[1,181],
+"module__guidance_indi_fully_actuated.html#af_section":[1,181,1,0],
 "module__guidance_indi_fully_actuated.html#configuration__guidance_indi_fully_actuated":[1,181,1],
 "module__guidance_indi_fully_actuated.html#module_load_example__guidance_indi_fully_actuated":[1,181,0],
-"module__guidance_indi_fully_actuated.html#module_xml__guidance_indi_fully_actuated":[1,181,1,0],
+"module__guidance_indi_fully_actuated.html#module_xml__guidance_indi_fully_actuated":[1,181,1,1],
 "module__guidance_indi_hinf.html":[1,182],
 "module__guidance_indi_hinf.html#configuration__guidance_indi_hinf":[1,182,1],
 "module__guidance_indi_hinf.html#module_load_example__guidance_indi_hinf":[1,182,0],
@@ -249,5 +244,10 @@ var NAVTREEINDEX133 =
 "module__imu_common.html#module_xml__imu_common":[1,212,2,0],
 "module__imu_cube.html":[1,213],
 "module__imu_cube.html#functions__imu_cube":[1,213,1],
-"module__imu_cube.html#module_load_example__imu_cube":[1,213,0]
+"module__imu_cube.html#module_load_example__imu_cube":[1,213,0],
+"module__imu_cube.html#module_xml__imu_cube":[1,213,1,0],
+"module__imu_disco.html":[1,214],
+"module__imu_disco.html#configuration__imu_disco":[1,214,1],
+"module__imu_disco.html#functions__imu_disco":[1,214,2],
+"module__imu_disco.html#module_load_example__imu_disco":[1,214,0]
 };
