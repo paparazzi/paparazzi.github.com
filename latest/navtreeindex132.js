@@ -187,7 +187,6 @@ var NAVTREEINDEX132 =
 "module__gps_intermcu.html#module_xml__gps_intermcu":[1,160,2,0],
 "module__gps_mediatek_diy.html":[1,161],
 "module__gps_mediatek_diy.html#configuration__gps_mediatek_diy":[1,161,1],
-"module__gps_mediatek_diy.html#configure":[1,161,1,0],
 "module__gps_mediatek_diy.html#functions__gps_mediatek_diy":[1,161,2],
 "module__gps_mediatek_diy.html#module_load_example__gps_mediatek_diy":[1,161,0],
 "module__gps_mediatek_diy.html#module_xml__gps_mediatek_diy":[1,161,2,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX132 =
 "module__gps_ubx_ucenter.html#module_load_example__gps_ubx_ucenter":[1,173,0],
 "module__gps_ubx_ucenter.html#module_xml__gps_ubx_ucenter":[1,173,2,0],
 "module__gps_udp.html":[1,174],
-"module__gps_udp.html#configuration__gps_udp":[1,174,1]
+"module__gps_udp.html#configuration__gps_udp":[1,174,1],
+"module__gps_udp.html#functions__gps_udp":[1,174,2]
 };

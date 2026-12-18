@@ -1,11 +1,5 @@
 var NAVTREEINDEX137 =
 {
-"module__radio_control_sbus.html#functions__radio_control_sbus":[1,377,2],
-"module__radio_control_sbus.html#module_load_example__radio_control_sbus":[1,377,0],
-"module__radio_control_sbus.html#module_xml__radio_control_sbus":[1,377,2,0],
-"module__radio_control_sbus_dual.html":[1,378],
-"module__radio_control_sbus_dual.html#configuration__radio_control_sbus_dual":[1,378,1],
-"module__radio_control_sbus_dual.html#functions__radio_control_sbus_dual":[1,378,2],
 "module__radio_control_sbus_dual.html#module_load_example__radio_control_sbus_dual":[1,378,0],
 "module__radio_control_sbus_dual.html#module_xml__radio_control_sbus_dual":[1,378,2,0],
 "module__radio_control_spektrum.html":[1,379],
@@ -92,9 +86,14 @@ var NAVTREEINDEX137 =
 "module__servo_tester.html#module_xml__servo_tester":[1,524,2,0],
 "module__settings.html":[1,76],
 "module__settings.html#datalink_functions__settings":[1,76,2],
+"module__settings.html#event_functions":[1,76,1,1],
+"module__settings.html#files":[1,76,3],
 "module__settings.html#functions__settings":[1,76,1],
+"module__settings.html#headers":[1,76,3,0],
+"module__settings.html#init_functions":[1,76,1,0],
 "module__settings.html#module_load_example__settings":[1,76,0],
-"module__settings.html#module_xml__settings":[1,76,2,0],
+"module__settings.html#module_xml__settings":[1,76,3,2],
+"module__settings.html#sources":[1,76,3,1],
 "module__settings_rc.html":[1,77],
 "module__settings_rc.html#module_load_example__settings_rc":[1,77,0],
 "module__settings_rc.html#module_xml__settings_rc":[1,77,0,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX137 =
 "module__switch_servo.html#configuration__switch_servo":[1,467,1],
 "module__switch_servo.html#functions__switch_servo":[1,467,2],
 "module__switch_servo.html#module_load_example__switch_servo":[1,467,0],
-"module__switch_servo.html#module_xml__switch_servo":[1,467,2,0]
+"module__switch_servo.html#module_xml__switch_servo":[1,467,2,0],
+"module__switch_uart.html":[1,468]
 };

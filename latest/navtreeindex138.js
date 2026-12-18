@@ -1,6 +1,5 @@
 var NAVTREEINDEX138 =
 {
-"module__switch_uart.html":[1,468],
 "module__switch_uart.html#functions__switch_uart":[1,468,1],
 "module__switch_uart.html#module_load_example__switch_uart":[1,468,0],
 "module__switch_uart.html#module_xml__switch_uart":[1,468,1,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX138 =
 "module__wind_estimation_quadrotor.html":[1,307],
 "module__wind_estimation_quadrotor.html#configuration__wind_estimation_quadrotor":[1,307,1],
 "module__wind_estimation_quadrotor.html#functions__wind_estimation_quadrotor":[1,307,2],
-"module__wind_estimation_quadrotor.html#module_load_example__wind_estimation_quadrotor":[1,307,0]
+"module__wind_estimation_quadrotor.html#module_load_example__wind_estimation_quadrotor":[1,307,0],
+"module__wind_estimation_quadrotor.html#module_xml__wind_estimation_quadrotor":[1,307,2,0]
 };
