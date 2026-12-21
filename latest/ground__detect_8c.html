@@ -241,7 +241,7 @@ Macros</h2></td></tr>
 <tr class="memitem:ab74f5bd8efd3a68078b65906981fe0d6" id="r_ab74f5bd8efd3a68078b65906981fe0d6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab74f5bd8efd3a68078b65906981fe0d6">GROUND_DETECT_REVERSE_THRUST_ON_GROUND_DETECTED</a>&#160;&#160;&#160;<a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td></tr>
 <tr class="memitem:adb61a7405c937f6f2d7b5d57dd9b004d" id="r_adb61a7405c937f6f2d7b5d57dd9b004d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb61a7405c937f6f2d7b5d57dd9b004d">GROUND_DETECT_SPECIFIC_THRUST_THRESHOLD</a>&#160;&#160;&#160;-5.0</td></tr>
 <tr class="memitem:a075671ec9e2aae433bceeba9af1594e9" id="r_a075671ec9e2aae433bceeba9af1594e9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a075671ec9e2aae433bceeba9af1594e9">GROUND_DETECT_VERTICAL_SPEED_THRESHOLD</a>&#160;&#160;&#160;0.1</td></tr>
-<tr class="memitem:ad1d71c79db9c3bfc7907f1386597c46b" id="r_ad1d71c79db9c3bfc7907f1386597c46b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1d71c79db9c3bfc7907f1386597c46b">GROUND_DETECT_VERTICAL_ACCEL_THRESHOLD</a>&#160;&#160;&#160;-3.0</td></tr>
+<tr class="memitem:ad1d71c79db9c3bfc7907f1386597c46b" id="r_ad1d71c79db9c3bfc7907f1386597c46b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1d71c79db9c3bfc7907f1386597c46b">GROUND_DETECT_VERTICAL_ACCEL_THRESHOLD</a>&#160;&#160;&#160;2.0</td></tr>
 <tr class="memitem:a4983a85c4a523c6e195ee12da1f73694" id="r_a4983a85c4a523c6e195ee12da1f73694"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4983a85c4a523c6e195ee12da1f73694">GROUND_DETECT_COUNTER_TRIGGER</a>&#160;&#160;&#160;5</td></tr>
 <tr class="memitem:a40f2b8b4c7f532afbc89df480abc1a1b" id="r_a40f2b8b4c7f532afbc89df480abc1a1b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40f2b8b4c7f532afbc89df480abc1a1b">GROUND_DETECT_FILT_FREQ</a>&#160;&#160;&#160;5.0</td></tr>
 </table><table class="memberdecls">
@@ -262,9 +262,9 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:a3930bacf53f0f6afa56211a062833010" id="r_a3930bacf53f0f6afa56211a062833010"><td class="memItemLeft" align="right" valign="top"><a class="el" href="vl53l1__types_8h.html#a273cf69d639a59973b6019625df33e30">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3930bacf53f0f6afa56211a062833010">reverse_th_level</a> = 0</td></tr>
 <tr class="memitem:a3d55aa41d11d2ee42e7e9b55fe4070b5" id="r_a3d55aa41d11d2ee42e7e9b55fe4070b5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d55aa41d11d2ee42e7e9b55fe4070b5">disarm_on_not_in_flight</a> = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td></tr>
-<tr class="memitem:aaec3cd97712876a5e9ff70559b1fca26" id="r_aaec3cd97712876a5e9ff70559b1fca26"><td class="memItemLeft" align="right" valign="top"><a class="el" href="vl53l1__types_8h.html#a32f2e37ee053cf2ce8ca28d1f74630e5">int32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaec3cd97712876a5e9ff70559b1fca26">counter</a> = 0</td></tr>
-<tr class="memitem:a81e5a94b63ef2cd200aa261a7321dcf1" id="r_a81e5a94b63ef2cd200aa261a7321dcf1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81e5a94b63ef2cd200aa261a7321dcf1">ground_detected</a> = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td></tr>
-<tr class="memitem:ac89bb3f5acdfefef6bc14c3889365144" id="r_ac89bb3f5acdfefef6bc14c3889365144"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac89bb3f5acdfefef6bc14c3889365144">reverse_thrust</a> = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td></tr>
+<tr class="memitem:aaec3cd97712876a5e9ff70559b1fca26" id="r_aaec3cd97712876a5e9ff70559b1fca26"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="vl53l1__types_8h.html#a32f2e37ee053cf2ce8ca28d1f74630e5">int32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaec3cd97712876a5e9ff70559b1fca26">counter</a> = 0</td></tr>
+<tr class="memitem:a81e5a94b63ef2cd200aa261a7321dcf1" id="r_a81e5a94b63ef2cd200aa261a7321dcf1"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81e5a94b63ef2cd200aa261a7321dcf1">ground_detected</a> = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td></tr>
+<tr class="memitem:ac89bb3f5acdfefef6bc14c3889365144" id="r_ac89bb3f5acdfefef6bc14c3889365144"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac89bb3f5acdfefef6bc14c3889365144">reverse_thrust</a> = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td></tr>
 <tr class="memitem:ac0b5529ce85b0b74edcea65016b44948" id="r_ac0b5529ce85b0b74edcea65016b44948"><td class="memItemLeft" align="right" valign="top">union <a class="el" href="ground__detect_8h.html#unionground__detect__bitmask__t">ground_detect_bitmask_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0b5529ce85b0b74edcea65016b44948">ground_detect_status</a></td></tr>
 <tr class="memitem:a4c016734e8d308f7e3829b8231d1b78c" id="r_a4c016734e8d308f7e3829b8231d1b78c"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="ground__detect_8h.html#structground__detect__values__t">ground_detect_values_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c016734e8d308f7e3829b8231d1b78c">ground_detect_values</a></td></tr>
 <tr class="memitem:a69543c52ec0b608cd3fdacdf8b5961e4" id="r_a69543c52ec0b608cd3fdacdf8b5961e4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69543c52ec0b608cd3fdacdf8b5961e4">force_sensor_ground_threshold</a> = <a class="el" href="#a17262ed96db02a1ea1bc6a24b5d4aab4">GROUND_DETECT_FORCE_SENSOR_THRESHOLD</a></td></tr>
@@ -287,7 +287,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00127">127</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00130">130</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -327,7 +327,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00067">67</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00199">ground_detect_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00202">ground_detect_init()</a>.</p>
 
 </div>
 </div>
@@ -343,9 +343,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00107">107</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00108">108</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>.</p>
 
 </div>
 </div>
@@ -361,9 +361,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00112">112</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00115">115</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00199">ground_detect_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00202">ground_detect_init()</a>.</p>
 
 </div>
 </div>
@@ -381,7 +381,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00063">63</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00199">ground_detect_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00202">ground_detect_init()</a>.</p>
 
 </div>
 </div>
@@ -415,7 +415,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00038">38</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>.</p>
 
 </div>
 </div>
@@ -433,7 +433,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00078">78</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00319">ground_detect_reverse_thrust()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00322">ground_detect_reverse_thrust()</a>.</p>
 
 </div>
 </div>
@@ -451,7 +451,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00092">92</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>.</p>
 
 </div>
 </div>
@@ -478,14 +478,14 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define GROUND_DETECT_VERTICAL_ACCEL_THRESHOLD&#160;&#160;&#160;-3.0</td>
+          <td class="memname">#define GROUND_DETECT_VERTICAL_ACCEL_THRESHOLD&#160;&#160;&#160;2.0</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00102">102</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00103">103</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>.</p>
 
 </div>
 </div>
@@ -503,7 +503,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00097">97</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>.</p>
 
 </div>
 </div>
@@ -523,9 +523,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00230">230</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00233">233</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00118">ground_detected</a>.</p>
+<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00121">ground_detected</a>.</p>
 
 </div>
 </div>
@@ -546,9 +546,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <p>Filter the vertical acceleration with a low cutoff frequency. </p>
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00313">313</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00316">316</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00123">ground_detect_values</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
+<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00126">ground_detect_values</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -588,9 +588,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00199">199</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00202">202</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="ground__detect_8c_source.html#l00133">force_sensor</a>, <a class="el" href="ground__detect_8c_source.html#l00067">FORCE_SENSOR_MAX_NB</a>, <a class="el" href="ground__detect_8c_source.html#l00112">GROUND_DETECT_FILT_FREQ</a>, <a class="el" href="ground__detect_8c_source.html#l00063">GROUND_DETECT_FORCE_SENSOR_MEDIAN_FILT_SIZE</a>, <a class="el" href="ground__detect_8c_source.html#l00122">ground_detect_status</a>, <a class="el" href="ground__detect_8c_source.html#l00123">ground_detect_values</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="median__filter_8h_source.html#l00039">init_median_filter_i()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, and <a class="el" href="ground__detect_8c_source.html#l00182">send_ground_detect()</a>.</p>
+<p class="reference">References <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="ground__detect_8c_source.html#l00136">force_sensor</a>, <a class="el" href="ground__detect_8c_source.html#l00067">FORCE_SENSOR_MAX_NB</a>, <a class="el" href="ground__detect_8c_source.html#l00115">GROUND_DETECT_FILT_FREQ</a>, <a class="el" href="ground__detect_8c_source.html#l00063">GROUND_DETECT_FORCE_SENSOR_MEDIAN_FILT_SIZE</a>, <a class="el" href="ground__detect_8c_source.html#l00125">ground_detect_status</a>, <a class="el" href="ground__detect_8c_source.html#l00126">ground_detect_values</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="median__filter_8h_source.html#l00039">init_median_filter_i()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, and <a class="el" href="ground__detect_8c_source.html#l00185">send_ground_detect()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -628,9 +628,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00241">241</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00244">244</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="stabilization__indi_8c_source.html#l00204">act_is_servo</a>, <a class="el" href="stabilization__indi_8c_source.html#l00239">actuator_state_filt_vect</a>, <a class="el" href="agl__dist_8c_source.html#l00034">agl_dist_valid</a>, <a class="el" href="agl__dist_8c_source.html#l00036">agl_dist_value_filtered</a>, <a class="el" href="autopilot_8c_source.html#l00258">autopilot_set_motors_on()</a>, <a class="el" href="ins__flow_8c_source.html#l00187">counter</a>, <a class="el" href="ground__detect_8c_source.html#l00115">disarm_on_not_in_flight</a>, <a class="el" href="stabilization__indi_8c_source.html#l00306">g1g2</a>, <a class="el" href="ground__detect_8c_source.html#l00107">GROUND_DETECT_COUNTER_TRIGGER</a>, <a class="el" href="ground__detect_8c_source.html#l00038">GROUND_DETECT_NUM_TRIGGERS</a>, <a class="el" href="ground__detect_8c_source.html#l00092">GROUND_DETECT_SPECIFIC_THRUST_THRESHOLD</a>, <a class="el" href="ground__detect_8c_source.html#l00122">ground_detect_status</a>, <a class="el" href="ground__detect_8c_source.html#l00123">ground_detect_values</a>, <a class="el" href="ground__detect_8c_source.html#l00102">GROUND_DETECT_VERTICAL_ACCEL_THRESHOLD</a>, <a class="el" href="ground__detect_8c_source.html#l00097">GROUND_DETECT_VERTICAL_SPEED_THRESHOLD</a>, <a class="el" href="ground__detect_8c_source.html#l00118">ground_detected</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00078">FloatRMat::m</a>, <a class="el" href="state_8h_source.html#l01319">stateGetNedToBodyRMat_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
+<p class="reference">References <a class="el" href="stabilization__indi_8c_source.html#l00204">act_is_servo</a>, <a class="el" href="stabilization__indi_8c_source.html#l00239">actuator_state_filt_vect</a>, <a class="el" href="agl__dist_8c_source.html#l00034">agl_dist_valid</a>, <a class="el" href="agl__dist_8c_source.html#l00036">agl_dist_value_filtered</a>, <a class="el" href="autopilot_8c_source.html#l00258">autopilot_set_motors_on()</a>, <a class="el" href="ins__flow_8c_source.html#l00187">counter</a>, <a class="el" href="ground__detect_8c_source.html#l00118">disarm_on_not_in_flight</a>, <a class="el" href="stabilization__indi_8c_source.html#l00306">g1g2</a>, <a class="el" href="ground__detect_8c_source.html#l00108">GROUND_DETECT_COUNTER_TRIGGER</a>, <a class="el" href="ground__detect_8c_source.html#l00038">GROUND_DETECT_NUM_TRIGGERS</a>, <a class="el" href="ground__detect_8c_source.html#l00092">GROUND_DETECT_SPECIFIC_THRUST_THRESHOLD</a>, <a class="el" href="ground__detect_8c_source.html#l00125">ground_detect_status</a>, <a class="el" href="ground__detect_8c_source.html#l00126">ground_detect_values</a>, <a class="el" href="ground__detect_8c_source.html#l00103">GROUND_DETECT_VERTICAL_ACCEL_THRESHOLD</a>, <a class="el" href="ground__detect_8c_source.html#l00097">GROUND_DETECT_VERTICAL_SPEED_THRESHOLD</a>, <a class="el" href="ground__detect_8c_source.html#l00121">ground_detected</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00078">FloatRMat::m</a>, <a class="el" href="state_8h_source.html#l01319">stateGetNedToBodyRMat_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -690,9 +690,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00319">319</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00322">322</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00078">GROUND_DETECT_REVERSE_THRUST_ON_GROUND_DETECTED</a>, and <a class="el" href="ground__detect_8c_source.html#l00120">reverse_thrust</a>.</p>
+<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00078">GROUND_DETECT_REVERSE_THRUST_ON_GROUND_DETECTED</a>, and <a class="el" href="ground__detect_8c_source.html#l00123">reverse_thrust</a>.</p>
 
 </div>
 </div>
@@ -711,7 +711,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00339">339</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00342">342</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
 </div>
 </div>
@@ -730,9 +730,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00334">334</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00337">337</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00120">reverse_thrust</a>.</p>
+<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00123">reverse_thrust</a>.</p>
 
 </div>
 </div>
@@ -751,9 +751,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00329">329</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00332">332</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00120">reverse_thrust</a>.</p>
+<p class="reference">References <a class="el" href="ground__detect_8c_source.html#l00123">reverse_thrust</a>.</p>
 
 </div>
 </div>
@@ -784,11 +784,11 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00182">182</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00185">185</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="ground__detect_8c_source.html#l00133">force_sensor</a>, <a class="el" href="ground__detect_8c_source.html#l00122">ground_detect_status</a>, <a class="el" href="ground__detect_8c_source.html#l00123">ground_detect_values</a>, and <a class="el" href="ground__detect_8c_source.html#l00118">ground_detected</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="ground__detect_8c_source.html#l00136">force_sensor</a>, <a class="el" href="ground__detect_8c_source.html#l00125">ground_detect_status</a>, <a class="el" href="ground__detect_8c_source.html#l00126">ground_detect_values</a>, and <a class="el" href="ground__detect_8c_source.html#l00121">ground_detected</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00199">ground_detect_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00202">ground_detect_init()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -809,14 +809,22 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="vl53l1__types_8h.html#a32f2e37ee053cf2ce8ca28d1f74630e5">int32_t</a> counter = 0</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00117">117</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00120">120</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
 </div>
 </div>
@@ -832,9 +840,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00115">115</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00118">118</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>.</p>
 
 </div>
 </div>
@@ -858,9 +866,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00133">133</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00136">136</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00199">ground_detect_init()</a>, and <a class="el" href="ground__detect_8c_source.html#l00182">send_ground_detect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00202">ground_detect_init()</a>, and <a class="el" href="ground__detect_8c_source.html#l00185">send_ground_detect()</a>.</p>
 
 </div>
 </div>
@@ -876,7 +884,7 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00125">125</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00128">128</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
 </div>
 </div>
@@ -892,9 +900,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00122">122</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00125">125</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00199">ground_detect_init()</a>, <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>, and <a class="el" href="ground__detect_8c_source.html#l00182">send_ground_detect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00202">ground_detect_init()</a>, <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>, and <a class="el" href="ground__detect_8c_source.html#l00185">send_ground_detect()</a>.</p>
 
 </div>
 </div>
@@ -910,9 +918,9 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00123">123</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00126">126</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00313">ground_detect_filter_accel()</a>, <a class="el" href="ground__detect_8c_source.html#l00199">ground_detect_init()</a>, <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>, and <a class="el" href="ground__detect_8c_source.html#l00182">send_ground_detect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00316">ground_detect_filter_accel()</a>, <a class="el" href="ground__detect_8c_source.html#l00202">ground_detect_init()</a>, <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>, and <a class="el" href="ground__detect_8c_source.html#l00185">send_ground_detect()</a>.</p>
 
 </div>
 </div>
@@ -921,16 +929,24 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">bool ground_detected = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00118">118</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00121">121</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00230">ground_detect()</a>, <a class="el" href="ground__detect_8c_source.html#l00241">ground_detect_periodic()</a>, and <a class="el" href="ground__detect_8c_source.html#l00182">send_ground_detect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00233">ground_detect()</a>, <a class="el" href="ground__detect_8c_source.html#l00244">ground_detect_periodic()</a>, and <a class="el" href="ground__detect_8c_source.html#l00185">send_ground_detect()</a>.</p>
 
 </div>
 </div>
@@ -955,16 +971,24 @@ values_filt[<a class="el" href="#a6bea049c5201af5e84ecc78d8e29be3f">FORCE_SENSOR
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">bool reverse_thrust = <a class="el" href="microrl_8h.html#a65e9886d74aaee76545e83dd09011727">false</a></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00120">120</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ground__detect_8c_source.html#l00123">123</a> of file <a class="el" href="ground__detect_8c_source.html">ground_detect.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00319">ground_detect_reverse_thrust()</a>, <a class="el" href="ground__detect_8c_source.html#l00334">ground_detect_start_reverse_thrust()</a>, and <a class="el" href="ground__detect_8c_source.html#l00329">ground_detect_stop_reverse_thrust()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ground__detect_8c_source.html#l00322">ground_detect_reverse_thrust()</a>, <a class="el" href="ground__detect_8c_source.html#l00337">ground_detect_start_reverse_thrust()</a>, and <a class="el" href="ground__detect_8c_source.html#l00332">ground_detect_stop_reverse_thrust()</a>.</p>
 
 </div>
 </div>
