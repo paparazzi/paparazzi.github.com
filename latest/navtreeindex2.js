@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"actuators__asctec__v2_8h.html#ac7df3985953e9eee56c0c3b0364fa058":[9,0,1,0,6,0,3,1],
 "actuators__asctec__v2_8h.html#aebec7af749be96faadbfe79af32144bb":[9,0,1,0,6,0,3,4],
 "actuators__asctec__v2_8h.html#structActuatorsAsctecV2":[9,0,1,0,6,0,3,0],
 "actuators__asctec__v2_8h_source.html":[9,0,1,0,6,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "actuators__sbus_8h.html#a9b651aaf39795d5f8d0f80b81852625e":[9,0,1,0,6,0,20,6],
 "actuators__sbus_8h.html#ab3997efd7eff134de64f3d18d73f7af6":[9,0,1,0,6,0,20,7],
 "actuators__sbus_8h.html#ab4422871190828d23c032d5a917a6c4b":[9,0,1,0,6,0,20,5],
-"actuators__sbus_8h.html#ab7b5de8b8b36ed4319f5412b8ed8a647":[9,0,1,0,6,0,20,1],
-"actuators__sbus_8h.html#ace40f20d8e90b0b1131a5330bad7eaa8":[9,0,1,0,6,0,20,0,1]
+"actuators__sbus_8h.html#ab7b5de8b8b36ed4319f5412b8ed8a647":[9,0,1,0,6,0,20,1]
 };

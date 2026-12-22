@@ -1,35 +1,35 @@
 <map id="sw/airborne/math/pprz_orientation_conversion.h" name="sw/airborne/math/pprz_orientation_conversion.h">
-<area shape="rect" id="Node000001" title="Generic orientation representation and conversions." alt="" coords="2524,5,2714,50"/>
+<area shape="rect" id="Node000001" title="Generic orientation representation and conversions." alt="" coords="2531,5,2720,50"/>
 <area shape="rect" id="Node000002" href="$pprz__orientation__conversion_8c.html" title="Generic orientation representation and conversion." alt="" coords="67,106,256,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2506,29,2050,32,1402,41,1064,49,746,61,473,78,267,101,231,108,228,103,266,95,473,73,746,56,1063,44,1402,35,2050,27,2512,28"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2513,29,2055,32,1405,41,1066,49,748,61,474,78,267,101,231,108,228,103,266,95,473,73,748,56,1066,44,1405,35,2055,27,2518,28"/>
 <area shape="rect" id="Node000003" href="$ahrs__float__cmpl_8h.html" title="Complementary filter in float to estimate the attitude, heading and gyro bias." alt="" coords="279,106,452,151"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="2506,32,1537,56,969,76,733,88,554,101,453,114,452,109,553,95,733,82,969,70,1537,51,2512,30"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="2513,32,1540,56,971,76,734,88,554,101,453,114,452,109,553,95,733,82,971,70,1540,51,2518,30"/>
 <area shape="rect" id="Node000007" href="$ahrs__float__dcm_8h.html" title="Attitude estimation for fixedwings based on the DCM." alt="" coords="565,106,734,151"/>
-<area shape="poly" id="edge5_Node000001_Node000007" title=" " alt="" coords="2506,32,1851,55,1408,74,956,101,734,121,734,115,956,95,1408,69,1851,49,2511,31"/>
+<area shape="poly" id="edge5_Node000001_Node000007" title=" " alt="" coords="2513,32,1856,55,1410,74,956,101,734,121,734,115,956,95,1410,69,1855,49,2518,31"/>
 <area shape="rect" id="Node000011" href="$ahrs__float__invariant_8h.html" title="AHRS using invariant filter." alt="" coords="968,106,1166,151"/>
-<area shape="poly" id="edge8_Node000001_Node000011" title=" " alt="" coords="2506,34,2010,59,1687,78,1359,101,1167,119,1166,114,1359,95,1686,73,2010,54,2511,33"/>
+<area shape="poly" id="edge8_Node000001_Node000011" title=" " alt="" coords="2513,34,2015,59,1690,78,1360,101,1167,119,1166,114,1360,95,1689,73,2015,54,2518,33"/>
 <area shape="rect" id="Node000015" href="$ahrs__float__mlkf_8h.html" title="Multiplicative linearized Kalman Filter in quaternion formulation." alt="" coords="1372,106,1541,151"/>
-<area shape="poly" id="edge11_Node000001_Node000015" title=" " alt="" coords="2506,39,1542,123,1541,118,2511,38"/>
+<area shape="poly" id="edge11_Node000001_Node000015" title=" " alt="" coords="2513,39,1542,123,1541,118,2518,38"/>
 <area shape="rect" id="Node000019" href="$ahrs__int__cmpl__quat_8h.html" title="Quaternion complementary filter (fixed&#45;point)." alt="" coords="1836,98,1994,160"/>
-<area shape="poly" id="edge14_Node000001_Node000019" title=" " alt="" coords="2511,44,1994,119,1994,114,2506,45"/>
+<area shape="poly" id="edge14_Node000001_Node000019" title=" " alt="" coords="2518,44,1994,119,1994,114,2513,45"/>
 <area shape="rect" id="Node000025" href="$ahrs__madgwick_8h.html" title="AHRS using Madgwick implementation." alt="" coords="2292,106,2463,151"/>
-<area shape="poly" id="edge18_Node000001_Node000025" title=" " alt="" coords="2554,56,2431,109,2430,103,2549,57"/>
-<area shape="rect" id="Node000029" href="$ahrs__vectornav_8h.html" title="Vectornav VN&#45;200 as AHRS." alt="" coords="2535,106,2703,151"/>
-<area shape="poly" id="edge21_Node000001_Node000029" title=" " alt="" coords="2621,64,2621,108,2617,104,2617,67"/>
-<area shape="rect" id="Node000033" href="$imu_8h.html" title="Inertial Measurement Unit interface." alt="" coords="3930,106,4087,151"/>
-<area shape="poly" id="edge25_Node000001_Node000033" title=" " alt="" coords="2729,34,3932,122,3927,122,2729,39"/>
-<area shape="rect" id="Node000097" href="$ins__float__invariant_8h.html" title="INS using invariant filter." alt="" coords="4111,106,4292,151"/>
-<area shape="poly" id="edge49_Node000001_Node000097" title=" " alt="" coords="2729,28,3031,35,3426,47,3816,67,3977,80,4099,95,4137,106,4132,106,4098,101,3976,86,3815,73,3426,53,3031,40,2729,33"/>
-<area shape="rect" id="Node000101" href="$ins__mekf__wind__wrapper_8h.html" title="Paparazzi specific wrapper to run MEKF&#45;Wind INS filter." alt="" coords="4316,106,4533,151"/>
-<area shape="poly" id="edge50_Node000001_Node000101" title=" " alt="" coords="2729,28,3069,35,3523,47,3975,67,4162,80,4305,95,4349,106,4343,106,4304,101,4162,86,3974,73,3523,53,3069,40,2729,33"/>
-<area shape="rect" id="Node000103" href="$ins__skeleton_8h.html" title="Paparazzi specific wrapper to run simple module based INS." alt="" coords="4558,106,4715,151"/>
-<area shape="poly" id="edge51_Node000001_Node000103" title=" " alt="" coords="2729,26,3113,28,3638,38,3910,46,4163,58,4381,74,4546,95,4580,106,4575,106,4545,101,4381,80,4163,64,3909,51,3638,43,3113,34,2729,32"/>
-<area shape="rect" id="Node000105" href="$ins__vectornav_8h.html" title="Vectornav VN&#45;200 INS module." alt="" coords="4739,106,4896,151"/>
-<area shape="poly" id="edge52_Node000001_Node000105" title=" " alt="" coords="2729,26,3145,27,3723,35,4023,43,4304,56,4545,73,4727,95,4762,106,4756,106,4726,101,4544,78,4303,61,4023,48,3723,40,3145,32,2729,31"/>
-<area shape="rect" id="Node000109" href="$mag__pitot__uart_8h.html" title=" " alt="" coords="4920,106,5110,151"/>
-<area shape="poly" id="edge53_Node000001_Node000109" title=" " alt="" coords="2728,26,3176,28,3806,36,4135,45,4443,57,4708,74,4909,95,4949,106,4943,106,4908,101,4708,79,4443,63,4135,50,3806,42,3176,33,2729,31"/>
-<area shape="rect" id="Node000110" href="$state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="2868,115,3015,143"/>
-<area shape="poly" id="edge54_Node000001_Node000110" title=" " alt="" coords="2705,52,2901,115,2896,114,2704,58"/>
+<area shape="poly" id="edge18_Node000001_Node000025" title=" " alt="" coords="2560,56,2432,109,2431,103,2554,57"/>
+<area shape="rect" id="Node000029" href="$ahrs__vectornav_8h.html" title="Vectornav VN&#45;200 as AHRS." alt="" coords="2541,106,2710,151"/>
+<area shape="poly" id="edge21_Node000001_Node000029" title=" " alt="" coords="2627,64,2628,108,2623,104,2624,67"/>
+<area shape="rect" id="Node000033" href="$imu_8h.html" title="Inertial Measurement Unit interface." alt="" coords="3870,106,4027,151"/>
+<area shape="poly" id="edge25_Node000001_Node000033" title=" " alt="" coords="2736,35,3871,121,3866,122,2736,40"/>
+<area shape="rect" id="Node000098" href="$ins__float__invariant_8h.html" title="INS using invariant filter." alt="" coords="4051,106,4232,151"/>
+<area shape="poly" id="edge49_Node000001_Node000098" title=" " alt="" coords="2735,28,3025,36,3401,49,3770,68,3923,81,4039,95,4077,106,4072,106,4038,101,3922,86,3770,74,3401,54,3025,41,2735,34"/>
+<area shape="rect" id="Node000102" href="$ins__mekf__wind__wrapper_8h.html" title="Paparazzi specific wrapper to run MEKF&#45;Wind INS filter." alt="" coords="4256,106,4473,151"/>
+<area shape="poly" id="edge50_Node000001_Node000102" title=" " alt="" coords="2735,28,3063,35,3498,48,3930,68,4109,81,4245,95,4289,106,4283,106,4244,101,4108,86,3929,73,3498,54,3063,41,2736,34"/>
+<area shape="rect" id="Node000104" href="$ins__skeleton_8h.html" title="Paparazzi specific wrapper to run simple module based INS." alt="" coords="4498,106,4655,151"/>
+<area shape="poly" id="edge51_Node000001_Node000104" title=" " alt="" coords="2736,26,3108,29,3613,39,3874,47,4118,59,4327,75,4486,95,4520,106,4515,106,4485,101,4327,80,4118,65,3874,53,3613,44,3107,34,2736,32"/>
+<area shape="rect" id="Node000106" href="$ins__vectornav_8h.html" title="Vectornav VN&#45;200 INS module." alt="" coords="4679,106,4836,151"/>
+<area shape="poly" id="edge52_Node000001_Node000106" title=" " alt="" coords="2735,26,3140,27,3698,36,3988,44,4258,57,4491,73,4667,95,4702,106,4696,106,4666,101,4491,79,4258,62,3988,50,3698,41,3140,33,2736,31"/>
+<area shape="rect" id="Node000110" href="$mag__pitot__uart_8h.html" title=" " alt="" coords="4860,106,5050,151"/>
+<area shape="poly" id="edge53_Node000001_Node000110" title=" " alt="" coords="2736,26,3172,28,3783,37,4101,46,4398,58,4655,74,4849,95,4889,106,4883,106,4848,101,4654,80,4398,63,4100,51,3783,43,3172,34,2736,32"/>
+<area shape="rect" id="Node000111" href="$state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="2987,115,3133,143"/>
+<area shape="poly" id="edge54_Node000001_Node000111" title=" " alt="" coords="2736,51,3005,114,3000,114,2735,57"/>
 <area shape="rect" id="Node000004" href="$ahrs__float__cmpl_8c.html" title="Complementary filter in float to estimate the attitude, heading and gyro bias." alt="" coords="189,216,360,261"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="339,162,295,218,291,214,335,165"/>
 <area shape="rect" id="Node000005" href="$ahrs__float__cmpl__wrapper_8h.html" title="Paparazzi specific wrapper to run floating point complementary filter." alt="" coords="5,208,166,269"/>
@@ -57,55 +57,56 @@
 <area shape="rect" id="Node000027" href="$ahrs__madgwick__wrapper_8h.html" title="Paparazzi specific wrapper to run Madgwick ahrs filter." alt="" coords="2108,208,2268,269"/>
 <area shape="poly" id="edge20_Node000025_Node000027" title=" " alt="" coords="2329,159,2242,210,2241,204,2323,160"/>
 <area shape="rect" id="Node000030" href="$ahrs__vectornav_8c.html" title=" " alt="" coords="2598,317,2765,362"/>
-<area shape="poly" id="edge22_Node000029_Node000030" title=" " alt="" coords="2639,162,2659,207,2674,266,2681,319,2677,315,2668,267,2654,209,2636,167"/>
+<area shape="poly" id="edge22_Node000029_Node000030" title=" " alt="" coords="2642,163,2659,207,2673,266,2681,318,2676,315,2667,267,2654,208,2640,168"/>
 <area shape="rect" id="Node000031" href="$ahrs__vectornav__wrapper_8h.html" title="Vectornav VN&#45;200 as AHRS." alt="" coords="2487,208,2644,269"/>
-<area shape="poly" id="edge23_Node000029_Node000031" title=" " alt="" coords="2603,164,2582,209,2579,205,2599,167"/>
+<area shape="poly" id="edge23_Node000029_Node000031" title=" " alt="" coords="2608,164,2584,209,2581,205,2604,166"/>
 <area shape="poly" id="edge24_Node000031_Node000030" title=" " alt="" coords="2614,277,2659,318,2654,316,2612,282"/>
-<area shape="rect" id="Node000034" href="$max1167__hw_8c.html" title=" " alt="" coords="3554,216,3711,261"/>
-<area shape="poly" id="edge26_Node000033_Node000034" title=" " alt="" coords="3917,154,3725,210,3699,218,3698,213,3723,205,3911,155"/>
-<area shape="rect" id="Node000035" href="$imu__apogee_8h.html" title="Driver for the IMU on the Apogee board." alt="" coords="3736,216,3905,261"/>
-<area shape="poly" id="edge27_Node000033_Node000035" title=" " alt="" coords="3959,159,3859,218,3857,213,3954,160"/>
-<area shape="rect" id="Node000038" href="$stabilization__rate_8c.html" title="Rate stabilization for rotorcrafts." alt="" coords="2952,208,3121,269"/>
-<area shape="poly" id="edge28_Node000033_Node000038" title=" " alt="" coords="3911,132,3764,141,3569,154,3351,176,3134,210,3122,213,3121,208,3133,205,3351,171,3568,149,3763,136,3917,132"/>
-<area shape="rect" id="Node000039" href="$ahrs__aligner_8c.html" title="Low&#45;pass IMU measurements at startup to align the AHRS." alt="" coords="3930,216,4087,261"/>
-<area shape="poly" id="edge29_Node000033_Node000039" title=" " alt="" coords="4010,165,4010,217,4006,214,4006,169"/>
-<area shape="rect" id="Node000040" href="$imu__quality__assessment_8c.html" title=" " alt="" coords="4110,208,4290,269"/>
-<area shape="poly" id="edge30_Node000033_Node000040" title=" " alt="" coords="4061,157,4149,208,4143,206,4060,162"/>
-<area shape="rect" id="Node000041" href="$mag__calib__ukf_8c.html" title=" " alt="" coords="3145,216,3348,261"/>
-<area shape="poly" id="edge31_Node000033_Node000041" title=" " alt="" coords="3917,137,3663,165,3512,185,3361,210,3324,218,3324,213,3360,205,3511,180,3662,160,3911,138"/>
-<area shape="rect" id="Node000042" href="$gps__datalink_8c.html" title="GPS system based on datalink." alt="" coords="4314,216,4471,261"/>
-<area shape="poly" id="edge32_Node000033_Node000042" title=" " alt="" coords="4087,154,4100,157,4201,181,4302,205,4331,216,4325,215,4301,210,4200,186,4098,162,4087,159"/>
-<area shape="rect" id="Node000043" href="$qr__code__spi__link_8c.html" title=" " alt="" coords="4495,208,4655,269"/>
-<area shape="poly" id="edge33_Node000033_Node000043" title=" " alt="" coords="4084,153,4099,157,4206,175,4291,181,4376,187,4483,205,4497,211,4492,210,4482,210,4375,192,4291,186,4206,180,4098,162,4083,159"/>
-<area shape="rect" id="Node000044" href="$hott__eam_8h.html" title="Graupner HOTT electric air module description." alt="" coords="3372,216,3530,261"/>
-<area shape="poly" id="edge34_Node000033_Node000044" title=" " alt="" coords="3917,141,3741,170,3542,210,3513,218,3512,213,3541,205,3740,165,3912,142"/>
-<area shape="rect" id="Node000045" href="$imu_8c.html" title="Inertial Measurement Unit interface." alt="" coords="2770,216,2927,261"/>
-<area shape="poly" id="edge35_Node000033_Node000045" title=" " alt="" coords="3911,130,3732,135,3490,146,3216,169,3077,187,2941,210,2909,218,2908,213,2940,205,3076,182,3215,164,3489,140,3732,130,3916,129"/>
-<area shape="rect" id="Node000046" href="$imu__aspirin_8c.html" title="Driver for the Aspirin v1.x IMU using SPI for the accelerometer." alt="" coords="4718,317,4875,362"/>
-<area shape="poly" id="edge36_Node000033_Node000046" title=" " alt="" coords="4082,153,4099,157,4152,161,4242,163,4483,164,4608,167,4719,174,4804,186,4832,195,4850,206,4859,219,4862,234,4856,264,4839,294,4818,319,4816,314,4835,291,4851,262,4857,234,4854,221,4846,210,4830,200,4802,191,4718,179,4607,173,4483,169,4242,168,4152,166,4098,162,4081,158"/>
-<area shape="rect" id="Node000047" href="$imu__aspirin_8h.html" title="Interface for the Aspirin v1.x IMU using SPI for the accelerometer." alt="" coords="4679,216,4836,261"/>
-<area shape="poly" id="edge37_Node000033_Node000047" title=" " alt="" coords="4083,153,4099,157,4185,171,4258,179,4383,181,4508,183,4582,191,4667,205,4700,216,4695,215,4666,210,4581,196,4508,189,4383,186,4257,184,4184,177,4098,162,4082,159"/>
-<area shape="rect" id="Node000048" href="$imu__aspirin__2__spi_8c.html" title="Driver for the Aspirin v2.x IMU using SPI for the MPU6000." alt="" coords="4937,317,5119,362"/>
-<area shape="poly" id="edge39_Node000033_Node000048" title=" " alt="" coords="4081,153,4099,157,4171,162,4292,162,4615,158,4783,159,4932,166,5046,181,5085,192,5109,206,5119,221,5121,237,5109,271,5090,298,5065,319,5063,314,5086,294,5104,268,5116,236,5114,223,5105,210,5083,196,5045,186,4932,171,4783,165,4615,163,4292,167,4171,167,4098,162,4081,158"/>
-<area shape="rect" id="Node000049" href="$imu__aspirin__2__spi_8h.html" title="Driver for the Aspirin v2.x IMU using SPI for the MPU6000." alt="" coords="4911,216,5094,261"/>
-<area shape="poly" id="edge40_Node000033_Node000049" title=" " alt="" coords="4082,153,4099,157,4219,176,4320,184,4410,186,4495,185,4670,183,4772,189,4893,205,4933,216,4927,215,4892,210,4772,195,4670,188,4495,190,4410,192,4320,190,4218,181,4098,162,4081,158"/>
-<area shape="rect" id="Node000050" href="$imu__aspirin__i2c_8c.html" title="Driver for the Aspirin v1.x IMU using I2C for the accelerometer." alt="" coords="5223,317,5390,362"/>
-<area shape="poly" id="edge42_Node000033_Node000050" title=" " alt="" coords="4081,153,4099,157,4316,163,4732,167,4951,171,5144,178,5285,189,5329,196,5351,206,5360,219,5364,233,5359,264,5345,293,5327,319,5324,315,5340,291,5354,262,5358,234,5355,221,5348,210,5328,202,5284,194,5143,183,4951,176,4732,172,4316,168,4099,162,4081,158"/>
-<area shape="rect" id="Node000051" href="$imu__aspirin__i2c_8h.html" title="Interface for the Aspirin v1.x IMU using I2C for the accelerometer." alt="" coords="5169,216,5338,261"/>
-<area shape="poly" id="edge43_Node000033_Node000051" title=" " alt="" coords="4081,153,4099,157,4258,180,4393,189,4512,189,4624,184,4736,179,4856,177,4992,185,5151,205,5189,216,5184,215,5150,210,4992,190,4856,183,4737,184,4624,189,4512,194,4392,195,4257,185,4098,162,4081,158"/>
-<area shape="rect" id="Node000052" href="$imu__bebop_8c.html" title="Driver for the Bebop (2) magnetometer, accelerometer and gyroscope." alt="" coords="5470,317,5627,362"/>
-<area shape="poly" id="edge45_Node000033_Node000052" title=" " alt="" coords="4081,153,4099,157,4184,161,4357,162,4849,164,5109,168,5337,175,5505,187,5557,195,5583,206,5592,219,5596,233,5593,263,5582,293,5566,319,5563,314,5577,291,5588,262,5591,233,5587,221,5580,210,5556,200,5504,192,5337,180,5109,173,4849,169,4357,168,4183,166,4098,162,4081,159"/>
-<area shape="rect" id="Node000053" href="$imu__bebop_8h.html" title="Interface for the Bebop magnetometer, accelerometer and gyroscope." alt="" coords="5412,216,5570,261"/>
-<area shape="poly" id="edge46_Node000033_Node000053" title=" " alt="" coords="4081,153,4099,157,4201,173,4294,184,4460,194,4608,191,4746,183,4884,175,5031,172,5198,180,5292,190,5394,205,5431,216,5425,215,5393,210,5291,195,5198,185,5031,177,4884,180,4746,188,4608,197,4460,199,4294,189,4200,178,4098,162,4081,158"/>
-<area shape="rect" id="Node000054" href="$imu__bmi088__i2c_8c.html" title="IMU driver for the BMI088 using I2C." alt="" coords="5645,216,5817,261"/>
-<area shape="poly" id="edge48_Node000033_Node000054" title=" " alt="" coords="4081,153,4099,157,4219,176,4329,188,4431,196,4525,199,4699,196,4861,186,5024,175,5198,170,5395,178,5505,189,5626,205,5665,216,5660,215,5625,210,5505,194,5394,183,5198,176,5024,181,4861,192,4699,202,4525,205,4430,201,4329,194,4218,181,4098,162,4080,158"/>
-<area shape="poly" id="edge38_Node000047_Node000046" title=" " alt="" coords="4773,273,4790,318,4786,316,4770,278"/>
-<area shape="poly" id="edge41_Node000049_Node000048" title=" " alt="" coords="5014,274,5025,319,5021,315,5010,278"/>
-<area shape="poly" id="edge44_Node000051_Node000050" title=" " alt="" coords="5274,272,5298,318,5293,316,5271,277"/>
-<area shape="poly" id="edge47_Node000053_Node000052" title=" " alt="" coords="5512,272,5538,318,5533,316,5509,276"/>
-<area shape="poly" id="edge56_Node000110_Node000030" title=" " alt="" coords="2875,147,2814,174,2785,190,2759,210,2736,235,2717,264,2690,319,2687,315,2712,262,2732,232,2756,206,2782,186,2812,169,2870,148"/>
-<area shape="poly" id="edge55_Node000110_Node000038" title=" " alt="" coords="2964,152,3012,208,3007,206,2962,157"/>
-<area shape="poly" id="edge57_Node000110_Node000041" title=" " alt="" coords="2994,146,3188,216,3183,215,2993,151"/>
-<area shape="poly" id="edge58_Node000110_Node000044" title=" " alt="" coords="3030,140,3185,167,3361,205,3391,216,3386,215,3360,210,3184,172,3030,146"/>
-<area shape="poly" id="edge59_Node000110_Node000045" title=" " alt="" coords="2922,154,2868,218,2866,213,2918,156"/>
+<area shape="rect" id="Node000034" href="$max1167__hw_8c.html" title=" " alt="" coords="4500,216,4658,261"/>
+<area shape="poly" id="edge26_Node000033_Node000034" title=" " alt="" coords="4024,153,4039,157,4106,169,4163,176,4260,182,4358,187,4415,193,4482,205,4516,216,4511,215,4481,210,4414,199,4358,192,4260,187,4162,182,4105,175,4038,162,4023,159"/>
+<area shape="rect" id="Node000035" href="$imu__apogee_8h.html" title="Driver for the IMU on the Apogee board." alt="" coords="4682,216,4852,261"/>
+<area shape="poly" id="edge27_Node000033_Node000035" title=" " alt="" coords="4023,153,4039,157,4134,173,4215,180,4354,182,4493,183,4575,190,4670,205,4706,216,4700,215,4669,210,4574,196,4493,189,4354,187,4215,186,4133,178,4038,162,4022,159"/>
+<area shape="rect" id="Node000038" href="$stabilization__rate_8c.html" title="Rate stabilization for rotorcrafts." alt="" coords="3549,208,3718,269"/>
+<area shape="poly" id="edge28_Node000033_Node000038" title=" " alt="" coords="3873,156,3719,211,3718,206,3867,157"/>
+<area shape="rect" id="Node000039" href="$ahrs__aligner_8c.html" title="Low&#45;pass IMU measurements at startup to align the AHRS." alt="" coords="4876,216,5034,261"/>
+<area shape="poly" id="edge29_Node000033_Node000039" title=" " alt="" coords="4022,153,4039,157,4163,176,4269,184,4363,184,4451,181,4540,178,4634,178,4740,186,4865,205,4899,216,4893,215,4864,210,4740,192,4634,184,4540,183,4452,186,4363,189,4269,189,4163,181,4038,162,4021,158"/>
+<area shape="rect" id="Node000040" href="$imu__quality__assessment_8c.html" title=" " alt="" coords="5057,208,5236,269"/>
+<area shape="poly" id="edge30_Node000033_Node000040" title=" " alt="" coords="4021,153,4039,157,4191,179,4320,188,4434,188,4542,184,4649,179,4764,178,4894,185,5046,205,5060,210,5054,210,5045,210,4893,190,4764,183,4649,184,4542,189,4435,194,4320,193,4190,185,4038,162,4021,158"/>
+<area shape="rect" id="Node000041" href="$mag__calib__gyro_8c.html" title="Gyro&#45;aided online magnetometer calibration, see mag_calib_gyro.h and mag_calib_gyro_ekf...." alt="" coords="2770,208,2935,269"/>
+<area shape="poly" id="edge31_Node000033_Node000041" title=" " alt="" coords="3852,131,3684,137,3457,149,3203,172,3074,189,2947,210,2935,213,2935,208,2946,205,3073,184,3202,167,3457,143,3684,132,3857,130"/>
+<area shape="rect" id="Node000042" href="$mag__calib__ukf_8c.html" title=" " alt="" coords="2958,216,3162,261"/>
+<area shape="poly" id="edge32_Node000033_Node000042" title=" " alt="" coords="3857,135,3550,161,3362,182,3174,210,3137,218,3136,213,3173,205,3361,176,3550,155,3851,135"/>
+<area shape="rect" id="Node000043" href="$gps__datalink_8c.html" title="GPS system based on datalink." alt="" coords="5260,216,5418,261"/>
+<area shape="poly" id="edge33_Node000033_Node000043" title=" " alt="" coords="4021,153,4039,157,4221,182,4377,191,4514,189,4643,181,4772,173,4910,171,5066,180,5249,205,5283,216,5278,215,5248,210,5066,185,4910,176,4773,178,4644,186,4515,194,4377,196,4221,188,4038,162,4021,158"/>
+<area shape="rect" id="Node000044" href="$qr__code__spi__link_8c.html" title=" " alt="" coords="5441,208,5602,269"/>
+<area shape="poly" id="edge34_Node000033_Node000044" title=" " alt="" coords="4021,153,4039,157,4148,174,4249,186,4427,195,4586,191,4734,181,4882,172,5041,168,5220,177,5321,188,5430,205,5444,210,5438,210,5429,210,5320,193,5220,182,5041,173,4882,177,4734,187,4586,197,4427,200,4248,191,4148,179,4038,162,4021,159"/>
+<area shape="rect" id="Node000045" href="$hott__eam_8h.html" title="Graupner HOTT electric air module description." alt="" coords="3186,216,3343,261"/>
+<area shape="poly" id="edge35_Node000033_Node000045" title=" " alt="" coords="3857,137,3626,164,3490,184,3355,210,3326,218,3325,213,3354,205,3489,179,3625,159,3852,137"/>
+<area shape="rect" id="Node000046" href="$imu_8c.html" title="Inertial Measurement Unit interface." alt="" coords="3367,216,3524,261"/>
+<area shape="poly" id="edge36_Node000033_Node000046" title=" " alt="" coords="3857,144,3705,174,3538,210,3510,218,3509,213,3537,205,3704,168,3851,145"/>
+<area shape="rect" id="Node000047" href="$imu__aspirin_8c.html" title="Driver for the Aspirin v1.x IMU using SPI for the accelerometer." alt="" coords="4039,317,4196,362"/>
+<area shape="poly" id="edge37_Node000033_Node000047" title=" " alt="" coords="4025,154,4111,185,4157,206,4164,220,4167,235,4163,265,4151,294,4135,319,4132,315,4146,292,4158,264,4161,235,4159,222,4153,210,4109,190,4024,159"/>
+<area shape="rect" id="Node000048" href="$imu__aspirin_8h.html" title="Interface for the Aspirin v1.x IMU using SPI for the accelerometer." alt="" coords="3986,216,4143,261"/>
+<area shape="poly" id="edge38_Node000033_Node000048" title=" " alt="" coords="3984,160,4043,216,4038,215,3982,165"/>
+<area shape="rect" id="Node000049" href="$imu__aspirin__2__spi_8c.html" title="Driver for the Aspirin v2.x IMU using SPI for the MPU6000." alt="" coords="5069,317,5251,362"/>
+<area shape="poly" id="edge40_Node000033_Node000049" title=" " alt="" coords="4024,153,4039,157,4096,167,4144,171,4228,170,4269,171,4311,175,4358,186,4412,205,4436,220,4451,237,4466,253,4489,267,4537,281,4600,294,4758,313,4926,326,5071,335,5066,335,4925,331,4757,318,4600,299,4535,287,4487,272,4463,257,4447,241,4433,224,4410,210,4357,191,4310,181,4268,176,4228,176,4144,176,4095,172,4038,162,4023,159"/>
+<area shape="rect" id="Node000050" href="$imu__aspirin__2__spi_8h.html" title="Driver for the Aspirin v2.x IMU using SPI for the MPU6000." alt="" coords="5626,216,5809,261"/>
+<area shape="poly" id="edge41_Node000033_Node000050" title=" " alt="" coords="4021,153,4039,157,4163,176,4276,189,4381,197,4479,200,4658,197,4825,186,4993,174,5173,169,5270,171,5376,177,5490,188,5614,205,5653,216,5648,215,5613,210,5489,193,5375,182,5270,176,5173,175,4993,180,4826,191,4658,202,4479,205,4381,202,4276,195,4162,181,4038,162,4020,158"/>
+<area shape="rect" id="Node000051" href="$imu__aspirin__i2c_8c.html" title="Driver for the Aspirin v1.x IMU using I2C for the accelerometer." alt="" coords="3795,317,3962,362"/>
+<area shape="poly" id="edge43_Node000033_Node000051" title=" " alt="" coords="3947,165,3940,217,3925,270,3912,296,3897,319,3894,315,3908,293,3920,268,3935,216,3943,168"/>
+<area shape="rect" id="Node000052" href="$imu__aspirin__i2c_8h.html" title="Interface for the Aspirin v1.x IMU using I2C for the accelerometer." alt="" coords="3743,216,3911,261"/>
+<area shape="poly" id="edge44_Node000033_Node000052" title=" " alt="" coords="3915,161,3852,218,3850,213,3910,163"/>
+<area shape="rect" id="Node000053" href="$imu__bebop_8c.html" title="Driver for the Bebop (2) magnetometer, accelerometer and gyroscope." alt="" coords="4275,317,4432,362"/>
+<area shape="poly" id="edge46_Node000033_Node000053" title=" " alt="" coords="4025,153,4039,157,4074,162,4118,164,4222,165,4275,169,4322,175,4361,187,4389,206,4397,219,4401,234,4398,264,4386,294,4371,319,4368,315,4381,291,4393,263,4395,234,4392,221,4385,210,4359,192,4321,180,4274,174,4222,171,4118,169,4073,167,4038,162,4024,159"/>
+<area shape="rect" id="Node000054" href="$imu__bebop_8h.html" title="Interface for the Bebop magnetometer, accelerometer and gyroscope." alt="" coords="4218,216,4375,261"/>
+<area shape="poly" id="edge47_Node000033_Node000054" title=" " alt="" coords="4029,154,4040,157,4200,205,4228,216,4222,215,4198,210,4038,162,4028,159"/>
+<area shape="poly" id="edge39_Node000048_Node000047" title=" " alt="" coords="4084,272,4108,318,4104,316,4082,277"/>
+<area shape="poly" id="edge42_Node000050_Node000049" title=" " alt="" coords="5634,265,5614,272,5421,307,5252,330,5252,325,5420,302,5613,267,5628,266"/>
+<area shape="poly" id="edge45_Node000052_Node000051" title=" " alt="" coords="3847,272,3870,318,3865,316,3844,277"/>
+<area shape="poly" id="edge48_Node000054_Node000053" title=" " alt="" coords="4317,272,4343,318,4339,316,4315,276"/>
+<area shape="poly" id="edge56_Node000111_Node000030" title=" " alt="" coords="2974,134,2920,145,2864,159,2809,180,2759,210,2735,234,2715,263,2690,319,2687,314,2710,260,2730,231,2756,206,2807,175,2863,154,2919,140,2969,135"/>
+<area shape="poly" id="edge55_Node000111_Node000038" title=" " alt="" coords="3149,138,3329,165,3537,205,3551,211,3546,210,3536,210,3328,170,3148,144"/>
+<area shape="poly" id="edge57_Node000111_Node000041" title=" " alt="" coords="3024,149,2911,210,2910,205,3019,151"/>
+<area shape="poly" id="edge58_Node000111_Node000042" title=" " alt="" coords="3062,156,3062,218,3058,214,3058,160"/>
+<area shape="poly" id="edge59_Node000111_Node000045" title=" " alt="" coords="3099,148,3226,216,3220,215,3098,153"/>
+<area shape="poly" id="edge60_Node000111_Node000046" title=" " alt="" coords="3129,144,3356,205,3383,216,3378,215,3354,210,3128,150"/>
 </map>

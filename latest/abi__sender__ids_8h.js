@@ -105,6 +105,7 @@ var abi__sender__ids_8h =
     [ "JOYSTICK_ID", "abi__sender__ids_8h.html#a282ea2232aeb43e13a86a84c6cedd975", null ],
     [ "LIDAR_DATA_VL53L5CX_ID", "abi__sender__ids_8h.html#a88f6a29d4a58cbdf58f3f0c8211ffacd", null ],
     [ "LWC_SIM_ID", "abi__sender__ids_8h.html#a3239b6f4219256961c618f2d457850f6", null ],
+    [ "MAG_CALIB_GYRO_ID", "abi__sender__ids_8h.html#ac8c95cb3ecc1f115a5242ef1a6fe1557", null ],
     [ "MAG_CALIB_UKF_ID", "abi__sender__ids_8h.html#ae841f83efe6d9e822cc5379df3a8a050", null ],
     [ "MAG_DATALINK_SENDER_ID", "abi__sender__ids_8h.html#ab743940d41a4059f612706358e0b7da4", null ],
     [ "MAG_HMC58XX_SENDER_ID", "abi__sender__ids_8h.html#a74c06df7637c15f4e997f94e38270b97", null ],

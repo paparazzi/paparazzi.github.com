@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"cf__deck__multi__ranger_8c.html#ac9fbee3a01af421fc23cc2281d015dc1":[9,0,1,0,6,58,0,7],
 "cf__deck__multi__ranger_8c.html#ace5bfaa01148bb78be35f7f28a3fd8d0":[9,0,1,0,6,58,0,6],
 "cf__deck__multi__ranger_8c.html#acf1f4a8ca3411ad944953cf723fbf860":[9,0,1,0,6,58,0,21],
 "cf__deck__multi__ranger_8c.html#ad0fab157a8b2d90c8ae640eb334f023c":[9,0,1,0,6,58,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX33 =
 "chibios_2modules_2actuators_2actuators__t4__arch_8c.html#a78f7861d15ef397a09e29a908e7ae669":[9,0,1,0,0,0,1,0,3,1],
 "chibios_2modules_2actuators_2actuators__t4__arch_8c.html#abd77245aee4e8c022ab212987de27734":[9,0,1,0,0,0,1,0,3,2],
 "chibios_2modules_2actuators_2actuators__t4__arch_8c.html#aca52c0e7a9f58341a9b60b84d23975d4":[9,0,1,0,0,0,1,0,3,5],
-"chibios_2modules_2actuators_2actuators__t4__arch_8c.html#ade78e37c168a715e0364eeda97f46c73":[9,0,1,0,0,0,1,0,3,3],
-"chibios_2modules_2actuators_2actuators__t4__arch_8c_source.html":[9,0,1,0,0,0,1,0,3]
+"chibios_2modules_2actuators_2actuators__t4__arch_8c.html#ade78e37c168a715e0364eeda97f46c73":[9,0,1,0,0,0,1,0,3,3]
 };

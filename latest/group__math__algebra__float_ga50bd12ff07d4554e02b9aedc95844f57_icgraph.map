@@ -1,109 +1,107 @@
 <map id="float_quat_of_rmat" name="float_quat_of_rmat">
-<area shape="rect" id="Node000001" title="Quaternion from rotation matrix." alt="" coords="1645,736,1789,764"/>
-<area shape="rect" id="Node000002" href="$ahrs__float__cmpl_8c.html#aa0c9aade7383706d2716fed5f138edb2" title=" " alt="" coords="1444,709,1586,737"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1627,739,1586,735,1585,730,1632,738"/>
-<area shape="rect" id="Node000004" href="$group__math__orientation__representation.html#ga33edf7d5bd278bed617fb5aa88559dc2" title=" " alt="" coords="1433,761,1597,789"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1626,762,1598,767,1597,762,1632,760"/>
-<area shape="rect" id="Node000003" href="$ahrs__float__cmpl__wrapper_8c.html#a47e1ea35fdb43af72537c6c9f38b889d" title=" " alt="" coords="1250,709,1323,737"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1427,724,1324,726,1322,721,1432,722"/>
-<area shape="rect" id="Node000005" href="$group__math__orientation__representation.html#ga82e12efd949f6651cfb7c5f5c5ae4c69" title=" " alt="" coords="1188,761,1385,789"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1415,776,1386,778,1385,773,1420,774"/>
-<area shape="rect" id="Node000045" href="$group__math__orientation__representation.html#ga987757fa07a7edea1006395e35e49473" title="Get vehicle body attitude quaternion (float)." alt="" coords="1208,955,1366,982"/>
-<area shape="poly" id="edge22_Node000004_Node000045" title=" " alt="" coords="1488,798,1306,956,1303,952,1483,801"/>
-<area shape="rect" id="Node000006" href="$group__math__orientation__representation.html#ga82166b7003c29469d088348c92b39deb" title="Get orientation as ZXY euler angles (float)." alt="" coords="947,620,1140,648"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1202,756,1187,751,1147,727,1110,699,1058,651,1059,645,1114,695,1150,723,1189,746,1207,756"/>
-<area shape="rect" id="Node000007" href="$group__state__attitude.html#ga93856aed4a6c0402863fefee957a6296" title="Get vehicle body attitude ZXY euler angles (float)." alt="" coords="671,361,899,389"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1030,605,1012,561,984,506,946,451,923,426,897,404,877,392,876,387,900,400,926,422,950,447,989,504,1017,559,1035,606"/>
-<area shape="rect" id="Node000008" href="$aoa__t4_8c.html#a0981b55909f364cc6d7aa0c246c3f6e1" title=" " alt="" coords="456,109,573,137"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="769,347,748,304,715,250,673,196,649,172,622,151,598,139,575,131,573,126,600,134,625,146,652,168,677,192,720,247,752,301,775,347"/>
-<area shape="rect" id="Node000009" href="$guidance__indi__hybrid_8c.html#af96bf9f4155dabadd49adea973ba32ff" title=" " alt="" coords="436,185,593,230"/>
-<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="757,351,699,298,662,269,622,244,595,231,593,226,625,239,665,265,703,294,763,350"/>
-<area shape="rect" id="Node000012" href="$eff__scheduling__falcon_8c.html#a3964c5d4f4821727815f516fdaaac66c" title=" " alt="" coords="434,254,596,299"/>
-<area shape="poly" id="edge10_Node000007_Node000012" title=" " alt="" coords="733,356,622,314,590,302,588,297,624,309,738,354"/>
-<area shape="rect" id="Node000013" href="$eff__scheduling__cyfoam_8c.html#adba438c2c07929ff73d5aab82feced1d" title=" " alt="" coords="420,323,609,350"/>
-<area shape="poly" id="edge11_Node000007_Node000013" title=" " alt="" coords="666,360,611,352,609,348,671,357"/>
-<area shape="rect" id="Node000015" href="$guidance__indi__hybrid_8c.html#a638dd6a545987ce3e0a8c8cef1e3481c" title="Call upon entering indi guidance." alt="" coords="438,375,591,402"/>
-<area shape="poly" id="edge12_Node000007_Node000015" title=" " alt="" coords="654,383,593,387,590,382,658,380"/>
-<area shape="rect" id="Node000016" href="$guidance__indi__hybrid_8c.html#aead321fae442f925321701b4b6269d8e" title=" " alt="" coords="445,583,584,610"/>
-<area shape="poly" id="edge13_Node000007_Node000016" title=" " alt="" coords="674,400,673,404,658,424,651,444,650,486,649,529,641,551,625,572,607,585,586,593,583,589,604,580,621,568,637,548,644,528,645,486,645,443,653,421,669,400,677,396"/>
-<area shape="rect" id="Node000017" href="$oneloop__andi_8c.html#a86a6264b40528bbf108446e1081a2ff0" title="Main function that runs the controller and performs control allocation." alt="" coords="446,427,583,454"/>
-<area shape="poly" id="edge14_Node000007_Node000017" title=" " alt="" coords="706,395,672,404,624,416,576,428,572,424,623,411,671,399,710,391"/>
-<area shape="rect" id="Node000029" href="$eff__scheduling__nederdrone_8c.html#a81837e865c453bcceb4256126927bbd7" title="Function that calculates control effectiveness values for the Nederdrone inner loop." alt="" coords="406,479,623,506"/>
-<area shape="poly" id="edge15_Node000007_Node000029" title=" " alt="" coords="680,398,673,404,658,419,650,435,641,452,625,468,601,480,597,476,622,464,637,449,645,433,653,416,670,400,684,394"/>
-<area shape="rect" id="Node000031" href="$stabilization__indi_8c.html#ad854757cb491da05f012d96819c99046" title=" " alt="" coords="446,531,583,558"/>
-<area shape="poly" id="edge16_Node000007_Node000031" title=" " alt="" coords="676,399,673,404,661,417,654,431,650,460,645,490,638,505,625,520,606,532,585,540,581,536,603,528,622,516,634,502,640,489,645,459,649,429,657,414,670,400,679,395"/>
-<area shape="rect" id="Node000033" href="$rotorcraft_2autopilot__firmware_8c.html#acaec1d6d2a2c682a3236c28974830807" title=" " alt="" coords="478,5,551,33"/>
-<area shape="poly" id="edge17_Node000007_Node000033" title=" " alt="" coords="775,346,759,284,730,203,710,160,685,119,656,81,622,48,605,38,587,30,553,23,550,18,589,25,608,33,625,44,660,77,689,116,714,158,735,201,765,282,781,346"/>
-<area shape="rect" id="Node000035" href="$stabilization__attitude__rc__setpoint_8c.html#a6f187143a37ebe93003c5c1bf441704c" title="reset to current state" alt="" coords="435,689,594,734"/>
-<area shape="poly" id="edge18_Node000007_Node000035" title=" " alt="" coords="673,400,673,404,654,430,644,455,642,480,643,506,646,562,640,592,626,623,593,661,557,690,553,686,590,658,621,620,635,590,640,561,638,507,636,480,639,454,649,427,669,400,677,396"/>
-<area shape="rect" id="Node000042" href="$eff__scheduling__rotwing__V2_8c.html#a02322bc87d5d0231d339b5173365b86f" title=" " alt="" coords="452,57,577,85"/>
-<area shape="poly" id="edge21_Node000007_Node000042" title=" " alt="" coords="773,346,754,294,723,226,679,158,652,127,622,100,600,88,578,80,576,75,602,83,625,96,656,123,683,155,727,224,759,292,778,347"/>
-<area shape="poly" id="edge9_Node000009_Node000009" title=" " alt="" coords="552,171,539,166,515,163,493,165,479,170,473,176,475,185,470,184,468,175,476,166,491,160,515,158,540,161,557,169"/>
-<area shape="rect" id="Node000036" href="$stabilization_8c.html#a2a89b96d9e4fb36e975dccd515db474b" title=" " alt="" coords="199,660,358,704"/>
-<area shape="poly" id="edge19_Node000035_Node000036" title=" " alt="" coords="418,701,360,694,357,689,422,698"/>
-<area shape="rect" id="Node000037" href="$stabilization_8c.html#a163ba30896a625790e1b83f72f02d2a1" title="Check mode change." alt="" coords="5,660,151,704"/>
-<area shape="poly" id="edge20_Node000036_Node000037" title=" " alt="" coords="181,684,152,684,149,680,185,680"/>
-<area shape="rect" id="Node000046" href="$ctrl__windtunnel_8c.html#a1cab972d3006ddc369bf0e770a37418a" title=" " alt="" coords="698,1512,872,1540"/>
-<area shape="poly" id="edge23_Node000045_Node000046" title=" " alt="" coords="1276,995,1229,1095,1193,1161,1150,1232,1098,1306,1039,1378,973,1445,900,1501,873,1515,872,1510,897,1497,969,1441,1035,1375,1094,1303,1145,1230,1189,1158,1225,1093,1271,998"/>
-<area shape="rect" id="Node000048" href="$group__state__attitude.html#gab5f063833fdba859ce42593112551463" title="Get vehicle body attitude quaternion (float)." alt="" coords="947,955,1140,982"/>
-<area shape="poly" id="edge25_Node000045_Node000048" title=" " alt="" coords="1189,969,1141,971,1140,966,1195,968"/>
-<area shape="rect" id="Node000047" href="$ctrl__windtunnel_8c.html#a033a997e28d471e86efd95431bf13bea" title=" " alt="" coords="440,1512,589,1540"/>
-<area shape="poly" id="edge24_Node000046_Node000047" title=" " alt="" coords="680,1526,590,1528,590,1523,685,1526"/>
-<area shape="poly" id="edge48_Node000048_Node000035" title=" " alt="" coords="990,949,898,919,863,911,832,908,777,908,751,906,725,900,698,888,670,868,656,853,649,838,644,807,640,777,633,762,622,748,595,730,595,725,625,744,638,759,645,775,649,806,654,836,661,850,673,864,701,884,727,895,752,901,777,903,832,903,864,906,899,914,995,948"/>
-<area shape="poly" id="edge47_Node000048_Node000036" title=" " alt="" coords="1035,938,1022,881,997,808,979,770,957,735,930,704,897,679,855,662,797,653,727,648,650,649,492,659,360,673,357,669,492,654,650,644,728,643,798,647,857,657,900,674,933,700,961,732,984,768,1002,806,1027,879,1040,940"/>
-<area shape="poly" id="edge43_Node000048_Node000046" title=" " alt="" coords="1032,995,993,1104,949,1241,942,1281,940,1317,944,1380,944,1410,938,1440,925,1470,900,1501,873,1519,872,1514,897,1497,920,1467,933,1438,939,1410,939,1381,935,1317,937,1280,944,1240,988,1102,1029,999"/>
-<area shape="rect" id="Node000049" href="$guidance__indi_8c.html#a638dd6a545987ce3e0a8c8cef1e3481c" title="Call upon entering indi guidance." alt="" coords="709,757,861,785"/>
-<area shape="poly" id="edge26_Node000048_Node000049" title=" " alt="" coords="1024,941,1004,909,975,870,939,831,897,799,862,784,861,778,900,794,942,827,979,866,1008,906,1030,942"/>
-<area shape="rect" id="Node000050" href="$eff__scheduling__rotwing__rpm__ctrl_8c.html#ae6f2842f21741d11d4bb8c91da691381" title=" " alt="" coords="705,809,865,854"/>
-<area shape="poly" id="edge27_Node000048_Node000050" title=" " alt="" coords="1009,945,959,911,897,875,857,857,856,851,900,870,962,907,1014,945"/>
-<area shape="rect" id="Node000051" href="$guidance__indi_8c.html#af16b07ee1dbc3c37e1d2c0b6bc1163e4" title="Low pass the accelerometer measurements to remove noise from vibrations." alt="" coords="693,689,877,734"/>
-<area shape="poly" id="edge28_Node000048_Node000051" title=" " alt="" coords="1029,939,1010,898,981,846,944,793,897,748,878,736,877,730,900,744,948,790,986,843,1014,896,1034,941"/>
-<area shape="rect" id="Node000054" href="$guidance__indi__hybrid_8c.html#af16b07ee1dbc3c37e1d2c0b6bc1163e4" title="Low pass the accelerometer measurements to remove noise from vibrations." alt="" coords="693,569,877,614"/>
-<area shape="poly" id="edge31_Node000048_Node000054" title=" " alt="" coords="1035,938,1021,877,996,795,977,752,955,709,928,670,897,635,872,617,872,611,900,630,933,666,960,707,982,750,1001,793,1026,876,1040,940"/>
-<area shape="rect" id="Node000055" href="$jevois_8c.html#aaabffd8949fd232243751b5dbf121d60" title="Send state to camera." alt="" coords="716,928,854,956"/>
-<area shape="poly" id="edge33_Node000048_Node000055" title=" " alt="" coords="928,958,855,952,854,946,933,956"/>
-<area shape="rect" id="Node000056" href="$mag__calib__ukf_8c.html#ae7d76e150aae78dee055b5155d7c5af0" title="Callback function run for every new mag measurement." alt="" coords="713,980,857,1008"/>
-<area shape="poly" id="edge34_Node000048_Node000056" title=" " alt="" coords="929,980,858,989,857,984,934,979"/>
-<area shape="rect" id="Node000058" href="$mavlink_8c.html#a6a99bc39299168db89d0b0ad07375cfb" title=" " alt="" coords="700,1032,870,1076"/>
-<area shape="poly" id="edge36_Node000048_Node000058" title=" " alt="" coords="986,989,900,1022,863,1033,861,1029,898,1017,991,987"/>
-<area shape="rect" id="Node000061" href="$oneloop__nB_8c.html#ad80364a9ef0d5d7882bdcda72bb1c807" title="Main function that runs the controller and performs control allocation." alt="" coords="722,1100,848,1128"/>
-<area shape="poly" id="edge39_Node000048_Node000061" title=" " alt="" coords="1021,992,969,1045,936,1070,900,1091,849,1108,847,1103,898,1086,933,1065,965,1041,1017,995"/>
-<area shape="rect" id="Node000064" href="$stabilization__andi_8c.html#a19ec80fc012920b283f6878e4911c89c" title="Initializes the ANDI stabilization controller state upon entering stabilization mode." alt="" coords="717,1152,853,1196"/>
-<area shape="poly" id="edge44_Node000048_Node000064" title=" " alt="" coords="1028,994,977,1069,941,1108,900,1141,854,1162,852,1158,897,1137,938,1104,973,1066,1024,997"/>
-<area shape="rect" id="Node000065" href="$stabilization__andi_8c.html#a37b9e0640d683b7200d32b69f283b4e7" title="Main ANDI stabilization control loop." alt="" coords="703,1220,867,1248"/>
-<area shape="poly" id="edge45_Node000048_Node000065" title=" " alt="" coords="1035,995,1018,1045,990,1103,951,1161,927,1188,900,1211,869,1226,867,1221,897,1206,923,1184,947,1158,985,1100,1013,1043,1032,999"/>
-<area shape="rect" id="Node000066" href="$stabilization__attitude__quat__float_8c.html#a23f862ca823e6fd23fc9c111178be077" title="Attitude control enter function." alt="" coords="705,1272,865,1316"/>
-<area shape="poly" id="edge46_Node000048_Node000066" title=" " alt="" coords="1038,995,1023,1054,996,1124,956,1198,930,1232,900,1261,866,1281,864,1276,897,1257,926,1228,951,1195,991,1122,1018,1052,1034,999"/>
-<area shape="rect" id="Node000067" href="$stabilization__attitude__quat__float_8c.html#a3fc3c4f46fbbcf2ac02b28d59ee3052b" title="Attitude control run function." alt="" coords="691,1340,879,1368"/>
-<area shape="poly" id="edge49_Node000048_Node000067" title=" " alt="" coords="1034,995,968,1185,929,1280,913,1312,901,1330,880,1343,878,1339,897,1327,909,1310,925,1277,963,1184,1030,999"/>
-<area shape="rect" id="Node000068" href="$stabilization__indi_8c.html#aad408aa55ec7cd11f1354db45fa08c39" title=" " alt="" coords="719,1392,851,1436"/>
-<area shape="poly" id="edge50_Node000048_Node000068" title=" " alt="" coords="1034,995,949,1241,939,1282,935,1316,925,1348,901,1381,878,1397,852,1407,851,1402,875,1392,897,1377,921,1346,930,1315,934,1281,944,1240,1030,998"/>
-<area shape="rect" id="Node000070" href="$eff__scheduling__plusquad_8c.html#a02322bc87d5d0231d339b5173365b86f" title=" " alt="" coords="723,1460,847,1488"/>
-<area shape="poly" id="edge52_Node000048_Node000070" title=" " alt="" coords="1033,994,994,1104,949,1241,942,1273,940,1302,941,1354,939,1378,933,1402,921,1426,900,1450,876,1467,848,1475,847,1470,874,1462,897,1447,917,1423,928,1400,934,1377,935,1354,935,1302,937,1272,944,1240,989,1102,1029,998"/>
-<area shape="rect" id="Node000073" href="$tag__tracking_8c.html#a0ba4879febb20f07e2dacd6c4fb8a2a0" title=" " alt="" coords="708,413,862,441"/>
-<area shape="poly" id="edge55_Node000048_Node000073" title=" " alt="" coords="1030,939,991,819,944,660,938,627,935,598,936,548,934,525,928,502,916,479,897,456,880,444,862,436,861,430,883,439,900,452,921,477,933,500,939,524,941,547,941,598,943,627,949,659,996,818,1035,941"/>
-<area shape="rect" id="Node000077" href="$ins__int_8c.html#ab7a554a8b8a96f387e80452251fc404f" title=" " alt="" coords="740,465,830,493"/>
-<area shape="poly" id="edge56_Node000048_Node000077" title=" " alt="" coords="1030,939,896,507,882,497,866,490,832,482,830,477,867,485,885,493,901,504,1036,940"/>
-<area shape="rect" id="Node000079" href="$wind__estimator_8c.html#a0a4f52d63873704d3581f69f44d71751" title=" " alt="" coords="694,517,876,545"/>
-<area shape="poly" id="edge57_Node000048_Node000079" title=" " alt="" coords="1031,939,965,725,926,616,910,578,897,558,876,545,875,540,901,555,914,576,931,614,970,724,1036,940"/>
-<area shape="rect" id="Node000052" href="$guidance__indi_8c.html#aead321fae442f925321701b4b6269d8e" title=" " alt="" coords="445,781,584,809"/>
-<area shape="poly" id="edge29_Node000051_Node000052" title=" " alt="" coords="693,740,672,748,563,783,560,778,671,743,697,737"/>
-<area shape="poly" id="edge30_Node000052_Node000052" title=" " alt="" coords="554,767,541,762,515,760,490,762,476,767,473,772,479,781,474,781,468,772,473,763,489,757,515,755,542,757,559,765"/>
-<area shape="poly" id="edge32_Node000054_Node000016" title=" " alt="" coords="675,595,586,598,584,593,680,592"/>
-<area shape="rect" id="Node000057" href="$mag__calib__ukf_8c.html#a0398977c266b1abac931ff429ee2ffb8" title=" " alt="" coords="442,944,587,972"/>
-<area shape="poly" id="edge35_Node000056_Node000057" title=" " alt="" coords="695,983,588,970,587,965,700,981"/>
-<area shape="rect" id="Node000059" href="$mavlink_8c.html#acc676450794df9b4b50dc6b12995b7a1" title="Module functions." alt="" coords="464,1048,566,1076"/>
-<area shape="poly" id="edge37_Node000058_Node000059" title=" " alt="" coords="682,1058,567,1063,566,1058,687,1056"/>
-<area shape="rect" id="Node000060" href="$mavlink_8c.html#a45dcaed78c022158e7dcfb92813f191c" title="Periodic MAVLink calls." alt="" coords="448,996,581,1024"/>
-<area shape="poly" id="edge38_Node000058_Node000060" title=" " alt="" coords="682,1038,582,1023,581,1018,687,1037"/>
-<area shape="rect" id="Node000062" href="$guidance__oneloop__nB_8c.html#abaab336d740d388afb14e79fff80807c" title=" " alt="" coords="433,1176,596,1220"/>
-<area shape="poly" id="edge40_Node000061_Node000062" title=" " alt="" coords="705,1131,672,1142,572,1177,570,1172,671,1137,710,1128"/>
-<area shape="rect" id="Node000063" href="$oneloop__nB_8c.html#a6736554ab99b39f3562226f60b49efc8" title="Function that maps navigation inputs to the oneloop controller for the generated autopilot." alt="" coords="444,1100,586,1128"/>
-<area shape="poly" id="edge42_Node000061_Node000063" title=" " alt="" coords="704,1115,587,1116,586,1111,709,1113"/>
-<area shape="poly" id="edge41_Node000062_Node000062" title=" " alt="" coords="552,1161,539,1157,515,1154,493,1156,479,1161,473,1167,475,1176,470,1174,468,1165,476,1156,491,1151,515,1149,540,1151,557,1160"/>
-<area shape="rect" id="Node000069" href="$stabilization__attitude__quat__indi_8c.html#a08849596f1ed44740256f2f07c988f9d" title="Attitude control run function." alt="" coords="421,1384,608,1412"/>
-<area shape="poly" id="edge51_Node000068_Node000069" title=" " alt="" coords="700,1409,609,1406,608,1401,706,1409"/>
-<area shape="rect" id="Node000071" href="$eff__scheduling__plusquad_8c.html#ab2dcedfcf1d84e9abe6f3e140d047ea9" title=" " alt="" coords="415,1460,614,1488"/>
-<area shape="poly" id="edge53_Node000070_Node000071" title=" " alt="" coords="705,1474,615,1476,615,1471,710,1474"/>
-<area shape="poly" id="edge54_Node000071_Node000071" title=" " alt="" coords="554,1444,541,1441,515,1439,490,1441,476,1445,473,1451,479,1460,474,1459,468,1451,473,1441,489,1435,515,1433,542,1436,559,1445"/>
+<area shape="rect" id="Node000001" title="Quaternion from rotation matrix." alt="" coords="1461,1264,1606,1292"/>
+<area shape="rect" id="Node000002" href="$ahrs__float__cmpl_8c.html#aa0c9aade7383706d2716fed5f138edb2" title=" " alt="" coords="1261,1187,1402,1214"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1478,1258,1370,1218,1370,1212,1484,1258"/>
+<area shape="rect" id="Node000004" href="$group__math__orientation__representation.html#ga33edf7d5bd278bed617fb5aa88559dc2" title=" " alt="" coords="1250,1264,1413,1292"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1443,1278,1414,1280,1414,1275,1448,1277"/>
+<area shape="rect" id="Node000080" href="$mag__calib__gyro__ekf_8c.html#a2aa9eb58185c1dad54fcc19447775dbe" title="v with R = exp([v]x)" alt="" coords="1272,1320,1392,1348"/>
+<area shape="poly" id="edge50_Node000001_Node000080" title=" " alt="" coords="1469,1296,1385,1322,1384,1317,1464,1297"/>
+<area shape="rect" id="Node000003" href="$ahrs__float__cmpl__wrapper_8c.html#a47e1ea35fdb43af72537c6c9f38b889d" title=" " alt="" coords="1067,1173,1140,1201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1243,1196,1140,1192,1139,1187,1248,1195"/>
+<area shape="rect" id="Node000005" href="$group__math__orientation__representation.html#ga82e12efd949f6651cfb7c5f5c5ae4c69" title=" " alt="" coords="1005,1225,1202,1253"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1232,1262,1189,1256,1189,1251,1237,1261"/>
+<area shape="rect" id="Node000045" href="$group__math__orientation__representation.html#ga987757fa07a7edea1006395e35e49473" title="Get vehicle body attitude quaternion (float)." alt="" coords="1024,1277,1182,1305"/>
+<area shape="poly" id="edge21_Node000004_Node000045" title=" " alt="" coords="1232,1284,1183,1289,1183,1284,1237,1283"/>
+<area shape="rect" id="Node000006" href="$group__math__orientation__representation.html#ga82166b7003c29469d088348c92b39deb" title="Get orientation as ZXY euler angles (float)." alt="" coords="759,655,951,682"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1006,1216,1003,1214,981,1187,969,1160,963,1134,961,1108,963,1053,961,1021,954,986,901,807,861,685,862,680,906,806,959,985,966,1021,968,1053,967,1108,968,1134,974,1159,986,1184,1007,1211,1011,1217"/>
+<area shape="rect" id="Node000007" href="$group__state__attitude.html#ga93856aed4a6c0402863fefee957a6296" title="Get vehicle body attitude ZXY euler angles (float)." alt="" coords="478,363,705,390"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="843,639,826,589,798,524,758,459,732,429,704,404,687,393,686,388,707,400,736,426,762,456,803,522,831,587,849,640"/>
+<area shape="rect" id="Node000008" href="$aoa__t4_8c.html#a0981b55909f364cc6d7aa0c246c3f6e1" title=" " alt="" coords="263,57,380,85"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="580,348,561,294,530,226,486,157,459,126,428,99,405,86,382,78,379,74,407,81,432,94,463,122,490,154,535,224,566,292,585,348"/>
+<area shape="rect" id="Node000009" href="$guidance__indi__hybrid_8c.html#af96bf9f4155dabadd49adea973ba32ff" title=" " alt="" coords="243,133,400,178"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="572,350,515,273,475,229,429,192,401,177,399,172,431,188,478,225,519,269,577,349"/>
+<area shape="rect" id="Node000012" href="$eff__scheduling__falcon_8c.html#a3964c5d4f4821727815f516fdaaac66c" title=" " alt="" coords="240,202,402,247"/>
+<area shape="poly" id="edge10_Node000007_Node000012" title=" " alt="" coords="561,353,503,308,429,262,404,250,402,245,431,257,506,304,566,352"/>
+<area shape="rect" id="Node000013" href="$eff__scheduling__cyfoam_8c.html#adba438c2c07929ff73d5aab82feced1d" title=" " alt="" coords="227,271,416,298"/>
+<area shape="poly" id="edge11_Node000007_Node000013" title=" " alt="" coords="543,357,429,314,388,301,386,297,431,309,548,355"/>
+<area shape="rect" id="Node000015" href="$guidance__indi__hybrid_8c.html#a638dd6a545987ce3e0a8c8cef1e3481c" title="Call upon entering indi guidance." alt="" coords="245,323,398,350"/>
+<area shape="poly" id="edge12_Node000007_Node000015" title=" " alt="" coords="476,361,399,350,397,345,481,358"/>
+<area shape="rect" id="Node000016" href="$guidance__indi__hybrid_8c.html#aead321fae442f925321701b4b6269d8e" title=" " alt="" coords="252,583,391,610"/>
+<area shape="poly" id="edge13_Node000007_Node000016" title=" " alt="" coords="479,402,480,404,464,423,457,443,456,486,456,529,448,551,432,572,413,585,393,593,389,589,411,580,428,568,443,548,451,528,451,486,452,443,460,421,476,400,482,397"/>
+<area shape="rect" id="Node000017" href="$oneloop__andi_8c.html#a86a6264b40528bbf108446e1081a2ff0" title="Main function that runs the controller and performs control allocation." alt="" coords="253,375,390,402"/>
+<area shape="poly" id="edge14_Node000007_Node000017" title=" " alt="" coords="460,384,391,388,388,383,465,381"/>
+<area shape="rect" id="Node000029" href="$eff__scheduling__nederdrone_8c.html#a81837e865c453bcceb4256126927bbd7" title="Function that calculates control effectiveness values for the Nederdrone inner loop." alt="" coords="213,427,430,454"/>
+<area shape="poly" id="edge15_Node000007_Node000029" title=" " alt="" coords="508,396,479,404,431,416,382,428,379,424,429,411,477,399,512,393"/>
+<area shape="rect" id="Node000031" href="$stabilization__indi_8c.html#ad854757cb491da05f012d96819c99046" title=" " alt="" coords="253,479,390,506"/>
+<area shape="poly" id="edge16_Node000007_Node000031" title=" " alt="" coords="484,399,480,404,464,419,456,435,448,452,431,468,392,485,388,481,429,464,444,449,452,433,460,416,476,400,488,395"/>
+<area shape="rect" id="Node000033" href="$rotorcraft_2autopilot__firmware_8c.html#acaec1d6d2a2c682a3236c28974830807" title=" " alt="" coords="285,531,358,558"/>
+<area shape="poly" id="edge17_Node000007_Node000033" title=" " alt="" coords="481,400,480,404,468,417,461,431,456,460,452,490,445,505,432,520,415,531,396,539,359,546,356,542,394,534,412,526,428,516,440,502,447,489,451,459,456,429,463,414,476,400,484,396"/>
+<area shape="rect" id="Node000035" href="$stabilization__attitude__rc__setpoint_8c.html#a6f187143a37ebe93003c5c1bf441704c" title="reset to current state" alt="" coords="242,645,401,690"/>
+<area shape="poly" id="edge18_Node000007_Node000035" title=" " alt="" coords="479,402,480,404,461,430,452,456,451,482,454,509,457,537,457,565,450,594,432,624,404,646,399,643,428,620,445,592,452,565,452,537,449,510,446,482,447,455,456,427,476,400,481,398"/>
+<area shape="rect" id="Node000042" href="$eff__scheduling__rotwing__V2_8c.html#a02322bc87d5d0231d339b5173365b86f" title=" " alt="" coords="259,5,384,33"/>
+<area shape="poly" id="edge20_Node000007_Node000042" title=" " alt="" coords="582,347,566,285,537,204,517,161,492,119,463,81,428,48,407,35,385,27,382,22,409,30,432,44,467,77,496,116,521,158,542,202,571,284,588,348"/>
+<area shape="poly" id="edge9_Node000009_Node000009" title=" " alt="" coords="359,119,346,114,321,111,299,113,286,118,280,124,282,132,276,132,275,123,283,114,298,108,321,106,347,109,363,116"/>
+<area shape="rect" id="Node000036" href="$stabilization_8c.html#a2a89b96d9e4fb36e975dccd515db474b" title=" " alt="" coords="5,904,165,948"/>
+<area shape="poly" id="edge19_Node000035_Node000036" title=" " alt="" coords="288,704,109,904,105,902,290,699"/>
+<area shape="rect" id="Node000046" href="$ctrl__windtunnel_8c.html#a1cab972d3006ddc369bf0e770a37418a" title=" " alt="" coords="504,1513,679,1541"/>
+<area shape="poly" id="edge22_Node000045_Node000046" title=" " alt="" coords="1070,1313,915,1405,813,1457,706,1503,666,1515,665,1510,704,1498,811,1453,912,1401,1065,1314"/>
+<area shape="rect" id="Node000048" href="$group__state__attitude.html#gab5f063833fdba859ce42593112551463" title="Get vehicle body attitude quaternion (float)." alt="" coords="758,997,952,1025"/>
+<area shape="poly" id="edge24_Node000045_Node000048" title=" " alt="" coords="1010,1270,1003,1267,972,1239,946,1207,903,1138,874,1072,859,1028,861,1023,879,1070,908,1135,950,1204,976,1235,1006,1262,1015,1270"/>
+<area shape="rect" id="Node000047" href="$ctrl__windtunnel_8c.html#a033a997e28d471e86efd95431bf13bea" title=" " alt="" coords="247,1513,396,1541"/>
+<area shape="poly" id="edge23_Node000046_Node000047" title=" " alt="" coords="486,1528,397,1530,396,1525,491,1527"/>
+<area shape="poly" id="edge43_Node000048_Node000035" title=" " alt="" coords="847,981,835,919,809,839,790,798,767,759,738,724,704,695,669,675,631,661,591,651,551,646,472,646,403,653,400,648,471,640,551,641,592,646,633,656,671,670,707,690,742,720,771,756,795,796,814,838,840,918,852,982"/>
+<area shape="poly" id="edge42_Node000048_Node000036" title=" " alt="" coords="839,1036,816,1070,786,1104,749,1136,706,1160,660,1174,599,1185,530,1191,456,1193,383,1190,314,1182,256,1169,211,1151,185,1131,162,1106,126,1050,102,994,92,951,91,946,107,992,131,1048,166,1103,188,1127,214,1146,257,1164,315,1177,383,1185,456,1187,529,1185,598,1179,658,1169,704,1155,746,1132,782,1100,812,1066,835,1040"/>
+<area shape="poly" id="edge38_Node000048_Node000046" title=" " alt="" coords="849,1038,783,1296,741,1429,723,1476,707,1502,680,1519,678,1514,703,1499,718,1474,736,1428,778,1294,845,1041"/>
+<area shape="rect" id="Node000049" href="$guidance__indi_8c.html#a638dd6a545987ce3e0a8c8cef1e3481c" title="Call upon entering indi guidance." alt="" coords="516,1220,668,1248"/>
+<area shape="poly" id="edge25_Node000048_Node000049" title=" " alt="" coords="842,1037,820,1077,790,1121,752,1166,707,1204,670,1222,667,1217,704,1200,748,1162,786,1118,816,1074,838,1041"/>
+<area shape="rect" id="Node000050" href="$eff__scheduling__rotwing__rpm__ctrl_8c.html#ae6f2842f21741d11d4bb8c91da691381" title=" " alt="" coords="512,1272,671,1316"/>
+<area shape="poly" id="edge26_Node000048_Node000050" title=" " alt="" coords="846,1038,828,1089,799,1148,758,1209,734,1237,707,1261,673,1280,670,1275,704,1257,730,1233,754,1206,794,1145,823,1086,843,1042"/>
+<area shape="rect" id="Node000051" href="$guidance__indi_8c.html#af16b07ee1dbc3c37e1d2c0b6bc1163e4" title="Low pass the accelerometer measurements to remove noise from vibrations." alt="" coords="500,1341,684,1386"/>
+<area shape="poly" id="edge27_Node000048_Node000051" title=" " alt="" coords="850,1038,836,1101,809,1179,789,1220,766,1260,739,1298,707,1331,686,1345,683,1340,704,1326,735,1294,762,1257,785,1218,804,1177,831,1100,847,1042"/>
+<area shape="rect" id="Node000054" href="$guidance__indi__hybrid_8c.html#af16b07ee1dbc3c37e1d2c0b6bc1163e4" title="Low pass the accelerometer measurements to remove noise from vibrations." alt="" coords="500,414,684,459"/>
+<area shape="poly" id="edge30_Node000048_Node000054" title=" " alt="" coords="841,982,799,859,751,694,744,660,742,628,743,574,741,549,736,525,724,500,703,473,685,457,684,452,707,469,728,497,741,523,746,548,748,574,747,628,749,659,756,693,805,857,846,983"/>
+<area shape="rect" id="Node000055" href="$jevois_8c.html#aaabffd8949fd232243751b5dbf121d60" title="Send state to camera." alt="" coords="522,1409,661,1437"/>
+<area shape="poly" id="edge32_Node000048_Node000055" title=" " alt="" coords="853,1038,844,1114,820,1211,801,1263,776,1313,745,1360,707,1400,686,1413,662,1421,660,1416,683,1409,704,1396,741,1356,772,1310,796,1261,815,1210,839,1113,850,1043"/>
+<area shape="rect" id="Node000056" href="$mag__calib__ukf_8c.html#ae7d76e150aae78dee055b5155d7c5af0" title="Callback function run for every new mag measurement." alt="" coords="520,1461,664,1489"/>
+<area shape="poly" id="edge33_Node000048_Node000056" title=" " alt="" coords="849,1038,829,1134,796,1257,754,1374,731,1420,707,1450,687,1464,665,1472,663,1467,685,1459,704,1447,726,1417,749,1372,791,1255,824,1132,846,1042"/>
+<area shape="rect" id="Node000058" href="$mavlink_8c.html#a6a99bc39299168db89d0b0ad07375cfb" title=" " alt="" coords="506,1101,677,1146"/>
+<area shape="poly" id="edge35_Node000048_Node000058" title=" " alt="" coords="814,1034,766,1063,706,1091,675,1103,672,1098,704,1086,763,1059,819,1031"/>
+<area shape="rect" id="Node000061" href="$oneloop__nB_8c.html#ad80364a9ef0d5d7882bdcda72bb1c807" title="Main function that runs the controller and performs control allocation." alt="" coords="529,483,654,510"/>
+<area shape="poly" id="edge37_Node000048_Node000061" title=" " alt="" coords="842,982,751,694,742,643,740,600,731,562,721,543,704,524,681,509,656,501,654,496,683,504,707,520,725,540,736,560,745,599,747,642,756,693,847,983"/>
+<area shape="rect" id="Node000064" href="$stabilization__andi_8c.html#a19ec80fc012920b283f6878e4911c89c" title="Initializes the ANDI stabilization controller state upon entering stabilization mode." alt="" coords="524,534,660,579"/>
+<area shape="poly" id="edge39_Node000048_Node000064" title=" " alt="" coords="842,982,774,764,733,653,716,614,703,593,683,579,661,569,659,564,686,574,707,589,721,611,738,651,779,763,848,983"/>
+<area shape="rect" id="Node000065" href="$stabilization__andi_8c.html#a37b9e0640d683b7200d32b69f283b4e7" title="Main ANDI stabilization control loop." alt="" coords="510,603,674,630"/>
+<area shape="poly" id="edge40_Node000048_Node000065" title=" " alt="" coords="848,981,835,914,810,824,791,777,768,731,738,688,704,651,675,633,674,627,707,646,743,685,772,728,796,775,815,823,841,913,853,982"/>
+<area shape="rect" id="Node000066" href="$stabilization__attitude__quat__float_8c.html#a23f862ca823e6fd23fc9c111178be077" title="Attitude control enter function." alt="" coords="512,705,671,750"/>
+<area shape="poly" id="edge41_Node000048_Node000066" title=" " alt="" coords="842,982,823,936,794,876,754,816,730,788,704,764,672,746,671,741,707,760,734,784,758,812,799,874,828,933,847,983"/>
+<area shape="rect" id="Node000067" href="$stabilization__attitude__quat__float_8c.html#a3fc3c4f46fbbcf2ac02b28d59ee3052b" title="Attitude control run function." alt="" coords="498,773,685,801"/>
+<area shape="poly" id="edge44_Node000048_Node000067" title=" " alt="" coords="838,983,818,946,788,899,750,853,704,815,684,804,683,799,707,810,753,849,792,896,822,943,844,984"/>
+<area shape="rect" id="Node000068" href="$stabilization__indi_8c.html#aad408aa55ec7cd11f1354db45fa08c39" title=" " alt="" coords="526,825,658,870"/>
+<area shape="poly" id="edge45_Node000048_Node000068" title=" " alt="" coords="828,986,775,935,741,908,704,884,659,865,658,860,707,879,744,904,778,931,834,986"/>
+<area shape="rect" id="Node000070" href="$eff__scheduling__plusquad_8c.html#a02322bc87d5d0231d339b5173365b86f" title=" " alt="" coords="530,893,654,921"/>
+<area shape="poly" id="edge46_Node000048_Node000070" title=" " alt="" coords="815,989,764,963,704,936,655,921,654,916,706,931,767,958,820,989"/>
+<area shape="rect" id="Node000073" href="$tag__tracking_8c.html#a0ba4879febb20f07e2dacd6c4fb8a2a0" title=" " alt="" coords="515,945,668,973"/>
+<area shape="poly" id="edge47_Node000048_Node000073" title=" " alt="" coords="764,995,666,976,665,971,769,993"/>
+<area shape="rect" id="Node000077" href="$ins__int_8c.html#ab7a554a8b8a96f387e80452251fc404f" title=" " alt="" coords="546,997,637,1025"/>
+<area shape="poly" id="edge48_Node000048_Node000077" title=" " alt="" coords="740,1012,638,1014,637,1009,745,1010"/>
+<area shape="rect" id="Node000079" href="$wind__estimator_8c.html#a0a4f52d63873704d3581f69f44d71751" title=" " alt="" coords="501,1049,682,1077"/>
+<area shape="poly" id="edge49_Node000048_Node000079" title=" " alt="" coords="764,1030,667,1051,665,1046,769,1027"/>
+<area shape="rect" id="Node000052" href="$guidance__indi_8c.html#aead321fae442f925321701b4b6269d8e" title=" " alt="" coords="252,1349,391,1377"/>
+<area shape="poly" id="edge28_Node000051_Node000052" title=" " alt="" coords="481,1364,392,1366,391,1361,486,1362"/>
+<area shape="poly" id="edge29_Node000052_Node000052" title=" " alt="" coords="360,1335,348,1330,321,1328,297,1330,283,1335,280,1340,286,1349,281,1349,274,1340,280,1331,296,1325,321,1323,349,1325,366,1334"/>
+<area shape="poly" id="edge31_Node000054_Node000016" title=" " alt="" coords="485,467,480,473,469,485,463,497,457,522,451,547,444,560,432,572,413,584,393,591,390,587,411,579,428,568,439,556,446,545,452,520,458,495,465,482,476,469,488,463"/>
+<area shape="rect" id="Node000057" href="$mag__calib__ukf_8c.html#a0398977c266b1abac931ff429ee2ffb8" title=" " alt="" coords="249,1461,394,1489"/>
+<area shape="poly" id="edge34_Node000056_Node000057" title=" " alt="" coords="501,1476,394,1478,393,1473,507,1474"/>
+<area shape="rect" id="Node000059" href="$mavlink_8c.html#acc676450794df9b4b50dc6b12995b7a1" title="Module functions." alt="" coords="270,1109,372,1137"/>
+<area shape="poly" id="edge36_Node000058_Node000059" title=" " alt="" coords="489,1125,374,1126,372,1121,493,1122"/>
+<area shape="rect" id="Node000081" href="$mag__calib__gyro__ekf_8c.html#aaa7e74181f93b77bb32d927f95a49e41" title="Corrections relative to a new calibration of the IMU module (after it is set to the estimate,..." alt="" coords="1027,1557,1180,1602"/>
+<area shape="poly" id="edge51_Node000080_Node000081" title=" " alt="" coords="1310,1358,1127,1559,1124,1554,1305,1360"/>
+<area shape="rect" id="Node000082" href="$mag__calib__gyro_8c.html#a10b5cd826ff5b466ca59f571f2512316" title="Follow a change of the calibration of the IMU module made elsewhere: the body to IMU settings (the fi..." alt="" coords="753,1617,957,1645"/>
+<area shape="poly" id="edge52_Node000081_Node000082" title=" " alt="" coords="1014,1598,925,1619,924,1614,1009,1599"/>
+<area shape="rect" id="Node000084" href="$mag__calib__gyro_8c.html#a4a2bd4e892f9d555ddc6a6dfc8f37c2b" title="Set the estimated calibration in the IMU module, the filter goes on from there." alt="" coords="763,1565,947,1593"/>
+<area shape="poly" id="edge54_Node000081_Node000084" title=" " alt="" coords="1009,1579,947,1582,947,1577,1014,1579"/>
+<area shape="rect" id="Node000083" href="$mag__calib__gyro_8c.html#a49cc1e545848b85016af530049991c02" title=" " alt="" coords="556,1617,628,1645"/>
+<area shape="poly" id="edge53_Node000082_Node000083" title=" " alt="" coords="735,1631,628,1634,628,1629,740,1631"/>
+<area shape="rect" id="Node000085" href="$mag__calib__gyro_8c.html#aa82cb1301570707efa4a61b82c25c34f" title=" " alt="" coords="500,1565,683,1593"/>
+<area shape="poly" id="edge55_Node000084_Node000085" title=" " alt="" coords="745,1579,684,1582,684,1577,750,1579"/>
 </map>

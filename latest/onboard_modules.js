@@ -6,6 +6,7 @@ var onboard_modules =
       [ "Ahrs modules", "onboard_modules.html#modules_category_ahrs", null ],
       [ "Benchmark modules", "onboard_modules.html#modules_category_benchmark", null ],
       [ "Boards modules", "onboard_modules.html#modules_category_boards", null ],
+      [ "Calibration modules", "onboard_modules.html#modules_category_calibration", null ],
       [ "Cam_Control modules", "onboard_modules.html#modules_category_cam_control", null ],
       [ "Checks modules", "onboard_modules.html#modules_category_checks", null ],
       [ "Computer_Vision modules", "onboard_modules.html#modules_category_computer_vision", null ],
@@ -326,6 +327,20 @@ var onboard_modules =
       [ "Example for airframe file", "module__power_switch.html#module_load_example__power_switch", null ],
       [ "Module functions", "module__power_switch.html#functions__power_switch", [
         [ "Raw power_switch.xml file:", "module__power_switch.html#module_xml__power_switch", null ]
+      ] ]
+    ] ],
+    [ "mag_calib_gyro module", "module__mag_calib_gyro.html", [
+      [ "Example for airframe file", "module__mag_calib_gyro.html#module_load_example__mag_calib_gyro", null ],
+      [ "Module configuration options", "module__mag_calib_gyro.html#configuration__mag_calib_gyro", null ],
+      [ "Module functions", "module__mag_calib_gyro.html#functions__mag_calib_gyro", [
+        [ "Raw mag_calib_gyro.xml file:", "module__mag_calib_gyro.html#module_xml__mag_calib_gyro", null ]
+      ] ]
+    ] ],
+    [ "mag_calib_ukf module", "module__mag_calib_ukf.html", [
+      [ "Example for airframe file", "module__mag_calib_ukf.html#module_load_example__mag_calib_ukf", null ],
+      [ "Module configuration options", "module__mag_calib_ukf.html#configuration__mag_calib_ukf", null ],
+      [ "Module functions", "module__mag_calib_ukf.html#functions__mag_calib_ukf", [
+        [ "Raw mag_calib_ukf.xml file:", "module__mag_calib_ukf.html#module_xml__mag_calib_ukf", null ]
       ] ]
     ] ],
     [ "cam_gimbal module", "module__cam_gimbal.html", [
@@ -3322,13 +3337,6 @@ var onboard_modules =
       [ "Module functions", "module__joystick.html#functions__joystick", null ],
       [ "Datalink Functions", "module__joystick.html#datalink_functions__joystick", [
         [ "Raw joystick.xml file:", "module__joystick.html#module_xml__joystick", null ]
-      ] ]
-    ] ],
-    [ "mag_calib_ukf module", "module__mag_calib_ukf.html", [
-      [ "Example for airframe file", "module__mag_calib_ukf.html#module_load_example__mag_calib_ukf", null ],
-      [ "Module configuration options", "module__mag_calib_ukf.html#configuration__mag_calib_ukf", null ],
-      [ "Module functions", "module__mag_calib_ukf.html#functions__mag_calib_ukf", [
-        [ "Raw mag_calib_ukf.xml file:", "module__mag_calib_ukf.html#module_xml__mag_calib_ukf", null ]
       ] ]
     ] ],
     [ "math module", "module__math.html", [

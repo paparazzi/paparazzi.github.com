@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"actuators__sbus_8h.html#ace40f20d8e90b0b1131a5330bad7eaa8":[9,0,1,0,6,0,20,0,1],
 "actuators__sbus_8h.html#structActuatorsSbus":[9,0,1,0,6,0,20,0],
 "actuators__sbus_8h_source.html":[9,0,1,0,6,0,20],
 "actuators__spektrum_8c.html":[9,0,1,0,6,0,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "actuators__uavcan_8c.html#aac3553b3932cbfeeac4526ce7ca0336b":[9,0,1,0,6,0,28,4],
 "actuators__uavcan_8c.html#ab26539dced9674f526a4a4978305b35a":[9,0,1,0,6,0,28,9],
 "actuators__uavcan_8c.html#abeed8e3b88f2504775a62a8db0f1272e":[9,0,1,0,6,0,28,16],
-"actuators__uavcan_8c.html#acf4c7af5519e4a5e493b04a5b994a89c":[9,0,1,0,6,0,28,0,0],
-"actuators__uavcan_8c.html#ad372e9594fdbdb703a9850f529d47049":[9,0,1,0,6,0,28,6]
+"actuators__uavcan_8c.html#acf4c7af5519e4a5e493b04a5b994a89c":[9,0,1,0,6,0,28,0,0]
 };

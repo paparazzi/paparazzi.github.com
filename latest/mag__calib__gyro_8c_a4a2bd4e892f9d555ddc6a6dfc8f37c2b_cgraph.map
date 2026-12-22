@@ -1,0 +1,41 @@
+<map id="mag_calib_gyro_set_imu" name="mag_calib_gyro_set_imu">
+<area shape="rect" id="Node000001" title="Set the estimated calibration in the IMU module, the filter goes on from there." alt="" coords="5,161,189,189"/>
+<area shape="rect" id="Node000002" href="$imu_8c.html#a9d352d575dc0e30a32e31b1b6fcd6211" title="Find or create the mag in the imu structure." alt="" coords="258,49,368,77"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,159,169,123,235,86,251,81,247,85,238,91,172,128,120,163"/>
+<area shape="rect" id="Node000003" href="$mag__calib__gyro__ekf_8c.html#a95a1fb0e866587a309b3be3ad6cf83ce" title="Calibration of the IMU module with the corrections applied." alt="" coords="237,101,389,146"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="156,158,223,143,219,147,159,163"/>
+<area shape="rect" id="Node000009" href="$mag__calib__gyro__ekf_8c.html#aaa7e74181f93b77bb32d927f95a49e41" title="Corrections relative to a new calibration of the IMU module (after it is set to the estimate,..." alt="" coords="237,205,389,250"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="157,187,224,204,219,206,158,192"/>
+<area shape="rect" id="Node000020" href="$mag__calib__gyro_8c.html#aba5cc58958637639dd1027744b4a0fea" title="Calibration of the IMU module of a magnetometer." alt="" coords="259,273,367,301"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="118,187,172,223,238,259,252,267,247,268,235,264,169,227,118,192"/>
+<area shape="rect" id="Node000004" href="$group__math__algebra__float.html#gaefde615a5eefbfc9b419e157e0225347" title="Composition (multiplication) of two rotation matrices." alt="" coords="462,5,593,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="367,98,387,86,411,65,421,54,436,44,453,38,448,41,438,48,424,58,414,68,391,91,370,102"/>
+<area shape="rect" id="Node000005" href="$group__math__algebra__float.html#ga7f3236df004aa53416a334da7c765322" title="rotate 3D vector by rotation matrix." alt="" coords="461,57,594,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="389,102,455,88,450,90,391,107"/>
+<area shape="rect" id="Node000006" href="$mag__calib__gyro__ekf_8c.html#a399bc8c036767fe9446bf354214a23f3" title="R = exp([v]x), the rotation of a rotation vector (the math library gives the frame rotation by v,..." alt="" coords="468,109,588,137"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="389,121,454,122,449,124,390,126"/>
+<area shape="rect" id="Node000007" href="$group__math__algebra__float.html#ga9698d02fc9515e6638181602aa04536a" title="Quaternion from orientation vector." alt="" coords="666,57,886,85"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="588,108,694,88,689,90,589,113"/>
+<area shape="rect" id="Node000008" href="$group__math__algebra__float.html#gac4e064907d0fe3b7e6228fa06b05f6b3" title=" " alt="" coords="704,109,848,137"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="588,121,691,122,686,124,589,126"/>
+<area shape="rect" id="Node000010" href="$mag__calib__gyro__ekf_8c.html#a8f05031520b71d5e9a9d0cce5a26da65" title="P = J P J^T, with J the identity except the block M at the rows and columns i0 to i0+2." alt="" coords="449,161,606,189"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="389,206,455,192,450,194,390,211"/>
+<area shape="rect" id="Node000014" href="$group__math__algebra__float.html#gaa26ab7ea375b4273c87048645cd8482b" title="Composition (multiplication) of two rotation matrices." alt="" coords="448,213,607,241"/>
+<area shape="poly" id="edge13_Node000009_Node000014" title=" " alt="" coords="389,225,436,227,430,228,390,230"/>
+<area shape="rect" id="Node000015" href="$group__math__algebra__float.html#gada020417563d6c63ded5627170f3ffc2" title="rotate 3D vector by transposed rotation matrix." alt="" coords="437,265,618,293"/>
+<area shape="poly" id="edge14_Node000009_Node000015" title=" " alt="" coords="390,243,455,261,450,261,390,248"/>
+<area shape="rect" id="Node000016" href="$mag__calib__gyro__ekf_8c.html#a2aa9eb58185c1dad54fcc19447775dbe" title="v with R = exp([v]x)" alt="" coords="468,317,588,345"/>
+<area shape="poly" id="edge15_Node000009_Node000016" title=" " alt="" coords="369,247,391,260,414,282,424,292,438,302,456,313,450,312,436,307,421,296,411,286,387,264,368,253"/>
+<area shape="rect" id="Node000019" href="$mag__calib__gyro__ekf_8c.html#a75a64b111703a33812294da3e3dc8ab7" title="Symmetric covariance with a positive diagonal." alt="" coords="478,369,577,397"/>
+<area shape="poly" id="edge18_Node000009_Node000019" title=" " alt="" coords="374,247,391,260,408,285,415,309,421,332,439,354,466,372,461,371,435,359,417,335,410,311,403,287,387,264,373,253"/>
+<area shape="rect" id="Node000011" href="$group__math__algebra__float.html#ga767628cc0a39578f7a26712e0e2e7e72" title="a = b" alt="" coords="715,161,837,189"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="606,173,703,175,697,176,607,178"/>
+<area shape="rect" id="Node000012" href="$group__math__algebra__float.html#ga6adae9dfe30822147bd3fdad5c4ed036" title="o = a * b" alt="" coords="718,213,834,241"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="597,187,706,212,700,212,597,192"/>
+<area shape="rect" id="Node000013" href="$group__math__algebra__float.html#ga5ed2874906f6d9c8cbfef1c16c2b39c4" title="o = a * b&#39;" alt="" coords="683,265,869,293"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="593,187,620,200,635,213,644,226,653,238,668,250,682,260,677,259,665,255,649,242,640,229,631,216,617,204,592,192"/>
+<area shape="rect" id="Node000017" href="$group__math__algebra__float.html#ga50bd12ff07d4554e02b9aedc95844f57" title="Quaternion from rotation matrix." alt="" coords="704,317,848,345"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="588,329,691,331,686,331,589,334"/>
+<area shape="rect" id="Node000018" href="$group__math__algebra__float.html#ga8c87c4af5df3d13c6eb0bd8b8e97721a" title=" " alt="" coords="683,369,869,397"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="589,341,694,366,689,365,588,346"/>
+</map>

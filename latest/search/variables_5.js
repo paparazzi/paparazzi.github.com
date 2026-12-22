@@ -52,7 +52,7 @@ var searchData=
   ['ehpe_49',['ehpe',['../gps__sirf_8c.html#a3b992a8bf38eed75cc34721c234ff68b',1,'sirf_msg_41']]],
   ['ehve_50',['ehve',['../gps__sirf_8c.html#a67423fed03e7fc2127ebd804579634e0',1,'sirf_msg_41']]],
   ['eight_5fstatus_51',['eight_status',['../nav_8c.html#af4a85437e319605798991baf6a5c1b4b',1,'nav.c']]],
-  ['ekf_52',['ekf',['../ins__ekf2_8cpp.html#aa4bc42dbc6ffe854fffc661819ecc95f',1,'ins_ekf2.cpp']]],
+  ['ekf_52',['ekf',['../mag__calib__gyro_8h.html#a75b3bb74da434b792d59e56bbcf7d87e',1,'MagCalibGyro::ekf'],['../ins__ekf2_8cpp.html#aa4bc42dbc6ffe854fffc661819ecc95f',1,'ekf:&#160;ins_ekf2.cpp']]],
   ['ekf2_53',['ekf2',['../ins__ekf2_8cpp.html#ab08cd9ab7b494f7fb29acb294bd18d5a',1,'ekf2:&#160;ins_ekf2.cpp'],['../ins__ekf2_8h.html#ab08cd9ab7b494f7fb29acb294bd18d5a',1,'ekf2:&#160;ins_ekf2.cpp']]],
   ['ekf2_5fairspeed_54',['ekf2_airspeed',['../ins__ekf2_8cpp.html#a916cbe168788414b450cb2d07768bea8',1,'ins_ekf2.cpp']]],
   ['ekf2_5frest_55',['ekf2_rest',['../ins__ekf2_8cpp.html#a63637e8f9f0499c93714ecef9164c5e2',1,'ins_ekf2.cpp']]],

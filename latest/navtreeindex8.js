@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"air__data_8c.html#aa6de27b7ee285e20a6a29f283779c9b1":[9,0,1,0,6,3,0,7],
 "air__data_8c.html#aa788a84ec6afad2bdada0f7986d7a1ac":[9,0,1,0,6,3,0,81],
 "air__data_8c.html#aa915e1d3551a34d46451575bd5f21431":[9,0,1,0,6,3,0,78],
 "air__data_8c.html#aae97369dd0a4cdc549c69a2767b9c76b":[9,0,1,0,6,3,0,64],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "airspeed__ms45xx__i2c_8c.html#a7761b57fc68d5793ad3c3ea2edab6cbc":[9,0,1,0,6,65,7,8],
 "airspeed__ms45xx__i2c_8c.html#a990640387da29860439d0c6e04f3d783":[9,0,1,0,6,65,7,4],
 "airspeed__ms45xx__i2c_8c.html#aa393f28000d5ac487aef4c7c55ad5799":[9,0,1,0,6,65,7,16],
-"airspeed__ms45xx__i2c_8c.html#adae5e5e9d5cdb17b0d994261a8d57a1f":[9,0,1,0,6,65,7,7],
-"airspeed__ms45xx__i2c_8c.html#af05005cff9e18aa174b71a18abeb8e3b":[9,0,1,0,6,65,7,13]
+"airspeed__ms45xx__i2c_8c.html#adae5e5e9d5cdb17b0d994261a8d57a1f":[9,0,1,0,6,65,7,7]
 };

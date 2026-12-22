@@ -1,5 +1,6 @@
 var NAVTREEINDEX25 =
 {
+"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2e86000358460638b91377b49baf2a58":[9,0,1,0,1,2,0,0,1,114],
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2f21ba8c5368006a26a3e5e1d7e60fdb":[9,0,1,0,1,2,0,0,1,80],
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2fbc5ed5cd75144530b7836fb9efcd4b":[9,0,1,0,1,2,0,0,1,146],
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2fc47be2589d2a861f2a7e94048d7035":[9,0,1,0,1,2,0,0,1,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX25 =
 "blob__finder_8c.html":[9,0,1,0,6,12,0,0],
 "blob__finder_8c.html#a4394ddcfee7f3a3c1ff870b038b2883b":[9,0,1,0,6,12,0,0,0],
 "blob__finder_8c_source.html":[9,0,1,0,6,12,0,0],
-"blob__finder_8h.html":[9,0,1,0,6,12,0,1],
-"blob__finder_8h.html#a0676111d41418feffd337eb7db062685":[9,0,1,0,6,12,0,1,1,6]
+"blob__finder_8h.html":[9,0,1,0,6,12,0,1]
 };

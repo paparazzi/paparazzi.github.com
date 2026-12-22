@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"dshot__erps_8c.html#a3f05d92fdb2193219eff830087d541cc":[9,0,1,0,0,0,1,0,5,11],
 "dshot__erps_8c.html#a45ebc0e26825bbe386f3922c1c2c1b87":[9,0,1,0,0,0,1,0,5,0],
 "dshot__erps_8c.html#a46d60ecb807c80ca35c9b5f86adad915":[9,0,1,0,0,0,1,0,5,3],
 "dshot__erps_8c.html#a49ae5a3416bbaf67b53377240b2e9510":[9,0,1,0,0,0,1,0,5,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "eeprom25AA256_8h.html#a8959cb02ba2814868b506ba4773abe2a":[9,0,1,0,7,42,2],
 "eeprom25AA256_8h.html#ae80e2e5e7c34a93c2c5d0d92f2624828":[9,0,1,0,7,42,0,0],
 "eeprom25AA256_8h.html#aea10826d275cbee29d56d1a483e9af20":[9,0,1,0,7,42,5],
-"eeprom25AA256_8h.html#structEeprom25AA256":[9,0,1,0,7,42,0],
-"eeprom25AA256_8h_source.html":[9,0,1,0,7,42]
+"eeprom25AA256_8h.html#structEeprom25AA256":[9,0,1,0,7,42,0]
 };

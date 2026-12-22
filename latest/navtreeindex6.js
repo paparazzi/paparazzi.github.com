@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"ahrs__float__dcm_8c.html#a231f7602591a267c2669a2af9b9c8749":[9,0,1,0,6,2,8,11],
 "ahrs__float__dcm_8c.html#a24d90a916e25a097b018392beefabebe":[9,0,1,0,6,2,8,15],
 "ahrs__float__dcm_8c.html#a28f19eadfba62ddde0404977ec9b808a":[9,0,1,0,6,2,8,7],
 "ahrs__float__dcm_8c.html#a2984dc102d0f60e5682814c3a9738c2c":[9,0,1,0,6,2,8,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "ahrs__int__cmpl__quat_8c.html#a7fca7541f65b60590761465cd920e4f2":[9,0,1,0,6,2,22,20],
 "ahrs__int__cmpl__quat_8c.html#a803b6c1bcf91308220d90659bba5301c":[9,0,1,0,6,2,22,4],
 "ahrs__int__cmpl__quat_8c.html#a954df43f45ac2f8c6e59319c25ce607a":[9,0,1,0,6,2,22,13],
-"ahrs__int__cmpl__quat_8c.html#a9a5a63ca2cedb2139641e3d883af197a":[9,0,1,0,6,2,22,19],
-"ahrs__int__cmpl__quat_8c.html#ab2760fb4c51ee3b054a3462efd915e7c":[9,0,1,0,6,2,22,9]
+"ahrs__int__cmpl__quat_8c.html#a9a5a63ca2cedb2139641e3d883af197a":[9,0,1,0,6,2,22,19]
 };

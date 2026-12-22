@@ -1067,7 +1067,7 @@ var searchData=
   ['dt_5f1l_1064',['dt_1l',['../oneloop__andi_8c.html#ae13cd5ec76174c0f8b4a5d5c8b2442fe',1,'dt_1l:&#160;oneloop_andi.c'],['../oneloop__nB_8c.html#ae13cd5ec76174c0f8b4a5d5c8b2442fe',1,'dt_1l:&#160;oneloop_nB.c']]],
   ['dt_5fattidude_1065',['dt_attidude',['../energy__ctrl_8c.html#a92567b7b8fe7a0f723ddcee5d30c5d13',1,'energy_ctrl.c']]],
   ['dt_5fnavigation_1066',['dt_navigation',['../energy__ctrl_8c.html#a92032860fee41019bb05444dec447451',1,'dt_navigation:&#160;energy_ctrl.c'],['../mission__fw__nav_8c.html#a92032860fee41019bb05444dec447451',1,'dt_navigation:&#160;mission_fw_nav.c'],['../mission__rotorcraft__nav_8c.html#a92032860fee41019bb05444dec447451',1,'dt_navigation:&#160;mission_rotorcraft_nav.c'],['../mission__rover__nav_8c.html#a92032860fee41019bb05444dec447451',1,'dt_navigation:&#160;mission_rover_nav.c']]],
-  ['dtheta_1067',['dtheta',['../pano__unwrap_8c.html#adf68803b07ec81b59d070471b019faa9',1,'LUT_t']]],
+  ['dtheta_1067',['dtheta',['../pano__unwrap_8c.html#adf68803b07ec81b59d070471b019faa9',1,'LUT_t::dtheta'],['../mag__calib__gyro_8c.html#ae7b97b4a4a0255b3062192fa17b1c35a',1,'dtheta:&#160;mag_calib_gyro.c']]],
   ['du_1068',['du',['../stabilization__attitude__heli__indi_8h.html#a8d97e7d0eab949a6053efbf0ca4cd950',1,'IndiController_int::du'],['../stabilization__indi__simple_8h.html#a58bd02934d2f55aa4c8735e593233376',1,'IndiVariables::du']]],
   ['du_5fcmd_1069',['du_cmd',['../stabilization__andi_8c.html#aeb60165adaba0bcf59b114d4d75a7715',1,'stabilization_andi.c']]],
   ['du_5festimation_1070',['du_estimation',['../stabilization__indi_8c.html#a727c4bb07e4c320d44a9e2b83bb40cb2',1,'stabilization_indi.c']]],

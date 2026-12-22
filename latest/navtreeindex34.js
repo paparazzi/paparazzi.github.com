@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"chibios_2modules_2actuators_2actuators__t4__arch_8c_source.html":[9,0,1,0,0,0,1,0,3],
 "chibios_2modules_2actuators_2actuators__t4__arch_8h.html":[9,0,1,0,0,0,1,0,4],
 "chibios_2modules_2actuators_2actuators__t4__arch_8h.html#a09f74f431a303c0f308e2af2b98f6955":[9,0,1,0,0,0,1,0,4,2],
 "chibios_2modules_2actuators_2actuators__t4__arch_8h.html#a1fdf366dab5b0e8ce0973c0b70b2b15a":[9,0,1,0,0,0,1,0,4,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "chimera_2chibios_2v1_80_2board_8h.html#a5409679e74f8ba436cc4e1f5cef8cd34":[9,0,1,0,1,3,0,0,0,189],
 "chimera_2chibios_2v1_80_2board_8h.html#a54b1b8b62ad4d56d1e2b192c04381f2f":[9,0,1,0,1,3,0,0,0,248],
 "chimera_2chibios_2v1_80_2board_8h.html#a54d1a960b26a142dba05d5cd54902c4f":[9,0,1,0,1,3,0,0,0,403],
-"chimera_2chibios_2v1_80_2board_8h.html#a54e67429590d7e68241f7329fea7a0cd":[9,0,1,0,1,3,0,0,0,266],
-"chimera_2chibios_2v1_80_2board_8h.html#a54f53a9492509a75ec599eee5dd7bd7a":[9,0,1,0,1,3,0,0,0,244]
+"chimera_2chibios_2v1_80_2board_8h.html#a54e67429590d7e68241f7329fea7a0cd":[9,0,1,0,1,3,0,0,0,266]
 };

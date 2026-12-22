@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"cube_2orange_2board_8h.html#aa96828ce08b52017e0ec1ceccf0594bd":[9,0,1,0,1,5,0,0,277],
 "cube_2orange_2board_8h.html#aaa2f63a7b86ec4ddab36e9aecaad2cc4":[9,0,1,0,1,5,0,0,425],
 "cube_2orange_2board_8h.html#aaaa74da4a24fc5232d120202afdc04e6":[9,0,1,0,1,5,0,0,82],
 "cube_2orange_2board_8h.html#aacae5f2ece1c97ebcf350821165fae68":[9,0,1,0,1,5,0,0,389],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "cv__detect__color__object_8c.html":[9,0,1,0,6,12,12],
 "cv__detect__color__object_8c.html#a01535af7e50005fd099fe06f94865e54":[9,0,1,0,6,12,12,4],
 "cv__detect__color__object_8c.html#a24ef937db0a0bf5900a2c42d33da4a3c":[9,0,1,0,6,12,12,13],
-"cv__detect__color__object_8c.html#a27b6d7558eb2eaec4b41c94953ca5fef":[9,0,1,0,6,12,12,1],
-"cv__detect__color__object_8c.html#a2f3222b54a59f09a7737aeeffe127bcc":[9,0,1,0,6,12,12,20]
+"cv__detect__color__object_8c.html#a27b6d7558eb2eaec4b41c94953ca5fef":[9,0,1,0,6,12,12,1]
 };

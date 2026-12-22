@@ -1,5 +1,6 @@
 var NAVTREEINDEX16 =
 {
+"autopilot_8h.html#ad7f33b4013b136243b2e908436b911b9":[9,0,1,0,10,27],
 "autopilot_8h.html#addcec3e042ad2a7a6a17e6ffa506b7ba":[9,0,1,0,10,8],
 "autopilot_8h.html#ade282c0ec62910f4a190c8146d9d34c7":[9,0,1,0,10,10],
 "autopilot_8h.html#af07a7f0abf8699eb6b006f1b7a53daea":[9,0,1,0,10,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX16 =
 "avi__isp__chromatic__aberration_8h.html#a079f389acc0e46cc7b099a4dd9d9b8cb":[9,0,1,0,1,1,0,0,4,9,40],
 "avi__isp__chromatic__aberration_8h.html#a07a14fd954a5403880acbbeae32cde37":[9,0,1,0,1,1,0,0,4,9,32],
 "avi__isp__chromatic__aberration_8h.html#a0d0bda70d4daff362f9c60f6f34407e1":[9,0,1,0,1,1,0,0,4,9,30],
-"avi__isp__chromatic__aberration_8h.html#a12f2493a1947fa7971d43b5d2774167a":[9,0,1,0,1,1,0,0,4,9,19],
-"avi__isp__chromatic__aberration_8h.html#a1cd5018f9bd2eb90fa00dcff3cc5f761":[9,0,1,0,1,1,0,0,4,9,25]
+"avi__isp__chromatic__aberration_8h.html#a12f2493a1947fa7971d43b5d2774167a":[9,0,1,0,1,1,0,0,4,9,19]
 };

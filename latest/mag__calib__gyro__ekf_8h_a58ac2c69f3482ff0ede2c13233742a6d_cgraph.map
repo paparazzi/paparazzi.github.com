@@ -1,0 +1,22 @@
+<map id="mag_calib_gyro_ekf_start" name="mag_calib_gyro_ekf_start">
+<area shape="rect" id="Node000001" title="Start (or restart after a pause) the field state from a measurement, keeping the calibration." alt="" coords="5,49,158,94"/>
+<area shape="rect" id="Node000002" href="$group__math__algebra__float.html#ga0d98d605ec766ab0c380985e19905025" title=" " alt="" coords="215,7,349,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,50,212,37,208,40,159,54"/>
+<area shape="rect" id="Node000004" href="$UKF__Wind__Estimator_8c.html#a1b540e52aff26922bc43ff126fa35270" title=" " alt="" coords="477,57,516,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="158,69,463,69,460,74,158,74"/>
+<area shape="rect" id="Node000005" href="$mag__calib__gyro__ekf_8c.html#a13cd06e8f640df420383e746769c4e41" title="Corrected magnetometer (body frame, unit field) h = exp([rho]x) R^T diag(1+sig) R (mscale m &#45; dn &#45; dk..." alt="" coords="206,109,358,154"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="158,91,194,103,189,105,159,97"/>
+<area shape="rect" id="Node000003" href="$group__math__algebra__float.html#gae9902ce0efd06f922b7d23d4aebac5f2" title=" " alt="" coords="426,5,568,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="348,17,412,19,407,21,350,23"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="358,107,465,79,460,81,359,112"/>
+<area shape="rect" id="Node000006" href="$group__math__algebra__float.html#gada020417563d6c63ded5627170f3ffc2" title="rotate 3D vector by transposed rotation matrix." alt="" coords="406,109,587,137"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="358,126,393,127,388,128,359,131"/>
+<area shape="rect" id="Node000007" href="$group__math__algebra__float.html#ga7f3236df004aa53416a334da7c765322" title="rotate 3D vector by rotation matrix." alt="" coords="430,161,563,189"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="359,144,417,158,412,159,359,149"/>
+<area shape="rect" id="Node000008" href="$mag__calib__gyro__ekf_8c.html#a399bc8c036767fe9446bf354214a23f3" title="R = exp([v]x), the rotation of a rotation vector (the math library gives the frame rotation by v,..." alt="" coords="436,213,557,241"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="319,151,361,176,407,198,428,208,423,208,405,203,359,180,318,157"/>
+<area shape="rect" id="Node000009" href="$group__math__algebra__float.html#ga9698d02fc9515e6638181602aa04536a" title="Quaternion from orientation vector." alt="" coords="635,187,855,214"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="557,218,617,214,622,214,558,223"/>
+<area shape="rect" id="Node000010" href="$group__math__algebra__float.html#gac4e064907d0fe3b7e6228fa06b05f6b3" title=" " alt="" coords="673,239,817,266"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="558,231,660,244,655,244,557,236"/>
+</map>

@@ -1,10 +1,33 @@
 <map id="float_mat_mul_transpose" name="float_mat_mul_transpose">
-<area shape="rect" id="Node000001" title="o = a * b&#39;" alt="" coords="451,48,637,76"/>
-<area shape="rect" id="Node000002" href="$linear__kalman__filter_8c.html#a6bade72c15d302f8d7263c3a740931b4" title="Prediction step." alt="" coords="253,5,403,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="436,46,403,42,403,37,442,45"/>
-<area shape="rect" id="Node000004" href="$linear__kalman__filter_8c.html#ae9472181c98cf4c330eb6f89d72fa20b" title="Update step." alt="" coords="253,75,403,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="442,79,404,88,403,82,436,80"/>
-<area shape="rect" id="Node000003" href="$wind__estimation__quadrotor_8c.html#a1a51ee96e2d65f6f7986aba14209781c" title=" " alt="" coords="5,40,205,85"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="235,42,206,49,204,44,240,41"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="235,83,205,81,205,75,240,83"/>
+<area shape="rect" id="Node000001" title="o = a * b&#39;" alt="" coords="941,179,1127,207"/>
+<area shape="rect" id="Node000002" href="$mag__calib__gyro__ekf_8c.html#a8f05031520b71d5e9a9d0cce5a26da65" title="P = J P J^T, with J the identity except the block M at the rows and columns i0 to i0+2." alt="" coords="735,67,893,95"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="997,170,949,141,892,110,862,98,863,93,894,105,951,136,1002,171"/>
+<area shape="rect" id="Node000009" href="$mag__calib__gyro__ekf_8c.html#aa77237d66adfad0261031729c3f6c2f3" title="Measurement update of nz (1 or 3) rows H with the innovation y and noise variances r." alt="" coords="753,119,875,147"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="963,175,867,150,868,145,969,175"/>
+<area shape="rect" id="Node000011" href="$linear__kalman__filter_8c.html#a6bade72c15d302f8d7263c3a740931b4" title="Prediction step." alt="" coords="739,171,889,215"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="923,193,890,196,890,190,928,193"/>
+<area shape="rect" id="Node000013" href="$linear__kalman__filter_8c.html#ae9472181c98cf4c330eb6f89d72fa20b" title="Update step." alt="" coords="739,240,889,285"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="976,212,888,242,887,237,970,213"/>
+<area shape="rect" id="Node000014" href="$mag__calib__gyro__ekf_8c.html#a5ea714941745d713c68ef03fd74a8f74" title="Propagation with the gyros." alt="" coords="262,229,414,274"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="1012,217,960,263,928,284,894,300,829,316,762,324,695,325,629,321,507,302,410,277,410,272,508,296,629,316,695,320,762,318,828,311,892,294,926,279,957,259,1007,219"/>
+<area shape="rect" id="Node000003" href="$mag__calib__gyro__ekf_8c.html#aaa7e74181f93b77bb32d927f95a49e41" title="Corrections relative to a new calibration of the IMU module (after it is set to the estimate,..." alt="" coords="512,5,664,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="735,63,664,48,664,43,740,63"/>
+<area shape="rect" id="Node000008" href="$mag__calib__gyro__ekf_8c.html#a96c67bf86b0d027934d915e0cc69513d" title="Express the filter in a new body frame (the body to IMU rotation of the IMU module changed): the body..." alt="" coords="512,75,664,119"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="718,88,665,94,664,89,723,87"/>
+<area shape="rect" id="Node000004" href="$mag__calib__gyro_8c.html#a10b5cd826ff5b466ca59f571f2512316" title="Follow a change of the calibration of the IMU module made elsewhere: the body to IMU settings (the fi..." alt="" coords="237,83,440,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="494,54,392,85,390,80,499,52"/>
+<area shape="rect" id="Node000006" href="$mag__calib__gyro_8c.html#a4a2bd4e892f9d555ddc6a6dfc8f37c2b" title="Set the estimated calibration in the IMU module, the filter goes on from there." alt="" coords="247,14,430,42"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="493,29,431,30,430,25,498,27"/>
+<area shape="rect" id="Node000005" href="$mag__calib__gyro_8c.html#a49cc1e545848b85016af530049991c02" title=" " alt="" coords="61,143,133,171"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="264,117,135,151,133,146,267,113"/>
+<area shape="rect" id="Node000007" href="$mag__calib__gyro_8c.html#aa82cb1301570707efa4a61b82c25c34f" title=" " alt="" coords="5,14,189,42"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="229,29,190,30,188,25,233,26"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="493,98,441,100,440,94,499,96"/>
+<area shape="rect" id="Node000010" href="$mag__calib__gyro__ekf_8c.html#a28e4f9fd5f8b40772ac024959cab26a3" title="Update with a magnetometer measurement." alt="" coords="262,135,414,179"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="735,138,415,156,415,151,740,135"/>
+<area shape="poly" id="edge11_Node000010_Node000005" title=" " alt="" coords="245,159,134,160,133,154,249,155"/>
+<area shape="rect" id="Node000012" href="$wind__estimation__quadrotor_8c.html#a1a51ee96e2d65f6f7986aba14209781c" title=" " alt="" coords="488,209,687,254"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="726,208,688,217,687,212,721,209"/>
+<area shape="poly" id="edge15_Node000013_Node000012" title=" " alt="" coords="720,250,688,248,688,243,726,250"/>
+<area shape="poly" id="edge17_Node000014_Node000005" title=" " alt="" coords="263,225,133,174,134,168,268,222"/>
 </map>

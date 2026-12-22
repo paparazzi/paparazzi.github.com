@@ -1,0 +1,137 @@
+<map id="mag_cb" name="mag_cb">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,431,78,458"/>
+<area shape="rect" id="Node000002" href="$UKF__Wind__Estimator_8c.html#a1b540e52aff26922bc43ff126fa35270" title=" " alt="" coords="699,111,737,138"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="40,430,43,379,54,304,65,263,79,222,99,182,124,147,153,115,180,91,207,73,235,60,297,42,376,25,433,11,480,4,526,7,580,25,597,36,607,49,615,62,629,76,657,94,687,110,682,112,655,99,626,80,611,65,603,52,594,40,578,30,525,12,480,9,434,16,378,30,299,47,237,65,210,78,183,95,156,119,128,150,103,185,84,224,70,265,60,305,49,379,46,430"/>
+<area shape="rect" id="Node000003" href="$imu_8c.html#a9d352d575dc0e30a32e31b1b6fcd6211" title="Find or create the mag in the imu structure." alt="" coords="423,1333,533,1361"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="43,456,52,621,67,879,79,1012,92,1130,109,1219,118,1249,128,1267,156,1293,189,1313,225,1328,263,1339,340,1350,410,1353,405,1354,339,1355,262,1344,224,1334,187,1318,153,1297,124,1270,113,1251,104,1220,87,1130,73,1012,62,879,47,621,43,462"/>
+<area shape="rect" id="Node000004" href="$mag__calib__gyro__ekf_8c.html#a13cd06e8f640df420383e746769c4e41" title="Corrected magnetometer (body frame, unit field) h = exp([rho]x) R^T diag(1+sig) R (mscale m &#45; dn &#45; dk..." alt="" coords="402,362,554,407"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="69,428,125,407,193,394,261,386,388,381,384,385,262,392,193,400,126,412,73,432"/>
+<area shape="rect" id="Node000010" href="$mag__calib__gyro__ekf_8c.html#a5ea714941745d713c68ef03fd74a8f74" title="Propagation with the gyros." alt="" coords="402,293,554,337"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="54,429,85,401,124,377,191,352,259,335,326,324,388,318,384,321,327,329,260,340,192,357,127,382,88,406,59,431"/>
+<area shape="rect" id="Node000016" href="$mag__calib__gyro__ekf_8c.html#a58ac2c69f3482ff0ede2c13233742a6d" title="Start (or restart after a pause) the field state from a measurement, keeping the calibration." alt="" coords="151,161,304,205"/>
+<area shape="poly" id="edge19_Node000001_Node000016" title=" " alt="" coords="48,429,79,373,123,304,197,214,195,219,128,307,84,376,53,431"/>
+<area shape="rect" id="Node000019" href="$mag__calib__gyro__ekf_8c.html#a28e4f9fd5f8b40772ac024959cab26a3" title="Update with a magnetometer measurement." alt="" coords="151,422,304,467"/>
+<area shape="poly" id="edge24_Node000001_Node000019" title=" " alt="" coords="76,442,138,443,134,446,80,447"/>
+<area shape="rect" id="Node000028" href="$mag__calib__gyro_8c.html#a10b5cd826ff5b466ca59f571f2512316" title="Follow a change of the calibration of the IMU module made elsewhere: the body to IMU settings (the fi..." alt="" coords="126,1016,329,1044"/>
+<area shape="poly" id="edge44_Node000001_Node000028" title=" " alt="" coords="49,457,220,1001,214,1002,46,461"/>
+<area shape="rect" id="Node000042" href="$mag__calib__gyro_8c.html#ab486e8dca0aeef4e94b5776aa5656e0c" title="Restart the filter from the calibration of the IMU module." alt="" coords="140,1229,314,1257"/>
+<area shape="poly" id="edge74_Node000001_Node000042" title=" " alt="" coords="43,456,48,548,59,696,84,874,103,966,128,1054,146,1100,168,1144,210,1216,205,1217,163,1147,141,1102,123,1056,98,967,79,875,54,697,43,548,43,461"/>
+<area shape="rect" id="Node000044" href="$mag__calib__gyro_8c.html#a19653b47b707f1a3d73622f16ad9bab0" title=" " alt="" coords="137,1411,318,1438"/>
+<area shape="poly" id="edge79_Node000001_Node000044" title=" " alt="" coords="43,456,46,617,55,876,65,1016,80,1147,100,1258,113,1303,128,1338,155,1373,190,1402,185,1403,151,1377,123,1340,108,1305,95,1260,74,1148,60,1017,50,877,41,617,43,462"/>
+<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="553,365,577,348,592,330,599,313,604,278,608,241,614,220,625,199,653,167,687,142,684,146,657,171,630,202,619,223,613,242,610,279,605,314,596,333,581,352,557,369"/>
+<area shape="rect" id="Node000005" href="$group__math__algebra__float.html#gada020417563d6c63ded5627170f3ffc2" title="rotate 3D vector by transposed rotation matrix." alt="" coords="627,981,809,1009"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="495,405,541,477,563,523,582,570,589,609,593,659,595,776,597,835,602,889,612,934,630,967,633,972,628,971,625,970,607,936,597,890,591,835,589,776,587,660,584,610,577,572,559,525,536,480,495,410"/>
+<area shape="rect" id="Node000006" href="$group__math__algebra__float.html#ga7f3236df004aa53416a334da7c765322" title="rotate 3D vector by rotation matrix." alt="" coords="651,467,785,494"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="523,405,628,451,652,461,647,463,626,456,524,410"/>
+<area shape="rect" id="Node000007" href="$mag__calib__gyro__ekf_8c.html#a399bc8c036767fe9446bf354214a23f3" title="R = exp([v]x), the rotation of a rotation vector (the math library gives the frame rotation by v,..." alt="" coords="658,415,778,442"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="554,396,645,413,640,416,556,401"/>
+<area shape="rect" id="Node000008" href="$group__math__algebra__float.html#ga9698d02fc9515e6638181602aa04536a" title="Quaternion from orientation vector." alt="" coords="857,415,1076,442"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="778,426,843,427,839,430,780,431"/>
+<area shape="rect" id="Node000009" href="$group__math__algebra__float.html#gac4e064907d0fe3b7e6228fa06b05f6b3" title=" " alt="" coords="894,1033,1038,1061"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="778,433,796,441,811,453,822,471,831,493,841,547,845,611,845,681,844,816,848,873,859,917,875,947,896,975,939,1023,934,1022,892,979,871,950,854,919,843,874,839,817,840,681,840,611,836,548,825,495,817,474,807,457,794,446,779,438"/>
+<area shape="poly" id="edge15_Node000010_Node000002" title=" " alt="" coords="506,290,688,146,686,151,510,294"/>
+<area shape="poly" id="edge14_Node000010_Node000006" title=" " alt="" coords="554,331,581,348,593,361,600,375,606,402,611,427,618,440,629,452,640,461,635,462,626,456,614,443,606,429,600,403,595,377,588,364,578,352,555,336"/>
+<area shape="poly" id="edge17_Node000010_Node000007" title=" " alt="" coords="554,335,581,348,596,360,605,371,615,383,629,394,654,408,648,409,626,399,611,387,601,375,592,363,578,352,556,340"/>
+<area shape="rect" id="Node000011" href="$group__math__algebra__float.html#ga767628cc0a39578f7a26712e0e2e7e72" title="a = b" alt="" coords="906,647,1027,674"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="554,315,699,326,765,339,791,347,810,357,832,378,841,400,848,424,859,453,953,633,948,633,854,455,843,426,836,402,827,381,807,361,789,352,763,344,698,332,556,320"/>
+<area shape="rect" id="Node000012" href="$group__math__algebra__float.html#ga6adae9dfe30822147bd3fdad5c4ed036" title="o = a * b" alt="" coords="909,313,1024,341"/>
+<area shape="poly" id="edge12_Node000010_Node000012" title=" " alt="" coords="553,309,627,306,718,303,809,306,896,316,891,318,809,311,718,309,627,311,556,313"/>
+<area shape="rect" id="Node000013" href="$group__math__algebra__float.html#ga5ed2874906f6d9c8cbfef1c16c2b39c4" title="o = a * b&#39;" alt="" coords="873,879,1060,906"/>
+<area shape="poly" id="edge13_Node000010_Node000013" title=" " alt="" coords="553,336,628,357,682,364,727,364,748,366,769,371,789,383,811,401,836,436,850,469,854,502,853,534,847,604,849,642,859,685,880,736,904,786,950,866,945,865,899,788,875,738,854,687,844,643,842,604,847,534,849,502,845,470,832,438,807,405,786,387,767,376,747,371,727,369,681,369,627,362,555,341"/>
+<area shape="rect" id="Node000014" href="$mag__calib__gyro__ekf_8c.html#a2295c280a353738d30ba1417a27e6b1f" title="M = R as a float[3][3], for the matrix functions." alt="" coords="665,519,771,546"/>
+<area shape="poly" id="edge16_Node000010_Node000014" title=" " alt="" coords="554,330,581,348,596,368,603,388,606,428,608,467,615,485,629,504,653,520,648,522,626,508,610,488,603,468,600,428,598,390,591,371,577,352,555,335"/>
+<area shape="rect" id="Node000015" href="$mag__calib__gyro__ekf_8c.html#a255e1f310041f6f0cac33ddbc44d91b1" title="[v]x, the cross product matrix" alt="" coords="691,212,745,240"/>
+<area shape="poly" id="edge18_Node000010_Node000015" title=" " alt="" coords="536,290,626,255,678,238,674,242,628,260,539,294"/>
+<area shape="poly" id="edge22_Node000016_Node000002" title=" " alt="" coords="285,158,330,144,377,133,463,122,549,118,685,121,681,124,549,123,463,127,377,138,331,149,288,162"/>
+<area shape="poly" id="edge23_Node000016_Node000004" title=" " alt="" coords="243,203,299,275,336,314,379,348,391,356,386,357,375,352,333,318,295,278,244,209"/>
+<area shape="rect" id="Node000017" href="$group__math__algebra__float.html#ga0d98d605ec766ab0c380985e19905025" title=" " alt="" coords="411,39,545,66"/>
+<area shape="poly" id="edge20_Node000016_Node000017" title=" " alt="" coords="256,159,310,120,376,82,410,70,406,74,378,87,313,124,260,162"/>
+<area shape="rect" id="Node000018" href="$group__math__algebra__float.html#gae9902ce0efd06f922b7d23d4aebac5f2" title=" " alt="" coords="647,39,789,66"/>
+<area shape="poly" id="edge21_Node000017_Node000018" title=" " alt="" coords="544,50,633,51,629,54,547,55"/>
+<area shape="poly" id="edge29_Node000019_Node000002" title=" " alt="" coords="232,421,249,371,277,306,319,239,345,209,376,184,400,171,434,160,520,143,685,125,681,129,520,148,436,165,402,176,378,188,349,213,323,242,282,308,254,373,237,422"/>
+<area shape="poly" id="edge39_Node000019_Node000004" title=" " alt="" coords="302,424,389,404,385,408,306,428"/>
+<area shape="poly" id="edge27_Node000019_Node000006" title=" " alt="" coords="303,448,638,473,634,476,305,453"/>
+<area shape="poly" id="edge41_Node000019_Node000007" title=" " alt="" coords="303,440,644,429,640,433,305,444"/>
+<area shape="poly" id="edge25_Node000019_Node000012" title=" " alt="" coords="235,421,254,379,284,327,325,275,349,252,376,233,415,215,466,202,525,191,589,184,654,181,715,183,768,188,810,198,851,218,889,245,946,301,941,302,885,249,848,223,808,203,767,193,714,188,654,187,590,190,526,196,467,207,416,221,378,237,352,256,329,279,289,330,259,381,240,422"/>
+<area shape="poly" id="edge40_Node000019_Node000014" title=" " alt="" coords="303,458,377,473,652,520,648,524,377,478,305,463"/>
+<area shape="poly" id="edge43_Node000019_Node000015" title=" " alt="" coords="239,421,261,388,292,349,331,310,376,278,414,260,455,247,537,229,614,222,678,222,673,225,614,227,538,235,456,252,416,265,378,283,334,314,296,352,266,391,244,423"/>
+<area shape="poly" id="edge28_Node000019_Node000017" title=" " alt="" coords="236,421,301,272,341,190,375,134,407,100,443,73,441,78,410,104,379,137,345,193,306,274,241,422"/>
+<area shape="rect" id="Node000020" href="$group__math__algebra__float.html#ga7acf82c01f2b7910784053bd899b6b03" title="o = a * b" alt="" coords="643,571,793,598"/>
+<area shape="poly" id="edge26_Node000019_Node000020" title=" " alt="" coords="239,465,262,502,292,546,331,588,354,605,378,619,431,637,475,638,579,619,663,602,658,605,580,624,476,643,430,642,376,624,351,610,327,592,288,549,257,505,240,470"/>
+<area shape="rect" id="Node000021" href="$mag__calib__gyro__ekf_8c.html#aa77237d66adfad0261031729c3f6c2f3" title="Measurement update of nz (1 or 3) rows H with the innovation y and noise variances r." alt="" coords="418,753,539,781"/>
+<area shape="poly" id="edge30_Node000019_Node000021" title=" " alt="" coords="233,464,251,522,278,597,297,636,320,674,347,709,379,740,405,755,400,757,375,744,343,713,315,677,292,638,273,599,245,524,233,470"/>
+<area shape="rect" id="Node000027" href="$mag__calib__gyro__ekf_8c.html#aec3f5c206bfd7eb2c48c677675a74f8e" title="W = R^T diag(1/(1+sig)) R." alt="" coords="426,583,531,610"/>
+<area shape="poly" id="edge42_Node000019_Node000027" title=" " alt="" coords="251,465,308,514,342,540,378,562,413,578,408,580,376,567,339,544,304,518,252,470"/>
+<area shape="poly" id="edge32_Node000021_Node000012" title=" " alt="" coords="538,758,559,750,578,740,594,721,601,700,608,679,626,658,651,644,675,637,721,636,743,636,765,633,786,625,807,608,825,583,834,559,836,535,835,510,833,459,840,431,854,402,884,370,922,347,918,351,887,374,859,405,845,433,839,459,840,510,841,535,839,560,830,586,811,612,788,630,766,639,744,642,721,641,676,642,653,649,629,663,613,682,606,702,599,723,581,744,561,755,541,762"/>
+<area shape="poly" id="edge33_Node000021_Node000013" title=" " alt="" coords="495,779,552,824,589,847,628,865,686,880,745,890,860,897,855,899,745,895,684,886,626,870,586,851,549,828,495,784"/>
+<area shape="poly" id="edge34_Node000021_Node000020" title=" " alt="" coords="538,759,559,752,578,740,590,725,597,711,601,680,606,647,613,631,625,615,643,604,639,608,629,618,617,634,611,649,607,680,602,712,595,728,581,744,562,756,541,764"/>
+<area shape="rect" id="Node000022" href="$group__math__algebra__float.html#ga358c857f5139895d516cc38d6024657e" title="Calculate inverse of any n x n matrix (passed as C array) o = mat^&#45;1 Algorithm verified with Matlab." alt="" coords="654,776,782,804"/>
+<area shape="poly" id="edge31_Node000021_Node000022" title=" " alt="" coords="538,770,641,781,636,784,540,775"/>
+<area shape="rect" id="Node000023" href="$group__math__algebra__float.html#ga054c0afdf1c4c9316dffe8763363a1b8" title="a += b" alt="" coords="660,828,776,856"/>
+<area shape="poly" id="edge35_Node000021_Node000023" title=" " alt="" coords="522,779,628,813,656,822,651,824,627,818,523,784"/>
+<area shape="rect" id="Node000024" href="$group__math__algebra__float.html#ga03ad700d1b32902c199a841eb3f7e5c9" title="a &#45;= b" alt="" coords="660,672,776,700"/>
+<area shape="poly" id="edge36_Node000021_Node000024" title=" " alt="" coords="538,753,578,739,602,725,626,710,648,703,644,707,629,715,605,730,580,744,541,757"/>
+<area shape="rect" id="Node000025" href="$mag__calib__gyro__ekf_8c.html#a729202ce5c2483ff929a51932c9e7560" title=" " alt="" coords="669,724,767,752"/>
+<area shape="poly" id="edge37_Node000021_Node000025" title=" " alt="" coords="538,757,656,744,651,747,541,762"/>
+<area shape="rect" id="Node000026" href="$mag__calib__gyro__ekf_8c.html#a75a64b111703a33812294da3e3dc8ab7" title="Symmetric covariance with a positive diagonal." alt="" coords="668,1033,768,1061"/>
+<area shape="poly" id="edge38_Node000021_Node000026" title=" " alt="" coords="489,779,532,842,582,925,594,953,601,976,610,997,629,1018,656,1035,651,1036,626,1023,606,1000,596,978,589,955,577,927,527,845,489,784"/>
+<area shape="rect" id="Node000029" href="$group__math__algebra__float.html#gaefde615a5eefbfc9b419e157e0225347" title="Composition (multiplication) of two rotation matrices." alt="" coords="652,929,784,957"/>
+<area shape="poly" id="edge45_Node000028_Node000029" title=" " alt="" coords="241,1014,296,966,334,942,376,923,447,909,520,907,588,913,649,925,644,927,588,918,519,912,448,914,378,928,337,946,299,970,245,1017"/>
+<area shape="rect" id="Node000030" href="$group__math__algebra__float.html#gaa26ab7ea375b4273c87048645cd8482b" title="Composition (multiplication) of two rotation matrices." alt="" coords="639,1293,797,1321"/>
+<area shape="poly" id="edge46_Node000028_Node000030" title=" " alt="" coords="247,1041,305,1080,378,1118,408,1127,435,1131,484,1131,507,1132,531,1136,555,1146,581,1164,594,1178,601,1193,606,1222,611,1251,617,1265,629,1279,636,1286,631,1285,625,1282,613,1268,606,1253,601,1223,596,1194,590,1181,578,1168,553,1151,529,1141,507,1137,484,1137,435,1136,407,1133,376,1123,302,1084,248,1047"/>
+<area shape="rect" id="Node000031" href="$group__math__algebra__float.html#gadcecb4929d87ded2d57dc029ad15410f" title="Inverse/transpose of a rotation matrix." alt="" coords="660,1137,776,1165"/>
+<area shape="poly" id="edge47_Node000028_Node000031" title=" " alt="" coords="287,1042,648,1132,644,1135,287,1047"/>
+<area shape="rect" id="Node000032" href="$mag__calib__gyro__ekf_8c.html#a95a1fb0e866587a309b3be3ad6cf83ce" title="Calibration of the IMU module with the corrections applied." alt="" coords="402,685,554,729"/>
+<area shape="poly" id="edge48_Node000028_Node000032" title=" " alt="" coords="229,1015,244,963,272,890,292,850,315,810,343,773,375,740,390,731,387,736,379,744,347,776,320,813,297,852,277,892,249,965,235,1016"/>
+<area shape="rect" id="Node000033" href="$mag__calib__gyro__ekf_8c.html#aaa7e74181f93b77bb32d927f95a49e41" title="Corrections relative to a new calibration of the IMU module (after it is set to the estimate,..." alt="" coords="402,1007,554,1052"/>
+<area shape="poly" id="edge52_Node000028_Node000033" title=" " alt="" coords="329,1027,389,1028,384,1031,331,1032"/>
+<area shape="rect" id="Node000038" href="$mag__calib__gyro__ekf_8c.html#a96c67bf86b0d027934d915e0cc69513d" title="Express the filter in a new body frame (the body to IMU rotation of the IMU module changed): the body..." alt="" coords="402,938,554,983"/>
+<area shape="poly" id="edge63_Node000028_Node000038" title=" " alt="" coords="279,1013,389,984,385,987,282,1018"/>
+<area shape="rect" id="Node000039" href="$group__math__orientation__representation.html#ga811d4ada77ec03c95e00083f354f6357" title="Get vehicle body attitude rotation matrix (float)." alt="" coords="398,1229,559,1257"/>
+<area shape="poly" id="edge70_Node000028_Node000039" title=" " alt="" coords="236,1041,258,1078,289,1124,330,1173,379,1214,390,1222,385,1223,375,1219,326,1177,285,1128,253,1081,236,1047"/>
+<area shape="rect" id="Node000041" href="$mag__calib__gyro_8c.html#aba5cc58958637639dd1027744b4a0fea" title="Calibration of the IMU module of a magnetometer." alt="" coords="424,1177,532,1205"/>
+<area shape="poly" id="edge73_Node000028_Node000041" title=" " alt="" coords="241,1041,298,1097,337,1129,378,1157,412,1173,406,1174,376,1161,333,1133,295,1101,241,1047"/>
+<area shape="poly" id="edge50_Node000032_Node000006" title=" " alt="" coords="512,683,546,655,577,620,592,589,598,561,605,533,613,519,626,505,640,497,636,501,629,509,617,522,610,535,603,562,597,591,582,623,550,658,516,686"/>
+<area shape="poly" id="edge51_Node000032_Node000007" title=" " alt="" coords="514,683,548,655,577,620,589,597,594,576,596,535,600,494,609,474,625,453,645,441,642,445,629,457,614,477,605,496,601,535,599,577,594,599,582,623,551,659,518,686"/>
+<area shape="poly" id="edge49_Node000032_Node000029" title=" " alt="" coords="554,722,581,740,594,756,603,771,609,801,614,832,630,866,655,894,685,920,679,920,651,898,625,869,609,834,604,802,598,773,590,759,578,744,555,728"/>
+<area shape="poly" id="edge58_Node000033_Node000005" title=" " alt="" coords="553,1016,614,1009,610,1012,556,1021"/>
+<area shape="poly" id="edge62_Node000033_Node000026" title=" " alt="" coords="554,1033,655,1041,650,1043,555,1038"/>
+<area shape="poly" id="edge57_Node000033_Node000030" title=" " alt="" coords="512,1050,549,1081,582,1120,593,1143,599,1165,601,1205,606,1242,614,1260,629,1279,634,1285,629,1284,625,1282,610,1263,601,1243,596,1205,593,1166,588,1145,577,1123,545,1085,512,1055"/>
+<area shape="rect" id="Node000034" href="$mag__calib__gyro__ekf_8c.html#a8f05031520b71d5e9a9d0cce5a26da65" title="P = J P J^T, with J the identity except the block M at the rows and columns i0 to i0+2." alt="" coords="639,1085,797,1113"/>
+<area shape="poly" id="edge53_Node000033_Node000034" title=" " alt="" coords="554,1049,655,1080,650,1081,555,1054"/>
+<area shape="rect" id="Node000035" href="$mag__calib__gyro__ekf_8c.html#a2aa9eb58185c1dad54fcc19447775dbe" title="v with R = exp([v]x)" alt="" coords="658,1241,778,1269"/>
+<area shape="poly" id="edge59_Node000033_Node000035" title=" " alt="" coords="510,1050,547,1082,582,1120,597,1151,603,1177,610,1202,629,1227,646,1239,641,1239,626,1230,605,1205,597,1179,592,1152,577,1123,544,1085,510,1055"/>
+<area shape="poly" id="edge54_Node000034_Node000011" title=" " alt="" coords="791,1083,807,1071,826,1046,836,1023,841,1000,842,977,842,927,845,898,854,866,900,766,946,690,949,686,905,768,859,868,850,899,847,927,847,977,846,1001,841,1025,830,1049,811,1074,794,1087"/>
+<area shape="poly" id="edge55_Node000034_Node000012" title=" " alt="" coords="793,1083,807,1071,821,1046,832,1015,839,978,843,937,843,844,837,743,831,641,829,546,835,464,843,430,854,402,882,370,919,347,915,350,885,374,859,405,848,432,840,465,834,546,836,641,843,743,848,844,848,937,844,979,837,1016,826,1048,811,1074,796,1087"/>
+<area shape="poly" id="edge56_Node000034_Node000013" title=" " alt="" coords="783,1082,807,1070,862,1010,941,920,945,917,866,1013,810,1075,785,1087"/>
+<area shape="rect" id="Node000036" href="$group__math__algebra__float.html#ga50bd12ff07d4554e02b9aedc95844f57" title="Quaternion from rotation matrix." alt="" coords="894,1267,1038,1294"/>
+<area shape="poly" id="edge60_Node000035_Node000036" title=" " alt="" coords="779,1259,882,1271,876,1272,779,1264"/>
+<area shape="rect" id="Node000037" href="$group__math__algebra__float.html#ga8c87c4af5df3d13c6eb0bd8b8e97721a" title=" " alt="" coords="874,1215,1059,1242"/>
+<area shape="poly" id="edge61_Node000035_Node000037" title=" " alt="" coords="778,1246,861,1239,855,1241,779,1251"/>
+<area shape="poly" id="edge67_Node000038_Node000006" title=" " alt="" coords="494,936,536,873,559,833,577,792,588,749,591,711,585,641,584,608,588,575,600,541,625,505,640,496,636,500,629,509,605,543,593,576,589,608,591,641,596,711,593,750,582,793,563,836,541,876,499,940"/>
+<area shape="poly" id="edge68_Node000038_Node000014" title=" " alt="" coords="494,936,536,873,558,833,577,792,587,757,590,725,588,668,588,641,592,614,604,586,625,557,653,541,649,545,629,561,609,589,598,615,593,641,594,668,596,725,592,758,582,793,563,835,540,876,498,939"/>
+<area shape="poly" id="edge69_Node000038_Node000026" title=" " alt="" coords="549,981,580,993,628,1018,656,1029,651,1030,626,1023,578,998,550,986"/>
+<area shape="poly" id="edge65_Node000038_Node000029" title=" " alt="" coords="554,953,639,948,634,950,556,957"/>
+<area shape="poly" id="edge66_Node000038_Node000031" title=" " alt="" coords="555,976,581,993,594,1010,602,1027,606,1060,610,1092,616,1107,629,1123,649,1137,644,1137,626,1126,612,1110,605,1093,600,1061,596,1028,590,1013,578,997,555,981"/>
+<area shape="poly" id="edge64_Node000038_Node000034" title=" " alt="" coords="555,978,581,993,598,1013,606,1033,613,1052,629,1070,638,1078,633,1078,626,1074,608,1055,601,1035,593,1016,578,997,555,983"/>
+<area shape="rect" id="Node000040" href="$group__math__orientation__representation.html#ga3394d93b976378bb5c9ddea8d7960eeb" title=" " alt="" coords="635,1189,801,1217"/>
+<area shape="poly" id="edge71_Node000039_Node000040" title=" " alt="" coords="558,1227,622,1219,617,1220,560,1232"/>
+<area shape="poly" id="edge72_Node000040_Node000009" title=" " alt="" coords="779,1186,807,1174,846,1150,882,1123,939,1074,943,1071,885,1127,849,1155,810,1179,781,1191"/>
+<area shape="poly" id="edge75_Node000042_Node000003" title=" " alt="" coords="252,1255,309,1286,378,1318,411,1331,405,1331,376,1323,307,1291,252,1260"/>
+<area shape="poly" id="edge77_Node000042_Node000039" title=" " alt="" coords="314,1241,384,1242,380,1244,316,1246"/>
+<area shape="poly" id="edge78_Node000042_Node000041" title=" " alt="" coords="297,1226,411,1204,406,1207,299,1231"/>
+<area shape="rect" id="Node000043" href="$mag__calib__gyro__ekf_8c.html#acf8c8c7ad0b01cd9948634ab220b76cb" title="Initialize the filter: no correction of the calibration of the IMU module." alt="" coords="388,1281,568,1309"/>
+<area shape="poly" id="edge76_Node000042_Node000043" title=" " alt="" coords="298,1255,395,1277,390,1279,298,1260"/>
+<area shape="rect" id="Node000045" href="$autopilot_8c.html#aa0968d46fbee148348a7e062afac69a6" title="get in_flight flag" alt="" coords="409,1385,547,1413"/>
+<area shape="poly" id="edge80_Node000044_Node000045" title=" " alt="" coords="317,1413,396,1407,391,1408,318,1418"/>
+<area shape="rect" id="Node000046" href="$group__state__position.html#gada8de93d61e1bc0ed8f5e06f6bb54f6d" title="Get position in local ENU coordinates (float)." alt="" coords="396,1437,561,1465"/>
+<area shape="poly" id="edge81_Node000044_Node000046" title=" " alt="" coords="318,1431,383,1440,378,1441,318,1437"/>
+<area shape="rect" id="Node000058" href="$group__state__position.html#gad1490e1d9825a698db02787701f99f6f" title="Test if local coordinates are valid." alt="" coords="377,1489,579,1517"/>
+<area shape="poly" id="edge85_Node000044_Node000058" title=" " alt="" coords="267,1436,378,1474,408,1485,402,1484,376,1479,266,1441"/>
+<area shape="rect" id="Node000047" href="$group__state__position.html#ga718066acd9581365ca5c2aacb29130fd" title=" " alt="" coords="633,1437,803,1465"/>
+<area shape="poly" id="edge82_Node000046_Node000047" title=" " alt="" coords="561,1448,620,1451,615,1451,561,1454"/>
+<area shape="rect" id="Node000048" href="$group__math__geodetic__int.html#ga386f7bf340618bf1454ca2a3b5086100" title="Convert a LLA to ECEF." alt="" coords="915,1463,1018,1490"/>
+<area shape="poly" id="edge83_Node000047_Node000048" title=" " alt="" coords="804,1457,902,1470,896,1470,803,1462"/>
+<area shape="rect" id="Node000051" href="$pprz__geodetic__float_8c.html#a2a82ebdce90a3e41d54f72c5e787fcd0" title=" " alt="" coords="890,1411,1042,1438"/>
+<area shape="poly" id="edge84_Node000047_Node000051" title=" " alt="" coords="803,1439,872,1435,877,1434,804,1445"/>
+</map>

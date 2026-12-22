@@ -1,0 +1,15 @@
+<map id="mag_calib_gyro_ekf_correct" name="mag_calib_gyro_ekf_correct">
+<area shape="rect" id="Node000001" title="Corrected magnetometer (body frame, unit field) h = exp([rho]x) R^T diag(1+sig) R (mscale m &#45; dn &#45; dk..." alt="" coords="5,76,158,120"/>
+<area shape="rect" id="Node000002" href="$group__math__algebra__float.html#gada020417563d6c63ded5627170f3ffc2" title="rotate 3D vector by transposed rotation matrix." alt="" coords="206,5,387,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,73,205,43,231,37,227,39,207,48,134,77"/>
+<area shape="rect" id="Node000003" href="$group__math__algebra__float.html#ga7f3236df004aa53416a334da7c765322" title="rotate 3D vector by rotation matrix." alt="" coords="230,57,363,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="157,86,216,80,212,83,159,91"/>
+<area shape="rect" id="Node000004" href="$UKF__Wind__Estimator_8c.html#a1b540e52aff26922bc43ff126fa35270" title=" " alt="" coords="277,109,316,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="158,104,264,118,260,121,158,109"/>
+<area shape="rect" id="Node000005" href="$mag__calib__gyro__ekf_8c.html#a399bc8c036767fe9446bf354214a23f3" title="R = exp([v]x), the rotation of a rotation vector (the math library gives the frame rotation by v,..." alt="" coords="236,161,356,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="135,118,207,146,232,156,226,156,205,151,135,123"/>
+<area shape="rect" id="Node000006" href="$group__math__algebra__float.html#ga9698d02fc9515e6638181602aa04536a" title="Quaternion from orientation vector." alt="" coords="435,135,654,162"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="357,166,422,162,417,162,357,171"/>
+<area shape="rect" id="Node000007" href="$group__math__algebra__float.html#gac4e064907d0fe3b7e6228fa06b05f6b3" title=" " alt="" coords="472,187,617,214"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="357,179,460,192,455,192,357,184"/>
+</map>

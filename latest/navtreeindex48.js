@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"datalink_2missionlib_2waypoints_8c.html#a21891c55017fec0be57dc9e4e3ee73a7":[9,0,1,0,6,15,2,4,0],
 "datalink_2missionlib_2waypoints_8c.html#a632dcb46c33f5cf3726652ee477ff9bc":[9,0,1,0,6,15,2,4,1],
 "datalink_2missionlib_2waypoints_8c_source.html":[9,0,1,0,6,15,2,4],
 "datalink_2missionlib_2waypoints_8h.html":[9,0,1,0,6,15,2,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "decawave__anchorless__communication_8c.html#abcdb6d1956a90de0723588001bb358a2":[9,0,1,0,6,16,0,7],
 "decawave__anchorless__communication_8c.html#ac08db18ead57ba3ad9ca92a991f1f4f6":[9,0,1,0,6,16,0,0,7],
 "decawave__anchorless__communication_8c.html#ac0c87cb96a37fe93060f28e3dc509568":[9,0,1,0,6,16,0,17],
-"decawave__anchorless__communication_8c.html#ac42a63234e729735ea920ea7e5e18eeb":[9,0,1,0,6,16,0,0,6],
-"decawave__anchorless__communication_8c.html#acd88101a6b3b04216e131b2e6aca1939":[9,0,1,0,6,16,0,0,0]
+"decawave__anchorless__communication_8c.html#ac42a63234e729735ea920ea7e5e18eeb":[9,0,1,0,6,16,0,0,6]
 };

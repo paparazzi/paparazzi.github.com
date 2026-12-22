@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"avi__isp__statistics__yuv_8h.html#a01bc6f8efa4202821e95f4fdf6298b30":[9,0,1,0,1,1,0,0,16,19,0],
 "avi__isp__statistics__yuv_8h.html#a059366e53babea6977a3b43b8222ecde":[9,0,1,0,1,1,0,0,16,31,0],
 "avi__isp__statistics__yuv_8h.html#a12898e0ba15925cc42ec27405b6d9d48":[9,0,1,0,1,1,0,0,16,16,5],
 "avi__isp__statistics__yuv_8h.html#a16c2bc891bf3762802c497616163f21d":[9,0,1,0,1,1,0,0,16,16,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "baro__amsys_8c.html#a8263a36d664ed3718b7fd17ed8293ddc":[9,0,1,0,6,65,25,17],
 "baro__amsys_8c.html#a86bddb27827bd655f82b5b26d1e6a568":[9,0,1,0,6,65,25,31],
 "baro__amsys_8c.html#a8711ed801925f8c821fe61142b73813e":[9,0,1,0,6,65,25,5],
-"baro__amsys_8c.html#a8f3c6658ba585e83d1d615a30517ab23":[9,0,1,0,6,65,25,3],
-"baro__amsys_8c.html#a9777adde615fa063805e57cf673687a0":[9,0,1,0,6,65,25,29]
+"baro__amsys_8c.html#a8f3c6658ba585e83d1d615a30517ab23":[9,0,1,0,6,65,25,3]
 };

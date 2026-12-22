@@ -1,5 +1,6 @@
 var NAVTREEINDEX24 =
 {
+"betafpv_2aiof7_2v2_2board_8h.html#a87eb0a2d9c873701fa98dc9f572436a7":[9,0,1,0,1,2,0,0,0,279],
 "betafpv_2aiof7_2v2_2board_8h.html#a897cb5f17f4e3ab19b3d5d1df77c31fd":[9,0,1,0,1,2,0,0,0,402],
 "betafpv_2aiof7_2v2_2board_8h.html#a8a049a86115c056e90dc107dea072c13":[9,0,1,0,1,2,0,0,0,170],
 "betafpv_2aiof7_2v2_2board_8h.html#a8a275ff975b3c7f07a2009a32629e33e":[9,0,1,0,1,2,0,0,0,81],
@@ -248,6 +249,5 @@ var NAVTREEINDEX24 =
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2b4cea50a1c9434b330a6a6f13432e00":[9,0,1,0,1,2,0,0,1,57],
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2b5d34aeac1b12c901e2fed5952ae29d":[9,0,1,0,1,2,0,0,1,77],
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2bf6f75268559ffdb5d7f9b53a319267":[9,0,1,0,1,2,0,0,1,267],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2c23ca2f86fdf0dee176c1f762d2b2dc":[9,0,1,0,1,2,0,0,1,84],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2e86000358460638b91377b49baf2a58":[9,0,1,0,1,2,0,0,1,114]
+"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2c23ca2f86fdf0dee176c1f762d2b2dc":[9,0,1,0,1,2,0,0,1,84]
 };

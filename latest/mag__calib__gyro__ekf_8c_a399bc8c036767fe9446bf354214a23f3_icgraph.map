@@ -1,0 +1,27 @@
+<map id="rmat_of_rotvec" name="rmat_of_rotvec">
+<area shape="rect" id="Node000001" title="R = exp([v]x), the rotation of a rotation vector (the math library gives the frame rotation by v,..." alt="" coords="688,226,809,253"/>
+<area shape="rect" id="Node000002" href="$mag__calib__gyro__ekf_8c.html#a95a1fb0e866587a309b3be3ad6cf83ce" title="Calibration of the IMU module with the corrections applied." alt="" coords="488,49,640,94"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="718,215,589,97,591,92,723,215"/>
+<area shape="rect" id="Node000007" href="$mag__calib__gyro__ekf_8c.html#a13cd06e8f640df420383e746769c4e41" title="Corrected magnetometer (body frame, unit field) h = exp([rho]x) R^T diag(1+sig) R (mscale m &#45; dn &#45; dk..." alt="" coords="488,189,640,234"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="670,228,640,226,640,220,675,228"/>
+<area shape="rect" id="Node000009" href="$mag__calib__gyro__ekf_8c.html#a28e4f9fd5f8b40772ac024959cab26a3" title="Update with a magnetometer measurement." alt="" coords="262,254,414,299"/>
+<area shape="poly" id="edge15_Node000001_Node000009" title=" " alt="" coords="670,247,415,273,415,267,675,246"/>
+<area shape="rect" id="Node000010" href="$mag__calib__gyro__ekf_8c.html#a5ea714941745d713c68ef03fd74a8f74" title="Propagation with the gyros." alt="" coords="488,312,640,356"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="709,260,610,314,608,309,704,261"/>
+<area shape="rect" id="Node000003" href="$mag__calib__gyro_8c.html#a10b5cd826ff5b466ca59f571f2512316" title="Follow a change of the calibration of the IMU module made elsewhere: the body to IMU settings (the fi..." alt="" coords="237,83,440,111"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="470,83,441,88,440,83,475,81"/>
+<area shape="rect" id="Node000005" href="$mag__calib__gyro_8c.html#aa82cb1301570707efa4a61b82c25c34f" title=" " alt="" coords="5,6,189,33"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="504,43,473,32,439,22,375,13,309,9,190,12,188,7,309,4,376,7,441,17,475,27,509,42"/>
+<area shape="rect" id="Node000006" href="$mag__calib__gyro_8c.html#a4a2bd4e892f9d555ddc6a6dfc8f37c2b" title="Set the estimated calibration in the IMU module, the filter goes on from there." alt="" coords="247,31,430,59"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="470,61,431,58,430,53,475,60"/>
+<area shape="rect" id="Node000004" href="$mag__calib__gyro_8c.html#a49cc1e545848b85016af530049991c02" title=" " alt="" coords="61,194,133,221"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="268,117,238,131,174,164,122,195,118,191,171,159,236,126,273,114"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="229,35,190,32,188,27,233,32"/>
+<area shape="poly" id="edge12_Node000007_Node000004" title=" " alt="" coords="486,184,440,175,383,168,339,166,237,175,183,186,135,198,132,194,182,180,236,170,338,161,383,163,440,170,491,184"/>
+<area shape="rect" id="Node000008" href="$mag__calib__gyro__ekf_8c.html#a58ac2c69f3482ff0ede2c13233742a6d" title="Start (or restart after a pause) the field state from a measurement, keeping the calibration." alt="" coords="262,185,414,230"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="470,210,415,211,415,206,475,209"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="476,237,416,257,414,252,471,238"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="245,209,134,210,133,205,249,206"/>
+<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="246,252,134,220,134,215,250,249"/>
+<area shape="poly" id="edge14_Node000010_Node000004" title=" " alt="" coords="470,341,418,344,358,341,296,331,236,314,197,295,161,270,111,224,112,219,165,266,199,290,238,309,297,326,358,335,418,339,475,341"/>
+</map>

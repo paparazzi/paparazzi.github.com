@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"discrete__ekf_8h_source.html":[9,0,1,0,6,60,1],
 "discrete__ekf__no__north_8c.html":[9,0,1,0,6,60,2],
 "discrete__ekf__no__north_8c.html#a0f04bbd8ea2c7c966088e7923c32795d":[9,0,1,0,6,60,2,12],
 "discrete__ekf__no__north_8c.html#a3483746f88085fd9718bba006a89e253":[9,0,1,0,6,60,2,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "dshot__erps_8c.html#a07344792f183dc9d734b96103c420d83":[9,0,1,0,0,0,1,0,5,16],
 "dshot__erps_8c.html#a0a84c99c34c454f6981fd0a9c81871c6":[9,0,1,0,0,0,1,0,5,12],
 "dshot__erps_8c.html#a30323eaf5b4ea1556450badbf0600257":[9,0,1,0,0,0,1,0,5,9],
-"dshot__erps_8c.html#a320ed69346de182d9fbd02bcc2f63204":[9,0,1,0,0,0,1,0,5,7],
-"dshot__erps_8c.html#a3f05d92fdb2193219eff830087d541cc":[9,0,1,0,0,0,1,0,5,11]
+"dshot__erps_8c.html#a320ed69346de182d9fbd02bcc2f63204":[9,0,1,0,0,0,1,0,5,7]
 };
