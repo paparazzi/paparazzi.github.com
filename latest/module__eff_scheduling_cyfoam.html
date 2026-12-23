@@ -97,10 +97,51 @@ $(function(){initNavTree('module__eff_scheduling_cyfoam.html','',''); });
 <p><b></b></p>
 <p>The configuration of Cyfoam is a tailsitter with 2 propellers blowing a wing with 2 flaps. A minimum amont of thrust is thus required to have enough control on moments, especially pitch moment.</p>
 <p>Two scheduling functions are available, controlled by the flag INDI_FUNCTIONS_RC_CHANNEL, which indicates the RC channel to be used.</p>
+<p>The effectiveness values are given per normalized command (per MAX_PPRZ), like G1 and G2 of stabilization_indi.</p>
 <h1 class="doxsection"><a class="anchor" id="module_load_example__eff_scheduling_cyfoam"></a>
 Example for airframe file</h1>
-<p>Add to your firmware section: </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;eff_scheduling_cyfoam&quot;</span>/&gt;</div>
-</div><!-- fragment --> <h1 class="doxsection"><a class="anchor" id="functions__eff_scheduling_cyfoam"></a>
+<p>Add to your firmware section: This example contains all possible configuration options, not all of them are mandatory! </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;eff_scheduling_cyfoam&quot;</span>&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;PITCH_EFF_AT_60&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;38.4&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;YAW_EFF_AT_60&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;76.8&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_PITCH_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;43.2&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_PITCH_B&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;0.096&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_YAW_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;54.0576&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_YAW_B&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;0.4944&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;SQUARED_ROLL_EFF&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;165.888&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;INDI_THRUST_ON_PITCH_EFF&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;220.8&quot;</span> /&gt;</div>
+<div class="line">&lt;/<span class="keywordtype">module</span>&gt;</div>
+</div><!-- fragment --> <h1 class="doxsection"><a class="anchor" id="configuration__eff_scheduling_cyfoam"></a>
+Module configuration options</h1>
+<h2 class="doxsection"><a class="anchor" id="define"></a>
+Define Options</h2>
+<ul>
+<li><b>name:</b> <code>PITCH_EFF_AT_60</code> <b>value:</b> <em>38.4</em> <br  />
+ Description: pitch effectiveness of the flaps at 60 deg pitch, per normalized command</li>
+<li><b>name:</b> <code>YAW_EFF_AT_60</code> <b>value:</b> <em>76.8</em> <br  />
+ Description: yaw effectiveness of the flaps at 60 deg pitch, per normalized command</li>
+<li><b>name:</b> <code>CE_PITCH_A</code> <b>value:</b> <em>43.2</em> <br  />
+ Description: pitch effectiveness of the flaps: CE_PITCH_A + CE_PITCH_B * airspeed^2, per normalized command</li>
+<li><b>name:</b> <code>CE_PITCH_B</code> <b>value:</b> <em>0.096</em> <br  />
+ Description: pitch effectiveness of the flaps: CE_PITCH_A + CE_PITCH_B * airspeed^2, per normalized command</li>
+<li><b>name:</b> <code>CE_YAW_A</code> <b>value:</b> <em>54.0576</em> <br  />
+ Description: yaw effectiveness of the flaps: CE_YAW_A + CE_YAW_B * airspeed^2, per normalized command</li>
+<li><b>name:</b> <code>CE_YAW_B</code> <b>value:</b> <em>0.4944</em> <br  />
+ Description: yaw effectiveness of the flaps: CE_YAW_A + CE_YAW_B * airspeed^2, per normalized command</li>
+<li><b>name:</b> <code>SQUARED_ROLL_EFF</code> <b>value:</b> <em>165.888</em> <br  />
+ Description: roll effectiveness of the motors per normalized command, times the normalized motor command</li>
+<li><b>name:</b> <code>INDI_THRUST_ON_PITCH_EFF</code> <b>value:</b> <em>220.8</em> <br  />
+ Description: optional, pitch effectiveness of the motors when the flaps are fully deflected, per normalized command</li>
+</ul>
+<h2 class="doxsection"><a class="anchor" id="af_section"></a>
+Airframe file section</h2>
+<ul>
+<li><b>section</b> name: <code>EFF_SCHEDULING</code> prefix: <code>FWD_</code> <ul>
+<li><b>name</b> <code>G1</code> <b>value:</b> <em>matrix</em> <br  />
+ Description: control effectiveness in forward flight, per normalized command (MAX_PPRZ), as STABILIZATION_INDI_G1</li>
+</ul>
+</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="functions__eff_scheduling_cyfoam"></a>
 Module functions</h1>
 <h2 class="doxsection"><a class="anchor" id="init_functions"></a>
 Init Functions</h2>
@@ -147,7 +188,20 @@ Raw eff_scheduling_cyfoam.xml file:</h2>
 <div class="line"> </div>
 <div class="line">      <span class="keyword">Two</span> <span class="keyword">scheduling</span> <span class="keyword">functions</span> <span class="keyword">are</span> <span class="keyword">available</span>, <span class="keyword">controlled</span> <span class="keyword">by</span> <span class="keyword">the</span> <span class="keyword">flag</span></div>
 <div class="line">      <span class="keyword">INDI_FUNCTIONS_RC_CHANNEL</span>, <span class="keyword">which</span> <span class="keyword">indicates</span> <span class="keyword">the</span> <span class="keyword">RC</span> <span class="keyword">channel</span> <span class="keyword">to</span> <span class="keyword">be</span> <span class="keyword">used.</span></div>
+<div class="line"> </div>
+<div class="line">      <span class="keyword">The</span> <span class="keyword">effectiveness</span> <span class="keyword">values</span> <span class="keyword">are</span> <span class="keyword">given</span> <span class="keyword">per</span> <span class="keyword">normalized</span> <span class="keyword">command</span> (<span class="keyword">per</span> <span class="keyword">MAX_PPRZ</span>), <span class="keyword">like</span> <span class="keyword">G1</span> <span class="keyword">and</span> <span class="keyword">G2</span> <span class="keyword">of</span> <span class="keyword">stabilization_indi.</span></div>
 <div class="line">    &lt;/<span class="keywordtype">description</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">section</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;EFF_SCHEDULING&quot;</span> <span class="keyword">prefix</span>=<span class="stringliteral">&quot;FWD_&quot;</span>&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;G1&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;matrix&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;control effectiveness in forward flight, per normalized command (MAX_PPRZ), as STABILIZATION_INDI_G1&quot;</span>/&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">section</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;PITCH_EFF_AT_60&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;38.4&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;pitch effectiveness of the flaps at 60 deg pitch, per normalized command&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;YAW_EFF_AT_60&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;76.8&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;yaw effectiveness of the flaps at 60 deg pitch, per normalized command&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_PITCH_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;43.2&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;pitch effectiveness of the flaps: CE_PITCH_A + CE_PITCH_B * airspeed^2, per normalized command&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_PITCH_B&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;0.096&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;pitch effectiveness of the flaps: CE_PITCH_A + CE_PITCH_B * airspeed^2, per normalized command&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_YAW_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;54.0576&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;yaw effectiveness of the flaps: CE_YAW_A + CE_YAW_B * airspeed^2, per normalized command&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;CE_YAW_B&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;0.4944&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;yaw effectiveness of the flaps: CE_YAW_A + CE_YAW_B * airspeed^2, per normalized command&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;SQUARED_ROLL_EFF&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;165.888&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;roll effectiveness of the motors per normalized command, times the normalized motor command&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;INDI_THRUST_ON_PITCH_EFF&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;220.8&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;optional, pitch effectiveness of the motors when the flaps are fully deflected, per normalized command&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">doc</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">header</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">file</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;eff_scheduling_cyfoam.h&quot;</span>/&gt;</div>

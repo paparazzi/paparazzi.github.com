@@ -1,5 +1,8 @@
 var NAVTREEINDEX170 =
 {
+"paparazzi_messages.html#DCF_REG_TABLE":[2,1,58],
+"paparazzi_messages.html#DCF_THETA":[2,0,185],
+"paparazzi_messages.html#DC_INFO":[2,0,50],
 "paparazzi_messages.html#DC_SHOT":[2,0,74],
 "paparazzi_messages.html#DEBUG":[2,0,24],
 "paparazzi_messages.html#DEBUG_VECT":[2,0,45],
@@ -246,8 +249,5 @@ var NAVTREEINDEX170 =
 "paparazzi_messages.html#WINDTURBINE_STATUS":[2,1,34],
 "paparazzi_messages.html#WIND_CLEAR":[2,2,6],
 "paparazzi_messages.html#WIND_INFO":[2,1,2],
-"paparazzi_messages.html#WIND_RAW":[2,0,63],
-"paparazzi_messages.html#WLS_U":[2,0,132],
-"paparazzi_messages.html#WLS_V":[2,0,131],
-"paparazzi_messages.html#WORLD_ENV":[2,2,16]
+"paparazzi_messages.html#WIND_RAW":[2,0,63]
 };

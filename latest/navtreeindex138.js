@@ -1,5 +1,8 @@
 var NAVTREEINDEX138 =
 {
+"module__shift_tracking.html":[1,107],
+"module__shift_tracking.html#configuration__shift_tracking":[1,107,1],
+"module__shift_tracking.html#functions__shift_tracking":[1,107,2],
 "module__shift_tracking.html#module_load_example__shift_tracking":[1,107,0],
 "module__shift_tracking.html#module_xml__shift_tracking":[1,107,2,0],
 "module__slcan.html":[1,81],
@@ -246,8 +249,5 @@ var NAVTREEINDEX138 =
 "module__telemetry_transparent_frsky_x.html":[1,123],
 "module__telemetry_transparent_frsky_x.html#functions__telemetry_transparent_frsky_x":[1,123,1],
 "module__telemetry_transparent_frsky_x.html#module_load_example__telemetry_transparent_frsky_x":[1,123,0],
-"module__telemetry_transparent_frsky_x.html#module_xml__telemetry_transparent_frsky_x":[1,123,1,0],
-"module__telemetry_transparent_gec.html":[1,124],
-"module__telemetry_transparent_gec.html#functions__telemetry_transparent_gec":[1,124,1],
-"module__telemetry_transparent_gec.html#module_load_example__telemetry_transparent_gec":[1,124,0]
+"module__telemetry_transparent_frsky_x.html#module_xml__telemetry_transparent_frsky_x":[1,123,1,0]
 };

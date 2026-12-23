@@ -1,5 +1,8 @@
 var NAVTREEINDEX137 =
 {
+"module__opticflow_pmw3901.html":[1,432],
+"module__opticflow_pmw3901.html#configuration__opticflow_pmw3901":[1,432,1],
+"module__opticflow_pmw3901.html#functions__opticflow_pmw3901":[1,432,2],
 "module__opticflow_pmw3901.html#module_load_example__opticflow_pmw3901":[1,432,0],
 "module__opticflow_pmw3901.html#module_xml__opticflow_pmw3901":[1,432,2,0],
 "module__orange_avoider.html":[1,371],
@@ -246,8 +249,5 @@ var NAVTREEINDEX137 =
 "module__shell.html#configuration__shell":[1,80,1],
 "module__shell.html#functions__shell":[1,80,2],
 "module__shell.html#module_load_example__shell":[1,80,0],
-"module__shell.html#module_xml__shell":[1,80,2,0],
-"module__shift_tracking.html":[1,107],
-"module__shift_tracking.html#configuration__shift_tracking":[1,107,1],
-"module__shift_tracking.html#functions__shift_tracking":[1,107,2]
+"module__shell.html#module_xml__shell":[1,80,2,0]
 };

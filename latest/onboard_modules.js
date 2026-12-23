@@ -636,18 +636,21 @@ var onboard_modules =
     ] ],
     [ "eff_scheduling_cyfoam module", "module__eff_scheduling_cyfoam.html", [
       [ "Example for airframe file", "module__eff_scheduling_cyfoam.html#module_load_example__eff_scheduling_cyfoam", null ],
+      [ "Module configuration options", "module__eff_scheduling_cyfoam.html#configuration__eff_scheduling_cyfoam", null ],
       [ "Module functions", "module__eff_scheduling_cyfoam.html#functions__eff_scheduling_cyfoam", [
         [ "Raw eff_scheduling_cyfoam.xml file:", "module__eff_scheduling_cyfoam.html#module_xml__eff_scheduling_cyfoam", null ]
       ] ]
     ] ],
     [ "eff_scheduling_falcon module", "module__eff_scheduling_falcon.html", [
       [ "Example for airframe file", "module__eff_scheduling_falcon.html#module_load_example__eff_scheduling_falcon", null ],
+      [ "Module configuration options", "module__eff_scheduling_falcon.html#configuration__eff_scheduling_falcon", null ],
       [ "Module functions", "module__eff_scheduling_falcon.html#functions__eff_scheduling_falcon", [
         [ "Raw eff_scheduling_falcon.xml file:", "module__eff_scheduling_falcon.html#module_xml__eff_scheduling_falcon", null ]
       ] ]
     ] ],
     [ "eff_scheduling_generic module", "module__eff_scheduling_generic.html", [
       [ "Example for airframe file", "module__eff_scheduling_generic.html#module_load_example__eff_scheduling_generic", null ],
+      [ "Module configuration options", "module__eff_scheduling_generic.html#configuration__eff_scheduling_generic", null ],
       [ "Module functions", "module__eff_scheduling_generic.html#functions__eff_scheduling_generic", [
         [ "Raw eff_scheduling_generic.xml file:", "module__eff_scheduling_generic.html#module_xml__eff_scheduling_generic", null ]
       ] ]

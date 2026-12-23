@@ -94,6 +94,7 @@ $(function(){initNavTree('wls__alloc_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;generated/airframe.h&quot;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
 <code>#include &quot;<a class="el" href="telemetry_8h_source.html">modules/datalink/telemetry.h</a>&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for wls_alloc.h:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -101,11 +102,13 @@ $(function(){initNavTree('wls__alloc_8h.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="wls__alloc_8h__incl.png" border="0" usemap="#asw_2airborne_2math_2wls_2wls__alloc_8h" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2math_2wls_2wls__alloc_8h" id="asw_2airborne_2math_2wls_2wls__alloc_8h">
-<area shape="rect" title=" " alt="" coords="776,5,937,50"/>
+<area shape="rect" title=" " alt="" coords="838,5,1000,50"/>
 <area shape="rect" title=" " alt="" coords="1029,266,1188,294"/>
-<area shape="poly" title=" " alt="" coords="879,48,1088,256,1082,255,877,53"/>
+<area shape="poly" title=" " alt="" coords="936,48,974,96,1092,254,1087,253,970,100,935,53"/>
+<area shape="rect" title=" " alt="" coords="878,98,960,126"/>
+<area shape="poly" title=" " alt="" coords="921,48,921,84,917,81,917,53"/>
 <area shape="rect" href="telemetry_8h.html" title="Periodic telemetry system header (includes downlink utility and generated code)." alt="" coords="565,98,777,126"/>
-<area shape="poly" title=" " alt="" coords="805,52,715,94,713,89,810,49"/>
+<area shape="poly" title=" " alt="" coords="851,52,726,95,724,90,856,50"/>
 <area shape="rect" title=" " alt="" coords="219,418,272,445"/>
 <area shape="poly" title=" " alt="" coords="562,125,477,145,431,159,388,176,350,194,321,211,297,233,273,268,259,302,251,338,246,403,242,401,245,337,254,300,269,265,293,230,317,207,347,190,386,171,430,154,475,140,567,123"/>
 <area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="693,342,833,370"/>
@@ -196,6 +199,10 @@ Macros</h2></td></tr>
 <tr class="memitem:a86666cc730fa7dee060fa32c26ed5fec" id="r_a86666cc730fa7dee060fa32c26ed5fec"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86666cc730fa7dee060fa32c26ed5fec">WLS_N_U_MAX</a>&#160;&#160;&#160;6</td></tr>
 <tr class="memdesc:a86666cc730fa7dee060fa32c26ed5fec"><td class="mdescLeft">&#160;</td><td class="mdescRight">active set algorithm for control allocation  <br /></td></tr>
 <tr class="memitem:a48fcef69aeb52546604a157693864d33" id="r_a48fcef69aeb52546604a157693864d33"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>&#160;&#160;&#160;4</td></tr>
+<tr class="memitem:a90e8b9a8ada204384930f6978f06f676" id="r_a90e8b9a8ada204384930f6978f06f676"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90e8b9a8ada204384930f6978f06f676">WLS_DEFAULT_GAMMA_N</a>&#160;&#160;&#160;100.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a></td></tr>
+<tr class="memdesc:a90e8b9a8ada204384930f6978f06f676"><td class="mdescLeft">&#160;</td><td class="mdescRight">Normalized mode: default tracking strength of the weakest axis.  <br /></td></tr>
+<tr class="memitem:a99fcb0854f754020ed47eac13d375d77" id="r_a99fcb0854f754020ed47eac13d375d77"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99fcb0854f754020ed47eac13d375d77">WLS_MAX_AXIS_STRENGTH</a>&#160;&#160;&#160;1e6f</td></tr>
+<tr class="memdesc:a99fcb0854f754020ed47eac13d375d77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Normalized mode: cap on gamma * (strength of the strongest axis), to keep the primary and secondary objectives within the float accuracy of the solver.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -217,9 +224,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00066">66</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00114">114</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
+<tr><td class="fieldtype">
+<a id="a50d42adf94d4e739203a9c06469ed00c" name="a50d42adf94d4e739203a9c06469ed00c"></a>float</td>
+<td class="fieldname">
+gamma</td>
+<td class="fielddoc">
+</td></tr>
+<tr><td class="fieldtype">
+<a id="a75e8248304851cc17a0906b2f9b1dbe5" name="a75e8248304851cc17a0906b2f9b1dbe5"></a>float</td>
+<td class="fieldname">
+gamma_n</td>
+<td class="fielddoc">
+</td></tr>
 <tr><td class="fieldtype">
 <a id="a151e8be1490f4a3638fa4f2b904b23ba" name="a151e8be1490f4a3638fa4f2b904b23ba"></a>float</td>
 <td class="fieldname">
@@ -230,6 +249,12 @@ gamma_sq</td>
 <a id="a7b42cf75a0435400714573adefc25965" name="a7b42cf75a0435400714573adefc25965"></a>int</td>
 <td class="fieldname">
 iter</td>
+<td class="fielddoc">
+</td></tr>
+<tr><td class="fieldtype">
+<a id="a7a216b2a5dfe3dcb079ba400c0ffbeba" name="a7a216b2a5dfe3dcb079ba400c0ffbeba"></a>bool</td>
+<td class="fieldname">
+normalize</td>
 <td class="fielddoc">
 </td></tr>
 <tr><td class="fieldtype">
@@ -281,6 +306,12 @@ u_pref[<a class="el" href="#a86666cc730fa7dee060fa32c26ed5fec">WLS_N_U_MAX</a>]<
 <td class="fielddoc">
 </td></tr>
 <tr><td class="fieldtype">
+<a id="a9f25d9c2b909736d579ac06137f5b95b" name="a9f25d9c2b909736d579ac06137f5b95b"></a>float</td>
+<td class="fieldname">
+u_scale[<a class="el" href="#a86666cc730fa7dee060fa32c26ed5fec">WLS_N_U_MAX</a>]</td>
+<td class="fielddoc">
+</td></tr>
+<tr><td class="fieldtype">
 <a id="aba5731f60bfcaaa6ecad4fb2f6e6efd5" name="aba5731f60bfcaaa6ecad4fb2f6e6efd5"></a>float</td>
 <td class="fieldname">
 v[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
@@ -303,6 +334,47 @@ Wv[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
 </div>
 </div>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a90e8b9a8ada204384930f6978f06f676" name="a90e8b9a8ada204384930f6978f06f676"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90e8b9a8ada204384930f6978f06f676">&#9670;&#160;</a></span>WLS_DEFAULT_GAMMA_N</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define WLS_DEFAULT_GAMMA_N&#160;&#160;&#160;100.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Normalized mode: default tracking strength of the weakest axis. </p>
+
+<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00102">102</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="wls__alloc_8c_source.html#l00118">wls_normalized_weights()</a>.</p>
+
+</div>
+</div>
+<a id="a99fcb0854f754020ed47eac13d375d77" name="a99fcb0854f754020ed47eac13d375d77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99fcb0854f754020ed47eac13d375d77">&#9670;&#160;</a></span>WLS_MAX_AXIS_STRENGTH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define WLS_MAX_AXIS_STRENGTH&#160;&#160;&#160;1e6f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Normalized mode: cap on gamma * (strength of the strongest axis), to keep the primary and secondary objectives within the float accuracy of the solver. </p>
+<p>Up to 1e6 the float solution stays within 2 % of the double precision cost in the worst case (typically 1e-10); above 1e6 it degrades quickly. A quadrotor with the default legacy weights of stabilization_indi runs at about 4e5. </p>
+
+<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00111">111</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="wls__alloc_8c_source.html#l00118">wls_normalized_weights()</a>.</p>
+
+</div>
+</div>
 <a id="a86666cc730fa7dee060fa32c26ed5fec" name="a86666cc730fa7dee060fa32c26ed5fec"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a86666cc730fa7dee060fa32c26ed5fec">&#9670;&#160;</a></span>WLS_N_U_MAX</h2>
 
@@ -318,28 +390,31 @@ Wv[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
 <p>active set algorithm for control allocation </p>
 <p>Takes the control objective and max and min inputs from pprz and calculates the inputs that will satisfy most of the control objective, subject to the weighting matrices Wv and Wu</p>
 <p>The dimension of the input vectors u and v are defined at compilation time and must be large enough for all the considered cases.</p>
+<p>Cost function, legacy mode (normalize == false):</p>
+<p>J = sum_i (gamma_sq * Wv_i * (B_i u - v_i))^2 + sum_j (Wu_j * (u_j - u_pref_j))^2</p>
+<p>All weights enter squared. gamma_sq is the square root of gamma in the notation of Haerkegaard (min ||Wu (u - u_pref)||^2 + gamma ||Wv (B u - v)||^2). Wv and Wu carry the units of v and u, so how closely an unsaturated axis is tracked depends on the size of B: for an axis i that shares no actuators with other axes, the fraction of v_i that is produced is s / (1 + s), with s = gamma_sq^2 * Wv_i^2 * sum_j B_ij^2 / Wu_j^2.</p>
+<p>Cost function, normalized mode (normalize == true):</p>
+<p>J = sum_i (gamma * Wv_i * (B_i u - v_i))^2 + sum_j (Wu_j * (u_j - u_pref_j) / r_j)^2</p>
+<p>with r_j = u_scale[j], a fixed range of actuator j (not the current bounds).</p><ul>
+<li>Wu_j is the cost of using a fraction of the range of actuator j, so it is comparable between actuators of different types and units.</li>
+<li>Wv_i keeps the physical meaning of the legacy mode (it is never rescaled with B): it sets the priority between axes when v cannot be met.</li>
+<li>gamma is computed in every call from B, so that the weakest axis gets the tracking strength gamma_n: gamma = gamma_n / min_i ( Wv_i * || B_ij * r_j / Wu_j ||_j ) An unsaturated axis that shares no actuators with other axes then produces at least gamma_n^2 / (1 + gamma_n^2) of its command (99.99 % for gamma_n = 100), whatever the units or the size of B. When axes share actuators this holds approximately. Axes without authority (zero row of B, or Wv_i = 0) are left out, and gamma is capped so that the strongest axis stays below WLS_MAX_AXIS_STRENGTH (float accuracy of the solver). Because gamma follows the weakest axis, an axis with very small but nonzero authority (e.g. a surface scheduled on airspeed^2 near hover) drives gamma up to its cap: Wu and the preferred u then hardly matter, and gamma changes with B. Give such an axis Wv_i = 0, or a B row of exactly 0, when it should not set gamma.</li>
+<li>r_j is a fixed scale, not necessarily the full span: with r_j = MAX_PPRZ for all actuators (stabilization_indi), a motor spans 0..1 r_j but a servo -1..1 r_j, so Wu_j is per half of the servo span.</li>
+<li>Only the ratios within Wv and within Wu matter: scaling all of Wv or all of Wu by the same factor does not change the solution.</li>
+<li>The share that actuator j takes of an axis i goes with (B_ij * r_j)^2 / Wu_j^2: with equal Wu, actuators that can do more over their range do more.</li>
+</ul>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">u</td><td>The control output vector </td></tr>
-    <tr><td class="paramname">v</td><td>The control objective vector </td></tr>
-    <tr><td class="paramname">B</td><td>The control effectiveness matrix </td></tr>
-    <tr><td class="paramname">n_u</td><td>Length of u </td></tr>
-    <tr><td class="paramname">n_v</td><td>Lenght of v </td></tr>
+    <tr><td class="paramname">WLS_p</td><td>Struct that contains the WLS parameters (see struct <a class="el" href="#structWLS__t">WLS_t</a>) </td></tr>
+    <tr><td class="paramname">B</td><td>The control effectiveness matrix (n_v x n_u) </td></tr>
     <tr><td class="paramname">u_guess</td><td>Initial value for u </td></tr>
     <tr><td class="paramname">W_init</td><td>Initial working set, if known </td></tr>
-    <tr><td class="paramname">Wv</td><td>Weighting on different control objectives </td></tr>
-    <tr><td class="paramname">Wu</td><td>Weighting on different controls </td></tr>
-    <tr><td class="paramname">up</td><td>Preferred control vector </td></tr>
-    <tr><td class="paramname">gamma_sq</td><td>Preference of satisfying control objective over desired control vector (sqare root of gamma) </td></tr>
     <tr><td class="paramname">imax</td><td>Max number of iterations </td></tr>
-    <tr><td class="paramname">n_u</td><td>Length of u (the number of actuators) </td></tr>
-    <tr><td class="paramname">n_v</td><td>Lenght of v (the number of control objectives)</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Number of iterations: (imax+1) means it ran out of iterations </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00060">60</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00091">91</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
 
 </div>
 </div>
@@ -355,7 +430,7 @@ Wv[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00064">64</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wls__alloc_8h_source.html#l00095">95</a> of file <a class="el" href="wls__alloc_8h_source.html">wls_alloc.h</a>.</p>
 
 </div>
 </div>
@@ -397,11 +472,11 @@ Wv[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wls__alloc_8c_source.html#l00071">71</a> of file <a class="el" href="wls__alloc_8c_source.html">wls_alloc.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wls__alloc_8c_source.html#l00073">73</a> of file <a class="el" href="wls__alloc_8c_source.html">wls_alloc.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="wls__alloc_8h_source.html#l00067">WLS_t::nu</a>, <a class="el" href="wls__alloc_8h_source.html#l00071">WLS_t::u</a>, <a class="el" href="wls__alloc_8h_source.html#l00076">WLS_t::u_max</a>, <a class="el" href="wls__alloc_8h_source.html#l00075">WLS_t::u_min</a>, <a class="el" href="wls__alloc_8h_source.html#l00074">WLS_t::u_pref</a>, and <a class="el" href="wls__alloc_8h_source.html#l00073">WLS_t::Wu</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="wls__alloc_8h_source.html#l00115">WLS_t::nu</a>, <a class="el" href="wls__alloc_8h_source.html#l00119">WLS_t::u</a>, <a class="el" href="wls__alloc_8h_source.html#l00124">WLS_t::u_max</a>, <a class="el" href="wls__alloc_8h_source.html#l00123">WLS_t::u_min</a>, <a class="el" href="wls__alloc_8h_source.html#l00122">WLS_t::u_pref</a>, and <a class="el" href="wls__alloc_8h_source.html#l00121">WLS_t::Wu</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="oneloop__andi_8c_source.html#l00598">send_wls_u_oneloop()</a>, <a class="el" href="oneloop__nB_8c_source.html#l00764">send_wls_u_oneloop()</a>, and <a class="el" href="stabilization__indi_8c_source.html#l00338">send_wls_u_stab()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="oneloop__andi_8c_source.html#l00598">send_wls_u_oneloop()</a>, <a class="el" href="oneloop__nB_8c_source.html#l00764">send_wls_u_oneloop()</a>, and <a class="el" href="stabilization__indi_8c_source.html#l00367">send_wls_u_stab()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -465,9 +540,9 @@ Wv[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
 
 <p class="definition">Definition at line <a class="el" href="wls__alloc_8c_source.html#l00061">61</a> of file <a class="el" href="wls__alloc_8c_source.html">wls_alloc.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="wls__alloc_8h_source.html#l00069">WLS_t::gamma_sq</a>, <a class="el" href="wls__alloc_8h_source.html#l00079">WLS_t::iter</a>, <a class="el" href="wls__alloc_8h_source.html#l00068">WLS_t::nv</a>, <a class="el" href="wls__alloc_8h_source.html#l00070">WLS_t::v</a>, and <a class="el" href="wls__alloc_8h_source.html#l00072">WLS_t::Wv</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="wls__alloc_8h_source.html#l00131">WLS_t::gamma</a>, <a class="el" href="wls__alloc_8h_source.html#l00117">WLS_t::gamma_sq</a>, <a class="el" href="wls__alloc_8h_source.html#l00127">WLS_t::iter</a>, <a class="el" href="wls__alloc_8h_source.html#l00128">WLS_t::normalize</a>, <a class="el" href="wls__alloc_8h_source.html#l00116">WLS_t::nv</a>, <a class="el" href="wls__alloc_8h_source.html#l00118">WLS_t::v</a>, and <a class="el" href="wls__alloc_8h_source.html#l00120">WLS_t::Wv</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="oneloop__andi_8c_source.html#l00594">send_wls_v_oneloop()</a>, <a class="el" href="oneloop__nB_8c_source.html#l00760">send_wls_v_oneloop()</a>, and <a class="el" href="stabilization__indi_8c_source.html#l00334">send_wls_v_stab()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="oneloop__andi_8c_source.html#l00594">send_wls_v_oneloop()</a>, <a class="el" href="oneloop__nB_8c_source.html#l00760">send_wls_v_oneloop()</a>, and <a class="el" href="stabilization__indi_8c_source.html#l00363">send_wls_v_stab()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -535,7 +610,7 @@ Wv[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
 </div><div class="memdoc">
 
 <p>active set algorithm for control allocation </p>
-<p>Takes the control objective and max and min inputs from pprz and calculates the inputs that will satisfy most of the control objective, subject to the weighting matrices Wv and Wu</p>
+<p>Takes the control objective and max and min inputs from pprz and calculates the inputs that will satisfy most of the control objective, subject to the weighting matrices Wv and Wu. The cost functions of the legacy and the normalized mode are described in <a class="el" href="wls__alloc_8h.html">wls_alloc.h</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">WLS_p</td><td>Struct that contains most of the WLS parameters </td></tr>
@@ -547,58 +622,60 @@ Wv[<a class="el" href="#a48fcef69aeb52546604a157693864d33">WLS_N_V_MAX</a>]</td>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="wls__alloc_8c_source.html#l00119">119</a> of file <a class="el" href="wls__alloc_8c_source.html">wls_alloc.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wls__alloc_8c_source.html#l00169">169</a> of file <a class="el" href="wls__alloc_8c_source.html">wls_alloc.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__geodetic__utm_8h_source.html#l00044">A</a>, <a class="el" href="textons_8c_source.html#l00133">alpha</a>, <a class="el" href="ahrs__float__invariant_8c_source.html#l00101">B</a>, <a class="el" href="wedgebug_8c_source.html#l00202">b</a>, <a class="el" href="wls__alloc_8h_source.html#l00069">WLS_t::gamma_sq</a>, <a class="el" href="wls__alloc_8h_source.html#l00079">WLS_t::iter</a>, <a class="el" href="optical__flow__landing_8c_source.html#l00268">lambda</a>, <a class="el" href="wls__alloc_8h_source.html#l00067">WLS_t::nu</a>, <a class="el" href="wls__alloc_8h_source.html#l00068">WLS_t::nv</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="wls__alloc_8c_source.html#l00092">qr_solve_wrapper()</a>, <a class="el" href="wls__alloc_8h_source.html#l00071">WLS_t::u</a>, <a class="el" href="wls__alloc_8h_source.html#l00076">WLS_t::u_max</a>, <a class="el" href="wls__alloc_8h_source.html#l00075">WLS_t::u_min</a>, <a class="el" href="wls__alloc_8h_source.html#l00074">WLS_t::u_pref</a>, <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>, <a class="el" href="wls__alloc_8h_source.html#l00070">WLS_t::v</a>, <a class="el" href="wls__alloc_8h_source.html#l00073">WLS_t::Wu</a>, and <a class="el" href="wls__alloc_8h_source.html#l00072">WLS_t::Wv</a>.</p>
+<p class="reference">References <a class="el" href="pprz__geodetic__utm_8h_source.html#l00044">A</a>, <a class="el" href="textons_8c_source.html#l00133">alpha</a>, <a class="el" href="ahrs__float__invariant_8c_source.html#l00101">B</a>, <a class="el" href="wedgebug_8c_source.html#l00202">b</a>, <a class="el" href="wls__alloc_8h_source.html#l00131">WLS_t::gamma</a>, <a class="el" href="wls__alloc_8h_source.html#l00117">WLS_t::gamma_sq</a>, <a class="el" href="wls__alloc_8h_source.html#l00127">WLS_t::iter</a>, <a class="el" href="optical__flow__landing_8c_source.html#l00268">lambda</a>, <a class="el" href="wls__alloc_8h_source.html#l00128">WLS_t::normalize</a>, <a class="el" href="wls__alloc_8h_source.html#l00115">WLS_t::nu</a>, <a class="el" href="wls__alloc_8h_source.html#l00116">WLS_t::nv</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="wls__alloc_8c_source.html#l00094">qr_solve_wrapper()</a>, <a class="el" href="wls__alloc_8h_source.html#l00119">WLS_t::u</a>, <a class="el" href="wls__alloc_8h_source.html#l00124">WLS_t::u_max</a>, <a class="el" href="wls__alloc_8h_source.html#l00123">WLS_t::u_min</a>, <a class="el" href="wls__alloc_8h_source.html#l00122">WLS_t::u_pref</a>, <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>, <a class="el" href="wls__alloc_8h_source.html#l00118">WLS_t::v</a>, <a class="el" href="wls__alloc_8c_source.html#l00118">wls_normalized_weights()</a>, <a class="el" href="wls__alloc_8h_source.html#l00121">WLS_t::Wu</a>, and <a class="el" href="wls__alloc_8h_source.html#l00120">WLS_t::Wv</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi_8c_source.html#l00235">guidance_indi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01963">oneloop_andi_run()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02649">oneloop_nB_run()</a>, <a class="el" href="stabilization__andi_8c_source.html#l01184">stabilization_andi_run()</a>, and <a class="el" href="stabilization__indi_8c_source.html#l00603">stabilization_indi_rate_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi_8c_source.html#l00235">guidance_indi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01963">oneloop_andi_run()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02649">oneloop_nB_run()</a>, <a class="el" href="stabilization__andi_8c_source.html#l01184">stabilization_andi_run()</a>, and <a class="el" href="stabilization__indi_8c_source.html#l00632">stabilization_indi_rate_run()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-4-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="wls__alloc_8h_a7fad13367373b7b994de75bdd817d58d_cgraph.png" border="0" usemap="#awls__alloc_8h_a7fad13367373b7b994de75bdd817d58d_cgraph" loading="lazy" alt=""/></div>
 <map name="awls__alloc_8h_a7fad13367373b7b994de75bdd817d58d_cgraph" id="awls__alloc_8h_a7fad13367373b7b994de75bdd817d58d_cgraph">
-<area shape="rect" title="active set algorithm for control allocation" alt="" coords="5,161,87,189"/>
-<area shape="rect" href="wls__alloc_8c.html#a04ca5b76a35ac3604e2bb5d8cc22cd61" title="Wrapper for qr solve." alt="" coords="135,161,271,189"/>
-<area shape="poly" title=" " alt="" coords="86,173,121,173,117,177,88,178"/>
-<area shape="rect" href="qr__solve_8c.html#a90d5a7f0475008f757334c945452b340" title=" " alt="" coords="319,161,395,189"/>
-<area shape="poly" title=" " alt="" coords="271,173,306,174,301,176,272,178"/>
-<area shape="rect" href="qr__solve_8c.html#aefe21c521674eb7a8c9f9ea74864f29e" title=" " alt="" coords="483,83,536,110"/>
-<area shape="poly" title=" " alt="" coords="379,158,442,121,471,110,466,113,445,126,381,163"/>
-<area shape="rect" href="r8lib__min_8c.html#a71a8eac997a4bce58ae173efae3f9be2" title=" " alt="" coords="465,135,554,162"/>
-<area shape="poly" title=" " alt="" coords="395,166,453,158,448,160,397,171"/>
-<area shape="rect" href="r8lib__min_8c.html#a832fba4cb87ce9b821e4268f1df0d2af" title=" " alt="" coords="457,187,562,214"/>
-<area shape="poly" title=" " alt="" coords="396,179,445,189,440,190,396,184"/>
-<area shape="rect" href="r8lib__min_8c.html#ab2e0afedd86fd28ec510f3a23eb8cdf6" title=" " alt="" coords="443,239,576,266"/>
-<area shape="poly" title=" " alt="" coords="381,187,445,223,459,232,454,232,442,228,380,192"/>
-<area shape="rect" href="qr__solve_8c.html#a6ecb9a7b36dcdb21869bd05c7e7cf149" title=" " alt="" coords="624,109,690,137"/>
-<area shape="poly" title=" " alt="" coords="536,99,611,114,606,115,537,104"/>
-<area shape="rect" href="qr__solve_8c.html#a26a23027f69ea2fa426952985c7734c1" title=" " alt="" coords="627,57,687,85"/>
-<area shape="poly" title=" " alt="" coords="536,89,614,78,609,80,538,95"/>
-<area shape="rect" href="qr__solve_8c.html#afaa40152476be17052f2c425914e744e" title=" " alt="" coords="738,161,795,189"/>
-<area shape="poly" title=" " alt="" coords="688,135,727,155,721,155,688,140"/>
-<area shape="rect" href="r8lib__min_8c.html#ae73c30e1658d722ce9ff2e671db331ca" title=" " alt="" coords="846,5,911,33"/>
-<area shape="poly" title=" " alt="" coords="675,107,688,95,710,67,720,55,737,43,783,26,833,20,828,22,785,31,739,48,724,59,714,70,692,98,677,111"/>
-<area shape="rect" href="qr__solve_8c.html#aa1ea50a6db5ef08ed0c3617d761efe97" title=" " alt="" coords="848,57,909,85"/>
-<area shape="poly" title=" " alt="" coords="779,159,842,96,844,96,849,94,845,100,782,163"/>
-<area shape="rect" href="qr__solve_8c.html#a32d5754b3d1e62e762af43ee5f2e2135" title=" " alt="" coords="853,109,904,137"/>
-<area shape="poly" title=" " alt="" coords="795,160,837,142,842,140,797,165"/>
-<area shape="rect" href="qr__solve_8c.html#adb1d7ac5915e3af7d8034232eb1b587d" title=" " alt="" coords="847,369,910,397"/>
-<area shape="poly" title=" " alt="" coords="773,187,797,264,818,311,846,355,847,359,842,357,841,358,813,313,792,266,770,192"/>
-<area shape="rect" href="qr__solve_8c.html#ab1b00af76b78908d5f012c3023e8690f" title=" " alt="" coords="851,161,906,189"/>
-<area shape="poly" title=" " alt="" coords="795,173,838,175,833,176,796,178"/>
-<area shape="rect" href="qr__solve_8c.html#afa0182a4c21d9992eae335332c52a1f5" title=" " alt="" coords="847,213,910,241"/>
-<area shape="poly" title=" " alt="" coords="796,186,836,206,830,206,795,191"/>
-<area shape="poly" title=" " alt="" coords="772,159,799,107,818,74,841,44,843,45,847,42,845,48,823,77,803,109,776,163"/>
-<area shape="rect" href="r8lib__min_8c.html#a1fe667048dc6f8c87bd3cf219bdb928e" title=" " alt="" coords="843,265,914,293"/>
-<area shape="poly" title=" " alt="" coords="782,187,845,251,849,256,844,255,842,254,780,192"/>
-<area shape="rect" href="r8lib__min_8c.html#abd6a2ff6da5741932ef4a7f7948b9768" title=" " alt="" coords="844,317,913,345"/>
-<area shape="poly" title=" " alt="" coords="775,187,803,241,823,273,845,303,848,307,843,306,841,306,818,276,799,244,773,192"/>
-<area shape="rect" href="qr__solve_8c.html#a52f94d5d8c6c1df1cc33b4f08e7f8902" title=" " alt="" coords="740,57,793,85"/>
-<area shape="poly" title=" " alt="" coords="687,69,727,71,721,72,688,74"/>
-<area shape="poly" title=" " alt="" coords="793,69,835,71,829,72,794,74"/>
-<area shape="poly" title=" " alt="" coords="794,81,842,105,837,105,794,86"/>
-<area shape="poly" title=" " alt="" coords="793,56,831,41,836,39,795,61"/>
+<area shape="rect" title="active set algorithm for control allocation" alt="" coords="5,188,87,216"/>
+<area shape="rect" href="wls__alloc_8c.html#a04ca5b76a35ac3604e2bb5d8cc22cd61" title="Wrapper for qr solve." alt="" coords="157,161,294,189"/>
+<area shape="poly" title=" " alt="" coords="86,194,143,186,140,189,88,198"/>
+<area shape="rect" href="wls__alloc_8c.html#a9d2a64f5d9073f47add0287b3cd1eaa8" title="Weights of the normalized cost function." alt="" coords="135,213,316,241"/>
+<area shape="poly" title=" " alt="" coords="86,205,121,211,117,214,88,210"/>
+<area shape="rect" href="qr__solve_8c.html#a90d5a7f0475008f757334c945452b340" title=" " alt="" coords="364,161,440,189"/>
+<area shape="poly" title=" " alt="" coords="293,173,351,174,346,176,295,178"/>
+<area shape="rect" href="qr__solve_8c.html#aefe21c521674eb7a8c9f9ea74864f29e" title=" " alt="" coords="528,83,581,110"/>
+<area shape="poly" title=" " alt="" coords="424,158,487,121,516,110,511,113,490,126,426,163"/>
+<area shape="rect" href="r8lib__min_8c.html#a71a8eac997a4bce58ae173efae3f9be2" title=" " alt="" coords="510,135,599,162"/>
+<area shape="poly" title=" " alt="" coords="440,166,498,158,493,160,442,171"/>
+<area shape="rect" href="r8lib__min_8c.html#a832fba4cb87ce9b821e4268f1df0d2af" title=" " alt="" coords="502,187,607,214"/>
+<area shape="poly" title=" " alt="" coords="441,179,490,189,485,190,441,184"/>
+<area shape="rect" href="r8lib__min_8c.html#ab2e0afedd86fd28ec510f3a23eb8cdf6" title=" " alt="" coords="488,239,621,266"/>
+<area shape="poly" title=" " alt="" coords="426,187,490,223,504,232,499,232,487,228,425,192"/>
+<area shape="rect" href="qr__solve_8c.html#a6ecb9a7b36dcdb21869bd05c7e7cf149" title=" " alt="" coords="669,109,735,137"/>
+<area shape="poly" title=" " alt="" coords="581,99,656,114,651,115,582,104"/>
+<area shape="rect" href="qr__solve_8c.html#a26a23027f69ea2fa426952985c7734c1" title=" " alt="" coords="672,57,732,85"/>
+<area shape="poly" title=" " alt="" coords="581,89,659,78,654,80,582,95"/>
+<area shape="rect" href="qr__solve_8c.html#afaa40152476be17052f2c425914e744e" title=" " alt="" coords="783,161,840,189"/>
+<area shape="poly" title=" " alt="" coords="733,135,772,155,766,155,733,140"/>
+<area shape="rect" href="r8lib__min_8c.html#ae73c30e1658d722ce9ff2e671db331ca" title=" " alt="" coords="891,5,956,33"/>
+<area shape="poly" title=" " alt="" coords="720,107,733,95,755,67,765,55,782,43,828,26,878,20,873,22,830,31,784,48,769,59,759,70,737,98,722,111"/>
+<area shape="rect" href="qr__solve_8c.html#aa1ea50a6db5ef08ed0c3617d761efe97" title=" " alt="" coords="893,57,954,85"/>
+<area shape="poly" title=" " alt="" coords="824,159,887,96,889,96,894,94,890,100,827,163"/>
+<area shape="rect" href="qr__solve_8c.html#a32d5754b3d1e62e762af43ee5f2e2135" title=" " alt="" coords="898,109,949,137"/>
+<area shape="poly" title=" " alt="" coords="840,160,882,142,887,140,842,165"/>
+<area shape="rect" href="qr__solve_8c.html#adb1d7ac5915e3af7d8034232eb1b587d" title=" " alt="" coords="892,369,955,397"/>
+<area shape="poly" title=" " alt="" coords="818,187,842,264,863,311,891,355,892,359,887,357,886,358,858,313,837,266,815,192"/>
+<area shape="rect" href="qr__solve_8c.html#ab1b00af76b78908d5f012c3023e8690f" title=" " alt="" coords="896,161,951,189"/>
+<area shape="poly" title=" " alt="" coords="840,173,883,175,878,176,841,178"/>
+<area shape="rect" href="qr__solve_8c.html#afa0182a4c21d9992eae335332c52a1f5" title=" " alt="" coords="892,213,955,241"/>
+<area shape="poly" title=" " alt="" coords="841,186,881,206,875,206,840,191"/>
+<area shape="poly" title=" " alt="" coords="817,159,844,107,863,74,886,44,888,45,892,42,890,48,868,77,848,109,821,163"/>
+<area shape="rect" href="r8lib__min_8c.html#a1fe667048dc6f8c87bd3cf219bdb928e" title=" " alt="" coords="888,265,959,293"/>
+<area shape="poly" title=" " alt="" coords="827,187,890,251,894,256,889,255,887,254,825,192"/>
+<area shape="rect" href="r8lib__min_8c.html#abd6a2ff6da5741932ef4a7f7948b9768" title=" " alt="" coords="889,317,958,345"/>
+<area shape="poly" title=" " alt="" coords="820,187,848,241,868,273,890,303,893,307,888,306,886,306,863,276,844,244,818,192"/>
+<area shape="rect" href="qr__solve_8c.html#a52f94d5d8c6c1df1cc33b4f08e7f8902" title=" " alt="" coords="785,57,838,85"/>
+<area shape="poly" title=" " alt="" coords="732,69,772,71,766,72,733,74"/>
+<area shape="poly" title=" " alt="" coords="838,69,880,71,874,72,839,74"/>
+<area shape="poly" title=" " alt="" coords="839,81,887,105,882,105,839,86"/>
+<area shape="poly" title=" " alt="" coords="838,56,876,41,881,39,840,61"/>
 </map>
 </div>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>

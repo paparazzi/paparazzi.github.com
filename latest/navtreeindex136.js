@@ -1,5 +1,8 @@
 var NAVTREEINDEX136 =
 {
+"module__mavlink.html#module_xml__mavlink":[1,113,2,0],
+"module__mavlink_decoder.html":[1,114],
+"module__mavlink_decoder.html#configuration__mavlink_decoder":[1,114,1],
 "module__mavlink_decoder.html#functions__mavlink_decoder":[1,114,2],
 "module__mavlink_decoder.html#module_load_example__mavlink_decoder":[1,114,0],
 "module__mavlink_decoder.html#module_xml__mavlink_decoder":[1,114,2,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX136 =
 "module__opticflow_hover.html#configuration__opticflow_hover":[1,512,1],
 "module__opticflow_hover.html#functions__opticflow_hover":[1,512,2],
 "module__opticflow_hover.html#module_load_example__opticflow_hover":[1,512,0],
-"module__opticflow_hover.html#module_xml__opticflow_hover":[1,512,2,0],
-"module__opticflow_pmw3901.html":[1,432],
-"module__opticflow_pmw3901.html#configuration__opticflow_pmw3901":[1,432,1],
-"module__opticflow_pmw3901.html#functions__opticflow_pmw3901":[1,432,2]
+"module__opticflow_hover.html#module_xml__opticflow_hover":[1,512,2,0]
 };

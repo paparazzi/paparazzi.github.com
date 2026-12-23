@@ -1,5 +1,8 @@
 var NAVTREEINDEX194 =
 {
+"rover__guidance__steering_8h.html#structsr__cmd__t":[9,0,1,0,3,2,0,5,0],
+"rover__guidance__steering_8h_source.html":[9,0,1,0,3,2,0,5],
+"rover__obstacles_8c.html":[9,0,1,0,3,2,1,0],
 "rover__obstacles_8c.html#a031fa71002d09f1144c7237a4653312c":[9,0,1,0,3,2,1,0,4],
 "rover__obstacles_8c.html#a090f015606e71a568da55e6de2344889":[9,0,1,0,3,2,1,0,33],
 "rover__obstacles_8c.html#a0b2136f70c4ee89f4ce4075a89245e9f":[9,0,1,0,3,2,1,0,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX194 =
 "rtwtypes_8h.html#a2aa4d5510e52efd157ad1cd2c7635b48":[9,0,1,0,6,44,0,0,1],
 "rtwtypes_8h.html#a2e4078fe4daba4fe064f5c7614b361a2":[9,0,1,0,6,44,0,0,21],
 "rtwtypes_8h.html#a3f14692b9a04d8211058e2bfc777a9fc":[9,0,1,0,6,44,0,0,11],
-"rtwtypes_8h.html#a41f9c5fb8b08eb5dc3edce4dcb37fee7":[9,0,1,0,6,44,0,0,10],
-"rtwtypes_8h.html#a4681caa479b0bdadb029f609112eaa71":[9,0,1,0,6,44,0,0,19],
-"rtwtypes_8h.html#a46f68e0764d0db500e202f001b0ee370":[9,0,1,0,6,44,0,0,20],
-"rtwtypes_8h.html#a4e3b5c01e2881b076e36c72b5966cb55":[9,0,1,0,6,44,0,0,2]
+"rtwtypes_8h.html#a41f9c5fb8b08eb5dc3edce4dcb37fee7":[9,0,1,0,6,44,0,0,10]
 };

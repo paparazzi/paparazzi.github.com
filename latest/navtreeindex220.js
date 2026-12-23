@@ -1,5 +1,8 @@
 var NAVTREEINDEX220 =
 {
+"tawaki__v2_80_8h.html#a328d996e4247f8d93183a9d01c8d7137":[9,0,1,0,1,14,0,3,2,44],
+"tawaki__v2_80_8h.html#a34b89b2931ba5b845716425119c06e79":[9,0,1,0,1,14,0,3,2,11],
+"tawaki__v2_80_8h.html#a362880424997bf76d4e742c8c8504014":[9,0,1,0,1,14,0,3,2,100],
 "tawaki__v2_80_8h.html#a37154c806d85fb9f9158f86bb55e9ee0":[9,0,1,0,1,14,0,3,2,19],
 "tawaki__v2_80_8h.html#a37b90735817fa4a1171bc23bb538eb67":[9,0,1,0,1,14,0,3,2,121],
 "tawaki__v2_80_8h.html#a3b04e14d6ed72ccdfab217fa4ca9a737":[9,0,1,0,1,14,0,3,2,145],
@@ -246,8 +249,5 @@ var NAVTREEINDEX220 =
 "temp__lm75_8h.html#a424d9e763d951a307bebc2a489d48748":[9,0,1,0,6,44,44,2],
 "temp__lm75_8h.html#a80b92e2bcbb69fd08e45e8f6ca51051a":[9,0,1,0,6,44,44,6],
 "temp__lm75_8h.html#a8452405215ac1131919870d1c6c3d466":[9,0,1,0,6,44,44,0],
-"temp__lm75_8h.html#aa2496705858c63179430d88e0adf5aef":[9,0,1,0,6,44,44,4],
-"temp__lm75_8h.html#adee2106e71d8f308b57f87cc3a2dbe84":[9,0,1,0,6,44,44,7],
-"temp__lm75_8h.html#ae1982dc9fa7db770a771cfecc8499621":[9,0,1,0,6,44,44,3],
-"temp__lm75_8h_source.html":[9,0,1,0,6,44,44]
+"temp__lm75_8h.html#aa2496705858c63179430d88e0adf5aef":[9,0,1,0,6,44,44,4]
 };

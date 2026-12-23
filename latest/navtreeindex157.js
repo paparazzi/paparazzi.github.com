@@ -1,5 +1,8 @@
 var NAVTREEINDEX157 =
 {
+"nps__main__sitl_8c.html#a3c04138a5bfe5d72780bb7e82a18e627":[9,0,1,1,2,26,0],
+"nps__main__sitl_8c.html#a72ef549ee35deec8c017e83d9de38f66":[9,0,1,1,2,26,3],
+"nps__main__sitl_8c.html#a7b57614ebc6bd40f0f1b7cb2d2aed72f":[9,0,1,1,2,26,4],
 "nps__main__sitl_8c.html#a9a080385e191a932860731e6f511c775":[9,0,1,1,2,26,2],
 "nps__main__sitl_8c_source.html":[9,0,1,1,2,26],
 "nps__radio__control_8c.html":[9,0,1,1,2,27],
@@ -246,8 +249,5 @@ var NAVTREEINDEX157 =
 "nps__sensor__sideslip_8h.html#a0dcc1903b3fd2f6c2f2397a73ff8f22a":[9,0,1,1,2,50,0,4],
 "nps__sensor__sideslip_8h.html#a2fc80ea6d2d9419c19325fef584ae9b9":[9,0,1,1,2,50,0,0],
 "nps__sensor__sideslip_8h.html#a67abe93862b99452825097b5d04e4d21":[9,0,1,1,2,50,0,1],
-"nps__sensor__sideslip_8h.html#a8ba6b5576c34a7f05ac73e80c8299cba":[9,0,1,1,2,50,0,3],
-"nps__sensor__sideslip_8h.html#ac9586b3051a603d9375a8b986a279cb3":[9,0,1,1,2,50,2],
-"nps__sensor__sideslip_8h.html#aed96c7a060e48218f92bb0dcdbada21f":[9,0,1,1,2,50,1],
-"nps__sensor__sideslip_8h.html#afb1ef797da8017b32d4a58a2bb8d4a1f":[9,0,1,1,2,50,0,2]
+"nps__sensor__sideslip_8h.html#a8ba6b5576c34a7f05ac73e80c8299cba":[9,0,1,1,2,50,0,3]
 };

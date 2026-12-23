@@ -1,118 +1,118 @@
 <map id="stabilization_indi_rate_run" name="stabilization_indi_rate_run">
-<area shape="rect" id="Node000001" title="Does the INDI calculations." alt="" coords="5,636,138,680"/>
+<area shape="rect" id="Node000001" title="Does the INDI calculations." alt="" coords="5,630,138,675"/>
 <area shape="rect" id="Node000002" href="$autopilot_8c.html#a6b52f0f9cd2cbf420a77029513ea6f35" title="get motors status" alt="" coords="186,5,369,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,635,80,514,100,340,115,249,134,166,156,97,169,70,184,49,197,39,195,44,188,53,174,73,161,99,139,168,120,250,106,340,86,515,77,635"/>
-<area shape="rect" id="Node000003" href="$stabilization__indi__simple_8c.html#ac0d13e690fd500a3c737add9bf8a8574" title="Update butterworth filter for p, q and r of a FloatRates struct." alt="" coords="460,232,539,260"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="71,635,78,575,95,494,110,450,129,408,153,368,184,333,213,310,245,291,315,265,384,250,446,245,442,248,385,255,317,270,248,296,216,314,188,337,158,371,134,410,115,452,101,495,83,575,77,635"/>
-<area shape="rect" id="Node000004" href="$low__pass__filter_8h.html#a9cd545abc016cee074132754efe761c8" title="Update second order Butterworth low pass filter state with a new value." alt="" coords="637,198,786,243"/>
-<area shape="poly" id="edge45_Node000001_Node000004" title=" " alt="" coords="70,635,72,565,87,468,101,416,121,364,148,316,184,275,232,238,286,213,344,196,404,187,463,184,521,186,624,199,620,202,521,191,463,189,404,192,345,201,288,218,234,243,187,278,153,319,126,367,106,417,92,469,78,565,75,635"/>
-<area shape="rect" id="Node000006" href="$stabilization__indi_8c.html#a8415032ccb0b6ba9c6ae11c74c0dfc15" title=" " alt="" coords="232,131,323,158"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="73,635,85,537,108,399,123,329,141,265,161,212,184,175,199,162,219,154,215,158,202,167,188,178,166,214,146,266,128,330,113,400,90,537,78,635"/>
-<area shape="rect" id="Node000007" href="$low__pass__filter_8h.html#a342400255cec0a3d66e6466fbed03896" title="Update first order low pass filter state with a new value." alt="" coords="430,56,569,100"/>
-<area shape="poly" id="edge46_Node000001_Node000007" title=" " alt="" coords="71,635,79,520,97,356,112,272,131,196,155,134,169,111,184,93,209,75,237,62,266,54,297,49,358,48,417,56,412,59,358,53,297,54,268,59,239,67,212,80,187,97,173,114,159,136,136,197,117,273,103,357,84,521,76,635"/>
-<area shape="rect" id="Node000008" href="$stabilization__indi__simple_8c.html#a581a406cc0fef00c51a5466cadb0b180" title="Caclulate finite difference form a filter array The filter already contains the previous values." alt="" coords="417,388,581,432"/>
-<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="75,634,88,593,109,542,141,491,161,468,184,449,236,422,292,407,348,400,403,399,399,403,349,405,293,412,237,427,187,453,165,472,145,494,114,545,93,595,81,635"/>
-<area shape="rect" id="Node000009" href="$group__math__algebra__float.html#ga7acf82c01f2b7910784053bd899b6b03" title="o = a * b" alt="" coords="202,669,352,697"/>
-<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="137,664,189,670,185,674,140,668"/>
-<area shape="rect" id="Node000010" href="$group__math__algebra__float.html#gaa33d68b46bc4922889e1fc931c6318fd" title="o = a &#45; b" alt="" coords="221,721,334,749"/>
-<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="119,678,187,706,210,715,206,717,185,711,121,683"/>
-<area shape="rect" id="Node000011" href="$group__math__algebra__float.html#ga88cf94d472e697d43c56185cf80a300c" title="a.b" alt="" coords="193,773,362,801"/>
-<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="91,678,134,719,187,758,202,766,197,768,184,763,131,723,93,683"/>
-<area shape="rect" id="Node000012" href="$group__math__algebra__float.html#ga132a789820c2d2610906e87120af9d18" title="a = 0" alt="" coords="217,825,338,853"/>
-<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="83,678,124,745,153,780,187,810,205,821,200,823,184,815,149,784,120,748,84,683"/>
-<area shape="rect" id="Node000013" href="$stabilization__indi_8c.html#ad4a81c601235942469d940e7ac5f400e" title="Function that estimates the control effectiveness of each actuator online." alt="" coords="216,568,338,596"/>
-<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="129,633,185,611,222,599,219,603,187,616,133,637"/>
-<area shape="rect" id="Node000019" href="$group__state__velocity.html#ga4c0971d022697106338036028a62c7fd" title="Get acceleration in Body coordinates (int)." alt="" coords="421,869,577,897"/>
-<area shape="poly" id="edge41_Node000001_Node000019" title=" " alt="" coords="136,635,192,623,254,619,285,622,315,628,344,639,371,656,391,678,401,703,402,728,399,753,396,779,396,805,403,830,419,855,423,860,418,860,415,858,398,832,391,806,391,779,394,753,397,728,395,704,387,681,367,660,342,644,314,633,284,627,254,624,193,628,140,639"/>
-<area shape="rect" id="Node000021" href="$stabilization__indi__simple_8c.html#a4087c1b63b32e110813d687001ea96ca" title="This is a Least Mean Squares adaptive filter It estimates the actuator effectiveness online,..." alt="" coords="216,347,338,374"/>
-<area shape="poly" id="edge23_Node000001_Node000021" title=" " alt="" coords="74,635,84,585,104,520,137,451,158,419,184,391,204,378,201,383,187,394,162,422,141,454,109,521,89,586,79,636"/>
-<area shape="rect" id="Node000024" href="$group__state__rate.html#gaf712020339c342d39ce714802ab155c0" title="Get vehicle body angular rate (float)." alt="" coords="420,456,579,484"/>
-<area shape="poly" id="edge42_Node000001_Node000024" title=" " alt="" coords="78,634,92,599,114,558,145,517,163,499,184,485,238,463,295,451,352,449,407,452,402,456,352,454,296,457,239,468,187,490,167,504,149,521,119,561,97,602,83,636"/>
-<area shape="rect" id="Node000026" href="$stabilization_8c.html#a838406e69a08c86fb7f1427aaac5629f" title=" " alt="" coords="206,901,349,929"/>
-<area shape="poly" id="edge31_Node000001_Node000026" title=" " alt="" coords="80,678,120,766,150,817,188,863,207,879,229,893,224,895,204,883,184,866,146,820,116,768,81,683"/>
-<area shape="rect" id="Node000027" href="$stabilization__indi_8c.html#a7ec503ddb2267f93299560331a0a0089" title=" " alt="" coords="190,953,364,998"/>
-<area shape="poly" id="edge33_Node000001_Node000027" title=" " alt="" coords="76,678,88,732,108,801,140,875,162,908,188,939,191,943,186,944,184,942,157,912,135,877,103,803,83,734,76,683"/>
-<area shape="rect" id="Node000028" href="$stabilization__indi_8c.html#ae495d0c8da56321ff0f16c06982ff4c1" title="Function that tries to get actuator feedback." alt="" coords="202,500,352,544"/>
-<area shape="poly" id="edge34_Node000001_Node000028" title=" " alt="" coords="91,634,132,594,184,554,196,549,193,554,187,559,136,598,96,636"/>
-<area shape="rect" id="Node000029" href="$stabilization__indi_8c.html#ad00f39c158ac79c1c9d9a7ab6e208206" title="Default PD angular acceleration controller." alt="" coords="211,1046,344,1091"/>
-<area shape="poly" id="edge36_Node000001_Node000029" title=" " alt="" coords="75,678,86,742,105,827,138,921,160,967,188,1008,218,1037,213,1038,184,1012,156,969,133,923,100,829,81,743,75,683"/>
-<area shape="rect" id="Node000030" href="$stabilization__indi_8c.html#a28a3aa7ed36fb838f27a1d7533793ef2" title="Function that sets the u_min, u_max and u_pref if function not elsewhere defined." alt="" coords="209,1116,346,1160"/>
-<area shape="poly" id="edge38_Node000001_Node000030" title=" " alt="" coords="76,678,92,771,116,898,148,1020,167,1069,188,1101,199,1112,193,1113,184,1105,162,1071,143,1022,111,899,87,772,76,683"/>
-<area shape="rect" id="Node000033" href="$stabilization_8c.html#a8879789937e2ebcfac887de04352e6cd" title=" " alt="" coords="218,1184,337,1212"/>
-<area shape="poly" id="edge43_Node000001_Node000033" title=" " alt="" coords="75,678,88,785,110,932,125,1008,143,1077,164,1133,188,1171,206,1185,201,1186,184,1174,159,1135,138,1078,120,1009,105,933,83,785,75,683"/>
-<area shape="rect" id="Node000034" href="$stabilization_8c.html#aff1c34e4df8582150dd77b44ae73a1db" title=" " alt="" coords="211,1236,344,1264"/>
-<area shape="poly" id="edge44_Node000001_Node000034" title=" " alt="" coords="74,678,87,794,107,957,122,1040,140,1116,162,1179,174,1203,188,1221,200,1233,195,1233,184,1225,170,1206,157,1181,135,1118,117,1041,102,957,81,795,74,683"/>
-<area shape="rect" id="Node000035" href="$wls__alloc_8c.html#a7fad13367373b7b994de75bdd817d58d" title="active set algorithm for control allocation" alt="" coords="237,1288,318,1316"/>
-<area shape="poly" id="edge47_Node000001_Node000035" title=" " alt="" coords="74,678,85,803,104,981,118,1073,137,1158,160,1227,173,1253,188,1273,204,1286,224,1296,219,1296,201,1290,184,1277,169,1256,155,1229,132,1159,113,1074,99,982,79,804,74,683"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="538,239,623,230,619,233,541,243"/>
-<area shape="rect" id="Node000005" href="$low__pass__filter_8h.html#a3f571d87b033250fbd690646b2533835" title="Update second order low pass filter state with a new value." alt="" coords="842,198,1002,243"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="785,218,828,219,824,222,788,223"/>
-<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="322,144,441,152,512,161,582,174,640,191,635,194,581,179,511,166,440,158,325,148"/>
-<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="242,131,236,122,241,112,255,106,277,104,302,107,316,114,311,117,300,112,277,109,256,111,244,116,241,121,247,130"/>
-<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="322,129,417,101,413,105,325,133"/>
-<area shape="poly" id="edge22_Node000013_Node000004" title=" " alt="" coords="337,589,395,593,458,590,523,575,552,562,579,545,598,509,630,429,696,260,698,255,635,431,603,511,583,549,555,567,524,580,459,595,395,598,340,594"/>
-<area shape="rect" id="Node000014" href="$stabilization__indi_8c.html#a4e43de9dea0dc088a1a920bd7470fe45" title=" " alt="" coords="444,765,554,793"/>
-<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="338,592,371,612,385,630,392,648,395,683,399,717,406,734,419,751,433,762,428,763,415,754,401,737,394,719,390,684,387,649,380,633,367,616,340,597"/>
-<area shape="rect" id="Node000015" href="$stabilization__indi_8c.html#a005e2826f380bfa4d2788e2d97d6b1ca" title=" " alt="" coords="434,817,565,845"/>
-<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="338,591,357,600,371,612,388,637,396,661,397,686,395,710,394,733,395,756,403,779,419,803,423,808,418,808,415,806,398,782,390,757,388,733,390,709,392,686,390,662,383,639,367,616,354,605,340,596"/>
-<area shape="rect" id="Node000016" href="$stabilization__indi_8c.html#a5907834221e4b598caf344f032ef5326" title=" " alt="" coords="434,609,565,637"/>
-<area shape="poly" id="edge17_Node000013_Node000016" title=" " alt="" coords="338,591,420,607,416,609,340,596"/>
-<area shape="rect" id="Node000017" href="$group__math__algebra__float.html#ga90298b458dad65af4a4bc5f7491da823" title="a = b" alt="" coords="438,508,561,536"/>
-<area shape="poly" id="edge18_Node000013_Node000017" title=" " alt="" coords="330,565,432,538,428,542,333,570"/>
-<area shape="rect" id="Node000018" href="$group__math__algebra__float.html#ga2a16655dc0d98a40ff17c6728fa1e4fb" title="o = a * s" alt="" coords="437,661,561,689"/>
-<area shape="poly" id="edge19_Node000013_Node000018" title=" " alt="" coords="327,594,370,612,395,629,418,646,434,654,429,656,416,651,391,633,368,616,328,599"/>
-<area shape="poly" id="edge20_Node000013_Node000019" title=" " alt="" coords="338,591,357,600,371,612,391,644,399,675,399,706,395,736,391,766,392,795,399,825,419,855,423,860,418,860,415,858,395,827,386,796,386,765,390,735,394,705,394,676,386,646,367,616,354,604,340,596"/>
-<area shape="rect" id="Node000020" href="$stabilization__indi_8c.html#aca7717126654b267ab68c107719e12d2" title="Function that sums g1 and g2 to obtain the g1g2 matrix It also undoes the scaling that was done to ma..." alt="" coords="452,713,547,741"/>
-<area shape="poly" id="edge21_Node000013_Node000020" title=" " alt="" coords="338,594,371,612,388,634,395,656,402,678,419,698,440,712,435,713,415,703,398,680,390,658,384,637,367,616,340,599"/>
-<area shape="poly" id="edge24_Node000021_Node000003" title=" " alt="" coords="296,344,349,308,416,270,447,259,443,263,418,275,352,312,300,348"/>
-<area shape="poly" id="edge26_Node000021_Node000008" title=" " alt="" coords="338,372,404,387,400,390,340,377"/>
-<area shape="poly" id="edge27_Node000021_Node000017" title=" " alt="" coords="289,372,343,431,378,464,418,493,431,501,426,502,416,497,375,468,339,435,290,377"/>
-<area shape="rect" id="Node000022" href="$stabilization__indi__simple_8c.html#a2fc8ca5cf4573817b50ba3a20cfa78c2" title="Calculate derivative of an array via finite difference." alt="" coords="436,284,562,312"/>
-<area shape="poly" id="edge25_Node000021_Node000022" title=" " alt="" coords="327,344,434,315,431,318,331,348"/>
-<area shape="rect" id="Node000023" href="$group__math__algebra__float.html#ga5414ddf453898006f97d7d5af12795e4" title="a *= s" alt="" coords="436,336,562,364"/>
-<area shape="poly" id="edge28_Node000021_Node000023" title=" " alt="" coords="338,355,422,352,418,355,341,360"/>
-<area shape="poly" id="edge29_Node000021_Node000024" title=" " alt="" coords="298,372,353,407,418,442,433,449,428,451,416,447,350,411,300,377"/>
-<area shape="rect" id="Node000025" href="$group__state__rate.html#ga52294469408c263566a43c4c903cb3ca" title=" " alt="" coords="629,456,794,484"/>
-<area shape="poly" id="edge30_Node000024_Node000025" title=" " alt="" coords="578,467,616,469,612,471,580,472"/>
-<area shape="poly" id="edge32_Node000026_Node000026" title=" " alt="" coords="242,901,236,892,241,883,255,877,277,875,302,877,316,885,311,887,300,882,277,880,256,882,244,887,241,892,247,901"/>
-<area shape="poly" id="edge35_Node000028_Node000017" title=" " alt="" coords="352,520,424,520,420,523,354,524"/>
-<area shape="poly" id="edge37_Node000029_Node000029" title=" " alt="" coords="238,1045,237,1036,243,1027,257,1022,277,1020,299,1022,314,1030,309,1031,298,1027,277,1025,258,1027,246,1031,242,1037,243,1046"/>
-<area shape="rect" id="Node000031" href="$group__state__wind__airspeed.html#gab0cc6ebb3671ec1b34ac2c33f11c6b26" title="Get airspeed (float)." alt="" coords="426,1124,572,1152"/>
-<area shape="poly" id="edge39_Node000030_Node000031" title=" " alt="" coords="345,1135,413,1137,408,1139,346,1140"/>
-<area shape="rect" id="Node000032" href="$group__state__wind__airspeed.html#gac2516cd42b66afab524662b27fd96cd5" title=" " alt="" coords="636,1124,787,1152"/>
-<area shape="poly" id="edge40_Node000031_Node000032" title=" " alt="" coords="572,1135,623,1137,618,1138,573,1140"/>
-<area shape="rect" id="Node000036" href="$wls__alloc_8c.html#a04ca5b76a35ac3604e2bb5d8cc22cd61" title="Wrapper for qr solve." alt="" coords="431,1288,567,1316"/>
-<area shape="poly" id="edge48_Node000035_Node000036" title=" " alt="" coords="318,1299,418,1301,413,1302,319,1304"/>
-<area shape="rect" id="Node000037" href="$qr__solve_8c.html#a90d5a7f0475008f757334c945452b340" title=" " alt="" coords="673,1288,750,1316"/>
-<area shape="poly" id="edge49_Node000036_Node000037" title=" " alt="" coords="568,1299,660,1302,655,1302,568,1304"/>
-<area shape="rect" id="Node000038" href="$qr__solve_8c.html#aefe21c521674eb7a8c9f9ea74864f29e" title=" " alt="" coords="895,1313,948,1341"/>
-<area shape="poly" id="edge50_Node000037_Node000038" title=" " alt="" coords="750,1304,883,1322,877,1322,750,1309"/>
-<area shape="rect" id="Node000051" href="$r8lib__min_8c.html#a71a8eac997a4bce58ae173efae3f9be2" title=" " alt="" coords="878,1365,966,1393"/>
-<area shape="poly" id="edge64_Node000037_Node000051" title=" " alt="" coords="749,1314,843,1350,866,1360,860,1360,841,1355,748,1319"/>
-<area shape="rect" id="Node000052" href="$r8lib__min_8c.html#a832fba4cb87ce9b821e4268f1df0d2af" title=" " alt="" coords="870,1209,974,1237"/>
-<area shape="poly" id="edge65_Node000037_Node000052" title=" " alt="" coords="746,1285,841,1247,860,1243,865,1242,843,1252,748,1290"/>
-<area shape="rect" id="Node000053" href="$r8lib__min_8c.html#ab2e0afedd86fd28ec510f3a23eb8cdf6" title=" " alt="" coords="856,1261,988,1289"/>
-<area shape="poly" id="edge66_Node000037_Node000053" title=" " alt="" coords="750,1294,843,1285,838,1286,750,1300"/>
-<area shape="rect" id="Node000039" href="$qr__solve_8c.html#a6ecb9a7b36dcdb21869bd05c7e7cf149" title=" " alt="" coords="1050,1340,1116,1368"/>
-<area shape="poly" id="edge51_Node000038_Node000039" title=" " alt="" coords="949,1329,1037,1346,1032,1346,949,1334"/>
-<area shape="rect" id="Node000049" href="$qr__solve_8c.html#a26a23027f69ea2fa426952985c7734c1" title=" " alt="" coords="1053,1288,1113,1316"/>
-<area shape="poly" id="edge59_Node000038_Node000049" title=" " alt="" coords="949,1320,1035,1309,1040,1309,949,1326"/>
-<area shape="rect" id="Node000040" href="$qr__solve_8c.html#afaa40152476be17052f2c425914e744e" title=" " alt="" coords="1164,1236,1222,1264"/>
-<area shape="poly" id="edge52_Node000039_Node000040" title=" " alt="" coords="1101,1337,1114,1325,1162,1275,1164,1276,1169,1273,1166,1278,1118,1329,1103,1342"/>
-<area shape="rect" id="Node000046" href="$r8lib__min_8c.html#ae73c30e1658d722ce9ff2e671db331ca" title=" " alt="" coords="1270,1340,1335,1368"/>
-<area shape="poly" id="edge58_Node000039_Node000046" title=" " alt="" coords="1117,1351,1257,1354,1251,1354,1117,1356"/>
-<area shape="rect" id="Node000041" href="$qr__solve_8c.html#aa1ea50a6db5ef08ed0c3617d761efe97" title=" " alt="" coords="1272,1236,1333,1264"/>
-<area shape="poly" id="edge53_Node000040_Node000041" title=" " alt="" coords="1222,1247,1259,1250,1253,1250,1222,1252"/>
-<area shape="rect" id="Node000042" href="$qr__solve_8c.html#a32d5754b3d1e62e762af43ee5f2e2135" title=" " alt="" coords="1277,1288,1328,1316"/>
-<area shape="poly" id="edge54_Node000040_Node000042" title=" " alt="" coords="1222,1261,1266,1284,1260,1283,1221,1266"/>
-<area shape="rect" id="Node000043" href="$qr__solve_8c.html#adb1d7ac5915e3af7d8034232eb1b587d" title=" " alt="" coords="1271,1132,1334,1160"/>
-<area shape="poly" id="edge55_Node000040_Node000043" title=" " alt="" coords="1206,1233,1268,1171,1270,1171,1275,1169,1272,1174,1209,1238"/>
-<area shape="rect" id="Node000044" href="$qr__solve_8c.html#ab1b00af76b78908d5f012c3023e8690f" title=" " alt="" coords="1275,1184,1330,1212"/>
-<area shape="poly" id="edge56_Node000040_Node000044" title=" " alt="" coords="1221,1234,1258,1218,1263,1217,1223,1239"/>
-<area shape="poly" id="edge57_Node000040_Node000046" title=" " alt="" coords="1210,1261,1224,1275,1272,1325,1275,1330,1270,1329,1268,1329,1220,1278,1208,1266"/>
-<area shape="rect" id="Node000050" href="$qr__solve_8c.html#a52f94d5d8c6c1df1cc33b4f08e7f8902" title=" " alt="" coords="1166,1288,1220,1316"/>
-<area shape="poly" id="edge60_Node000049_Node000050" title=" " alt="" coords="1114,1299,1153,1302,1148,1302,1114,1304"/>
-<area shape="poly" id="edge61_Node000050_Node000041" title=" " alt="" coords="1219,1287,1255,1272,1260,1270,1221,1292"/>
-<area shape="poly" id="edge62_Node000050_Node000042" title=" " alt="" coords="1220,1299,1264,1302,1259,1302,1220,1304"/>
-<area shape="poly" id="edge63_Node000050_Node000046" title=" " alt="" coords="1221,1312,1260,1333,1255,1332,1220,1317"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,629,81,510,101,337,116,247,134,165,157,97,169,70,184,49,197,39,195,44,188,53,174,73,161,99,139,166,121,248,106,337,86,510,77,630"/>
+<area shape="rect" id="Node000003" href="$stabilization__indi__simple_8c.html#ac0d13e690fd500a3c737add9bf8a8574" title="Update butterworth filter for p, q and r of a FloatRates struct." alt="" coords="468,227,547,254"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="71,629,77,569,94,486,109,442,128,399,153,359,184,324,214,300,248,281,283,267,320,255,391,242,455,238,451,242,392,247,321,261,285,272,250,286,217,305,187,328,157,362,133,402,114,444,100,488,83,569,76,630"/>
+<area shape="rect" id="Node000004" href="$low__pass__filter_8h.html#a9cd545abc016cee074132754efe761c8" title="Update second order Butterworth low pass filter state with a new value." alt="" coords="654,193,803,238"/>
+<area shape="poly" id="edge45_Node000001_Node000004" title=" " alt="" coords="71,629,80,519,99,362,114,281,133,209,156,150,169,127,184,110,219,91,267,77,324,69,386,66,449,67,508,73,560,81,599,93,631,109,660,131,705,180,700,181,656,135,628,114,597,98,558,86,507,78,448,73,386,71,324,74,268,82,221,95,187,115,173,130,161,152,138,210,119,283,105,362,85,519,77,630"/>
+<area shape="rect" id="Node000006" href="$stabilization__indi_8c.html#a8415032ccb0b6ba9c6ae11c74c0dfc15" title=" " alt="" coords="232,191,323,218"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="70,630,75,559,90,458,105,403,124,347,150,295,184,247,199,233,219,222,216,226,202,237,188,250,155,297,129,349,110,404,96,459,80,559,76,630"/>
+<area shape="rect" id="Node000007" href="$low__pass__filter_8h.html#a342400255cec0a3d66e6466fbed03896" title="Update first order low pass filter state with a new value." alt="" coords="438,108,577,152"/>
+<area shape="poly" id="edge46_Node000001_Node000007" title=" " alt="" coords="72,629,82,526,103,382,117,309,136,243,158,189,170,168,184,153,210,135,239,121,269,112,301,106,365,103,425,110,420,113,364,109,302,111,271,117,241,126,213,139,187,157,174,172,162,191,141,244,123,310,108,383,87,527,77,630"/>
+<area shape="rect" id="Node000008" href="$stabilization__indi__simple_8c.html#a581a406cc0fef00c51a5466cadb0b180" title="Caclulate finite difference form a filter array The filter already contains the previous values." alt="" coords="426,278,590,323"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="73,629,82,577,102,510,116,474,134,439,157,407,184,378,236,344,294,321,354,307,412,300,408,304,355,312,296,326,238,349,187,383,161,410,139,442,121,476,107,511,87,578,78,630"/>
+<area shape="rect" id="Node000009" href="$group__math__algebra__float.html#ga7acf82c01f2b7910784053bd899b6b03" title="o = a * b" alt="" coords="202,664,352,692"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="137,658,189,665,185,668,140,663"/>
+<area shape="rect" id="Node000010" href="$group__math__algebra__float.html#gaa33d68b46bc4922889e1fc931c6318fd" title="o = a &#45; b" alt="" coords="221,716,334,744"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="119,673,187,701,210,710,206,712,185,706,121,678"/>
+<area shape="rect" id="Node000011" href="$group__math__algebra__float.html#ga88cf94d472e697d43c56185cf80a300c" title="a.b" alt="" coords="193,768,362,796"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="91,673,134,714,187,753,202,761,197,763,184,757,131,718,93,678"/>
+<area shape="rect" id="Node000012" href="$group__math__algebra__float.html#ga132a789820c2d2610906e87120af9d18" title="a = 0" alt="" coords="217,820,338,848"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="83,672,124,739,153,775,187,805,205,816,200,818,184,809,149,778,120,742,84,678"/>
+<area shape="rect" id="Node000013" href="$stabilization__indi_8c.html#ad4a81c601235942469d940e7ac5f400e" title="Function that estimates the control effectiveness of each actuator online." alt="" coords="216,563,338,590"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="129,628,185,606,222,594,219,598,187,611,133,631"/>
+<area shape="rect" id="Node000019" href="$group__state__velocity.html#ga4c0971d022697106338036028a62c7fd" title="Get acceleration in Body coordinates (int)." alt="" coords="430,864,586,892"/>
+<area shape="poly" id="edge41_Node000001_Node000019" title=" " alt="" coords="136,629,192,618,254,614,285,616,315,623,344,634,371,650,391,673,400,697,402,723,399,748,396,774,396,800,402,825,419,849,423,854,418,855,415,853,397,827,391,801,391,774,394,748,396,723,395,699,387,676,367,655,342,639,314,628,284,622,254,619,193,623,140,633"/>
+<area shape="rect" id="Node000021" href="$stabilization__indi__simple_8c.html#a4087c1b63b32e110813d687001ea96ca" title="This is a Least Mean Squares adaptive filter It estimates the actuator effectiveness online,..." alt="" coords="216,392,338,420"/>
+<area shape="poly" id="edge23_Node000001_Node000021" title=" " alt="" coords="76,629,90,588,112,536,143,483,162,458,184,436,204,424,201,429,187,440,166,461,147,486,116,539,95,590,81,630"/>
+<area shape="rect" id="Node000024" href="$group__state__rate.html#gaf712020339c342d39ce714802ab155c0" title="Get vehicle body angular rate (float)." alt="" coords="428,451,587,478"/>
+<area shape="poly" id="edge42_Node000001_Node000024" title=" " alt="" coords="78,629,92,594,114,552,145,512,163,494,184,479,240,456,299,445,359,442,415,447,411,450,359,448,300,450,241,462,187,484,167,498,149,515,119,555,97,596,83,630"/>
+<area shape="rect" id="Node000026" href="$stabilization_8c.html#a838406e69a08c86fb7f1427aaac5629f" title=" " alt="" coords="206,896,349,924"/>
+<area shape="poly" id="edge31_Node000001_Node000026" title=" " alt="" coords="80,672,120,760,150,811,188,857,207,873,229,888,224,890,204,878,184,861,146,814,116,763,81,678"/>
+<area shape="rect" id="Node000027" href="$stabilization__indi_8c.html#a7ec503ddb2267f93299560331a0a0089" title=" " alt="" coords="190,948,364,992"/>
+<area shape="poly" id="edge33_Node000001_Node000027" title=" " alt="" coords="76,673,88,727,108,796,140,869,162,903,188,933,191,937,186,939,184,937,157,906,135,872,103,798,83,728,76,678"/>
+<area shape="rect" id="Node000028" href="$stabilization__indi_8c.html#ae495d0c8da56321ff0f16c06982ff4c1" title="Function that tries to get actuator feedback." alt="" coords="202,494,352,539"/>
+<area shape="poly" id="edge34_Node000001_Node000028" title=" " alt="" coords="91,628,132,588,184,549,196,544,193,548,187,553,136,592,96,631"/>
+<area shape="rect" id="Node000029" href="$stabilization__indi_8c.html#ad00f39c158ac79c1c9d9a7ab6e208206" title="Default PD angular acceleration controller." alt="" coords="211,1041,344,1086"/>
+<area shape="poly" id="edge36_Node000001_Node000029" title=" " alt="" coords="75,672,86,736,105,822,138,916,160,961,188,1003,218,1032,213,1033,184,1006,156,964,133,918,100,823,81,737,75,678"/>
+<area shape="rect" id="Node000030" href="$stabilization__indi_8c.html#a28a3aa7ed36fb838f27a1d7533793ef2" title="Function that sets the u_min, u_max and u_pref if function not elsewhere defined." alt="" coords="209,1110,346,1155"/>
+<area shape="poly" id="edge38_Node000001_Node000030" title=" " alt="" coords="76,673,92,766,116,892,148,1015,167,1063,188,1096,199,1107,193,1108,184,1100,162,1066,143,1017,111,893,87,767,76,678"/>
+<area shape="rect" id="Node000033" href="$stabilization_8c.html#a8879789937e2ebcfac887de04352e6cd" title=" " alt="" coords="218,1179,337,1206"/>
+<area shape="poly" id="edge43_Node000001_Node000033" title=" " alt="" coords="75,673,88,779,110,927,125,1002,143,1071,164,1127,188,1165,206,1180,201,1181,184,1169,159,1130,138,1073,120,1004,105,928,83,780,75,678"/>
+<area shape="rect" id="Node000034" href="$stabilization_8c.html#aff1c34e4df8582150dd77b44ae73a1db" title=" " alt="" coords="211,1231,344,1258"/>
+<area shape="poly" id="edge44_Node000001_Node000034" title=" " alt="" coords="74,673,87,789,107,951,122,1035,140,1111,162,1174,174,1198,188,1216,200,1227,195,1228,184,1220,170,1201,157,1176,135,1113,117,1036,102,952,81,789,74,678"/>
+<area shape="rect" id="Node000035" href="$wls__alloc_8c.html#a7fad13367373b7b994de75bdd817d58d" title="active set algorithm for control allocation" alt="" coords="237,1283,318,1310"/>
+<area shape="poly" id="edge47_Node000001_Node000035" title=" " alt="" coords="74,673,85,798,104,976,118,1068,137,1152,160,1221,173,1248,188,1268,204,1280,224,1290,219,1291,201,1285,184,1272,169,1251,155,1223,132,1154,113,1069,99,977,79,798,74,678"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="546,234,641,224,636,227,549,238"/>
+<area shape="rect" id="Node000005" href="$low__pass__filter_8h.html#a3f571d87b033250fbd690646b2533835" title="Update second order low pass filter state with a new value." alt="" coords="859,193,1019,238"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="802,213,845,214,841,216,805,218"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="322,203,641,211,637,215,324,208"/>
+<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="242,191,236,182,241,172,255,166,277,164,302,167,316,174,311,176,300,172,277,169,256,171,244,176,241,181,247,190"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="321,188,425,155,421,159,324,192"/>
+<area shape="poly" id="edge22_Node000013_Node000004" title=" " alt="" coords="338,585,398,589,466,586,501,581,535,572,567,558,596,540,615,503,647,424,713,254,715,250,652,426,620,505,600,544,570,563,537,577,502,586,467,592,398,594,340,589"/>
+<area shape="rect" id="Node000014" href="$stabilization__indi_8c.html#a4e43de9dea0dc088a1a920bd7470fe45" title=" " alt="" coords="453,812,562,840"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="338,586,357,595,371,607,388,632,395,656,397,681,395,705,393,728,395,751,402,774,419,797,441,814,436,815,415,801,398,777,390,752,388,728,390,704,391,681,390,657,383,634,367,610,354,599,340,591"/>
+<area shape="rect" id="Node000015" href="$stabilization__indi_8c.html#a005e2826f380bfa4d2788e2d97d6b1ca" title=" " alt="" coords="442,604,573,632"/>
+<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="338,585,429,602,425,605,340,590"/>
+<area shape="rect" id="Node000016" href="$stabilization__indi_8c.html#a5907834221e4b598caf344f032ef5326" title=" " alt="" coords="442,656,573,684"/>
+<area shape="poly" id="edge17_Node000013_Node000016" title=" " alt="" coords="327,588,370,606,394,624,418,641,436,649,431,651,416,645,391,628,368,611,328,593"/>
+<area shape="rect" id="Node000017" href="$group__math__algebra__float.html#ga90298b458dad65af4a4bc5f7491da823" title="a = b" alt="" coords="446,503,569,530"/>
+<area shape="poly" id="edge18_Node000013_Node000017" title=" " alt="" coords="332,560,439,533,435,537,335,564"/>
+<area shape="rect" id="Node000018" href="$group__math__algebra__float.html#ga2a16655dc0d98a40ff17c6728fa1e4fb" title="o = a * s" alt="" coords="446,708,570,736"/>
+<area shape="poly" id="edge19_Node000013_Node000018" title=" " alt="" coords="338,588,371,606,388,629,395,651,402,673,419,693,434,704,429,705,415,697,397,675,390,653,383,631,367,611,340,593"/>
+<area shape="poly" id="edge20_Node000013_Node000019" title=" " alt="" coords="338,586,357,594,371,607,391,638,399,670,399,701,395,731,391,761,391,790,399,820,419,849,423,855,418,855,415,853,394,822,386,791,386,760,390,730,394,700,394,670,386,641,367,610,354,599,340,591"/>
+<area shape="rect" id="Node000020" href="$stabilization__indi_8c.html#aca7717126654b267ab68c107719e12d2" title="Function that sums g1 and g2 to obtain the g1g2 matrix It also converts the effectiveness per normali..." alt="" coords="460,760,555,788"/>
+<area shape="poly" id="edge21_Node000013_Node000020" title=" " alt="" coords="338,587,371,607,385,625,392,643,395,678,399,712,406,729,419,745,447,763,442,765,415,749,401,732,394,714,390,679,387,644,380,627,367,610,340,592"/>
+<area shape="poly" id="edge24_Node000021_Node000003" title=" " alt="" coords="286,390,337,329,374,294,416,264,455,249,451,253,418,268,377,298,341,333,291,393"/>
+<area shape="poly" id="edge26_Node000021_Node000008" title=" " alt="" coords="306,390,368,358,416,333,432,327,429,331,418,338,370,363,310,393"/>
+<area shape="poly" id="edge27_Node000021_Node000017" title=" " alt="" coords="298,418,352,452,418,487,438,496,433,498,416,492,349,457,299,423"/>
+<area shape="rect" id="Node000022" href="$stabilization__indi__simple_8c.html#a2fc8ca5cf4573817b50ba3a20cfa78c2" title="Calculate derivative of an array via finite difference." alt="" coords="444,347,571,374"/>
+<area shape="poly" id="edge25_Node000021_Node000022" title=" " alt="" coords="337,392,431,374,427,378,341,396"/>
+<area shape="rect" id="Node000023" href="$group__math__algebra__float.html#ga5414ddf453898006f97d7d5af12795e4" title="a *= s" alt="" coords="444,399,571,426"/>
+<area shape="poly" id="edge28_Node000021_Node000023" title=" " alt="" coords="338,405,431,409,427,412,340,410"/>
+<area shape="poly" id="edge29_Node000021_Node000024" title=" " alt="" coords="333,418,438,445,434,448,335,423"/>
+<area shape="rect" id="Node000025" href="$group__state__rate.html#ga52294469408c263566a43c4c903cb3ca" title=" " alt="" coords="646,451,811,478"/>
+<area shape="poly" id="edge30_Node000024_Node000025" title=" " alt="" coords="587,462,633,463,629,466,589,467"/>
+<area shape="poly" id="edge32_Node000026_Node000026" title=" " alt="" coords="242,896,236,887,241,877,255,871,277,869,302,872,316,880,311,881,300,877,277,875,256,877,244,881,241,887,247,895"/>
+<area shape="poly" id="edge35_Node000028_Node000017" title=" " alt="" coords="351,514,432,515,428,518,354,519"/>
+<area shape="poly" id="edge37_Node000029_Node000029" title=" " alt="" coords="238,1040,237,1031,243,1022,257,1016,277,1014,299,1017,314,1025,309,1026,298,1022,277,1019,258,1021,246,1026,242,1032,243,1041"/>
+<area shape="rect" id="Node000031" href="$group__state__wind__airspeed.html#gab0cc6ebb3671ec1b34ac2c33f11c6b26" title="Get airspeed (float)." alt="" coords="434,1119,581,1146"/>
+<area shape="poly" id="edge39_Node000030_Node000031" title=" " alt="" coords="345,1130,421,1132,416,1133,346,1135"/>
+<area shape="rect" id="Node000032" href="$group__state__wind__airspeed.html#gac2516cd42b66afab524662b27fd96cd5" title=" " alt="" coords="653,1119,804,1146"/>
+<area shape="poly" id="edge40_Node000031_Node000032" title=" " alt="" coords="581,1130,640,1132,635,1133,582,1135"/>
+<area shape="rect" id="Node000036" href="$wls__alloc_8c.html#a04ca5b76a35ac3604e2bb5d8cc22cd61" title="Wrapper for qr solve." alt="" coords="440,1256,576,1284"/>
+<area shape="poly" id="edge48_Node000035_Node000036" title=" " alt="" coords="318,1289,427,1279,421,1280,319,1294"/>
+<area shape="rect" id="Node000054" href="$wls__alloc_8c.html#a9d2a64f5d9073f47add0287b3cd1eaa8" title="Weights of the normalized cost function." alt="" coords="417,1308,598,1336"/>
+<area shape="poly" id="edge66_Node000035_Node000054" title=" " alt="" coords="318,1298,404,1310,399,1311,318,1304"/>
+<area shape="rect" id="Node000037" href="$qr__solve_8c.html#a90d5a7f0475008f757334c945452b340" title=" " alt="" coords="690,1256,767,1284"/>
+<area shape="poly" id="edge49_Node000036_Node000037" title=" " alt="" coords="576,1267,678,1270,672,1270,576,1272"/>
+<area shape="rect" id="Node000038" href="$qr__solve_8c.html#aefe21c521674eb7a8c9f9ea74864f29e" title=" " alt="" coords="912,1281,966,1309"/>
+<area shape="poly" id="edge50_Node000037_Node000038" title=" " alt="" coords="767,1272,900,1290,894,1290,767,1277"/>
+<area shape="rect" id="Node000051" href="$r8lib__min_8c.html#a71a8eac997a4bce58ae173efae3f9be2" title=" " alt="" coords="895,1333,983,1361"/>
+<area shape="poly" id="edge63_Node000037_Node000051" title=" " alt="" coords="766,1282,860,1318,883,1328,877,1328,858,1323,765,1287"/>
+<area shape="rect" id="Node000052" href="$r8lib__min_8c.html#a832fba4cb87ce9b821e4268f1df0d2af" title=" " alt="" coords="887,1177,991,1205"/>
+<area shape="poly" id="edge64_Node000037_Node000052" title=" " alt="" coords="763,1253,858,1215,877,1211,882,1210,860,1220,765,1258"/>
+<area shape="rect" id="Node000053" href="$r8lib__min_8c.html#ab2e0afedd86fd28ec510f3a23eb8cdf6" title=" " alt="" coords="873,1229,1005,1257"/>
+<area shape="poly" id="edge65_Node000037_Node000053" title=" " alt="" coords="767,1262,860,1253,855,1254,767,1268"/>
+<area shape="rect" id="Node000039" href="$qr__solve_8c.html#a6ecb9a7b36dcdb21869bd05c7e7cf149" title=" " alt="" coords="1067,1308,1133,1336"/>
+<area shape="poly" id="edge51_Node000038_Node000039" title=" " alt="" coords="966,1297,1054,1314,1049,1314,966,1302"/>
+<area shape="rect" id="Node000049" href="$qr__solve_8c.html#a26a23027f69ea2fa426952985c7734c1" title=" " alt="" coords="1070,1256,1130,1284"/>
+<area shape="poly" id="edge58_Node000038_Node000049" title=" " alt="" coords="966,1288,1052,1277,1057,1277,966,1294"/>
+<area shape="rect" id="Node000040" href="$qr__solve_8c.html#afaa40152476be17052f2c425914e744e" title=" " alt="" coords="1181,1308,1239,1336"/>
+<area shape="poly" id="edge52_Node000039_Node000040" title=" " alt="" coords="1134,1319,1168,1322,1163,1322,1134,1324"/>
+<area shape="rect" id="Node000046" href="$r8lib__min_8c.html#ae73c30e1658d722ce9ff2e671db331ca" title=" " alt="" coords="1287,1360,1352,1388"/>
+<area shape="poly" id="edge57_Node000039_Node000046" title=" " alt="" coords="1134,1330,1182,1345,1274,1366,1269,1366,1181,1350,1134,1336"/>
+<area shape="rect" id="Node000041" href="$qr__solve_8c.html#aa1ea50a6db5ef08ed0c3617d761efe97" title=" " alt="" coords="1289,1204,1350,1232"/>
+<area shape="poly" id="edge53_Node000040_Node000041" title=" " alt="" coords="1225,1305,1237,1293,1285,1243,1287,1243,1292,1241,1289,1246,1241,1297,1227,1310"/>
+<area shape="rect" id="Node000042" href="$qr__solve_8c.html#a32d5754b3d1e62e762af43ee5f2e2135" title=" " alt="" coords="1294,1256,1344,1284"/>
+<area shape="poly" id="edge54_Node000040_Node000042" title=" " alt="" coords="1238,1306,1277,1289,1283,1288,1240,1311"/>
+<area shape="rect" id="Node000043" href="$qr__solve_8c.html#adb1d7ac5915e3af7d8034232eb1b587d" title=" " alt="" coords="1288,1308,1351,1336"/>
+<area shape="poly" id="edge55_Node000040_Node000043" title=" " alt="" coords="1239,1319,1275,1322,1270,1322,1239,1324"/>
+<area shape="poly" id="edge56_Node000040_Node000046" title=" " alt="" coords="1239,1333,1277,1353,1272,1352,1238,1338"/>
+<area shape="rect" id="Node000050" href="$qr__solve_8c.html#a52f94d5d8c6c1df1cc33b4f08e7f8902" title=" " alt="" coords="1183,1256,1237,1284"/>
+<area shape="poly" id="edge59_Node000049_Node000050" title=" " alt="" coords="1131,1267,1170,1270,1165,1270,1131,1272"/>
+<area shape="poly" id="edge60_Node000050_Node000041" title=" " alt="" coords="1236,1255,1272,1240,1277,1238,1238,1260"/>
+<area shape="poly" id="edge61_Node000050_Node000042" title=" " alt="" coords="1237,1267,1281,1270,1276,1270,1237,1272"/>
+<area shape="poly" id="edge62_Node000050_Node000046" title=" " alt="" coords="1227,1281,1241,1295,1289,1345,1292,1350,1287,1349,1285,1349,1237,1298,1225,1286"/>
 </map>

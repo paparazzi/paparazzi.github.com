@@ -95,10 +95,27 @@ $(function(){initNavTree('module__eff_scheduling_falcon.html','',''); });
 <div class="contents">
 <div class="textblock"><p><b>Interpolation of control effectivenss matrix of the Falcon hybride plane</b></p>
 <p>The configuation of Falcon is a tailsitter with 4 propellers mounted as a regular quadcopter and a wing in the middle with 2 ailevons. The ailevons are only used for roll and pitch with sufficient forward speed. This module is in charge of disabling them at low speed / high angle of attack when they have no more efficiency.</p>
+<p>The effectiveness values are given per normalized command (per MAX_PPRZ), like G1 and G2 of stabilization_indi.</p>
 <h1 class="doxsection"><a class="anchor" id="module_load_example__eff_scheduling_falcon"></a>
 Example for airframe file</h1>
-<p>Add to your firmware section: </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;eff_scheduling_falcon&quot;</span>/&gt;</div>
-</div><!-- fragment --> <h1 class="doxsection"><a class="anchor" id="functions__eff_scheduling_falcon"></a>
+<p>Add to your firmware section: This example contains all possible configuration options, not all of them are mandatory! </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;eff_scheduling_falcon&quot;</span>&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;EFF_PITCH_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;3.36&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;EFF_YAW_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;0.432&quot;</span> /&gt;</div>
+<div class="line">  &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;EFF_SCHEDULING_FALCON_LOW_AIRSPEED&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;8.0&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;m/s&quot;</span> /&gt;</div>
+<div class="line">&lt;/<span class="keywordtype">module</span>&gt;</div>
+</div><!-- fragment --> <h1 class="doxsection"><a class="anchor" id="configuration__eff_scheduling_falcon"></a>
+Module configuration options</h1>
+<h2 class="doxsection"><a class="anchor" id="define"></a>
+Define Options</h2>
+<ul>
+<li><b>name:</b> <code>EFF_PITCH_A</code> <b>value:</b> <em>3.36</em> <br  />
+ Description: pitch effectiveness of the elevons per normalized command, times airspeed^2</li>
+<li><b>name:</b> <code>EFF_YAW_A</code> <b>value:</b> <em>0.432</em> <br  />
+ Description: yaw effectiveness of the elevons per normalized command, times airspeed^2</li>
+<li><b>name:</b> <code>EFF_SCHEDULING_FALCON_LOW_AIRSPEED</code> <b>value:</b> <em>8.0</em> <br  />
+ Description: airspeed below which only the motors are used</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="functions__eff_scheduling_falcon"></a>
 Module functions</h1>
 <h2 class="doxsection"><a class="anchor" id="init_functions"></a>
 Init Functions</h2>
@@ -149,7 +166,12 @@ Raw eff_scheduling_falcon.xml file:</h2>
 <div class="line">      <span class="keyword">are</span> <span class="keyword">only</span> <span class="keyword">used</span> <span class="keyword">for</span> <span class="keyword">roll</span> <span class="keyword">and</span> <span class="keyword">pitch</span> <span class="keyword">with</span> <span class="keyword">sufficient</span> <span class="keyword">forward</span> <span class="keyword">speed.</span> <span class="keyword">This</span> <span class="keyword">module</span></div>
 <div class="line">      <span class="keyword">is</span> <span class="keyword">in</span> <span class="keyword">charge</span> <span class="keyword">of</span> <span class="keyword">disabling</span> <span class="keyword">them</span> <span class="keyword">at</span> <span class="keyword">low</span> <span class="keyword">speed</span> / <span class="keyword">high</span> <span class="keyword">angle</span> <span class="keyword">of</span> <span class="keyword">attack</span> <span class="keyword">when</span></div>
 <div class="line">      <span class="keyword">they</span> <span class="keyword">have</span> <span class="keyword">no</span> <span class="keyword">more</span> <span class="keyword">efficiency.</span></div>
+<div class="line"> </div>
+<div class="line">      <span class="keyword">The</span> <span class="keyword">effectiveness</span> <span class="keyword">values</span> <span class="keyword">are</span> <span class="keyword">given</span> <span class="keyword">per</span> <span class="keyword">normalized</span> <span class="keyword">command</span> (<span class="keyword">per</span> <span class="keyword">MAX_PPRZ</span>), <span class="keyword">like</span> <span class="keyword">G1</span> <span class="keyword">and</span> <span class="keyword">G2</span> <span class="keyword">of</span> <span class="keyword">stabilization_indi.</span></div>
 <div class="line">    &lt;/<span class="keywordtype">description</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;EFF_PITCH_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;3.36&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;pitch effectiveness of the elevons per normalized command, times airspeed^2&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;EFF_YAW_A&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;0.432&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;yaw effectiveness of the elevons per normalized command, times airspeed^2&quot;</span>/&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;EFF_SCHEDULING_FALCON_LOW_AIRSPEED&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;8.0&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;airspeed below which only the motors are used&quot;</span> <span class="keyword">unit</span>=<span class="stringliteral">&quot;m/s&quot;</span>/&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">doc</span>&gt;</div>
 <div class="line"> </div>
 <div class="line">  &lt;<span class="keywordtype">header</span>&gt;</div>

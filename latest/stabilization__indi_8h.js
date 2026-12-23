@@ -4,7 +4,6 @@ var stabilization__indi_8h =
       [ "att", "stabilization__indi__simple_8h.html#a996be9c371d3d00b4ba410c18a665a7a", null ],
       [ "rate", "stabilization__indi__simple_8h.html#a84840ad49206401fc1f5ee95ba064f21", null ]
     ] ],
-    [ "INDI_G_SCALING", "stabilization__indi_8h.html#aa33bbb5b41564ce1c95d73f2888a611d", null ],
     [ "stabilization_indi_attitude_controller", "stabilization__indi_8h.html#a2cdeaacefa2ac157b9aea2036ae0b6a0", null ],
     [ "stabilization_indi_attitude_run", "stabilization__indi_8h.html#aad408aa55ec7cd11f1354db45fa08c39", null ],
     [ "stabilization_indi_commit_actuator_cmd", "stabilization__indi_8h.html#af9d9cb83b13a85cc6f54ba359323d539", null ],

@@ -1,5 +1,8 @@
 var NAVTREEINDEX135 =
 {
+"module__ins_arduimu_basic.html#module_load_example__ins_arduimu_basic":[1,240,0],
+"module__ins_arduimu_basic.html#module_xml__ins_arduimu_basic":[1,240,2,0],
+"module__ins_ekf2.html":[1,241],
 "module__ins_ekf2.html#configuration__ins_ekf2":[1,241,1],
 "module__ins_ekf2.html#datalink_functions__ins_ekf2":[1,241,3],
 "module__ins_ekf2.html#functions__ins_ekf2":[1,241,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX135 =
 "module__mavlink.html":[1,113],
 "module__mavlink.html#configuration__mavlink":[1,113,1],
 "module__mavlink.html#functions__mavlink":[1,113,2],
-"module__mavlink.html#module_load_example__mavlink":[1,113,0],
-"module__mavlink.html#module_xml__mavlink":[1,113,2,0],
-"module__mavlink_decoder.html":[1,114],
-"module__mavlink_decoder.html#configuration__mavlink_decoder":[1,114,1]
+"module__mavlink.html#module_load_example__mavlink":[1,113,0]
 };

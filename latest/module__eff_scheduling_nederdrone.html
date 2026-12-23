@@ -96,6 +96,7 @@ $(function(){initNavTree('module__eff_scheduling_nederdrone.html','',''); });
 <div class="textblock"><p><b>Interpolation of control effectivenss matrix</b></p>
 <p>of the Nederdrone.</p>
 <p>If instead using online adaptation is an option, be sure to not use this module at the same time!</p>
+<p>The forward flight effectiveness STABILIZATION_INDI_G1_ROLL_FWD, G1_PITCH_FWD, G1_YAW_FWD and G1_THRUST_FWD is given per normalized command (per MAX_PPRZ), like G1 and G2 of stabilization_indi.</p>
 <h1 class="doxsection"><a class="anchor" id="module_load_example__eff_scheduling_nederdrone"></a>
 Example for airframe file</h1>
 <p>Add to your firmware section: </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;eff_scheduling_nederdrone&quot;</span>/&gt;</div>
@@ -140,7 +141,10 @@ Raw eff_scheduling_nederdrone.xml file:</h2>
 <div class="line"><span class="keyword">of</span> <span class="keyword">the</span> <span class="keyword">Nederdrone.</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">If</span> <span class="keyword">instead</span> <span class="keyword">using</span> <span class="keyword">online</span> <span class="keyword">adaptation</span> <span class="keyword">is</span> <span class="keyword">an</span> <span class="keyword">option</span>, <span class="keyword">be</span> <span class="keyword">sure</span> <span class="keyword">to</span></div>
-<div class="line"><span class="keyword">not</span> <span class="keyword">use</span> <span class="keyword">this</span> <span class="keyword">module</span> <span class="keyword">at</span> <span class="keyword">the</span> <span class="keyword">same</span> <span class="keyword">time</span>!&lt;/<span class="keywordtype">description</span>&gt;</div>
+<div class="line"><span class="keyword">not</span> <span class="keyword">use</span> <span class="keyword">this</span> <span class="keyword">module</span> <span class="keyword">at</span> <span class="keyword">the</span> <span class="keyword">same</span> <span class="keyword">time</span>!</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">The</span> <span class="keyword">forward</span> <span class="keyword">flight</span> <span class="keyword">effectiveness</span> <span class="keyword">STABILIZATION_INDI_G1_ROLL_FWD</span>, <span class="keyword">G1_PITCH_FWD</span>, <span class="keyword">G1_YAW_FWD</span> <span class="keyword">and</span> <span class="keyword">G1_THRUST_FWD</span></div>
+<div class="line"><span class="keyword">is</span> <span class="keyword">given</span> <span class="keyword">per</span> <span class="keyword">normalized</span> <span class="keyword">command</span> (<span class="keyword">per</span> <span class="keyword">MAX_PPRZ</span>), <span class="keyword">like</span> <span class="keyword">G1</span> <span class="keyword">and</span> <span class="keyword">G2</span> <span class="keyword">of</span> <span class="keyword">stabilization_indi.</span>&lt;/<span class="keywordtype">description</span>&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">doc</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">settings</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">dl_settings</span>&gt;</div>
