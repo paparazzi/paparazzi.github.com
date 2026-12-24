@@ -1,5 +1,10 @@
 var NAVTREEINDEX135 =
 {
+"module__ins_arduimu.html#module_load_example__ins_arduimu":[1,239,0],
+"module__ins_arduimu.html#module_xml__ins_arduimu":[1,239,1,0],
+"module__ins_arduimu_basic.html":[1,240],
+"module__ins_arduimu_basic.html#configuration__ins_arduimu_basic":[1,240,1],
+"module__ins_arduimu_basic.html#functions__ins_arduimu_basic":[1,240,2],
 "module__ins_arduimu_basic.html#module_load_example__ins_arduimu_basic":[1,240,0],
 "module__ins_arduimu_basic.html#module_xml__ins_arduimu_basic":[1,240,2,0],
 "module__ins_ekf2.html":[1,241],
@@ -244,10 +249,5 @@ var NAVTREEINDEX135 =
 "module__math.html#module_xml__math":[1,508,1,0],
 "module__mav_course_exercise.html":[1,509],
 "module__mav_course_exercise.html#dependencies__mav_course_exercise":[1,509,1],
-"module__mav_course_exercise.html#module_load_example__mav_course_exercise":[1,509,0],
-"module__mav_course_exercise.html#module_xml__mav_course_exercise":[1,509,1,0],
-"module__mavlink.html":[1,113],
-"module__mavlink.html#configuration__mavlink":[1,113,1],
-"module__mavlink.html#functions__mavlink":[1,113,2],
-"module__mavlink.html#module_load_example__mavlink":[1,113,0]
+"module__mav_course_exercise.html#module_load_example__mav_course_exercise":[1,509,0]
 };

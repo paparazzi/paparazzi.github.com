@@ -1,5 +1,8 @@
 var NAVTREEINDEX206 =
 {
+"stabilization__indi_8h.html#aa2dc2fdd06aac281feb4d10e1e8b3a22":[9,0,1,0,3,1,2,40,26],
+"stabilization__indi_8h.html#aa9b259b8bcede01f9497459615608d78":[9,0,1,0,3,1,2,40,28],
+"stabilization__indi_8h.html#aad408aa55ec7cd11f1354db45fa08c39":[9,0,1,0,3,1,2,40,2],
 "stabilization__indi_8h.html#aadec734a354c9ca37ceea556f59bcf8c":[9,0,1,0,3,1,2,40,19],
 "stabilization__indi_8h.html#abf1ef333c752f3f24a26a3efaede5fea":[9,0,1,0,3,1,2,40,25],
 "stabilization__indi_8h.html#acd2839c8dc42d3437a8e14e086cf636b":[9,0,1,0,3,1,2,40,13],
@@ -246,8 +249,5 @@ var NAVTREEINDEX206 =
 "structDSHOTDriver.html#aae0d2fcfcd2b66f865ae6c955ac6d60a":[8,0,483,0],
 "structDSHOTDriver.html#abef409e13aba1ac9ca83dc141cca09bb":[8,0,483,11],
 "structDSHOTDriver.html#ac1147bd28c2d0290b8528a55b7a4bacb":[8,0,483,6],
-"structDSHOTDriver.html#adc0661fe630b9a902d9228864c4cf77b":[8,0,483,2],
-"structHorizontalGuidanceSetpoint.html":[8,0,645],
-"structHorizontalGuidanceSetpoint.html#a091b8fd9df2417578584b1a2d80d4dc1":[8,0,645,6],
-"structHorizontalGuidanceSetpoint.html#a47d7eee694eeefe375dcf58a632f5c37":[8,0,645,4]
+"structDSHOTDriver.html#adc0661fe630b9a902d9228864c4cf77b":[8,0,483,2]
 };

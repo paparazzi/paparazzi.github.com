@@ -270,6 +270,18 @@ flow_stamp</td>
 <td class="fielddoc">
 Optic flow last abi message timestamp. </td></tr>
 <tr><td class="fieldtype">
+<a id="ac8ef87229bc88ba1f6a3abec810bdf30" name="ac8ef87229bc88ba1f6a3abec810bdf30"></a>bool</td>
+<td class="fieldname">
+gnss_alt_aligned</td>
+<td class="fielddoc">
+The altitude was aligned to the converged GNSS height (see INS_EKF2_GNSS_ALT_ALIGN). </td></tr>
+<tr><td class="fieldtype">
+<a id="ad1c8213891a54c127411c6d901794501" name="ad1c8213891a54c127411c6d901794501"></a><a class="el" href="vl53l1__types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>
+<td class="fieldname">
+gnss_alt_reset_count</td>
+<td class="fielddoc">
+EKF height reset count at that alignment, a later height reset undoes it. </td></tr>
+<tr><td class="fieldtype">
 <a id="a521c744d058079f2fa8fe32b7b57dfd5" name="a521c744d058079f2fa8fe32b7b57dfd5"></a>float</td>
 <td class="fieldname">
 gnss_vacc</td>
@@ -369,9 +381,9 @@ Latest temperature measurement in degrees celcius. </td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01140">1140</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01160">1160</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01828">accel_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00376">accel_int_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01795">agl_cb()</a>, <a class="el" href="optical__flow__landing_8c_source.html#l00293">agl_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01415">airspeed_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00381">airspeed_ev</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00062">LlaCoor_i::alt</a>, <a class="el" href="ins__alt__float_8c_source.html#l00358">baro_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00067">baro_ev</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00401">ekf</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00404">ekf2</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00579">ekf2_log_origin_set</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00413">ekf2_time_us()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00402">ekf_params</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00161">FLOAT_VECT3_ZERO</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00403">gnss_checks</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00236">gps_cb()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00129">gps_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01813">gyro_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00375">gyro_int_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00317">INS_EKF2_ACCEL_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00305">INS_EKF2_AGL_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00287">INS_EKF2_AIRSPEED_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00293">INS_EKF2_BARO_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00105">INS_EKF2_GNSS_CHECK</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00166">INS_EKF2_GNSS_REQ_EPH</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00169">INS_EKF2_GNSS_REQ_SACC</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00261">INS_EKF2_GPS_DELAY</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00329">INS_EKF2_GPS_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00311">INS_EKF2_GYRO_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00323">INS_EKF2_MAG_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00341">INS_EKF2_OF_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00279">INS_EKF2_OF_MAX_RATE</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00335">INS_EKF2_RELPOS_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00273">INS_EKF2_RNG_MAX_DIST</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00267">INS_EKF2_RNG_MIN_DIST</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00299">INS_EKF2_TEMPERATURE_ID</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00060">LlaCoor_i::lat</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00061">LlaCoor_i::lon</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00186">mag_cb()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00126">mag_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01987">optical_flow_cb()</a>, <a class="el" href="optical__flow__hover_8c_source.html#l00204">optical_flow_ev</a>, <a class="el" href="pprz__isa_8h_source.html#l00064">PPRZ_ISA_AIR_DENSITY</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01952">relpos_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00379">relpos_ev</a>, <a class="el" href="ins__alt__float_8c_source.html#l00151">reset_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00087">reset_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00405">sample_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00757">send_ahrs_bias()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00767">send_ahrs_quat()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00792">send_external_pose_down()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00090">send_filter_status()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00588">send_ins()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00649">send_ins_ekf2()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00687">send_ins_ekf2_ext()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00633">send_ins_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00614">send_ins_z()</a>, <a class="el" href="state_8h_source.html#l00530">stateSetLocalOrigin_i()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01789">temperature_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00373">temperature_ev</a>, and <a class="el" href="nav_2waypoints_8c_source.html#l00376">waypoints_localize_all()</a>.</p>
+<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01893">accel_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00377">accel_int_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01860">agl_cb()</a>, <a class="el" href="optical__flow__landing_8c_source.html#l00293">agl_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01476">airspeed_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00382">airspeed_ev</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00062">LlaCoor_i::alt</a>, <a class="el" href="ins__alt__float_8c_source.html#l00358">baro_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00067">baro_ev</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00402">ekf</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00405">ekf2</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00580">ekf2_log_origin_set</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00414">ekf2_time_us()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00403">ekf_params</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00161">FLOAT_VECT3_ZERO</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00404">gnss_checks</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00236">gps_cb()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00129">gps_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01878">gyro_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00376">gyro_int_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00318">INS_EKF2_ACCEL_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00306">INS_EKF2_AGL_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00288">INS_EKF2_AIRSPEED_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00294">INS_EKF2_BARO_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00105">INS_EKF2_GNSS_CHECK</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00166">INS_EKF2_GNSS_REQ_EPH</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00169">INS_EKF2_GNSS_REQ_SACC</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00262">INS_EKF2_GPS_DELAY</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00330">INS_EKF2_GPS_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00312">INS_EKF2_GYRO_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00324">INS_EKF2_MAG_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00342">INS_EKF2_OF_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00280">INS_EKF2_OF_MAX_RATE</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00336">INS_EKF2_RELPOS_ID</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00274">INS_EKF2_RNG_MAX_DIST</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00268">INS_EKF2_RNG_MIN_DIST</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00300">INS_EKF2_TEMPERATURE_ID</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00060">LlaCoor_i::lat</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00061">LlaCoor_i::lon</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00186">mag_cb()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00126">mag_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l02052">optical_flow_cb()</a>, <a class="el" href="optical__flow__hover_8c_source.html#l00204">optical_flow_ev</a>, <a class="el" href="pprz__isa_8h_source.html#l00064">PPRZ_ISA_AIR_DENSITY</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l02017">relpos_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00380">relpos_ev</a>, <a class="el" href="ins__alt__float_8c_source.html#l00151">reset_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00087">reset_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00406">sample_ev</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00758">send_ahrs_bias()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00768">send_ahrs_quat()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00793">send_external_pose_down()</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00090">send_filter_status()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00589">send_ins()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00650">send_ins_ekf2()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00688">send_ins_ekf2_ext()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00634">send_ins_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00615">send_ins_z()</a>, <a class="el" href="state_8h_source.html#l00530">stateSetLocalOrigin_i()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01854">temperature_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00374">temperature_ev</a>, and <a class="el" href="nav_2waypoints_8c_source.html#l00376">waypoints_localize_all()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -521,9 +533,9 @@ Latest temperature measurement in degrees celcius. </td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01632">1632</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01697">1697</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ins__ekf2_8cpp_source.html#l00401">ekf</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00447">EKF2_IN_EV</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00582">ekf2_input_enabled()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00577">ekf2_log</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00413">ekf2_time_us()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00328">float_quat_comp()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00064">FloatQuat::qi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00065">FloatQuat::qx</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00066">FloatQuat::qy</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00067">FloatQuat::qz</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l00405">sample_ev</a>.</p>
+<p class="reference">References <a class="el" href="ins__ekf2_8cpp_source.html#l00402">ekf</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00448">EKF2_IN_EV</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00583">ekf2_input_enabled()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00578">ekf2_log</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00414">ekf2_time_us()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00328">float_quat_comp()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00064">FloatQuat::qi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00065">FloatQuat::qx</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00066">FloatQuat::qy</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00067">FloatQuat::qz</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l00406">sample_ev</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -568,7 +580,7 @@ Latest temperature measurement in degrees celcius. </td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01682">1682</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01747">1747</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
 
 </div>
 </div>
@@ -595,102 +607,105 @@ Latest temperature measurement in degrees celcius. </td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01516">1516</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l01581">1581</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__geodetic__int_8h_source.html#l00062">LlaCoor_i::alt</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00401">ekf</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00404">ekf2</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00446">EKF2_IN_UPDATE</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00582">ekf2_input_enabled()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00577">ekf2_log</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00580">ekf2_log_check_start</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00579">ekf2_log_origin_set</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00581">ekf2_log_output</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00413">ekf2_time_us()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01426">ins_ekf2_airspeed_update()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01023">ins_ekf2_check_events</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01453">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01136">ins_ekf2_preflight_filter</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01370">ins_ekf2_update_system_flags()</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00060">LlaCoor_i::lat</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00061">LlaCoor_i::lon</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="nps__autopilot__fixedwing_8c_source.html#l00054">nps_bypass_ins</a>, <a class="el" href="nps__autopilot__fixedwing_8c_source.html#l00250">sim_overwrite_ins()</a>, <a class="el" href="state_8h_source.html#l01166">stateSetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l00530">stateSetLocalOrigin_i()</a>, <a class="el" href="state_8h_source.html#l00729">stateSetPositionNed_f()</a>, <a class="el" href="state_8h_source.html#l00958">stateSetSpeedNed_f()</a>, <a class="el" href="nav_2waypoints_8c_source.html#l00376">waypoints_localize_all()</a>, <a class="el" href="pprz__geodetic__wgs84_8h_source.html#l00106">wgs84_ellipsoid_to_geoid_i()</a>, <a class="el" href="abi__sender__ids_8h_source.html#l00144">WIND_EKF2_ID</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
+<p class="reference">References <a class="el" href="pprz__geodetic__int_8h_source.html#l00062">LlaCoor_i::alt</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00402">ekf</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00405">ekf2</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00447">EKF2_IN_UPDATE</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00583">ekf2_input_enabled()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00578">ekf2_log</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00581">ekf2_log_check_start</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00580">ekf2_log_origin_set</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00582">ekf2_log_output</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00414">ekf2_time_us()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01487">ins_ekf2_airspeed_update()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01024">ins_ekf2_check_events</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01518">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01156">ins_ekf2_preflight_filter</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01431">ins_ekf2_update_system_flags()</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00060">LlaCoor_i::lat</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00061">LlaCoor_i::lon</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="nps__autopilot__fixedwing_8c_source.html#l00054">nps_bypass_ins</a>, <a class="el" href="nps__autopilot__fixedwing_8c_source.html#l00250">sim_overwrite_ins()</a>, <a class="el" href="state_8h_source.html#l01166">stateSetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l00530">stateSetLocalOrigin_i()</a>, <a class="el" href="state_8h_source.html#l00729">stateSetPositionNed_f()</a>, <a class="el" href="state_8h_source.html#l00958">stateSetSpeedNed_f()</a>, <a class="el" href="nav_2waypoints_8c_source.html#l00376">waypoints_localize_all()</a>, <a class="el" href="pprz__geodetic__wgs84_8h_source.html#l00106">wgs84_ellipsoid_to_geoid_i()</a>, <a class="el" href="abi__sender__ids_8h_source.html#l00144">WIND_EKF2_ID</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-5-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="ins__ekf2_8h_a21a6903ad1b06c310ac73f7598d4306b_cgraph.png" border="0" usemap="#ains__ekf2_8h_a21a6903ad1b06c310ac73f7598d4306b_cgraph" loading="lazy" alt=""/></div>
 <map name="ains__ekf2_8h_a21a6903ad1b06c310ac73f7598d4306b_cgraph" id="ains__ekf2_8h_a21a6903ad1b06c310ac73f7598d4306b_cgraph">
-<area shape="rect" title=" " alt="" coords="5,412,134,440"/>
-<area shape="rect" href="ins__ekf2_8cpp.html#a834c5fe05c5d92c5f0e9a5fdbd31b302" title=" " alt="" coords="438,75,587,103"/>
-<area shape="poly" title=" " alt="" coords="68,412,72,355,87,273,101,228,121,185,147,146,180,114,208,96,238,82,303,68,368,65,430,71,425,74,368,70,304,73,240,88,210,100,183,118,151,150,125,188,106,230,92,274,77,356,74,412"/>
-<area shape="rect" href="ins__ekf2_8cpp.html#a939a236a11616cd8fd62037868e34688" title="Convert a 32 bit timestamp (us) of an ABI message to the 64 bit time of the EKF, so the EKF time keep..." alt="" coords="458,127,567,155"/>
-<area shape="poly" title=" " alt="" coords="73,411,86,377,109,332,140,284,180,243,227,218,295,194,445,155,441,158,297,199,229,223,183,247,144,287,113,334,91,379,78,413"/>
-<area shape="rect" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="664,127,810,155"/>
-<area shape="poly" title=" " alt="" coords="67,412,68,348,72,303,81,253,94,203,114,153,143,108,180,71,234,35,284,14,333,4,381,4,431,12,484,26,605,61,634,71,662,85,709,117,704,118,659,90,632,76,604,66,482,31,430,17,381,10,333,9,286,19,237,40,183,75,147,112,119,156,99,204,86,255,78,304,74,348,73,412"/>
-<area shape="rect" href="ins__ekf2_8cpp.html#a2b3b42f0b4951e04557d5ceb26432c6b" title="Give the last airspeed to the EKF, in the thread of the EKF." alt="" coords="182,127,373,155"/>
-<area shape="poly" title=" " alt="" coords="71,412,82,368,102,307,134,240,155,209,180,180,213,159,210,164,183,184,160,212,139,243,107,309,87,369,76,413"/>
-<area shape="rect" href="ins__ekf2_8cpp.html#aa61e80279502585fa9233aa7a5ab010c" title="Align the altitude to the GNSS height (see INS_EKF2_GNSS_ALT_ALIGN), logged for the replay." alt="" coords="189,387,366,415"/>
-<area shape="poly" title=" " alt="" coords="133,416,176,412,172,415,136,421"/>
-<area shape="rect" href="group__math__geodetic__int.html#gaf0b761a4e44c92481ac96b623c34ef70" title=" " alt="" coords="444,384,582,412"/>
-<area shape="poly" title=" " alt="" coords="92,410,133,389,181,373,248,364,315,364,379,370,438,380,433,382,379,375,315,369,248,370,182,378,135,394,96,414"/>
-<area shape="rect" href="group__state__position.html#ga42ec780d70c42ac75c6e214533b3204c" title="Set the local (flat earth) coordinate frame origin (int)." alt="" coords="433,488,592,516"/>
-<area shape="poly" title=" " alt="" coords="133,436,182,445,420,486,416,489,181,450,135,441"/>
-<area shape="rect" href="nav_2waypoints_8c.html#a2c2d759f6328c40f66c4cc162da266bb" title="update local ENU coordinates of global waypoints" alt="" coords="428,436,597,464"/>
-<area shape="poly" title=" " alt="" coords="133,427,415,443,411,447,135,432"/>
-<area shape="rect" href="ins__ekf2_8cpp.html#a81436d3dc905122ed5230dd7ae66a043" title="Give the arming, in&#45;air and at rest state to the EKF when it changes, and every second (the EKF ignor..." alt="" coords="186,257,369,302"/>
-<area shape="poly" title=" " alt="" coords="83,411,126,372,180,329,219,308,215,312,183,334,129,376,88,414"/>
-<area shape="rect" href="nps__autopilot__rover_8c.html#a636593c9bb6482b2a36d64bef4975310" title=" " alt="" coords="207,596,348,624"/>
-<area shape="poly" title=" " alt="" coords="78,438,119,502,149,538,183,571,213,589,208,591,180,575,145,542,115,505,78,443"/>
-<area shape="rect" href="group__state__acceleration.html#gaa16383e46412fa8762e7434676390c99" title="Set acceleration in NED coordinates (float)." alt="" coords="438,540,587,568"/>
-<area shape="poly" title=" " alt="" coords="93,438,135,461,183,482,244,502,308,518,426,541,421,544,307,523,243,507,181,487,132,466,94,443"/>
-<area shape="rect" href="group__state__position.html#ga1ef838820e72ae2d57728b566d420902" title="Set position from local NED coordinates (float)." alt="" coords="430,696,595,724"/>
-<area shape="poly" title=" " alt="" coords="74,438,88,479,108,532,140,587,160,612,183,633,237,665,297,687,358,700,417,709,412,710,357,705,296,692,235,670,180,638,156,616,135,590,104,534,83,481,74,443"/>
-<area shape="rect" href="group__state__velocity.html#ga2aac03ae55ae746fbdbb4e4ad1f106a7" title="Set ground speed in local NED coordinates (float)." alt="" coords="436,748,589,776"/>
-<area shape="poly" title=" " alt="" coords="72,438,81,491,97,565,111,604,130,642,154,677,183,707,209,725,238,739,300,758,362,767,423,770,418,771,362,772,298,763,236,744,207,729,180,711,150,681,125,645,107,606,92,566,75,492,71,443"/>
-<area shape="rect" href="group__math__geodetic__wgs84.html#ga8a5f4f94c58a37c5d62b6d80ed0653c6" title="Get WGS84 ellipsoid/geoid separation." alt="" coords="205,796,350,841"/>
-<area shape="poly" title=" " alt="" coords="73,438,84,494,104,574,136,664,158,708,184,749,202,768,223,787,218,787,198,772,180,752,153,711,131,666,98,576,79,495,72,443"/>
-<area shape="poly" title=" " alt="" coords="567,138,651,140,647,142,569,143"/>
-<area shape="poly" title=" " alt="" coords="342,124,434,105,430,108,345,129"/>
-<area shape="poly" title=" " alt="" coords="372,139,445,139,440,142,375,143"/>
-<area shape="poly" title=" " alt="" coords="365,397,430,398,426,400,367,402"/>
-<area shape="poly" title=" " alt="" coords="302,413,357,443,422,473,444,483,439,484,420,478,355,447,303,418"/>
-<area shape="poly" title=" " alt="" coords="346,413,431,432,426,434,347,418"/>
-<area shape="rect" href="group__math__geodetic__int.html#ga386f7bf340618bf1454ca2a3b5086100" title="Convert a LLA to ECEF." alt="" coords="1095,503,1198,531"/>
-<area shape="poly" title=" " alt="" coords="563,382,603,369,627,360,652,353,737,344,822,353,881,364,927,377,971,395,1024,423,1077,456,1121,493,1116,493,1074,461,1022,427,968,400,925,382,880,369,821,358,737,349,653,358,629,365,605,374,565,386"/>
-<area shape="rect" href="group__math__geodetic__int.html#ga6b7ff6661d7385053cc297340d6a5cc9" title=" " alt="" coords="652,368,822,413"/>
-<area shape="poly" title=" " alt="" coords="582,393,639,393,634,395,583,398"/>
-<area shape="rect" href="group__math__geodetic__double.html#gae6608c48696daebf3382f08e655028d9" title=" " alt="" coords="1270,503,1378,531"/>
-<area shape="poly" title=" " alt="" coords="1199,514,1258,517,1252,517,1199,520"/>
-<area shape="rect" href="pprz__geodetic__float_8c.html#a65bc5ba8b61d014ca659035759cc001c" title=" " alt="" coords="1272,606,1376,633"/>
-<area shape="poly" title=" " alt="" coords="1173,529,1288,598,1282,597,1172,534"/>
-<area shape="rect" href="nav_2waypoints_8c.html#a4f584367219ec09db0e1df24c85e7a1b" title=" " alt="" coords="664,488,810,516"/>
-<area shape="poly" title=" " alt="" coords="575,462,662,484,657,485,576,467"/>
-<area shape="rect" href="nav_2waypoints_8c.html#af184581f432d472b608685122f2d944d" title="update local ENU coordinates from its LLA coordinates" alt="" coords="668,436,806,464"/>
-<area shape="poly" title=" " alt="" coords="596,448,655,449,650,451,598,453"/>
-<area shape="rect" href="group__math__geodetic__int.html#gab462d1e8278e0dd9cbc9ff463cde8f5e" title="Convert a point from LLA to local ENU." alt="" coords="877,490,1016,517"/>
-<area shape="poly" title=" " alt="" coords="794,462,877,485,872,486,794,467"/>
-<area shape="rect" href="group__state__position.html#gae010636a0c8b446e239ca8c2d3318d0e" title="Get the coordinate NED frame origin (int)." alt="" coords="870,436,1023,464"/>
-<area shape="poly" title=" " alt="" coords="806,448,857,450,852,451,807,453"/>
-<area shape="poly" title=" " alt="" coords="1016,506,1082,512,1077,513,1017,511"/>
-<area shape="rect" href="group__math__geodetic__int.html#ga85bcbfc73a43b120465422ec55647573" title="Convert a point from ECEF to local ENU." alt="" coords="1071,579,1222,607"/>
-<area shape="poly" title=" " alt="" coords="980,515,1102,572,1097,572,979,521"/>
-<area shape="poly" title=" " alt="" coords="317,255,371,218,394,193,419,171,447,159,443,163,423,175,398,197,375,222,320,259"/>
-<area shape="poly" title=" " alt="" coords="323,255,420,214,539,180,651,156,647,159,540,185,422,219,326,259"/>
-<area shape="rect" href="autopilot_8c.html#a6b52f0f9cd2cbf420a77029513ea6f35" title="get motors status" alt="" coords="421,228,604,256"/>
-<area shape="poly" title=" " alt="" coords="368,263,409,258,404,261,371,267"/>
-<area shape="rect" href="autopilot_8c.html#aa0968d46fbee148348a7e062afac69a6" title="get in_flight flag" alt="" coords="444,280,582,308"/>
-<area shape="poly" title=" " alt="" coords="369,283,431,288,426,290,371,288"/>
-<area shape="rect" href="group__state__flight.html#gadafdc4758028dcb284f0e90f210db7a0" title="Flying as a fixed wing (always for the fixedwing firmware, in forward flight for hybrids)." alt="" coords="428,332,597,360"/>
-<area shape="poly" title=" " alt="" coords="358,300,449,327,444,329,359,305"/>
-<area shape="rect" href="group__state__position.html#gaf61c3a86bc000852a2d27d5727ceaa91" title=" " alt="" coords="428,592,597,620"/>
-<area shape="poly" title=" " alt="" coords="347,606,415,607,410,609,348,612"/>
-<area shape="poly" title=" " alt="" coords="338,593,439,571,434,574,340,598"/>
-<area shape="rect" href="group__state__position.html#ga0d387adbc141f1918d6adfefed7717ae" title="Set position from LLA coordinates (float)." alt="" coords="434,644,592,672"/>
-<area shape="poly" title=" " alt="" coords="348,622,429,640,424,641,348,627"/>
-<area shape="poly" title=" " alt="" coords="320,622,374,647,398,665,422,681,440,691,435,691,420,686,395,669,372,651,320,627"/>
-<area shape="poly" title=" " alt="" coords="292,622,346,676,382,707,422,733,438,743,432,742,420,738,379,711,342,680,290,627"/>
-<area shape="poly" title=" " alt="" coords="578,618,606,631,621,644,630,657,639,669,654,679,695,693,737,704,825,716,914,716,1001,707,1083,692,1158,674,1270,640,1276,639,1159,679,1084,697,1002,712,914,721,825,721,736,709,693,698,651,683,635,673,625,660,617,647,603,635,578,623"/>
-<area shape="rect" href="pprz__geodetic__float_8c.html#a2a82ebdce90a3e41d54f72c5e787fcd0" title=" " alt="" coords="661,642,813,669"/>
-<area shape="poly" title=" " alt="" coords="579,618,659,638,654,638,579,623"/>
-<area shape="rect" href="group__math__geodetic__int.html#ga710a45725431766f0a003ba93cb58a11" title="Convert a ECEF position to local ENU." alt="" coords="876,591,1017,619"/>
-<area shape="poly" title=" " alt="" coords="597,603,862,604,857,606,598,609"/>
-<area shape="rect" href="group__math__geodetic__int.html#gae42bb4930966f1c362524f95bb5d7d6e" title="Convert a point from LLA to local ENU." alt="" coords="672,540,802,568"/>
-<area shape="poly" title=" " alt="" coords="575,589,662,571,657,573,577,594"/>
-<area shape="rect" href="pprz__geodetic__float_8c.html#af99d4775df518f30b741b49c26eceedd" title=" " alt="" coords="686,743,788,771"/>
-<area shape="poly" title=" " alt="" coords="584,618,606,631,624,654,631,678,638,701,654,723,674,739,669,737,650,727,633,703,626,679,620,657,603,635,584,623"/>
-<area shape="poly" title=" " alt="" coords="1017,598,1058,598,1053,599,1018,603"/>
-<area shape="poly" title=" " alt="" coords="802,546,1023,526,1082,523,1077,524,1023,532,803,551"/>
-<area shape="poly" title=" " alt="" coords="797,566,874,587,869,587,797,571"/>
-<area shape="rect" href="pprz__geodetic__float_8c.html#a25c5bd31de0ea0d0caf14a0d217ad3ea" title=" " alt="" coords="871,743,1022,771"/>
-<area shape="poly" title=" " alt="" coords="788,754,858,757,852,757,788,760"/>
-<area shape="rect" href="pprz__geodetic__float_8c.html#a21ea1b369f7d4abd984fb89c488dde24" title=" " alt="" coords="877,795,1016,839"/>
-<area shape="poly" title=" " alt="" coords="788,769,864,793,859,793,788,774"/>
-<area shape="rect" href="group__math__geodetic__wgs84.html#ga3fe2236ca80680d343275211762e401e" title="Get WGS84 ellipsoid/geoid separation." alt="" coords="440,800,585,845"/>
-<area shape="poly" title=" " alt="" coords="350,817,427,821,422,821,350,822"/>
+<area shape="rect" title=" " alt="" coords="5,460,134,488"/>
+<area shape="rect" href="ins__ekf2_8cpp.html#a834c5fe05c5d92c5f0e9a5fdbd31b302" title=" " alt="" coords="438,76,587,104"/>
+<area shape="poly" title=" " alt="" coords="68,460,69,395,81,301,95,249,115,199,143,153,180,115,208,96,239,82,271,73,305,68,371,65,433,72,429,75,371,71,305,73,272,78,241,87,211,101,183,119,147,156,119,201,100,251,86,302,74,396,73,460"/>
+<area shape="rect" href="ins__ekf2_8cpp.html#a939a236a11616cd8fd62037868e34688" title="Convert a 32 bit timestamp (us) of an ABI message to the 64 bit time of the EKF, so the EKF time keep..." alt="" coords="458,128,567,156"/>
+<area shape="poly" title=" " alt="" coords="71,459,83,418,103,361,135,301,156,273,180,248,226,222,295,196,445,156,441,160,296,201,228,226,183,252,160,276,140,304,108,363,88,419,77,460"/>
+<area shape="rect" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="664,128,810,156"/>
+<area shape="poly" title=" " alt="" coords="70,459,82,378,104,260,119,200,137,145,157,101,180,72,233,36,284,14,332,4,380,4,430,13,483,26,605,62,634,72,662,86,709,118,704,119,659,91,632,77,604,67,482,31,429,18,380,10,333,9,285,19,236,40,183,76,161,104,142,147,124,202,109,262,87,379,75,460"/>
+<area shape="rect" href="ins__ekf2_8cpp.html#a2b3b42f0b4951e04557d5ceb26432c6b" title="Give the last airspeed to the EKF, in the thread of the EKF." alt="" coords="182,128,373,156"/>
+<area shape="poly" title=" " alt="" coords="70,459,80,411,101,341,133,264,154,227,180,194,200,175,226,161,223,165,203,179,184,197,159,230,138,267,106,343,86,412,76,460"/>
+<area shape="rect" href="ins__ekf2_8cpp.html#ae6c027611511108dd44171c8e79b958a" title="Align the altitude to the GNSS height (see INS_EKF2_GNSS_ALT_ALIGN), logged for the replay." alt="" coords="189,486,366,513"/>
+<area shape="poly" title=" " alt="" coords="133,479,176,485,171,488,135,484"/>
+<area shape="rect" href="group__math__geodetic__int.html#gaf0b761a4e44c92481ac96b623c34ef70" title=" " alt="" coords="668,395,806,423"/>
+<area shape="poly" title=" " alt="" coords="129,457,181,447,310,432,439,421,655,410,651,413,439,426,310,437,182,453,132,462"/>
+<area shape="rect" href="group__state__position.html#ga42ec780d70c42ac75c6e214533b3204c" title="Set the local (flat earth) coordinate frame origin (int)." alt="" coords="657,535,817,563"/>
+<area shape="poly" title=" " alt="" coords="94,486,136,506,182,522,305,544,429,554,545,556,644,554,639,556,545,561,429,559,304,549,181,527,134,511,96,491"/>
+<area shape="rect" href="nav_2waypoints_8c.html#a2c2d759f6328c40f66c4cc162da266bb" title="update local ENU coordinates of global waypoints" alt="" coords="653,587,821,615"/>
+<area shape="poly" title=" " alt="" coords="84,486,127,523,154,541,183,556,241,574,301,589,424,605,539,610,640,609,635,610,539,615,423,610,300,594,239,580,181,560,151,546,123,527,85,491"/>
+<area shape="rect" href="group__math__geodetic__wgs84.html#ga8a5f4f94c58a37c5d62b6d80ed0653c6" title="Get WGS84 ellipsoid/geoid separation." alt="" coords="664,466,810,511"/>
+<area shape="poly" title=" " alt="" coords="133,469,343,466,473,467,604,471,651,477,646,478,604,477,473,472,343,471,135,474"/>
+<area shape="rect" href="ins__ekf2_8cpp.html#a81436d3dc905122ed5230dd7ae66a043" title="Give the arming, in&#45;air and at rest state to the EKF when it changes, and every second (the EKF ignor..." alt="" coords="186,262,369,307"/>
+<area shape="poly" title=" " alt="" coords="84,458,241,315,240,320,88,461"/>
+<area shape="rect" href="nps__autopilot__rover_8c.html#a636593c9bb6482b2a36d64bef4975310" title=" " alt="" coords="207,696,348,724"/>
+<area shape="poly" title=" " alt="" coords="75,486,91,523,113,571,144,623,183,668,214,689,209,690,180,672,139,626,108,574,86,525,75,491"/>
+<area shape="rect" href="group__state__acceleration.html#gaa16383e46412fa8762e7434676390c99" title="Set acceleration in NED coordinates (float)." alt="" coords="438,638,587,665"/>
+<area shape="poly" title=" " alt="" coords="77,486,94,516,116,552,146,588,183,617,242,641,304,654,366,659,426,660,421,662,366,665,303,660,240,646,180,622,142,592,112,555,89,519,77,491"/>
+<area shape="rect" href="group__state__position.html#ga1ef838820e72ae2d57728b566d420902" title="Set position from local NED coordinates (float)." alt="" coords="430,791,595,819"/>
+<area shape="poly" title=" " alt="" coords="72,485,83,535,101,602,115,638,133,673,156,706,183,733,209,751,236,766,296,788,357,800,417,807,412,808,357,805,295,793,234,771,206,756,180,737,152,709,129,676,110,640,96,604,78,536,72,491"/>
+<area shape="rect" href="group__state__velocity.html#ga2aac03ae55ae746fbdbb4e4ad1f106a7" title="Set ground speed in local NED coordinates (float)." alt="" coords="436,843,589,871"/>
+<area shape="poly" title=" " alt="" coords="71,486,76,548,91,635,104,683,124,729,150,771,183,807,209,825,237,839,299,858,362,865,423,867,418,868,362,870,298,863,236,844,206,829,180,811,145,774,119,731,99,684,85,637,71,549,70,491"/>
+<area shape="poly" title=" " alt="" coords="567,140,651,141,647,143,569,144"/>
+<area shape="poly" title=" " alt="" coords="342,125,434,106,430,110,345,130"/>
+<area shape="poly" title=" " alt="" coords="372,140,445,140,440,144,375,144"/>
+<area shape="rect" href="ins__ekf2_8cpp.html#ae6eb652f776bfe667b24890ebdbb5e1c" title="Move the altitude of the EKF origin and of the local frame, keeping the latitude and longitude." alt="" coords="427,486,598,513"/>
+<area shape="poly" title=" " alt="" coords="365,497,414,498,409,501,367,502"/>
+<area shape="poly" title=" " alt="" coords="548,483,689,427,684,430,550,487"/>
+<area shape="poly" title=" " alt="" coords="578,511,659,530,654,532,579,516"/>
+<area shape="poly" title=" " alt="" coords="537,511,590,541,653,572,674,581,669,582,651,576,588,546,537,516"/>
+<area shape="poly" title=" " alt="" coords="598,493,651,492,646,494,599,498"/>
+<area shape="rect" href="group__math__geodetic__int.html#ga386f7bf340618bf1454ca2a3b5086100" title="Convert a LLA to ECEF." alt="" coords="1312,602,1416,629"/>
+<area shape="poly" title=" " alt="" coords="784,392,838,379,902,371,972,370,1006,374,1040,382,1088,401,1135,424,1221,481,1291,540,1342,591,1337,590,1288,544,1217,486,1132,429,1086,405,1038,387,1005,379,971,375,903,376,839,385,786,397"/>
+<area shape="rect" href="group__math__geodetic__int.html#ga6b7ff6661d7385053cc297340d6a5cc9" title=" " alt="" coords="870,397,1039,442"/>
+<area shape="poly" title=" " alt="" coords="806,409,857,414,852,415,807,415"/>
+<area shape="rect" href="group__math__geodetic__double.html#gae6608c48696daebf3382f08e655028d9" title=" " alt="" coords="1488,602,1595,629"/>
+<area shape="poly" title=" " alt="" coords="1416,613,1475,615,1470,616,1417,618"/>
+<area shape="rect" href="pprz__geodetic__float_8c.html#a65bc5ba8b61d014ca659035759cc001c" title=" " alt="" coords="1489,716,1594,744"/>
+<area shape="poly" title=" " alt="" coords="1396,627,1441,652,1514,707,1509,706,1438,656,1396,632"/>
+<area shape="rect" href="nav_2waypoints_8c.html#a4f584367219ec09db0e1df24c85e7a1b" title=" " alt="" coords="881,535,1028,563"/>
+<area shape="poly" title=" " alt="" coords="797,584,881,566,876,568,799,589"/>
+<area shape="rect" href="nav_2waypoints_8c.html#af184581f432d472b608685122f2d944d" title="update local ENU coordinates from its LLA coordinates" alt="" coords="885,587,1024,615"/>
+<area shape="poly" title=" " alt="" coords="821,598,872,600,867,601,822,603"/>
+<area shape="rect" href="group__math__geodetic__int.html#gab462d1e8278e0dd9cbc9ff463cde8f5e" title="Convert a point from LLA to local ENU." alt="" coords="1094,588,1233,616"/>
+<area shape="poly" title=" " alt="" coords="1024,598,1081,601,1076,602,1024,604"/>
+<area shape="rect" href="group__state__position.html#gae010636a0c8b446e239ca8c2d3318d0e" title="Get the coordinate NED frame origin (int)." alt="" coords="1087,536,1240,564"/>
+<area shape="poly" title=" " alt="" coords="1014,584,1091,567,1086,569,1015,589"/>
+<area shape="poly" title=" " alt="" coords="1233,604,1300,611,1295,611,1234,609"/>
+<area shape="rect" href="group__math__geodetic__int.html#ga85bcbfc73a43b120465422ec55647573" title="Convert a point from ECEF to local ENU." alt="" coords="1288,666,1440,693"/>
+<area shape="poly" title=" " alt="" coords="1202,614,1314,659,1309,659,1201,619"/>
+<area shape="rect" href="group__math__geodetic__wgs84.html#ga3fe2236ca80680d343275211762e401e" title="Get WGS84 ellipsoid/geoid separation." alt="" coords="882,466,1027,511"/>
+<area shape="poly" title=" " alt="" coords="809,486,869,488,864,489,810,491"/>
+<area shape="poly" title=" " alt="" coords="327,260,371,231,386,214,394,198,403,182,419,167,445,155,441,159,423,171,407,186,398,201,390,217,375,235,331,264"/>
+<area shape="poly" title=" " alt="" coords="368,272,483,252,544,236,603,217,657,191,706,163,702,167,659,196,605,222,545,242,484,257,371,277"/>
+<area shape="rect" href="autopilot_8c.html#a6b52f0f9cd2cbf420a77029513ea6f35" title="get motors status" alt="" coords="421,180,604,208"/>
+<area shape="poly" title=" " alt="" coords="331,260,420,224,457,212,453,215,422,228,334,264"/>
+<area shape="rect" href="autopilot_8c.html#aa0968d46fbee148348a7e062afac69a6" title="get in_flight flag" alt="" coords="444,282,582,309"/>
+<area shape="poly" title=" " alt="" coords="368,286,431,290,426,293,371,291"/>
+<area shape="rect" href="group__state__flight.html#gadafdc4758028dcb284f0e90f210db7a0" title="Flying as a fixed wing (always for the fixedwing firmware, in forward flight for hybrids)." alt="" coords="428,334,597,361"/>
+<area shape="poly" title=" " alt="" coords="363,305,446,328,441,330,365,310"/>
+<area shape="rect" href="group__state__position.html#gaf61c3a86bc000852a2d27d5727ceaa91" title=" " alt="" coords="652,740,822,768"/>
+<area shape="poly" title=" " alt="" coords="348,717,421,726,640,746,635,748,421,731,348,722"/>
+<area shape="poly" title=" " alt="" coords="335,693,442,668,437,671,337,698"/>
+<area shape="rect" href="group__state__position.html#ga0d387adbc141f1918d6adfefed7717ae" title="Set position from LLA coordinates (float)." alt="" coords="434,690,592,717"/>
+<area shape="poly" title=" " alt="" coords="347,705,420,705,415,707,348,711"/>
+<area shape="poly" title=" " alt="" coords="310,722,422,770,457,785,451,785,420,775,309,727"/>
+<area shape="poly" title=" " alt="" coords="292,722,347,774,383,803,422,828,438,837,433,837,420,832,380,807,343,778,291,727"/>
+<area shape="poly" title=" " alt="" coords="800,766,870,777,954,782,1040,783,1209,774,1359,757,1471,743,1476,742,1360,762,1210,779,1040,788,954,787,869,782,800,771"/>
+<area shape="rect" href="pprz__geodetic__float_8c.html#a2a82ebdce90a3e41d54f72c5e787fcd0" title=" " alt="" coords="878,740,1030,768"/>
+<area shape="poly" title=" " alt="" coords="822,751,865,754,860,754,822,757"/>
+<area shape="rect" href="group__math__geodetic__int.html#ga710a45725431766f0a003ba93cb58a11" title="Convert a ECEF position to local ENU." alt="" coords="1093,690,1234,717"/>
+<area shape="poly" title=" " alt="" coords="805,737,869,726,978,714,1080,708,1075,709,978,719,870,731,806,742"/>
+<area shape="rect" href="group__math__geodetic__int.html#gae42bb4930966f1c362524f95bb5d7d6e" title="Convert a point from LLA to local ENU." alt="" coords="890,639,1019,667"/>
+<area shape="poly" title=" " alt="" coords="763,737,869,682,896,673,901,672,871,687,765,742"/>
+<area shape="rect" href="pprz__geodetic__float_8c.html#af99d4775df518f30b741b49c26eceedd" title=" " alt="" coords="903,842,1006,869"/>
+<area shape="poly" title=" " alt="" coords="764,766,871,821,901,836,896,835,869,826,763,771"/>
+<area shape="poly" title=" " alt="" coords="1234,692,1276,690,1270,691,1235,698"/>
+<area shape="poly" title=" " alt="" coords="1019,645,1240,625,1300,621,1294,622,1241,630,1020,650"/>
+<area shape="poly" title=" " alt="" coords="1014,664,1091,685,1086,685,1014,670"/>
+<area shape="rect" href="pprz__geodetic__float_8c.html#a25c5bd31de0ea0d0caf14a0d217ad3ea" title=" " alt="" coords="1088,842,1239,869"/>
+<area shape="poly" title=" " alt="" coords="1006,853,1075,855,1070,855,1006,858"/>
+<area shape="rect" href="pprz__geodetic__float_8c.html#a21ea1b369f7d4abd984fb89c488dde24" title=" " alt="" coords="1094,893,1233,938"/>
+<area shape="poly" title=" " alt="" coords="1006,867,1082,891,1077,891,1005,872"/>
 </map>
 </div>
 
@@ -719,9 +734,9 @@ Latest temperature measurement in degrees celcius. </td></tr>
 
 <p>Local EKF2 status structure. </p>
 
-<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l00404">404</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l00405">405</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ins__ekf2_8cpp_source.html#l01828">accel_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01767">baro_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01877">gps_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01813">gyro_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01426">ins_ekf2_airspeed_update()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01453">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01140">ins_ekf2_init()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01690">ins_ekf2_publish_attitude()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01516">ins_ekf2_update()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01370">ins_ekf2_update_system_flags()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01843">mag_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01987">optical_flow_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01273">reset_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01288">reset_vertical_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00588">send_ins()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00633">send_ins_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00614">send_ins_z()</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l01789">temperature_cb()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ins__ekf2_8cpp_source.html#l01893">accel_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01832">baro_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01878">gyro_int_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01487">ins_ekf2_airspeed_update()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01518">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01160">ins_ekf2_init()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01755">ins_ekf2_publish_attitude()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01315">ins_ekf2_set_origin_alt()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01581">ins_ekf2_update()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01431">ins_ekf2_update_system_flags()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01908">mag_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l02052">optical_flow_cb()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01295">reset_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00589">send_ins()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00634">send_ins_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00615">send_ins_z()</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l01854">temperature_cb()</a>.</p>
 
 </div>
 </div>
@@ -745,7 +760,7 @@ Latest temperature measurement in degrees celcius. </td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l00836">836</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ins__ekf2_8cpp_source.html#l00837">837</a> of file <a class="el" href="ins__ekf2_8cpp_source.html">ins_ekf2.cpp</a>.</p>
 
 </div>
 </div>
