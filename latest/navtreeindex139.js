@@ -1,7 +1,5 @@
 var NAVTREEINDEX139 =
 {
-"module__telemetry_transparent_frsky_x.html":[1,123],
-"module__telemetry_transparent_frsky_x.html#functions__telemetry_transparent_frsky_x":[1,123,1],
 "module__telemetry_transparent_frsky_x.html#module_load_example__telemetry_transparent_frsky_x":[1,123,0],
 "module__telemetry_transparent_frsky_x.html#module_xml__telemetry_transparent_frsky_x":[1,123,1,0],
 "module__telemetry_transparent_gec.html":[1,124],
@@ -175,8 +173,9 @@ var NAVTREEINDEX139 =
 "module__wing_rotation_controller_servo.html#module_xml__wing_rotation_controller_servo":[1,389,1,0],
 "module__wls.html":[1,533],
 "module__wls.html#configuration__wls":[1,533,1],
+"module__wls.html#define":[1,533,1,0],
 "module__wls.html#module_load_example__wls":[1,533,0],
-"module__wls.html#module_xml__wls":[1,533,1,0],
+"module__wls.html#module_xml__wls":[1,533,1,1],
 "module__xtend_rssi.html":[1,130],
 "module__xtend_rssi.html#configuration__xtend_rssi":[1,130,1],
 "module__xtend_rssi.html#functions__xtend_rssi":[1,130,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX139 =
 "modules_2datalink_2superbitrf_8c.html#a3de4c224554ac6608830085912a98b86":[9,0,1,0,6,15,23,32],
 "modules_2datalink_2superbitrf_8c.html#a4b204506ee1399214e6b9a05217e1e3a":[9,0,1,0,6,15,23,25],
 "modules_2datalink_2superbitrf_8c.html#a4ebe8f9346a2a1ad32c2b2e7e8215f63":[9,0,1,0,6,15,23,6],
-"modules_2datalink_2superbitrf_8c.html#a55bb749aa2af532e0b87f7a01d9a6888":[9,0,1,0,6,15,23,18]
+"modules_2datalink_2superbitrf_8c.html#a55bb749aa2af532e0b87f7a01d9a6888":[9,0,1,0,6,15,23,18],
+"modules_2datalink_2superbitrf_8c.html#a5b12cebcec8be804d5f2a5e779c44bec":[9,0,1,0,6,15,23,21]
 };

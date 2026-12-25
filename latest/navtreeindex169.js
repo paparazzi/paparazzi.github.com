@@ -1,6 +1,5 @@
 var NAVTREEINDEX169 =
 {
-"opticflow__calculator_8h.html#af2b68acbdbead102649264f6830e7c3e":[9,0,1,0,6,12,2,4,0,3],
 "opticflow__calculator_8h.html#af2e32767b08ec68164d72904d3ff50ea":[9,0,1,0,6,12,2,4,0,20],
 "opticflow__calculator_8h.html#af6d3597927c49a82adb5fac801f1bfb5":[9,0,1,0,6,12,2,4,0,26],
 "opticflow__calculator_8h.html#af8580baf85f0c87ba368f1824c1d4063":[9,0,1,0,6,12,2,4,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX169 =
 "paparazzi_messages.html#COPILOT_STATUS":[2,0,83],
 "paparazzi_messages.html#COPILOT_STATUS_DL":[2,1,29],
 "paparazzi_messages.html#CSC_SERVO_CMD":[2,1,48],
-"paparazzi_messages.html#DATALINK_CLASS":[2,1]
+"paparazzi_messages.html#DATALINK_CLASS":[2,1],
+"paparazzi_messages.html#DATALINK_MESSAGE":[2,2,31]
 };

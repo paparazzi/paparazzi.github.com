@@ -1,6 +1,5 @@
 var NAVTREEINDEX207 =
 {
-"structHorizontalGuidanceSetpoint.html":[8,0,645],
 "structHorizontalGuidanceSetpoint.html#a091b8fd9df2417578584b1a2d80d4dc1":[8,0,645,6],
 "structHorizontalGuidanceSetpoint.html#a47d7eee694eeefe375dcf58a632f5c37":[8,0,645,4],
 "structHorizontalGuidanceSetpoint.html#a75b6a5ffd5e710cfe2f935778b19e210":[8,0,645,3],
@@ -249,5 +248,6 @@ var NAVTREEINDEX207 =
 "sys__id__chirp_8h.html#ab11d0d3dc0b879b6337012e297a81c94":[9,0,1,0,6,72,9,13],
 "sys__id__chirp_8h.html#ab47f99f3185651b0506231118cbe64d5":[9,0,1,0,6,72,9,14],
 "sys__id__chirp_8h.html#ac48ecacb13409b9eb1a728ebe74ba271":[9,0,1,0,6,72,9,9],
-"sys__id__chirp_8h.html#aeae47ee25452639d6d2cff546453cedb":[9,0,1,0,6,72,9,1]
+"sys__id__chirp_8h.html#aeae47ee25452639d6d2cff546453cedb":[9,0,1,0,6,72,9,1],
+"sys__id__chirp_8h.html#aeb7ec911b8f81318e1d622ef78645adf":[9,0,1,0,6,72,9,6]
 };

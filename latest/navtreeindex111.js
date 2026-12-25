@@ -1,6 +1,5 @@
 var NAVTREEINDEX111 =
 {
-"lsm303dlhc__regs_8h.html#abc286861163e0312eadae77f3c3cf571":[9,0,1,0,7,87,77],
 "lsm303dlhc__regs_8h.html#abc5dc8cdf2c4ffe7f313d058908eae73":[9,0,1,0,7,87,55],
 "lsm303dlhc__regs_8h.html#abd027c478891e3b595370ea142b58cbe":[9,0,1,0,7,87,25],
 "lsm303dlhc__regs_8h.html#abe6a3d57271fa368a4de6d0d202fe6d9":[9,0,1,0,7,87,57],
@@ -249,5 +248,6 @@ var NAVTREEINDEX111 =
 "mag__calib__gyro_8c.html#ab4d20339b13f87a05e8d36ad24ba034a":[9,0,1,0,6,7,0,5],
 "mag__calib__gyro_8c.html#aba5cc58958637639dd1027744b4a0fea":[9,0,1,0,6,7,0,31],
 "mag__calib__gyro_8c.html#ad0f1a942e02a95a111255aba2d6ef374":[9,0,1,0,6,7,0,2],
-"mag__calib__gyro_8c.html#ad3077e5741c701a2fb77d4ab494c0f76":[9,0,1,0,6,7,0,9]
+"mag__calib__gyro_8c.html#ad3077e5741c701a2fb77d4ab494c0f76":[9,0,1,0,6,7,0,9],
+"mag__calib__gyro_8c.html#ad85430ed75743ff5ea6c042fa39333c1":[9,0,1,0,6,7,0,13]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX132 =
 {
-"module__cv_detect_window.html#module_load_example__cv_detect_window":[1,60,0],
 "module__cv_detect_window.html#module_xml__cv_detect_window":[1,60,2,0],
 "module__cv_georeference.html":[1,61],
 "module__cv_georeference.html#functions__cv_georeference":[1,61,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX132 =
 "module__flight_recorder.html":[1,270],
 "module__flight_recorder.html#configuration__flight_recorder":[1,270,1],
 "module__flight_recorder.html#datalink_functions__flight_recorder":[1,270,3],
-"module__flight_recorder.html#functions__flight_recorder":[1,270,2]
+"module__flight_recorder.html#functions__flight_recorder":[1,270,2],
+"module__flight_recorder.html#module_load_example__flight_recorder":[1,270,0]
 };

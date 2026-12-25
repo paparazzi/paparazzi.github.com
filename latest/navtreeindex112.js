@@ -1,6 +1,5 @@
 var NAVTREEINDEX112 =
 {
-"mag__calib__gyro_8c.html#ad85430ed75743ff5ea6c042fa39333c1":[9,0,1,0,6,7,0,13],
 "mag__calib__gyro_8c.html#ad8987ac23ba0362f17a88e3605ef8437":[9,0,1,0,6,7,0,41],
 "mag__calib__gyro_8c.html#ae7b97b4a4a0255b3062192fa17b1c35a":[9,0,1,0,6,7,0,34],
 "mag__calib__gyro_8c.html#aea984c99955a0ee0216815cf6477e1a7":[9,0,1,0,6,7,0,12],
@@ -249,5 +248,6 @@ var NAVTREEINDEX112 =
 "mag__qmc5883l_8h.html#add8408e3650fa4ee6ce7d6d86188e244":[9,0,1,0,6,65,70,1],
 "mag__qmc5883l_8h.html#afcb14eb0425acd1a1884a0fc8f43b981":[9,0,1,0,6,65,70,0],
 "mag__qmc5883l_8h_source.html":[9,0,1,0,6,65,70],
-"mag__rm3100_8c.html":[9,0,1,0,6,65,71]
+"mag__rm3100_8c.html":[9,0,1,0,6,65,71],
+"mag__rm3100_8c.html#a0fac4c25d6c4caddf405bfd0ba17f9bc":[9,0,1,0,6,65,71,3]
 };

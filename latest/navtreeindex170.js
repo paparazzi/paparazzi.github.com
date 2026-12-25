@@ -1,6 +1,5 @@
 var NAVTREEINDEX170 =
 {
-"paparazzi_messages.html#DATALINK_MESSAGE":[2,2,31],
 "paparazzi_messages.html#DATALINK_REPORT":[2,0,28],
 "paparazzi_messages.html#DCF":[2,0,36],
 "paparazzi_messages.html#DCF_REG_TABLE":[2,1,58],
@@ -249,5 +248,6 @@ var NAVTREEINDEX170 =
 "paparazzi_messages.html#WAYPOINT_MOVED":[2,2,26],
 "paparazzi_messages.html#WEATHER":[2,0,156],
 "paparazzi_messages.html#WIND":[2,2,7],
-"paparazzi_messages.html#WINDTURBINE_STATUS":[2,1,34]
+"paparazzi_messages.html#WINDTURBINE_STATUS":[2,1,34],
+"paparazzi_messages.html#WIND_CLEAR":[2,2,6]
 };

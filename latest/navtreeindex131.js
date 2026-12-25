@@ -1,6 +1,5 @@
 var NAVTREEINDEX131 =
 {
-"module__auto1_commands.html#functions__auto1_commands":[1,468,1],
 "module__auto1_commands.html#module_load_example__auto1_commands":[1,468,0],
 "module__auto1_commands.html#module_xml__auto1_commands":[1,468,1,0],
 "module__autopilot_gnc.html":[1,477],
@@ -249,5 +248,6 @@ var NAVTREEINDEX131 =
 "module__cv_detect_gate.html#module_xml__cv_detect_gate":[1,59,2,0],
 "module__cv_detect_window.html":[1,60],
 "module__cv_detect_window.html#configuration__cv_detect_window":[1,60,1],
-"module__cv_detect_window.html#functions__cv_detect_window":[1,60,2]
+"module__cv_detect_window.html#functions__cv_detect_window":[1,60,2],
+"module__cv_detect_window.html#module_load_example__cv_detect_window":[1,60,0]
 };

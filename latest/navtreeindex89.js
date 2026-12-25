@@ -1,6 +1,5 @@
 var NAVTREEINDEX89 =
 {
-"imu__mpu9250_8c.html#a649ab3b18b96c1fcd5389a2280f204f6":[9,0,1,0,6,36,28,4],
 "imu__mpu9250_8c.html#a9a9bb6c468d388d1688b2b35e94633d3":[9,0,1,0,6,36,28,2],
 "imu__mpu9250_8c.html#aa067aafb827fab3041c7a39e90293fce":[9,0,1,0,6,36,28,0],
 "imu__mpu9250_8c.html#aaeae082ea0b6f4a737c932aa350d3b69":[9,0,1,0,6,36,28,5],
@@ -249,5 +248,6 @@ var NAVTREEINDEX89 =
 "input__capture__arch_8c.html#a98ec78d2b4c669605af73fa15de0abd0":[9,0,1,0,0,0,0,11,3],
 "input__capture__arch_8c.html#a9d2e93c6aede9747fa79ef150d1e314c":[9,0,1,0,0,0,0,11,23],
 "input__capture__arch_8c.html#ab300cdb2c688103c5921d2b960ec4db7":[9,0,1,0,0,0,0,11,18],
-"input__capture__arch_8c.html#ab300cdb2c688103c5921d2b960ec4db7a39a0f469a9a2ed7e9a7864bae84fefa5":[9,0,1,0,0,0,0,11,18,0]
+"input__capture__arch_8c.html#ab300cdb2c688103c5921d2b960ec4db7a39a0f469a9a2ed7e9a7864bae84fefa5":[9,0,1,0,0,0,0,11,18,0],
+"input__capture__arch_8c.html#ab300cdb2c688103c5921d2b960ec4db7a3fff1b6d2a0df07fb0b7d0203e24f15b":[9,0,1,0,0,0,0,11,18,3]
 };

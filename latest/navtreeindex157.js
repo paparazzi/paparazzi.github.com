@@ -1,6 +1,5 @@
 var NAVTREEINDEX157 =
 {
-"nps__main__hitl_8c_source.html":[9,0,1,1,2,25],
 "nps__main__sitl_8c.html":[9,0,1,1,2,26],
 "nps__main__sitl_8c.html#a245c6d75dd48b11ac0047073dc4f818a":[9,0,1,1,2,26,1],
 "nps__main__sitl_8c.html#a3c04138a5bfe5d72780bb7e82a18e627":[9,0,1,1,2,26,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX157 =
 "nps__sensor__sideslip_8c.html#af74333b8f266e1e56b520e1501843c7f":[9,0,1,1,2,49,0],
 "nps__sensor__sideslip_8c_source.html":[9,0,1,1,2,49],
 "nps__sensor__sideslip_8h.html":[9,0,1,1,2,50],
-"nps__sensor__sideslip_8h.html#a0dcc1903b3fd2f6c2f2397a73ff8f22a":[9,0,1,1,2,50,0,4]
+"nps__sensor__sideslip_8h.html#a0dcc1903b3fd2f6c2f2397a73ff8f22a":[9,0,1,1,2,50,0,4],
+"nps__sensor__sideslip_8h.html#a2fc80ea6d2d9419c19325fef584ae9b9":[9,0,1,1,2,50,0,0]
 };

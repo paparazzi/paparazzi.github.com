@@ -1,6 +1,5 @@
 var NAVTREEINDEX197 =
 {
-"sensors__hitl_8c.html#a92225da86fa0d698820cb0eccf0993bd":[9,0,1,0,6,65,84,6],
 "sensors__hitl_8c.html#a96176da51679059e18b430b94f340cea":[9,0,1,0,6,65,84,7],
 "sensors__hitl_8c.html#a9f15c837aa06be0f2dc90ad80f55d9fe":[9,0,1,0,6,65,84,0,4],
 "sensors__hitl_8c.html#aa777c61d677e5721b58b4a6430f5bbfa":[9,0,1,0,6,65,84,0,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX197 =
 "sim_2mcu__periph_2can__arch_8c.html#adb8506b44538d483e88374ddb584c81d":[9,0,1,0,0,1,0,2,0,5],
 "sim_2mcu__periph_2can__arch_8c.html#adb8506b44538d483e88374ddb584c81d":[9,0,1,0,0,2,0,2,0,5],
 "sim_2mcu__periph_2can__arch_8c.html#ae13bbb17093127326d3c529e11009ca5":[9,0,1,0,0,2,0,2,2],
-"sim_2mcu__periph_2can__arch_8c.html#aea9abdf3d92f6edf1fbfeebec07eb2a2":[9,0,1,0,0,2,0,2,1]
+"sim_2mcu__periph_2can__arch_8c.html#aea9abdf3d92f6edf1fbfeebec07eb2a2":[9,0,1,0,0,2,0,2,1],
+"sim_2mcu__periph_2can__arch_8c.html#structcan__arch__periph":[9,0,1,0,0,0,0,2,0]
 };
