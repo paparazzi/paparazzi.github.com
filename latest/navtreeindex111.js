@@ -1,5 +1,14 @@
 var NAVTREEINDEX111 =
 {
+"lsm303dlhc__regs_8h.html#a9eb077a108c6c3d4062aa928b4881d71":[9,0,1,0,7,87,4],
+"lsm303dlhc__regs_8h.html#a9fbcd4cb3ab8e429f39e17cffacfb4b1":[9,0,1,0,7,87,74],
+"lsm303dlhc__regs_8h.html#aa18d26331fd317dbb98e8787af992a67":[9,0,1,0,7,87,70],
+"lsm303dlhc__regs_8h.html#aa67c03d31dcee8e8adf399556fb6a662":[9,0,1,0,7,87,68],
+"lsm303dlhc__regs_8h.html#aac684067560432e54fdf0fad55eeee2b":[9,0,1,0,7,87,33],
+"lsm303dlhc__regs_8h.html#ab55c0e5600a6d0d5695e859ad1ceace8":[9,0,1,0,7,87,29],
+"lsm303dlhc__regs_8h.html#ab6702ffe0a54bcc175678335f062d6d1":[9,0,1,0,7,87,5],
+"lsm303dlhc__regs_8h.html#abb7e3183a9fa035bf8fe95330157f50c":[9,0,1,0,7,87,37],
+"lsm303dlhc__regs_8h.html#abc286861163e0312eadae77f3c3cf571":[9,0,1,0,7,87,77],
 "lsm303dlhc__regs_8h.html#abc5dc8cdf2c4ffe7f313d058908eae73":[9,0,1,0,7,87,55],
 "lsm303dlhc__regs_8h.html#abd027c478891e3b595370ea142b58cbe":[9,0,1,0,7,87,25],
 "lsm303dlhc__regs_8h.html#abe6a3d57271fa368a4de6d0d202fe6d9":[9,0,1,0,7,87,57],
@@ -240,14 +249,5 @@ var NAVTREEINDEX111 =
 "mag__calib__gyro_8c.html#a8c1bfdaa4d60646db8e99d56a6e9be5d":[9,0,1,0,6,7,0,23],
 "mag__calib__gyro_8c.html#a9634075346ada4b5b55a1681ddeb19d0":[9,0,1,0,6,7,0,19],
 "mag__calib__gyro_8c.html#a9639cdde843a588d7b974bab2055bb5b":[9,0,1,0,6,7,0,32],
-"mag__calib__gyro_8c.html#a9a06f8bc208e5d5e17954f7f35dc6e20":[9,0,1,0,6,7,0,10],
-"mag__calib__gyro_8c.html#a9ea6c1a48e90260976afbdb10eaac517":[9,0,1,0,6,7,0,0],
-"mag__calib__gyro_8c.html#a9f3183954df15f66c8006a614be63711":[9,0,1,0,6,7,0,8],
-"mag__calib__gyro_8c.html#aa82cb1301570707efa4a61b82c25c34f":[9,0,1,0,6,7,0,26],
-"mag__calib__gyro_8c.html#ab486e8dca0aeef4e94b5776aa5656e0c":[9,0,1,0,6,7,0,27],
-"mag__calib__gyro_8c.html#ab4d20339b13f87a05e8d36ad24ba034a":[9,0,1,0,6,7,0,5],
-"mag__calib__gyro_8c.html#aba5cc58958637639dd1027744b4a0fea":[9,0,1,0,6,7,0,31],
-"mag__calib__gyro_8c.html#ad0f1a942e02a95a111255aba2d6ef374":[9,0,1,0,6,7,0,2],
-"mag__calib__gyro_8c.html#ad3077e5741c701a2fb77d4ab494c0f76":[9,0,1,0,6,7,0,9],
-"mag__calib__gyro_8c.html#ad85430ed75743ff5ea6c042fa39333c1":[9,0,1,0,6,7,0,13]
+"mag__calib__gyro_8c.html#a9a06f8bc208e5d5e17954f7f35dc6e20":[9,0,1,0,6,7,0,10]
 };

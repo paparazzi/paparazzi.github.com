@@ -121,6 +121,8 @@ Airframe file section</h2>
  Description: Maximum airspeed in yaw-rate computations</li>
 <li><b>name</b> <code>COORDINATED_TURN_AIRSPEED_MARGIN</code> <b>value:</b> <em>0.0</em> <br  />
  Description: Margin above maximum speed where we are sure the sensor reading is false</li>
+<li><b>name</b> <code>AIR_DATA_WIND</code> <b>value:</b> <em>FALSE|TRUE</em> <br  />
+ Description: use the wind selected by air_data while it has a healthy source, instead of the ground speed minus the airspeed along the heading of this instant; any source: an estimator on board (e.g. AIR_DATA_WIND_PITOT, ins_ekf2), or without one the WIND_INFO wind from the ground (the wind at the ground) (default: FALSE)</li>
 </ul>
 </li>
 </ul>
@@ -165,6 +167,7 @@ Raw guidance_indi_hybrid.xml file:</h2>
 <div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;COORDINATED_TURN_MIN_AIRSPEED&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;10.0&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Yaw-rate computations based on airspeed are dividing by the airspeed, so a lower bound is important&quot;</span>/&gt;</div>
 <div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;COORDINATED_TURN_MAX_AIRSPEED&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;30.0&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Maximum airspeed in yaw-rate computations&quot;</span>/&gt;</div>
 <div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;COORDINATED_TURN_AIRSPEED_MARGIN&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;0.0&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;Margin above maximum speed where we are sure the sensor reading is false&quot;</span>/&gt;</div>
+<div class="line">      &lt;<span class="keywordtype">define</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;AIR_DATA_WIND&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;FALSE|TRUE&quot;</span> <span class="keyword">description</span>=<span class="stringliteral">&quot;use the wind selected by air_data while it has a healthy source, instead of the ground speed minus the airspeed along the heading of this instant; any source: an estimator on board (e.g. AIR_DATA_WIND_PITOT, ins_ekf2), or without one the WIND_INFO wind from the ground (the wind at the ground) (default: FALSE)&quot;</span>/&gt;</div>
 <div class="line">    &lt;/<span class="keywordtype">section</span>&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">doc</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">settings</span>&gt;</div>

@@ -1,5 +1,14 @@
 var NAVTREEINDEX132 =
 {
+"module__cv_detect_gate.html":[1,59],
+"module__cv_detect_gate.html#configuration__cv_detect_gate":[1,59,1],
+"module__cv_detect_gate.html#functions__cv_detect_gate":[1,59,2],
+"module__cv_detect_gate.html#module_load_example__cv_detect_gate":[1,59,0],
+"module__cv_detect_gate.html#module_xml__cv_detect_gate":[1,59,2,0],
+"module__cv_detect_window.html":[1,60],
+"module__cv_detect_window.html#configuration__cv_detect_window":[1,60,1],
+"module__cv_detect_window.html#functions__cv_detect_window":[1,60,2],
+"module__cv_detect_window.html#module_load_example__cv_detect_window":[1,60,0],
 "module__cv_detect_window.html#module_xml__cv_detect_window":[1,60,2,0],
 "module__cv_georeference.html":[1,61],
 "module__cv_georeference.html#functions__cv_georeference":[1,61,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX132 =
 "module__filter_1euro_imu.html#functions__filter_1euro_imu":[1,199,2],
 "module__filter_1euro_imu.html#module_load_example__filter_1euro_imu":[1,199,0],
 "module__filter_1euro_imu.html#module_xml__filter_1euro_imu":[1,199,2,0],
-"module__flight_benchmark.html":[1,35],
-"module__flight_benchmark.html#configuration__flight_benchmark":[1,35,1],
-"module__flight_benchmark.html#functions__flight_benchmark":[1,35,2],
-"module__flight_benchmark.html#module_load_example__flight_benchmark":[1,35,0],
-"module__flight_benchmark.html#module_xml__flight_benchmark":[1,35,2,0],
-"module__flight_recorder.html":[1,270],
-"module__flight_recorder.html#configuration__flight_recorder":[1,270,1],
-"module__flight_recorder.html#datalink_functions__flight_recorder":[1,270,3],
-"module__flight_recorder.html#functions__flight_recorder":[1,270,2],
-"module__flight_recorder.html#module_load_example__flight_recorder":[1,270,0]
+"module__flight_benchmark.html":[1,35]
 };

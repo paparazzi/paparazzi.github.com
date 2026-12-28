@@ -1,5 +1,13 @@
 var NAVTREEINDEX70 =
 {
+"group__math__algebra__double.html#a426587d46d9d560eaf329a93ed756dc9":[6,8,1,2,2,0],
+"group__math__algebra__double.html#a552b55ff2231e534d47c489e522d94bf":[6,8,1,2,2,3],
+"group__math__algebra__double.html#a679b4312c2296f17ed7e3d8625ceb6cb":[6,8,1,2,5,2],
+"group__math__algebra__double.html#a6d37a71e96d0d1cdf595002d6aacd715":[6,8,1,2,3,0],
+"group__math__algebra__double.html#a6e75853abc1bc1b6f125b1dbc7fc53ae":[6,8,1,2,1,2],
+"group__math__algebra__double.html#a73bba193cdc5815d6bbf2d0af7fce341":[6,8,1,2,6,1],
+"group__math__algebra__double.html#a7519f4492e3d607594df79b3d30ad082":[6,8,1,2,0,0],
+"group__math__algebra__double.html#a755f3938a6c152764ae2b73bc2994840":[6,8,1,2,1,0],
 "group__math__algebra__double.html#a77bc25333631f7933f890987eed9f577":[6,8,1,2,5,0],
 "group__math__algebra__double.html#a7900fc423e0731a60ec3b3a502cef75a":[6,8,1,2,6,2],
 "group__math__algebra__double.html#affadcf01db2266a4f51b772f6dde199d":[6,8,1,2,0,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX70 =
 "group__math__algebra__generic.html#ga3f3302835b5631d50ea560180ebf7e59":[6,8,1,1,68],
 "group__math__algebra__generic.html#ga3ffba7234aaa9c01d2e4ba865d0c9296":[6,8,1,1,22],
 "group__math__algebra__generic.html#ga41521210f7ecc331efbab7be39d4118a":[6,8,1,1,47],
-"group__math__algebra__generic.html#ga4536d612ef35d22d6c82dcc0354dddaf":[6,8,1,1,73],
-"group__math__algebra__generic.html#ga457460fd7177105e86c9ef2c5260c5c8":[6,8,1,1,67],
-"group__math__algebra__generic.html#ga4b86e8392c27bc6113a2a6d9425cb9d3":[6,8,1,1,35],
-"group__math__algebra__generic.html#ga4edec404f97e53a3bfac68662016a2d3":[6,8,1,1,40],
-"group__math__algebra__generic.html#ga5129d9b6222519edc0f0211d92f68f55":[6,8,1,1,25],
-"group__math__algebra__generic.html#ga53dacbecfa7b1c7adcf330436f0cb323":[6,8,1,1,19],
-"group__math__algebra__generic.html#ga57663563eb762475a8939f01c2474e4a":[6,8,1,1,75],
-"group__math__algebra__generic.html#ga5c1aa49d0a35b999863609bf7f070a6d":[6,8,1,1,11],
-"group__math__algebra__generic.html#ga66a0f3345d47c0084ae62cd46fb3ecfb":[6,8,1,1,31]
+"group__math__algebra__generic.html#ga4536d612ef35d22d6c82dcc0354dddaf":[6,8,1,1,73]
 };

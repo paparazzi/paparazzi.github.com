@@ -15,6 +15,7 @@ var air__data_8h =
       [ "filter_freq", "air__data_8h.html#a8889f361d8abe64fd9f9733463e821b0", null ],
       [ "offset", "air__data_8h.html#a700c5d8b029d323d5cc9043c6180dcf9", null ],
       [ "raw", "air__data_8h.html#ae43f26ff98e8f983b459d992588c729c", null ],
+      [ "rejected", "air__data_8h.html#a8f9e594b23eed146428587896de5ecd3", null ],
       [ "scale", "air__data_8h.html#a2ceebdefe308c396de8b75699bc72e35", null ],
       [ "stamp", "air__data_8h.html#aaf27b64e5f94c41a616343da6cd1d88b", null ],
       [ "time", "air__data_8h.html#ac991038192608439901d2e73d1099798", null ],

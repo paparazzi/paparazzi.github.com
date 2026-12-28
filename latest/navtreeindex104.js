@@ -1,5 +1,14 @@
 var NAVTREEINDEX104 =
 {
+"linear__flow__fit_8h_source.html":[9,0,1,0,6,12,2,2],
+"linear__kalman__filter_8c.html":[9,0,1,0,2,6],
+"linear__kalman__filter_8c.html#a51d10a775815d028e0790e88e98578e3":[9,0,1,0,2,6,0],
+"linear__kalman__filter_8c.html#a6bade72c15d302f8d7263c3a740931b4":[9,0,1,0,2,6,1],
+"linear__kalman__filter_8c.html#ae9472181c98cf4c330eb6f89d72fa20b":[9,0,1,0,2,6,2],
+"linear__kalman__filter_8c_source.html":[9,0,1,0,2,6],
+"linear__kalman__filter_8h.html":[9,0,1,0,2,7],
+"linear__kalman__filter_8h.html#a069964f22f204ca80ffb962b16c9107e":[9,0,1,0,2,7,3],
+"linear__kalman__filter_8h.html#a1384133cfa21fe1eb28972c68409bfaa":[9,0,1,0,2,7,0,2],
 "linear__kalman__filter_8h.html#a23a670e262071eafa79ebffb2ddcf130":[9,0,1,0,2,7,1],
 "linear__kalman__filter_8h.html#a3373cbf717155789a0bc1ee55e1ee31e":[9,0,1,0,2,7,0,5],
 "linear__kalman__filter_8h.html#a429e73c19e37065a75b5d142c9378a1e":[9,0,1,0,2,7,0,8],
@@ -240,14 +249,5 @@ var NAVTREEINDEX104 =
 "lis302dl__regs_8h.html#a72031c26142ebe1e96c4994fecf7a608ae2580b7a0f540836133c12ede97e687c":[9,0,1,0,7,71,9,0],
 "lis302dl__regs_8h.html#a7b6c402349beeec8ba821e1e1513e3aa":[9,0,1,0,7,71,3],
 "lis302dl__regs_8h.html#a7fa4ad944c5f3305f5bf07001d0c8c88":[9,0,1,0,7,71,8],
-"lis302dl__regs_8h.html#a83d12f50a7879226359a9cd82a54f808":[9,0,1,0,7,71,7],
-"lis302dl__regs_8h.html#aafe85867dffb87cb6e7f11f88ee3f840":[9,0,1,0,7,71,4],
-"lis302dl__regs_8h.html#ab839e76543bfb2d599a8eb8df710a493":[9,0,1,0,7,71,10],
-"lis302dl__regs_8h.html#ab839e76543bfb2d599a8eb8df710a493a05bd77b72f015f9d1a6259704652ae1d":[9,0,1,0,7,71,10,0],
-"lis302dl__regs_8h.html#ab839e76543bfb2d599a8eb8df710a493a29ad1cd9f7e0e26dce5a73378092760b":[9,0,1,0,7,71,10,1],
-"lis302dl__regs_8h.html#abdf67d623e09bf24fb7180f00f17f1fc":[9,0,1,0,7,71,1],
-"lis302dl__regs_8h.html#accca111faa0b3dc616cabc5a349eb15d":[9,0,1,0,7,71,0],
-"lis302dl__regs_8h_source.html":[9,0,1,0,7,71],
-"lis302dl__spi_8c.html":[9,0,1,0,7,72],
-"lis302dl__spi_8c.html#a2c38f1d2a84f448dd9f0c7cae80f0a70":[9,0,1,0,7,72,0]
+"lis302dl__regs_8h.html#a83d12f50a7879226359a9cd82a54f808":[9,0,1,0,7,71,7]
 };

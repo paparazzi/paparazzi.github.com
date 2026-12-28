@@ -1,5 +1,6 @@
 var guidance__indi__hybrid_8c =
 [
+    [ "GUIDANCE_INDI_AIR_DATA_WIND", "guidance__indi__hybrid_8c.html#a1321c64e89c1cddf776268b026210a06", null ],
     [ "GUIDANCE_INDI_AIRSPEED_FILT_CUTOFF", "guidance__indi__hybrid_8c.html#ad2c4269977e0fdfe7b084aa0e6b4072f", null ],
     [ "GUIDANCE_INDI_COORDINATED_TURN_AIRSPEED_MARGIN", "guidance__indi__hybrid_8c.html#a0d5c4fa057dbdd56f581373e3a34ac70", null ],
     [ "GUIDANCE_INDI_COORDINATED_TURN_MAX_AIRSPEED", "guidance__indi__hybrid_8c.html#a6a02f4492b4da1de0a5a8ed1449230b8", null ],

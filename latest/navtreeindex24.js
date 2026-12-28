@@ -1,5 +1,13 @@
 var NAVTREEINDEX24 =
 {
+"betafpv_2aiof7_2v2_2board_8h.html#a83e6642c8b361209bb723b7a72a34a29":[9,0,1,0,1,2,0,0,0,249],
+"betafpv_2aiof7_2v2_2board_8h.html#a84c3fe43941ffa085295938d607d9864":[9,0,1,0,1,2,0,0,0,335],
+"betafpv_2aiof7_2v2_2board_8h.html#a84f32a5321a9bc68e7f87ac44886cba9":[9,0,1,0,1,2,0,0,0,380],
+"betafpv_2aiof7_2v2_2board_8h.html#a857d5941035b1f76749e6ca0e43f55ab":[9,0,1,0,1,2,0,0,0,211],
+"betafpv_2aiof7_2v2_2board_8h.html#a8593417c7d5634e9988191285505e48d":[9,0,1,0,1,2,0,0,0,230],
+"betafpv_2aiof7_2v2_2board_8h.html#a85cf44d579e233b636b9c7f99e72573e":[9,0,1,0,1,2,0,0,0,29],
+"betafpv_2aiof7_2v2_2board_8h.html#a866cf418aaf1cd449b101f8d8c874de9":[9,0,1,0,1,2,0,0,0,40],
+"betafpv_2aiof7_2v2_2board_8h.html#a87c1c80cbeb36dcc900b55d9ab0048f3":[9,0,1,0,1,2,0,0,0,161],
 "betafpv_2aiof7_2v2_2board_8h.html#a87eb0a2d9c873701fa98dc9f572436a7":[9,0,1,0,1,2,0,0,0,279],
 "betafpv_2aiof7_2v2_2board_8h.html#a897cb5f17f4e3ab19b3d5d1df77c31fd":[9,0,1,0,1,2,0,0,0,402],
 "betafpv_2aiof7_2v2_2board_8h.html#a8a049a86115c056e90dc107dea072c13":[9,0,1,0,1,2,0,0,0,170],
@@ -241,13 +249,5 @@ var NAVTREEINDEX24 =
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a23231ac10c4ceeb7c91b581665807226":[9,0,1,0,1,2,0,0,1,288],
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a25122dae8d088e5f5a12926e43d78efb":[9,0,1,0,1,2,0,0,1,247],
 "betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a25ae1883bb7e0dd48fbf677fa777c041":[9,0,1,0,1,2,0,0,1,202],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2617c2198da4fd10839e0745b85e3905":[9,0,1,0,1,2,0,0,1,220],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2669d1e2fc1b5dfeb3625ab795c3b07b":[9,0,1,0,1,2,0,0,1,270],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2720108beeba657b309f9537bb33cbdb":[9,0,1,0,1,2,0,0,1,222],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a29204b81c265dd6e124fbcf12a2c8d6f":[9,0,1,0,1,2,0,0,1,235],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2ae899fce9dc050c533cf90d97599d27":[9,0,1,0,1,2,0,0,1,42],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2b4cea50a1c9434b330a6a6f13432e00":[9,0,1,0,1,2,0,0,1,57],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2b5d34aeac1b12c901e2fed5952ae29d":[9,0,1,0,1,2,0,0,1,77],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2bf6f75268559ffdb5d7f9b53a319267":[9,0,1,0,1,2,0,0,1,267],
-"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2c23ca2f86fdf0dee176c1f762d2b2dc":[9,0,1,0,1,2,0,0,1,84]
+"betafpv_2aiof7_2v2_2mcuconf__board_8h.html#a2617c2198da4fd10839e0745b85e3905":[9,0,1,0,1,2,0,0,1,220]
 };

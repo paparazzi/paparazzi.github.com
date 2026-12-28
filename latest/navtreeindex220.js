@@ -1,5 +1,14 @@
 var NAVTREEINDEX220 =
 {
+"tawaki__v2_80_8h.html#a17e208399ce330289bcaef37bd2e9b08":[9,0,1,0,1,14,0,3,2,161],
+"tawaki__v2_80_8h.html#a192437e223012d0a12e92c878e3c2877":[9,0,1,0,1,14,0,3,2,106],
+"tawaki__v2_80_8h.html#a196437f7abc317d1bcf70f3dc4a21b00":[9,0,1,0,1,14,0,3,2,13],
+"tawaki__v2_80_8h.html#a1a657746fc043e286c637302b06024a1":[9,0,1,0,1,14,0,3,2,119],
+"tawaki__v2_80_8h.html#a1c00198c3a1c3fabc5af8eb5b763dac5":[9,0,1,0,1,14,0,3,2,160],
+"tawaki__v2_80_8h.html#a22e2edaeffd24afc57074815c42628d7":[9,0,1,0,1,14,0,3,2,65],
+"tawaki__v2_80_8h.html#a2a036c8908b4ead0f335ab1b9ff946a5":[9,0,1,0,1,14,0,3,2,124],
+"tawaki__v2_80_8h.html#a2b514928ef703832ce4e5fbc14056ba3":[9,0,1,0,1,14,0,3,2,46],
+"tawaki__v2_80_8h.html#a2f973750f9134ee2fa55e004db3c6edc":[9,0,1,0,1,14,0,3,2,53],
 "tawaki__v2_80_8h.html#a304df494998391b2e2797b31aeaa32bc":[9,0,1,0,1,14,0,3,2,112],
 "tawaki__v2_80_8h.html#a322ad8c0a1668f81828cdeb6f6ebdbf7":[9,0,1,0,1,14,0,3,2,123],
 "tawaki__v2_80_8h.html#a328d996e4247f8d93183a9d01c8d7137":[9,0,1,0,1,14,0,3,2,44],
@@ -240,14 +249,5 @@ var NAVTREEINDEX220 =
 "temp__lm75_8c.html#a2f873f2dbc060a9f55de3e124a753bba":[9,0,1,0,6,44,43,2],
 "temp__lm75_8c.html#a4327916d5a9c8446727f20306e83d4b7":[9,0,1,0,6,44,43,5],
 "temp__lm75_8c.html#a80b92e2bcbb69fd08e45e8f6ca51051a":[9,0,1,0,6,44,43,3],
-"temp__lm75_8c.html#ab663881f5c5e388a8e102d2dcbbc29eb":[9,0,1,0,6,44,43,0],
-"temp__lm75_8c.html#add8ee3f54d3c981c6b15fbb9608773c6":[9,0,1,0,6,44,43,1],
-"temp__lm75_8c.html#adee2106e71d8f308b57f87cc3a2dbe84":[9,0,1,0,6,44,43,4],
-"temp__lm75_8c.html#af289820de9c9290cb24d527fe95876da":[9,0,1,0,6,44,43,6],
-"temp__lm75_8c_source.html":[9,0,1,0,6,44,43],
-"temp__lm75_8h.html":[9,0,1,0,6,44,44],
-"temp__lm75_8h.html#a02817f7c4ce9b370fdd942abac344e56":[9,0,1,0,6,44,44,1],
-"temp__lm75_8h.html#a2f873f2dbc060a9f55de3e124a753bba":[9,0,1,0,6,44,44,5],
-"temp__lm75_8h.html#a424d9e763d951a307bebc2a489d48748":[9,0,1,0,6,44,44,2],
-"temp__lm75_8h.html#a80b92e2bcbb69fd08e45e8f6ca51051a":[9,0,1,0,6,44,44,6]
+"temp__lm75_8c.html#ab663881f5c5e388a8e102d2dcbbc29eb":[9,0,1,0,6,44,43,0]
 };

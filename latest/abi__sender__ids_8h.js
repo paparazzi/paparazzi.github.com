@@ -31,6 +31,7 @@ var abi__sender__ids_8h =
     [ "AIRSPEED_NPS_ID", "abi__sender__ids_8h.html#aebc4ed5c0d0e03fe974d5b6228821fe6", null ],
     [ "AIRSPEED_SDP3X_ID", "abi__sender__ids_8h.html#aa7f21ab69c37030286ffcce5ca8f3de7", null ],
     [ "AIRSPEED_WE_QUAD_ID", "abi__sender__ids_8h.html#a96e801f8cc003040271534b402e7a23e", null ],
+    [ "AIRSPEED_WIND_PITOT_ID", "abi__sender__ids_8h.html#ad3aa9a7ff77e392c4ce3ec8066394560", null ],
     [ "AOA_ADC_ID", "abi__sender__ids_8h.html#a8c17c463281fcd583813e7b73c4b8a98", null ],
     [ "AOA_PWM_ID", "abi__sender__ids_8h.html#a612bfd4d571f7ff755f62755116dda24", null ],
     [ "AOA_T4_ID", "abi__sender__ids_8h.html#af2ecc910548f6adce129c33d4c196404", null ],
@@ -150,5 +151,6 @@ var abi__sender__ids_8h =
     [ "WIND_ESTIMATOR_ID", "abi__sender__ids_8h.html#a7bf4df500b17260a1543abb239dd75aa", null ],
     [ "WIND_INFO_SENDER_ID", "abi__sender__ids_8h.html#adab7907c228a27e8fee102b9f622cd9c", null ],
     [ "WIND_MEKF_ID", "abi__sender__ids_8h.html#a4786ae921d82e0e54611f191e0d7c370", null ],
+    [ "WIND_PITOT_ID", "abi__sender__ids_8h.html#aa3bb404979bb757e811c9cfb50c06d43", null ],
     [ "WIND_WE_QUAD_ID", "abi__sender__ids_8h.html#a61abf76f4a2c8bcfb87e3ee8c9379b26", null ]
 ];

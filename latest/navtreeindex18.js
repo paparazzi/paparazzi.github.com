@@ -1,5 +1,13 @@
 var NAVTREEINDEX18 =
 {
+"avi__isp__denoising_8h.html#a2d1514b85154a4052285c7fc367053bd":[9,0,1,0,1,1,0,0,7,17,0],
+"avi__isp__denoising_8h.html#a2d18a26121bd6444230d8e768026ea80":[9,0,1,0,1,1,0,0,7,21,1],
+"avi__isp__denoising_8h.html#a317012da9efc933d2429f6b979cc5fd2":[9,0,1,0,1,1,0,0,7,13,12],
+"avi__isp__denoising_8h.html#a3f818306785aec9c218af57976617f6d":[9,0,1,0,1,1,0,0,7,10,0],
+"avi__isp__denoising_8h.html#a3fab2529b03d65b55fbf49ac58ec7a13":[9,0,1,0,1,1,0,0,7,25,0],
+"avi__isp__denoising_8h.html#a4374afa4d42a1a212dce679b23ff82c6":[9,0,1,0,1,1,0,0,7,37],
+"avi__isp__denoising_8h.html#a4558b8c7229b0a441d8a7a617d64e588":[9,0,1,0,1,1,0,0,7,19,0],
+"avi__isp__denoising_8h.html#a45cb3f1c117c21cf69e670c378b3a886":[9,0,1,0,1,1,0,0,7,18,1],
 "avi__isp__denoising_8h.html#a4d4fa43a6b28d9f07e48685dc7343929":[9,0,1,0,1,1,0,0,7,0,0],
 "avi__isp__denoising_8h.html#a52954b9a42a6db900d0472213d2e5174":[9,0,1,0,1,1,0,0,7,13,9],
 "avi__isp__denoising_8h.html#a5537bb1dff7fff4b7a5c4ac24468379c":[9,0,1,0,1,1,0,0,7,3,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX18 =
 "avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__cell__w_8____unnamed0____":[9,0,1,0,1,1,0,0,11,17],
 "avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__cell__w__inv_8____unnamed0____":[9,0,1,0,1,1,0,0,11,19],
 "avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__green__blue__coeff__mem_8____unnamed0____":[9,0,1,0,1,1,0,0,11,24],
-"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__green__blue__coeff__mem__regs":[9,0,1,0,1,1,0,0,11,13],
-"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__green__red__coeff__mem_8____unnamed0____":[9,0,1,0,1,1,0,0,11,23],
-"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__green__red__coeff__mem__regs":[9,0,1,0,1,1,0,0,11,11],
-"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__offset__x__y_8____unnamed0____":[9,0,1,0,1,1,0,0,11,15],
-"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__regs":[9,0,1,0,1,1,0,0,11,9],
-"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__alpha":[9,0,1,0,1,1,0,0,11,7],
-"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__bayer__cfa":[9,0,1,0,1,1,0,0,11,0],
-"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__beta":[9,0,1,0,1,1,0,0,11,8],
-"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__cell__h":[9,0,1,0,1,1,0,0,11,4]
+"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__green__blue__coeff__mem__regs":[9,0,1,0,1,1,0,0,11,13]
 };

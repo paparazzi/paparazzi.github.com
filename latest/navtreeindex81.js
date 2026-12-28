@@ -1,5 +1,14 @@
 var NAVTREEINDEX81 =
 {
+"holybro_2kakute__f7_2board_8h.html#a0900ecb25bf0bedd35dbd5ed62e562e3":[9,0,1,0,1,7,0,0,27],
+"holybro_2kakute__f7_2board_8h.html#a09018f75c61279ce6da0d763fffe27fd":[9,0,1,0,1,7,0,0,232],
+"holybro_2kakute__f7_2board_8h.html#a0a57913c530cb631e3e1d0e7e24a30da":[9,0,1,0,1,7,0,0,91],
+"holybro_2kakute__f7_2board_8h.html#a0b4955074eb52006b4c37728afbb77ea":[9,0,1,0,1,7,0,0,268],
+"holybro_2kakute__f7_2board_8h.html#a0c4bcec489fcfa0101335c0696e9f8f6":[9,0,1,0,1,7,0,0,206],
+"holybro_2kakute__f7_2board_8h.html#a0dae655e00097db2f5737cef9f1fe1e6":[9,0,1,0,1,7,0,0,332],
+"holybro_2kakute__f7_2board_8h.html#a0dc451bda5062cde685b36075f3954d6":[9,0,1,0,1,7,0,0,96],
+"holybro_2kakute__f7_2board_8h.html#a0e2f3f9186e6e9f4e2fbc19d93b2ed58":[9,0,1,0,1,7,0,0,82],
+"holybro_2kakute__f7_2board_8h.html#a0ea72811af3c3964000de07b6b092def":[9,0,1,0,1,7,0,0,285],
 "holybro_2kakute__f7_2board_8h.html#a0f5d50c45d8d3cc39e6e54ae99061fd4":[9,0,1,0,1,7,0,0,168],
 "holybro_2kakute__f7_2board_8h.html#a0fa4c6c51464068064a0341484b6a6b2":[9,0,1,0,1,7,0,0,139],
 "holybro_2kakute__f7_2board_8h.html#a0fa5d3784db71d607cd116c9cba4f582":[9,0,1,0,1,7,0,0,263],
@@ -240,14 +249,5 @@ var NAVTREEINDEX81 =
 "holybro_2kakute__f7_2board_8h.html#a8ac977a5042e9153c2b148730fc201ae":[9,0,1,0,1,7,0,0,257],
 "holybro_2kakute__f7_2board_8h.html#a8b4e7aaf8051d3e479a6f3569a49e0a9":[9,0,1,0,1,7,0,0,370],
 "holybro_2kakute__f7_2board_8h.html#a8b52ebdc3fc8a0538a849106bce5c2d1":[9,0,1,0,1,7,0,0,284],
-"holybro_2kakute__f7_2board_8h.html#a8b9f52e9ec0dc6e84685b56f36df69b1":[9,0,1,0,1,7,0,0,157],
-"holybro_2kakute__f7_2board_8h.html#a8c14c96a28bfd69b06f50f857f20d12b":[9,0,1,0,1,7,0,0,208],
-"holybro_2kakute__f7_2board_8h.html#a8c5d3ba35cc76d8c6f69858e6351b090":[9,0,1,0,1,7,0,0,363],
-"holybro_2kakute__f7_2board_8h.html#a8c91f3240413d91d202e16fdcb47614e":[9,0,1,0,1,7,0,0,90],
-"holybro_2kakute__f7_2board_8h.html#a8cbcf9b646f7934aa48e6dfce9d4cf23":[9,0,1,0,1,7,0,0,154],
-"holybro_2kakute__f7_2board_8h.html#a8cde079f33594b124a570f0fe78d5cd5":[9,0,1,0,1,7,0,0,372],
-"holybro_2kakute__f7_2board_8h.html#a8d5bc76028d35c0181a59989316a488f":[9,0,1,0,1,7,0,0,118],
-"holybro_2kakute__f7_2board_8h.html#a8d86645bb402a2a114f10a39ca2b356d":[9,0,1,0,1,7,0,0,304],
-"holybro_2kakute__f7_2board_8h.html#a8d882bb038704714a229e5e85973ca64":[9,0,1,0,1,7,0,0,399],
-"holybro_2kakute__f7_2board_8h.html#a8ebab080852976c8ad92a6cf058a95e6":[9,0,1,0,1,7,0,0,421]
+"holybro_2kakute__f7_2board_8h.html#a8b9f52e9ec0dc6e84685b56f36df69b1":[9,0,1,0,1,7,0,0,157]
 };

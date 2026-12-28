@@ -1,5 +1,14 @@
 var NAVTREEINDEX170 =
 {
+"paparazzi_messages.html#COMMANDS":[2,0,70],
+"paparazzi_messages.html#COMMANDS_RAW":[2,1,10],
+"paparazzi_messages.html#CONFIG":[2,2,9],
+"paparazzi_messages.html#CONFIG_REQ":[2,2,8],
+"paparazzi_messages.html#COPILOT_STATUS":[2,0,83],
+"paparazzi_messages.html#COPILOT_STATUS_DL":[2,1,29],
+"paparazzi_messages.html#CSC_SERVO_CMD":[2,1,48],
+"paparazzi_messages.html#DATALINK_CLASS":[2,1],
+"paparazzi_messages.html#DATALINK_MESSAGE":[2,2,31],
 "paparazzi_messages.html#DATALINK_REPORT":[2,0,28],
 "paparazzi_messages.html#DCF":[2,0,36],
 "paparazzi_messages.html#DCF_REG_TABLE":[2,1,58],
@@ -240,14 +249,5 @@ var NAVTREEINDEX170 =
 "paparazzi_messages.html#UBLOX_INFO":[2,0,54],
 "paparazzi_messages.html#VECTORNAV_INFO":[2,0,21],
 "paparazzi_messages.html#VERT_LOOP":[2,0,99],
-"paparazzi_messages.html#VFF":[2,0,113],
-"paparazzi_messages.html#VFF_EXTENDED":[2,0,112],
-"paparazzi_messages.html#VIDEO_ROI":[2,1,55],
-"paparazzi_messages.html#VISION_POSITION_ESTIMATE":[2,0,65],
-"paparazzi_messages.html#VISUALTARGET":[2,0,169],
-"paparazzi_messages.html#WAYPOINT_MOVED":[2,2,26],
-"paparazzi_messages.html#WEATHER":[2,0,156],
-"paparazzi_messages.html#WIND":[2,2,7],
-"paparazzi_messages.html#WINDTURBINE_STATUS":[2,1,34],
-"paparazzi_messages.html#WIND_CLEAR":[2,2,6]
+"paparazzi_messages.html#VFF":[2,0,113]
 };

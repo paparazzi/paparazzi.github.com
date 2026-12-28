@@ -1,5 +1,14 @@
 var NAVTREEINDEX126 =
 {
+"max11040_8h.html#a6744cae0fea4338b5423e4915987067f":[9,0,1,0,6,1,5,18],
+"max11040_8h.html#a719100474647a51c0afb7d0d16b315bb":[9,0,1,0,6,1,5,20],
+"max11040_8h.html#a7406f7fffb5ca06e68e13b5ec94e72f8":[9,0,1,0,6,1,5,14],
+"max11040_8h.html#a756d8fe388c82698f2f9aa3239be5818":[9,0,1,0,6,1,5,13],
+"max11040_8h.html#a7f47379299318cf9a2a7974eeba0ce62":[9,0,1,0,6,1,5,15],
+"max11040_8h.html#a8911b4ea3d4c2c176e9ba0b82ded0fd3":[9,0,1,0,6,1,5,9],
+"max11040_8h.html#a8d868b595952a4f4c747d24348a27237":[9,0,1,0,6,1,5,6],
+"max11040_8h.html#aa1bb45760662b5ca384304d42f5de290":[9,0,1,0,6,1,5,16],
+"max11040_8h.html#aac19afddd43b087306a592ad528eb514":[9,0,1,0,6,1,5,7],
 "max11040_8h.html#ac40515ce0fbcb5cde412c1ef59747565":[9,0,1,0,6,1,5,10],
 "max11040_8h.html#ac5962d2388583ba5b929b1ad7a35fdaf":[9,0,1,0,6,1,5,2],
 "max11040_8h.html#ad09f6f5f139d89c176e75ad98646692c":[9,0,1,0,6,1,5,4],
@@ -240,14 +249,5 @@ var NAVTREEINDEX126 =
 "mcuconf__h7_8h.html#a086d8965c7249503bdce6f9b4a7352cb":[9,0,1,0,0,0,11,84],
 "mcuconf__h7_8h.html#a0881a27411d4bee4fa3a15042cf22c13":[9,0,1,0,0,0,11,239],
 "mcuconf__h7_8h.html#a0968c7cfcac38e436458339dc846291e":[9,0,1,0,0,0,11,4],
-"mcuconf__h7_8h.html#a09c1de82977d4ae0a142bd1d51085930":[9,0,1,0,0,0,11,116],
-"mcuconf__h7_8h.html#a0a7f425a6497d9bc92b54a3c420731fe":[9,0,1,0,0,0,11,100],
-"mcuconf__h7_8h.html#a0ae6e0f391b2ec96a88ce5db8a0f2624":[9,0,1,0,0,0,11,111],
-"mcuconf__h7_8h.html#a0b37c60fb995e1499b3edd84f3b08d5a":[9,0,1,0,0,0,11,12],
-"mcuconf__h7_8h.html#a0b3f4734d9855324ef89b57cb9858e49":[9,0,1,0,0,0,11,224],
-"mcuconf__h7_8h.html#a0cec2532ad700305870e94d14bbd6a18":[9,0,1,0,0,0,11,315],
-"mcuconf__h7_8h.html#a0cf68b359bf671f56cd200677a8496a5":[9,0,1,0,0,0,11,285],
-"mcuconf__h7_8h.html#a0d44a6897e33506c2063e4acd4f03c40":[9,0,1,0,0,0,11,305],
-"mcuconf__h7_8h.html#a0dbda72da12e54264f4ac3badc6de2df":[9,0,1,0,0,0,11,92],
-"mcuconf__h7_8h.html#a0f4f7b6d6f81c3776c89d829bf32f318":[9,0,1,0,0,0,11,32]
+"mcuconf__h7_8h.html#a09c1de82977d4ae0a142bd1d51085930":[9,0,1,0,0,0,11,116]
 };

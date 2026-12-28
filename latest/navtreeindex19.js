@@ -1,5 +1,13 @@
 var NAVTREEINDEX19 =
 {
+"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__green__red__coeff__mem_8____unnamed0____":[9,0,1,0,1,1,0,0,11,23],
+"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__green__red__coeff__mem__regs":[9,0,1,0,1,1,0,0,11,11],
+"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__offset__x__y_8____unnamed0____":[9,0,1,0,1,1,0,0,11,15],
+"avi__isp__green__imbalance_8h.html#structavi__isp__green__imbalance__regs":[9,0,1,0,1,1,0,0,11,9],
+"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__alpha":[9,0,1,0,1,1,0,0,11,7],
+"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__bayer__cfa":[9,0,1,0,1,1,0,0,11,0],
+"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__beta":[9,0,1,0,1,1,0,0,11,8],
+"avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__cell__h":[9,0,1,0,1,1,0,0,11,4],
 "avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__cell__h__inv":[9,0,1,0,1,1,0,0,11,6],
 "avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__cell__id__x__y":[9,0,1,0,1,1,0,0,11,2],
 "avi__isp__green__imbalance_8h.html#unionavi__isp__green__imbalance__cell__w":[9,0,1,0,1,1,0,0,11,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX19 =
 "avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__circle__pos__x__squared":[9,0,1,0,1,1,0,0,15,4],
 "avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__circle__pos__y__center":[9,0,1,0,1,1,0,0,15,5],
 "avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__circle__pos__y__squared":[9,0,1,0,1,1,0,0,15,6],
-"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__circle__radius__squared":[9,0,1,0,1,1,0,0,15,7],
-"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__increments__log2":[9,0,1,0,1,1,0,0,15,8],
-"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__max__nb__windows":[9,0,1,0,1,1,0,0,15,11],
-"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__measure__req":[9,0,1,0,1,1,0,0,15,0],
-"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__sat__threshold":[9,0,1,0,1,1,0,0,15,9],
-"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__window__x":[9,0,1,0,1,1,0,0,15,1],
-"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__window__y":[9,0,1,0,1,1,0,0,15,2],
-"avi__isp__statistics__bayer_8h_source.html":[9,0,1,0,1,1,0,0,15],
-"avi__isp__statistics__yuv_8h.html":[9,0,1,0,1,1,0,0,16]
+"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__circle__radius__squared":[9,0,1,0,1,1,0,0,15,7]
 };

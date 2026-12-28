@@ -1,5 +1,13 @@
 var NAVTREEINDEX20 =
 {
+"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__increments__log2":[9,0,1,0,1,1,0,0,15,8],
+"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__max__nb__windows":[9,0,1,0,1,1,0,0,15,11],
+"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__measure__req":[9,0,1,0,1,1,0,0,15,0],
+"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__sat__threshold":[9,0,1,0,1,1,0,0,15,9],
+"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__window__x":[9,0,1,0,1,1,0,0,15,1],
+"avi__isp__statistics__bayer_8h.html#unionavi__isp__statistics__bayer__window__y":[9,0,1,0,1,1,0,0,15,2],
+"avi__isp__statistics__bayer_8h_source.html":[9,0,1,0,1,1,0,0,15],
+"avi__isp__statistics__yuv_8h.html":[9,0,1,0,1,1,0,0,16],
 "avi__isp__statistics__yuv_8h.html#a01bc6f8efa4202821e95f4fdf6298b30":[9,0,1,0,1,1,0,0,16,19,0],
 "avi__isp__statistics__yuv_8h.html#a059366e53babea6977a3b43b8222ecde":[9,0,1,0,1,1,0,0,16,31,0],
 "avi__isp__statistics__yuv_8h.html#a12898e0ba15925cc42ec27405b6d9d48":[9,0,1,0,1,1,0,0,16,16,5],
@@ -241,13 +249,5 @@ var NAVTREEINDEX20 =
 "baro__amsys_8c.html#a5903f1c962f61487d09dff8ffd52473c":[9,0,1,0,6,65,25,14],
 "baro__amsys_8c.html#a61d93b1a8d329d9696a9d5fdbe903202":[9,0,1,0,6,65,25,21],
 "baro__amsys_8c.html#a6c29bfcdac10758f34aae3af65f6a6b4":[9,0,1,0,6,65,25,7],
-"baro__amsys_8c.html#a6ec5d74bdc67c8cd52f7041f3f0eeeba":[9,0,1,0,6,65,25,24],
-"baro__amsys_8c.html#a6f2c97501dcc2d6fc525bbc7bca83646":[9,0,1,0,6,65,25,9],
-"baro__amsys_8c.html#a727e1b60971a67b66633de94a92b0c48":[9,0,1,0,6,65,25,26],
-"baro__amsys_8c.html#a77a4cf249eea45442f8e271df82051ec":[9,0,1,0,6,65,25,6],
-"baro__amsys_8c.html#a7975354d4bb6f9a3eba3b9afa9e67ea2":[9,0,1,0,6,65,25,25],
-"baro__amsys_8c.html#a8263a36d664ed3718b7fd17ed8293ddc":[9,0,1,0,6,65,25,17],
-"baro__amsys_8c.html#a86bddb27827bd655f82b5b26d1e6a568":[9,0,1,0,6,65,25,31],
-"baro__amsys_8c.html#a8711ed801925f8c821fe61142b73813e":[9,0,1,0,6,65,25,5],
-"baro__amsys_8c.html#a8f3c6658ba585e83d1d615a30517ab23":[9,0,1,0,6,65,25,3]
+"baro__amsys_8c.html#a6ec5d74bdc67c8cd52f7041f3f0eeeba":[9,0,1,0,6,65,25,24]
 };

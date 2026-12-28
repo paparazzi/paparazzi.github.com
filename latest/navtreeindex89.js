@@ -1,5 +1,14 @@
 var NAVTREEINDEX89 =
 {
+"imu__mpu60x0__i2c_8h.html#aa740baedc08188687c2bc4bdd1e6e1a0":[9,0,1,0,6,36,27,0,0],
+"imu__mpu60x0__i2c_8h.html#ab420cb957cbc75c8b66d4010d20fa054":[9,0,1,0,6,36,27,2],
+"imu__mpu60x0__i2c_8h.html#ad17d2b5d68bee1716b36c12a01cb1b31":[9,0,1,0,6,36,27,3],
+"imu__mpu60x0__i2c_8h.html#adc64a57ef94d3c388f4960b8e3ac952c":[9,0,1,0,6,36,27,6],
+"imu__mpu60x0__i2c_8h.html#structImuMpu60x0":[9,0,1,0,6,36,27,0],
+"imu__mpu60x0__i2c_8h_source.html":[9,0,1,0,6,36,27],
+"imu__mpu9250_8c.html":[9,0,1,0,6,36,28],
+"imu__mpu9250_8c.html#a38ba54b488a6adbea2dfb5a060d5d8b5":[9,0,1,0,6,36,28,3],
+"imu__mpu9250_8c.html#a649ab3b18b96c1fcd5389a2280f204f6":[9,0,1,0,6,36,28,4],
 "imu__mpu9250_8c.html#a9a9bb6c468d388d1688b2b35e94633d3":[9,0,1,0,6,36,28,2],
 "imu__mpu9250_8c.html#aa067aafb827fab3041c7a39e90293fce":[9,0,1,0,6,36,28,0],
 "imu__mpu9250_8c.html#aaeae082ea0b6f4a737c932aa350d3b69":[9,0,1,0,6,36,28,5],
@@ -240,14 +249,5 @@ var NAVTREEINDEX89 =
 "input__capture__arch_8c.html#a4bc3f7dffbef4c0c4e462bdf35b01d26":[9,0,1,0,0,0,0,11,1],
 "input__capture__arch_8c.html#a5ea871ab0436996a948b4112505dbaae":[9,0,1,0,0,0,0,11,15],
 "input__capture__arch_8c.html#a66eb558200b18f493e068778856e8507":[9,0,1,0,0,0,0,11,8],
-"input__capture__arch_8c.html#a77ee85b0fcd44d1507b688e0c5260025":[9,0,1,0,0,0,0,11,2],
-"input__capture__arch_8c.html#a7fce497fb5559cbc42bc50188bad37e0":[9,0,1,0,0,0,0,11,20],
-"input__capture__arch_8c.html#a882eb1b93c503f84c82fd344511b394d":[9,0,1,0,0,0,0,11,10],
-"input__capture__arch_8c.html#a8b1b8f95a423232bf60c05cec2ae704d":[9,0,1,0,0,0,0,11,9],
-"input__capture__arch_8c.html#a8e3d73ce68ed3eb83accbdb8a6d0672d":[9,0,1,0,0,0,0,11,11],
-"input__capture__arch_8c.html#a98ec78d2b4c669605af73fa15de0abd0":[9,0,1,0,0,0,0,11,3],
-"input__capture__arch_8c.html#a9d2e93c6aede9747fa79ef150d1e314c":[9,0,1,0,0,0,0,11,23],
-"input__capture__arch_8c.html#ab300cdb2c688103c5921d2b960ec4db7":[9,0,1,0,0,0,0,11,18],
-"input__capture__arch_8c.html#ab300cdb2c688103c5921d2b960ec4db7a39a0f469a9a2ed7e9a7864bae84fefa5":[9,0,1,0,0,0,0,11,18,0],
-"input__capture__arch_8c.html#ab300cdb2c688103c5921d2b960ec4db7a3fff1b6d2a0df07fb0b7d0203e24f15b":[9,0,1,0,0,0,0,11,18,3]
+"input__capture__arch_8c.html#a77ee85b0fcd44d1507b688e0c5260025":[9,0,1,0,0,0,0,11,2]
 };

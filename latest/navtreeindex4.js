@@ -1,5 +1,7 @@
 var NAVTREEINDEX4 =
 {
+"actuators__uavcan_8c.html#abeed8e3b88f2504775a62a8db0f1272e":[9,0,1,0,6,0,28,16],
+"actuators__uavcan_8c.html#acf4c7af5519e4a5e493b04a5b994a89c":[9,0,1,0,6,0,28,0,0],
 "actuators__uavcan_8c.html#ad372e9594fdbdb703a9850f529d47049":[9,0,1,0,6,0,28,6],
 "actuators__uavcan_8c.html#ae0af6b75b0e22aa3a03feaceb527eeea":[9,0,1,0,6,0,28,15],
 "actuators__uavcan_8c.html#aeb829098b5ac01dda6bdfa56ab3ab775":[9,0,1,0,6,0,28,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX4 =
 "adxl345__i2c_8c.html#a8d4cfcfb4d533b36f9a60cd9cc5d6632":[9,0,1,0,7,5,3],
 "adxl345__i2c_8c.html#ad3a91ed9ff763d88416c0ed443960a3d":[9,0,1,0,7,5,2],
 "adxl345__i2c_8c.html#ae7e949d1dd6f5a5a814fac0cd6936966":[9,0,1,0,7,5,1],
-"adxl345__i2c_8c_source.html":[9,0,1,0,7,5],
-"adxl345__i2c_8h.html":[9,0,1,0,7,6],
-"adxl345__i2c_8h.html#a0671648f2612cb43f9a59a87d3e724b3":[9,0,1,0,7,6,6]
+"adxl345__i2c_8c_source.html":[9,0,1,0,7,5]
 };

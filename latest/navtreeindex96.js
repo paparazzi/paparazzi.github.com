@@ -1,5 +1,14 @@
 var NAVTREEINDEX96 =
 {
+"invensense2_8h.html#a2f573c32f8813a3cc9dc72f48ba68b6fa632124b73d2aa25eb506a65e0deb7a0f":[9,0,1,0,7,49,12,2],
+"invensense2_8h.html#a2f573c32f8813a3cc9dc72f48ba68b6fa870cbb972e5388181fe02b963af32a66":[9,0,1,0,7,49,12,0],
+"invensense2_8h.html#a3b5eeb9ca21dff551218b71437fc38de":[9,0,1,0,7,49,14],
+"invensense2_8h.html#a3c1305ee16dbee841c1c8d1a43272679":[9,0,1,0,7,49,1,0],
+"invensense2_8h.html#a444e4f85367d78e823c900e7fd337e8f":[9,0,1,0,7,49,2,4],
+"invensense2_8h.html#a4a542f3a91e9fc9f617be4d389023815":[9,0,1,0,7,49,0,3],
+"invensense2_8h.html#a4b40929fff187a69640274cbc952876d":[9,0,1,0,7,49,2,6],
+"invensense2_8h.html#a5a023d2d0501a3702f3a8ccbbe69384d":[9,0,1,0,7,49,2,8],
+"invensense2_8h.html#a5e302f21a58ff079d55438f810ba4b4f":[9,0,1,0,7,49,8],
 "invensense2_8h.html#a5e302f21a58ff079d55438f810ba4b4fa37f25419ea737620d6d97fc63488aaac":[9,0,1,0,7,49,8,0],
 "invensense2_8h.html#a5e302f21a58ff079d55438f810ba4b4fa57f0f30c3f526dbd4a344c45e5dfc390":[9,0,1,0,7,49,8,2],
 "invensense2_8h.html#a5e302f21a58ff079d55438f810ba4b4fa6509ae5d17ae382341ce457bc457d3eb":[9,0,1,0,7,49,8,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX96 =
 "invensense2__regs_8h.html#af47c9d26d473893eabcd0575f705f0fa":[9,0,1,0,7,50,106],
 "invensense2__regs_8h.html#af5a1355ba7606871edf77f1bc9d5b08e":[9,0,1,0,7,50,43],
 "invensense2__regs_8h.html#af70706302d17955aa9a4517d08f658d7":[9,0,1,0,7,50,36],
-"invensense2__regs_8h.html#af7ca9f5c15193f8376b0eac156f73cc4":[9,0,1,0,7,50,159],
-"invensense2__regs_8h.html#af9209c067f334871f75ca14144d0940e":[9,0,1,0,7,50,114],
-"invensense2__regs_8h.html#af92bde3b41eed415eac60656272c82ec":[9,0,1,0,7,50,76],
-"invensense2__regs_8h.html#afea8fe37f73ebe1143dea3cdfca94cd0":[9,0,1,0,7,50,78],
-"invensense2__regs_8h_source.html":[9,0,1,0,7,50],
-"invensense3_8c.html":[9,0,1,0,7,51],
-"invensense3_8c.html#a093eeae8c07ad20b3509de9a4f0855a7":[9,0,1,0,7,51,13],
-"invensense3_8c.html#a0b9771396c3e1f672d42ea863cd624f1":[9,0,1,0,7,51,6],
-"invensense3_8c.html#a25083776f3711c5e750fc136b7f09727":[9,0,1,0,7,51,16],
-"invensense3_8c.html#a363e556f61f810084dc65879b7ca3179":[9,0,1,0,7,51,4]
+"invensense2__regs_8h.html#af7ca9f5c15193f8376b0eac156f73cc4":[9,0,1,0,7,50,159]
 };

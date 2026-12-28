@@ -1,5 +1,14 @@
 var NAVTREEINDEX88 =
 {
+"imu__aspirin__2__spi_8c.html#a1a38bc22938339bda9589c5794c645b4":[9,0,1,0,6,36,6,10],
+"imu__aspirin__2__spi_8c.html#a1d1263b727aeee52bd78b9d3ec3b40bd":[9,0,1,0,6,36,6,13],
+"imu__aspirin__2__spi_8c.html#a2b4218d897d9c8960b6a6f73afedbddb":[9,0,1,0,6,36,6,2],
+"imu__aspirin__2__spi_8c.html#a2bd978d7cced1a6ac2c30b1cea574917":[9,0,1,0,6,36,6,1],
+"imu__aspirin__2__spi_8c.html#a311d873b12127e6c97d4915fbb491c78":[9,0,1,0,6,36,6,0],
+"imu__aspirin__2__spi_8c.html#a37f4036eb3a74b5ecfdb8ecfb08bd82c":[9,0,1,0,6,36,6,7],
+"imu__aspirin__2__spi_8c.html#a38d2652d2dc20c0dccb14c60e15fbebc":[9,0,1,0,6,36,6,19],
+"imu__aspirin__2__spi_8c.html#a39cf7c1941c077d34a6606ac27f8e804":[9,0,1,0,6,36,6,5],
+"imu__aspirin__2__spi_8c.html#a3c56a9582419d8793d126fee919e97de":[9,0,1,0,6,36,6,6],
 "imu__aspirin__2__spi_8c.html#a7223761de0cabf70ad3961ac1764d621":[9,0,1,0,6,36,6,18],
 "imu__aspirin__2__spi_8c.html#a7b969377ba70ed1e73b1454f028cb3ee":[9,0,1,0,6,36,6,4],
 "imu__aspirin__2__spi_8c.html#a7eb82e0d48c6278579f2cfbdd0347f60":[9,0,1,0,6,36,6,9],
@@ -240,14 +249,5 @@ var NAVTREEINDEX88 =
 "imu__mpu60x0__i2c_8h.html":[9,0,1,0,6,36,27],
 "imu__mpu60x0__i2c_8h.html#a06d943f6ded5d400bb6cbb7dec54d00f":[9,0,1,0,6,36,27,4],
 "imu__mpu60x0__i2c_8h.html#a4b597e78018eec2ee4c53ba739b298c6":[9,0,1,0,6,36,27,5],
-"imu__mpu60x0__i2c_8h.html#a780de73decca5f6396ad4d57b34ead78":[9,0,1,0,6,36,27,1],
-"imu__mpu60x0__i2c_8h.html#aa740baedc08188687c2bc4bdd1e6e1a0":[9,0,1,0,6,36,27,0,0],
-"imu__mpu60x0__i2c_8h.html#ab420cb957cbc75c8b66d4010d20fa054":[9,0,1,0,6,36,27,2],
-"imu__mpu60x0__i2c_8h.html#ad17d2b5d68bee1716b36c12a01cb1b31":[9,0,1,0,6,36,27,3],
-"imu__mpu60x0__i2c_8h.html#adc64a57ef94d3c388f4960b8e3ac952c":[9,0,1,0,6,36,27,6],
-"imu__mpu60x0__i2c_8h.html#structImuMpu60x0":[9,0,1,0,6,36,27,0],
-"imu__mpu60x0__i2c_8h_source.html":[9,0,1,0,6,36,27],
-"imu__mpu9250_8c.html":[9,0,1,0,6,36,28],
-"imu__mpu9250_8c.html#a38ba54b488a6adbea2dfb5a060d5d8b5":[9,0,1,0,6,36,28,3],
-"imu__mpu9250_8c.html#a649ab3b18b96c1fcd5389a2280f204f6":[9,0,1,0,6,36,28,4]
+"imu__mpu60x0__i2c_8h.html#a780de73decca5f6396ad4d57b34ead78":[9,0,1,0,6,36,27,1]
 };

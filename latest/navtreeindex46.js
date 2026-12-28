@@ -1,5 +1,13 @@
 var NAVTREEINDEX46 =
 {
+"cube_2orange_2board_8h.html#aa52bfd05bf5c6ad3fceacbd4cf21b625":[9,0,1,0,1,5,0,0,57],
+"cube_2orange_2board_8h.html#aa5434e860c1bd3e411f0d9d5a3c47cbb":[9,0,1,0,1,5,0,0,435],
+"cube_2orange_2board_8h.html#aa55e3771ed210beda3039fd03d12da05":[9,0,1,0,1,5,0,0,241],
+"cube_2orange_2board_8h.html#aa5d9339b53bf69bc80df08edfbbc96c5":[9,0,1,0,1,5,0,0,424],
+"cube_2orange_2board_8h.html#aa640977f1ba8d4427806278f9b935c35":[9,0,1,0,1,5,0,0,27],
+"cube_2orange_2board_8h.html#aa650ae0207ecc6a3c1ee879d780b5463":[9,0,1,0,1,5,0,0,509],
+"cube_2orange_2board_8h.html#aa844e5d0bf71100db46516b14c6b36bf":[9,0,1,0,1,5,0,0,42],
+"cube_2orange_2board_8h.html#aa8e6f68bf95d5cc6db8978867268034c":[9,0,1,0,1,5,0,0,16],
 "cube_2orange_2board_8h.html#aa96828ce08b52017e0ec1ceccf0594bd":[9,0,1,0,1,5,0,0,277],
 "cube_2orange_2board_8h.html#aaa2f63a7b86ec4ddab36e9aecaad2cc4":[9,0,1,0,1,5,0,0,425],
 "cube_2orange_2board_8h.html#aaaa74da4a24fc5232d120202afdc04e6":[9,0,1,0,1,5,0,0,82],
@@ -241,13 +249,5 @@ var NAVTREEINDEX46 =
 "cv__blob__locator_8h.html#acae974e325e0e2e08b37f88ba8a7abd6":[9,0,1,0,6,12,11,0],
 "cv__blob__locator_8h.html#ad721dd4bd8729c115af325b1ad500de6":[9,0,1,0,6,12,11,2],
 "cv__blob__locator_8h.html#adbcec0bafce0688f1708beaf0b6e792a":[9,0,1,0,6,12,11,13],
-"cv__blob__locator_8h.html#ae3dd4cc91cbed27623ae288efd886bea":[9,0,1,0,6,12,11,19],
-"cv__blob__locator_8h.html#ae97be8987eb112d08c57d0de0d664e82":[9,0,1,0,6,12,11,18],
-"cv__blob__locator_8h.html#aebdb45a65cfc27189556cd6e9d6efc7f":[9,0,1,0,6,12,11,11],
-"cv__blob__locator_8h.html#aec5ab0ecb64bee378c339966bcfd7443":[9,0,1,0,6,12,11,8],
-"cv__blob__locator_8h_source.html":[9,0,1,0,6,12,11],
-"cv__detect__color__object_8c.html":[9,0,1,0,6,12,12],
-"cv__detect__color__object_8c.html#a01535af7e50005fd099fe06f94865e54":[9,0,1,0,6,12,12,4],
-"cv__detect__color__object_8c.html#a24ef937db0a0bf5900a2c42d33da4a3c":[9,0,1,0,6,12,12,13],
-"cv__detect__color__object_8c.html#a27b6d7558eb2eaec4b41c94953ca5fef":[9,0,1,0,6,12,12,1]
+"cv__blob__locator_8h.html#ae3dd4cc91cbed27623ae288efd886bea":[9,0,1,0,6,12,11,19]
 };

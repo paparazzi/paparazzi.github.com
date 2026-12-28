@@ -1,5 +1,13 @@
 var NAVTREEINDEX11 =
 {
+"aoa__t4_8c_source.html":[9,0,1,0,6,65,23],
+"aoa__t4_8h.html":[9,0,1,0,6,65,24],
+"aoa__t4_8h.html#a0981b55909f364cc6d7aa0c246c3f6e1":[9,0,1,0,6,65,24,4],
+"aoa__t4_8h.html#a0cf97c41acf3ec8a1011b2f105a2f9ad":[9,0,1,0,6,65,24,8],
+"aoa__t4_8h.html#a0fad77ac9743d162722716ae862d71bc":[9,0,1,0,6,65,24,10],
+"aoa__t4_8h.html#a1fd3f5df9e71c9d1d47608fc0b0dcfd6":[9,0,1,0,6,65,24,11],
+"aoa__t4_8h.html#a23f8908e7ca76da9c8dbe81e533d8639":[9,0,1,0,6,65,24,0,0],
+"aoa__t4_8h.html#a281159cc60a122911a16a8f5f519d6bd":[9,0,1,0,6,65,24,9],
 "aoa__t4_8h.html#a345c37618c011c46e5620d6c99eb877f":[9,0,1,0,6,65,24,1],
 "aoa__t4_8h.html#a345c37618c011c46e5620d6c99eb877fa341340eec3418243c552f5fac334f01b":[9,0,1,0,6,65,24,1,1],
 "aoa__t4_8h.html#a345c37618c011c46e5620d6c99eb877fad8aa717e7e6cd0f5860564f6f6e6ed1c":[9,0,1,0,6,65,24,1,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX11 =
 "apogee_2chibios_2v1_80_2board_8h.html#a600e567a8a74cfba543cd0321cdd2e66":[9,0,1,0,1,0,0,0,0,72],
 "apogee_2chibios_2v1_80_2board_8h.html#a61465080ec629bdcb6678b37fd6f05a2":[9,0,1,0,1,0,0,0,0,138],
 "apogee_2chibios_2v1_80_2board_8h.html#a61508cffd1b2544cb3f8d51b0797a89b":[9,0,1,0,1,0,0,0,0,9],
-"apogee_2chibios_2v1_80_2board_8h.html#a61c3ce99ade5caa7c8055c4d8476a5b8":[9,0,1,0,1,0,0,0,0,324],
-"apogee_2chibios_2v1_80_2board_8h.html#a61f9ceb054741c177baac8a8b0282628":[9,0,1,0,1,0,0,0,0,418],
-"apogee_2chibios_2v1_80_2board_8h.html#a62c33651f8e56935e458a235299e7e4a":[9,0,1,0,1,0,0,0,0,321],
-"apogee_2chibios_2v1_80_2board_8h.html#a62cb06db3908015c7305ca6833f90159":[9,0,1,0,1,0,0,0,0,434],
-"apogee_2chibios_2v1_80_2board_8h.html#a631592bd751699ccbc1461dd8ed291df":[9,0,1,0,1,0,0,0,0,167],
-"apogee_2chibios_2v1_80_2board_8h.html#a6391f9c6d48eca04803022ab073df01a":[9,0,1,0,1,0,0,0,0,435],
-"apogee_2chibios_2v1_80_2board_8h.html#a63a22ad4d1da59a49907180547f345ec":[9,0,1,0,1,0,0,0,0,244],
-"apogee_2chibios_2v1_80_2board_8h.html#a63bde97316b407cd4d99e148a27fda3d":[9,0,1,0,1,0,0,0,0,201],
-"apogee_2chibios_2v1_80_2board_8h.html#a63c3c0f186716da8f3bb9ed61ae5376f":[9,0,1,0,1,0,0,0,0,41]
+"apogee_2chibios_2v1_80_2board_8h.html#a61c3ce99ade5caa7c8055c4d8476a5b8":[9,0,1,0,1,0,0,0,0,324]
 };

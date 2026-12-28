@@ -1,5 +1,14 @@
 var NAVTREEINDEX108 =
 {
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2e86000358460638b91377b49baf2a58":[9,0,1,0,1,10,0,0,1,132],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2f21ba8c5368006a26a3e5e1d7e60fdb":[9,0,1,0,1,10,0,0,1,101],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2fc47be2589d2a861f2a7e94048d7035":[9,0,1,0,1,10,0,0,1,14],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a311306228435a4ddb879e8f0d80e3c10":[9,0,1,0,1,10,0,0,1,209],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a314cec15b23670096752964ec5caf3ce":[9,0,1,0,1,10,0,0,1,33],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a3170ef2ff695720e55d0957eb1951a99":[9,0,1,0,1,10,0,0,1,65],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a31a304120f94a8d132b5dc90a65d4dc2":[9,0,1,0,1,10,0,0,1,81],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a366b4f70dd30f409ad8c14e609e4bbaa":[9,0,1,0,1,10,0,0,1,112],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a3670f3886d02bb3010016bbf0db0db83":[9,0,1,0,1,10,0,0,1,157],
 "lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a38fe6fb696c105d6e048bde844db0224":[9,0,1,0,1,10,0,0,1,111],
 "lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a39873d5a932294ccab14f1bdd766fffb":[9,0,1,0,1,10,0,0,1,68],
 "lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a39e918aab997f42ca310524e74dc44ae":[9,0,1,0,1,10,0,0,1,38],
@@ -240,14 +249,5 @@ var NAVTREEINDEX108 =
 "logger__file_8h.html#ac15c2262d562fe07b457e6b7cc00d6ca":[9,0,1,0,6,42,6,1],
 "logger__file_8h_source.html":[9,0,1,0,6,42,6],
 "logger__utils_8c.html":[9,0,1,0,6,42,7],
-"logger__utils_8c.html#aa61bd0100b29a1d1b88fb80efa47f771":[9,0,1,0,6,42,7,0],
-"logger__utils_8c_source.html":[9,0,1,0,6,42,7],
-"logger__utils_8h.html":[9,0,1,0,6,42,8],
-"logger__utils_8h.html#a065ab76da4e3366f5b3c200b3bfbab02":[9,0,1,0,6,42,8,2],
-"logger__utils_8h.html#a1bfb9da78447160f9b543c78a37542e8":[9,0,1,0,6,42,8,1],
-"logger__utils_8h.html#a1c0badc8b21fea9ba650be2962f636ee":[9,0,1,0,6,42,8,3],
-"logger__utils_8h.html#a89a3e55ce03ba28350ab0ad48334899b":[9,0,1,0,6,42,8,0],
-"logger__utils_8h.html#aa61bd0100b29a1d1b88fb80efa47f771":[9,0,1,0,6,42,8,5],
-"logger__utils_8h.html#af5effa397b3e1e271da8d4a8b09496c4":[9,0,1,0,6,42,8,4],
-"logger__utils_8h_source.html":[9,0,1,0,6,42,8]
+"logger__utils_8c.html#aa61bd0100b29a1d1b88fb80efa47f771":[9,0,1,0,6,42,7,0]
 };

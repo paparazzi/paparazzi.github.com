@@ -309,6 +309,8 @@ Macros</h2></td></tr>
 <tr class="memitem:aa097e20fe3913b4dea8931dd306719ee" id="r_aa097e20fe3913b4dea8931dd306719ee"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa097e20fe3913b4dea8931dd306719ee">GUIDANCE_INDI_WLS_PRIORITIES</a>&#160;&#160;&#160;{ 100.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a>, 100.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a>, 1.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a> }</td></tr>
 <tr class="memitem:a08ad9fa3fa2ba4d7dd256a531e66843d" id="r_a08ad9fa3fa2ba4d7dd256a531e66843d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08ad9fa3fa2ba4d7dd256a531e66843d">GUIDANCE_INDI_WLS_WU</a>&#160;&#160;&#160;{[0 ... GUIDANCE_INDI_HYBRID_U - 1] = 1.0}</td></tr>
 <tr class="memitem:a5368b856c0b7a334eaed1d9ba0d0a2f1" id="r_a5368b856c0b7a334eaed1d9ba0d0a2f1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5368b856c0b7a334eaed1d9ba0d0a2f1">GUIDANCE_INDI_ZERO_AIRSPEED</a>&#160;&#160;&#160;<a class="el" href="std_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a></td></tr>
+<tr class="memitem:a1321c64e89c1cddf776268b026210a06" id="r_a1321c64e89c1cddf776268b026210a06"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1321c64e89c1cddf776268b026210a06">GUIDANCE_INDI_AIR_DATA_WIND</a>&#160;&#160;&#160;<a class="el" href="std_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a></td></tr>
+<tr class="memdesc:a1321c64e89c1cddf776268b026210a06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use the wind selected by air_data while it has a healthy source, instead of the ground speed minus the airspeed along the heading of this instant.  <br /></td></tr>
 <tr class="memitem:ad7560aca0c7426737ca6ee02586873c1" id="r_ad7560aca0c7426737ca6ee02586873c1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad7560aca0c7426737ca6ee02586873c1">TURN_AIRSPEED_TH</a>&#160;&#160;&#160;13.0</td></tr>
 <tr class="memitem:aabdf5197f9c3258629ccee0bed08645b" id="r_aabdf5197f9c3258629ccee0bed08645b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabdf5197f9c3258629ccee0bed08645b">GUIDANCE_INDI_FILTER_CUTOFF</a>&#160;&#160;&#160;3.0</td></tr>
 <tr class="memitem:ad2c4269977e0fdfe7b084aa0e6b4072f" id="r_ad2c4269977e0fdfe7b084aa0e6b4072f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2c4269977e0fdfe7b084aa0e6b4072f">GUIDANCE_INDI_AIRSPEED_FILT_CUTOFF</a>&#160;&#160;&#160;0.5</td></tr>
@@ -387,6 +389,25 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition in file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a1321c64e89c1cddf776268b026210a06" name="a1321c64e89c1cddf776268b026210a06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1321c64e89c1cddf776268b026210a06">&#9670;&#160;</a></span>GUIDANCE_INDI_AIR_DATA_WIND</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GUIDANCE_INDI_AIR_DATA_WIND&#160;&#160;&#160;<a class="el" href="std_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Use the wind selected by air_data while it has a healthy source, instead of the ground speed minus the airspeed along the heading of this instant. </p>
+<p>Any source: an estimator on board (e.g. AIR_DATA_WIND_PITOT, ins_ekf2), or without one the WIND_INFO wind from the ground (the wind at the ground) </p>
+
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00167">167</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+
+</div>
+</div>
 <a id="ad2c4269977e0fdfe7b084aa0e6b4072f" name="ad2c4269977e0fdfe7b084aa0e6b4072f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad2c4269977e0fdfe7b084aa0e6b4072f">&#9670;&#160;</a></span>GUIDANCE_INDI_AIRSPEED_FILT_CUTOFF</h2>
 
@@ -399,7 +420,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00187">187</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00197">197</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -415,7 +436,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00203">203</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00213">213</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -431,7 +452,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00199">199</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00209">209</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -447,7 +468,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00195">195</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00205">205</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -463,7 +484,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00182">182</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00192">192</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -567,9 +588,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00191">191</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00201">201</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>.</p>
 
 </div>
 </div>
@@ -587,7 +608,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00064">64</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -723,9 +744,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00288">288</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00298">298</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00341">guidance_indi_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00351">guidance_indi_init()</a>.</p>
 
 </div>
 </div>
@@ -791,9 +812,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00165">165</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00175">175</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00712">bound_vz_sp()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00730">bound_vz_sp()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>.</p>
 
 </div>
 </div>
@@ -821,11 +842,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00712">712</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00730">730</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00165">TURN_AIRSPEED_TH</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00175">TURN_AIRSPEED_TH</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00723">guidance_indi_controller()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00741">guidance_indi_controller()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -878,11 +899,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">586</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">596</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00247">desired_airspeed</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00223">eulers_zxy</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00099">FLOAT_ANGLE_NORMALIZE</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00132">FLOAT_VECT2_NORM</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l01074">float_vect3_bound_in_2d()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00171">force_forward</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00248">gi_unbounded_airspeed_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00227">guidance_indi_airspeed_filt</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00173">guidance_indi_airspeed_filtering</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00191">GUIDANCE_INDI_MAX_LAT_ACCEL</a>, <a class="el" href="rotwing__state_8c_source.html#l00551">rotwing_state_hover_motors_running()</a>, <a class="el" href="rotwing__state_8c_source.html#l00568">rotwing_state_pusher_motor_running()</a>, <a class="el" href="guidance__indi_8c_source.html#l00073">speed_sp</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00165">TURN_AIRSPEED_TH</a>, <a class="el" href="pprz__algebra_8h_source.html#l00092">VECT2_DIFF</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00050">FloatVect2::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00051">FloatVect2::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
+<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00086">ABI_DISABLE</a>, <a class="el" href="air__data_8c_source.html#l00177">air_data</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00257">desired_airspeed</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00233">eulers_zxy</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00099">FLOAT_ANGLE_NORMALIZE</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00132">FLOAT_VECT2_NORM</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l01074">float_vect3_bound_in_2d()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00181">force_forward</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00258">gi_unbounded_airspeed_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00237">guidance_indi_airspeed_filt</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00183">guidance_indi_airspeed_filtering</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00201">GUIDANCE_INDI_MAX_LAT_ACCEL</a>, <a class="el" href="rotwing__state_8c_source.html#l00551">rotwing_state_hover_motors_running()</a>, <a class="el" href="rotwing__state_8c_source.html#l00568">rotwing_state_pusher_motor_running()</a>, <a class="el" href="guidance__indi_8c_source.html#l00073">speed_sp</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00175">TURN_AIRSPEED_TH</a>, <a class="el" href="pprz__algebra_8h_source.html#l00092">VECT2_DIFF</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00050">FloatVect2::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00051">FloatVect2::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00723">guidance_indi_controller()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00785">guidance_indi_run_mode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00741">guidance_indi_controller()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00803">guidance_indi_run_mode()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -980,11 +1001,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00723">723</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00741">741</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00222">ACCEL_FLOAT_OF_BFP</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00712">bound_vz_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00285">gi_speed_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>, <a class="el" href="guidance__indi_8c_source.html#l00342">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00061">GUIDANCE_INDI_HYBRID_H_POS</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00062">GUIDANCE_INDI_HYBRID_H_SPEED</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00069">GUIDANCE_INDI_HYBRID_V_ACCEL</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00067">GUIDANCE_INDI_HYBRID_V_POS</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00068">GUIDANCE_INDI_HYBRID_V_SPEED</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00218">POS_FLOAT_OF_BFP</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00220">SPEED_FLOAT_OF_BFP</a>, <a class="el" href="state_8h_source.html#l00850">stateGetPositionNed_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>, <a class="el" href="rotorcraft_2guidance_2guidance__v_8h_source.html#l00068">VerticalGuidance::z_ref</a>, <a class="el" href="rotorcraft_2guidance_2guidance__v_8h_source.html#l00074">VerticalGuidance::zd_ref</a>, and <a class="el" href="rotorcraft_2guidance_2guidance__v_8h_source.html#l00080">VerticalGuidance::zdd_ref</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00222">ACCEL_FLOAT_OF_BFP</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00730">bound_vz_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00295">gi_speed_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>, <a class="el" href="guidance__indi_8c_source.html#l00342">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00061">GUIDANCE_INDI_HYBRID_H_POS</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00062">GUIDANCE_INDI_HYBRID_H_SPEED</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00069">GUIDANCE_INDI_HYBRID_V_ACCEL</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00067">GUIDANCE_INDI_HYBRID_V_POS</a>, <a class="el" href="guidance__indi__hybrid_8h_source.html#l00068">GUIDANCE_INDI_HYBRID_V_SPEED</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00218">POS_FLOAT_OF_BFP</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00220">SPEED_FLOAT_OF_BFP</a>, <a class="el" href="state_8h_source.html#l00850">stateGetPositionNed_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>, <a class="el" href="rotorcraft_2guidance_2guidance__v_8h_source.html#l00068">VerticalGuidance::z_ref</a>, <a class="el" href="rotorcraft_2guidance_2guidance__v_8h_source.html#l00074">VerticalGuidance::zd_ref</a>, and <a class="el" href="rotorcraft_2guidance_2guidance__v_8h_source.html#l00080">VerticalGuidance::zdd_ref</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00785">guidance_indi_run_mode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00803">guidance_indi_run_mode()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1102,9 +1123,9 @@ Variables</h2></td></tr>
 
 <p>Call upon entering indi guidance. </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00373">373</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00383">383</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00223">eulers_zxy</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00280">guidance_indi_hybrid_heading_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00808">guidance_indi_init_filters()</a>, <a class="el" href="rotorcraft_2navigation_8c_source.html#l00051">nav</a>, and <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00233">eulers_zxy</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00290">guidance_indi_hybrid_heading_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00826">guidance_indi_init_filters()</a>, <a class="el" href="rotorcraft_2navigation_8c_source.html#l00051">nav</a>, and <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1175,7 +1196,7 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The derivative of lift w.r.t. pitch </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00871">871</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00889">889</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 <p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>.</p>
 
@@ -1216,9 +1237,9 @@ Variables</h2></td></tr>
 
 <p>Init function. </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00341">341</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00351">351</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="guidance__indi_8c_source.html#l00142">Ga</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00808">guidance_indi_init_filters()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00288">GUIDANCE_INDI_VEL_SP_ID</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00300">send_eff_mat_guid_indi_hybrid()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00307">send_guidance_indi_hybrid()</a>, <a class="el" href="guidance__indi_8c_source.html#l00098">thrust_dyn</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00903">vel_sp_cb()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00290">vel_sp_ev</a>.</p>
+<p class="reference">References <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="guidance__indi_8c_source.html#l00142">Ga</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00826">guidance_indi_init_filters()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00298">GUIDANCE_INDI_VEL_SP_ID</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00310">send_eff_mat_guid_indi_hybrid()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00317">send_guidance_indi_hybrid()</a>, <a class="el" href="guidance__indi_8c_source.html#l00098">thrust_dyn</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00921">vel_sp_cb()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00300">vel_sp_ev</a>.</p>
 <div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1288,11 +1309,11 @@ Variables</h2></td></tr>
 
 <p>Initialized low pass filters. </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00808">808</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00826">826</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00226">accely_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="guidance__indi_8c_source.html#l00148">filter_cutoff</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00512">float_quat_of_eulers_zxy()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00227">guidance_indi_airspeed_filt</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00278">guidance_indi_airspeed_filt_cutoff</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00223">init_butterworth_2_low_pass_vect3()</a>, <a class="el" href="quaternion__filter_8h_source.html#l00144">init_quat_butterworth_low_pass()</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="stabilization_8c_source.html#l00041">stabilization</a>, <a class="el" href="guidance__indi_8c_source.html#l00099">thrust_act</a>, <a class="el" href="guidance__indi_8c_source.html#l00101">thrust_filt</a>, and <a class="el" href="guidance__indi_8c_source.html#l00156">thrust_in</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00236">accely_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="guidance__indi_8c_source.html#l00148">filter_cutoff</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00512">float_quat_of_eulers_zxy()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00237">guidance_indi_airspeed_filt</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00288">guidance_indi_airspeed_filt_cutoff</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00223">init_butterworth_2_low_pass_vect3()</a>, <a class="el" href="quaternion__filter_8h_source.html#l00144">init_quat_butterworth_low_pass()</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="stabilization_8c_source.html#l00041">stabilization</a>, <a class="el" href="guidance__indi_8c_source.html#l00099">thrust_act</a>, <a class="el" href="guidance__indi_8c_source.html#l00101">thrust_filt</a>, and <a class="el" href="guidance__indi_8c_source.html#l00156">thrust_in</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00373">guidance_indi_enter()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00341">guidance_indi_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00383">guidance_indi_enter()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00351">guidance_indi_init()</a>.</p>
 <div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1357,11 +1378,11 @@ Variables</h2></td></tr>
 <p>Low pass the accelerometer measurements to remove noise from vibrations. </p>
 <p>The orientation needs to be filtered to synchronize with the acceleration. Called as a periodic function with PERIODIC_FREQ </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00835">835</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00853">853</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00222">ACCEL_FLOAT_OF_BFP</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00226">accely_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00227">guidance_indi_airspeed_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="state_8h_source.html#l01105">stateGetAccelBody_i()</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01313">stateGetNedToBodyQuat_f()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00267">update_butterworth_2_low_pass_vect3()</a>, <a class="el" href="quaternion__filter_8h_source.html#l00159">update_quat_butterworth_low_pass()</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00222">ACCEL_FLOAT_OF_BFP</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00236">accely_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00237">guidance_indi_airspeed_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="state_8h_source.html#l01105">stateGetAccelBody_i()</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01313">stateGetNedToBodyQuat_f()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00267">update_butterworth_2_low_pass_vect3()</a>, <a class="el" href="quaternion__filter_8h_source.html#l00159">update_quat_butterworth_low_pass()</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 <div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-12-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1470,11 +1491,11 @@ Variables</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>stabilization setpoint structure</dd></dl>
 <p>main indi guidance function </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">409</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">419</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00226">accely_filt</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00253">du_gih</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00251">euler_cmd</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00223">eulers_zxy</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00099">FLOAT_ANGLE_NORMALIZE</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00763">float_eulers_of_quat_zxy()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00866">float_mat3_mult()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00832">float_mat_inv_3d()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00383">float_quat_normalize()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00512">float_quat_of_eulers_zxy()</a>, <a class="el" href="stabilization__indi_8c_source.html#l00335">g1g2</a>, <a class="el" href="guidance__indi_8c_source.html#l00142">Ga</a>, <a class="el" href="guidance__indi_8c_source.html#l00143">Ga_inv</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00237">get_butterworth_2_low_pass_vect3()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00217">gih_coordinated_turn_max_airspeed</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00216">gih_coordinated_turn_min_airspeed</a>, <a class="el" href="guidance__indi_8c_source.html#l00154">guidance_euler_cmd</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8c_source.html#l00086">guidance_indi_calcg_wing()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00280">guidance_indi_hybrid_heading_sp</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8c_source.html#l00134">guidance_indi_hybrid_set_wls_settings()</a>, <a class="el" href="guidance__indi_8c_source.html#l00149">guidance_indi_max_bank</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8h_source.html#l00032">GUIDANCE_INDI_MAX_PITCH</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00064">GUIDANCE_INDI_MAX_PUSHER_INCREMENT</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00210">guidance_indi_min_pitch</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00835">guidance_indi_propagate_filters()</a>, <a class="el" href="guidance__indi_8c_source.html#l00236">guidance_indi_run()</a>, <a class="el" href="guidance__indi_8h.html#ab8b7c1a3381bbab7edc1c3685cb0f7dc">guidance_indi_specific_force_gain</a>, <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="oneloop__nB_8c_source.html#l00270">max_phi</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00094">FloatRates::p</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00095">FloatRates::q</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00096">FloatRates::r</a>, <a class="el" href="guidance__indi_8c_source.html#l00074">sp_accel</a>, <a class="el" href="stabilization_8c_source.html#l00617">stab_sp_from_quat_ff_rates_f()</a>, <a class="el" href="stabilization_8c_source.html#l00041">stabilization</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00235">stabilization_attitude_get_heading_f()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00169">take_heading_control</a>, <a class="el" href="stabilization_8c_source.html#l00766">th_sp_from_incr_vect_f()</a>, <a class="el" href="stabilization_8c_source.html#l00690">th_sp_from_thrust_i()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="stabilization_8h_source.html#l00174">THRUST_AXIS_Z</a>, <a class="el" href="guidance__indi_8c_source.html#l00101">thrust_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00156">thrust_in</a>, <a class="el" href="guidance__indi_8c_source.html#l00155">thrust_sp</a>, <a class="el" href="guidance__indi_8c_source.html#l00157">thrust_vect</a>, <a class="el" href="wls__alloc_8h_source.html#l00119">WLS_t::u</a>, <a class="el" href="wls__alloc_8h_source.html#l00118">WLS_t::v</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00274">v_gih</a>, <a class="el" href="pprz__algebra_8h_source.html#l00182">VECT3_DIFF</a>, <a class="el" href="wls__alloc_8c_source.html#l00169">wls_alloc()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00236">accely_filt</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00263">du_gih</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00261">euler_cmd</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00233">eulers_zxy</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00099">FLOAT_ANGLE_NORMALIZE</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00763">float_eulers_of_quat_zxy()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00866">float_mat3_mult()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00832">float_mat_inv_3d()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00383">float_quat_normalize()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00512">float_quat_of_eulers_zxy()</a>, <a class="el" href="stabilization__indi_8c_source.html#l00335">g1g2</a>, <a class="el" href="guidance__indi_8c_source.html#l00142">Ga</a>, <a class="el" href="guidance__indi_8c_source.html#l00143">Ga_inv</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00237">get_butterworth_2_low_pass_vect3()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00227">gih_coordinated_turn_max_airspeed</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00226">gih_coordinated_turn_min_airspeed</a>, <a class="el" href="guidance__indi_8c_source.html#l00154">guidance_euler_cmd</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8c_source.html#l00086">guidance_indi_calcg_wing()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00290">guidance_indi_hybrid_heading_sp</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8c_source.html#l00134">guidance_indi_hybrid_set_wls_settings()</a>, <a class="el" href="guidance__indi_8c_source.html#l00149">guidance_indi_max_bank</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8h_source.html#l00032">GUIDANCE_INDI_MAX_PITCH</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00064">GUIDANCE_INDI_MAX_PUSHER_INCREMENT</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00220">guidance_indi_min_pitch</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00853">guidance_indi_propagate_filters()</a>, <a class="el" href="guidance__indi_8c_source.html#l00236">guidance_indi_run()</a>, <a class="el" href="guidance__indi_8h.html#ab8b7c1a3381bbab7edc1c3685cb0f7dc">guidance_indi_specific_force_gain</a>, <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="oneloop__nB_8c_source.html#l00270">max_phi</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00094">FloatRates::p</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00095">FloatRates::q</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00096">FloatRates::r</a>, <a class="el" href="guidance__indi_8c_source.html#l00074">sp_accel</a>, <a class="el" href="stabilization_8c_source.html#l00617">stab_sp_from_quat_ff_rates_f()</a>, <a class="el" href="stabilization_8c_source.html#l00041">stabilization</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00235">stabilization_attitude_get_heading_f()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00179">take_heading_control</a>, <a class="el" href="stabilization_8c_source.html#l00766">th_sp_from_incr_vect_f()</a>, <a class="el" href="stabilization_8c_source.html#l00690">th_sp_from_thrust_i()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="stabilization_8h_source.html#l00174">THRUST_AXIS_Z</a>, <a class="el" href="guidance__indi_8c_source.html#l00101">thrust_filt</a>, <a class="el" href="guidance__indi_8c_source.html#l00156">thrust_in</a>, <a class="el" href="guidance__indi_8c_source.html#l00155">thrust_sp</a>, <a class="el" href="guidance__indi_8c_source.html#l00157">thrust_vect</a>, <a class="el" href="wls__alloc_8h_source.html#l00119">WLS_t::u</a>, <a class="el" href="wls__alloc_8h_source.html#l00118">WLS_t::v</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00284">v_gih</a>, <a class="el" href="pprz__algebra_8h_source.html#l00182">VECT3_DIFF</a>, <a class="el" href="wls__alloc_8c_source.html#l00169">wls_alloc()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00785">guidance_indi_run_mode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00803">guidance_indi_run_mode()</a>.</p>
 <div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-14-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1656,9 +1677,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00785">785</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00803">803</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00285">gi_speed_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00723">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>, <a class="el" href="guidance__indi_8c_source.html#l00393">guidance_indi_run_mode()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00292">indi_vel_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00293">time_of_vel_sp</a>, and <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00295">gi_speed_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00741">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>, <a class="el" href="guidance__indi_8c_source.html#l00393">guidance_indi_run_mode()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00302">indi_vel_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00303">time_of_vel_sp</a>, and <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>.</p>
 <div id="dynsection-16" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-16-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1822,7 +1843,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00388">388</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00398">398</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 <p class="reference">References <a class="el" href="guidance__indi_8c_source.html#l00149">guidance_indi_max_bank</a>, and <a class="el" href="oneloop__nB_8c_source.html#l00264">max_bank</a>.</p>
 
@@ -1860,7 +1881,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00392">392</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00402">402</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 <p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>.</p>
 
@@ -1898,7 +1919,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00397">397</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00407">407</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 <p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>.</p>
 
@@ -1936,7 +1957,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00383">383</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00393">393</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 <p class="reference">References <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">gih_params</a>, and <a class="el" href="guidance__hybrid_8c_source.html#l00056">max_airspeed</a>.</p>
 
@@ -1982,11 +2003,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00300">300</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00310">310</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 <p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, and <a class="el" href="guidance__indi_8c_source.html#l00142">Ga</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00341">guidance_indi_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00351">guidance_indi_init()</a>.</p>
 <div id="dynsection-21" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-21-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2028,11 +2049,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00307">307</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00317">317</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00251">euler_cmd</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00237">get_butterworth_2_low_pass_vect3()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00285">gi_speed_sp</a>, <a class="el" href="guidance__indi_8c_source.html#l00074">sp_accel</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00261">euler_cmd</a>, <a class="el" href="guidance__indi_8c_source.html#l00100">filt_accel_ned</a>, <a class="el" href="low__pass__filter__types_8h_source.html#l00237">get_butterworth_2_low_pass_vect3()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00295">gi_speed_sp</a>, <a class="el" href="guidance__indi_8c_source.html#l00074">sp_accel</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00341">guidance_indi_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00351">guidance_indi_init()</a>.</p>
 <div id="dynsection-22" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-22-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2092,11 +2113,11 @@ Variables</h2></td></tr>
 
 <p>ABI callback that obtains the velocity setpoint from a module. </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00903">903</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00921">921</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">References <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00292">indi_vel_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00293">time_of_vel_sp</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
+<p class="reference">References <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00302">indi_vel_sp</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00303">time_of_vel_sp</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00341">guidance_indi_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00351">guidance_indi_init()</a>.</p>
 <div id="dynsection-24" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-24-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2135,9 +2156,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00226">226</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00236">236</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00808">guidance_indi_init_filters()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00835">guidance_indi_propagate_filters()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01516">init_filter()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01538">oneloop_andi_propagate_filters()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02609">oneloop_andi_sideslip()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02210">oneloop_nB_propagate_filters()</a>, and <a class="el" href="oneloop__nB_8c_source.html#l03150">oneloop_nB_sideslip()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00826">guidance_indi_init_filters()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00853">guidance_indi_propagate_filters()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01516">init_filter()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01538">oneloop_andi_propagate_filters()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02609">oneloop_andi_sideslip()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02210">oneloop_nB_propagate_filters()</a>, and <a class="el" href="oneloop__nB_8c_source.html#l03150">oneloop_nB_sideslip()</a>.</p>
 
 </div>
 </div>
@@ -2153,7 +2174,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00220">220</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00230">230</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2169,9 +2190,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00247">247</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00257">257</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>.</p>
 
 </div>
 </div>
@@ -2187,9 +2208,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00253">253</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00263">263</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -2205,9 +2226,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00251">251</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00261">261</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00307">send_guidance_indi_hybrid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00317">send_guidance_indi_hybrid()</a>.</p>
 
 </div>
 </div>
@@ -2225,9 +2246,9 @@ Variables</h2></td></tr>
 
 <p>state eulers in zxy order </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00223">223</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00233">233</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="eff__scheduling__falcon_8c_source.html#l00058">eff_scheduling_falcon_periodic()</a>, <a class="el" href="eff__scheduling__cyfoam_8c_source.html#l00094">eff_scheduling_periodic_b()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00373">guidance_indi_enter()</a>, <a class="el" href="eff__scheduling__rotwing__rpm__ctrl_8c_source.html#l00517">guidance_indi_hybrid_set_wls_settings()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01680">oneloop_andi_enter()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01724">oneloop_andi_RM()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01963">oneloop_andi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02609">oneloop_andi_sideslip()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02352">oneloop_nB_enter()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02371">oneloop_nB_RM()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02649">oneloop_nB_run()</a>, <a class="el" href="oneloop__nB_8c_source.html#l03150">oneloop_nB_sideslip()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02857">reshape_wind()</a>, <a class="el" href="eff__scheduling__nederdrone_8c_source.html#l00131">schdule_control_effectiveness()</a>, <a class="el" href="rotorcraft_2autopilot__firmware_8c_source.html#l00151">send_fp()</a>, and <a class="el" href="oneloop__nB_8c_source.html#l00900">send_oneloop_debug()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="eff__scheduling__falcon_8c_source.html#l00058">eff_scheduling_falcon_periodic()</a>, <a class="el" href="eff__scheduling__cyfoam_8c_source.html#l00094">eff_scheduling_periodic_b()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00383">guidance_indi_enter()</a>, <a class="el" href="eff__scheduling__rotwing__rpm__ctrl_8c_source.html#l00517">guidance_indi_hybrid_set_wls_settings()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01680">oneloop_andi_enter()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01724">oneloop_andi_RM()</a>, <a class="el" href="oneloop__andi_8c_source.html#l01963">oneloop_andi_run()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02609">oneloop_andi_sideslip()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02352">oneloop_nB_enter()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02371">oneloop_nB_RM()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02649">oneloop_nB_run()</a>, <a class="el" href="oneloop__nB_8c_source.html#l03150">oneloop_nB_sideslip()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02857">reshape_wind()</a>, <a class="el" href="eff__scheduling__nederdrone_8c_source.html#l00131">schdule_control_effectiveness()</a>, <a class="el" href="rotorcraft_2autopilot__firmware_8c_source.html#l00151">send_fp()</a>, and <a class="el" href="oneloop__nB_8c_source.html#l00900">send_oneloop_debug()</a>.</p>
 
 </div>
 </div>
@@ -2243,7 +2264,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00225">225</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00235">235</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2259,7 +2280,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00277">277</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00287">287</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2277,9 +2298,9 @@ Variables</h2></td></tr>
 
 <p>forward flight for hybrid nav </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00171">171</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00181">181</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00261">nav_hybrid_circle()</a>, <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00121">nav_hybrid_goto()</a>, <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00157">nav_hybrid_route()</a>, and <a class="el" href="oneloop__andi_8c_source.html#l02857">reshape_wind()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00261">nav_hybrid_circle()</a>, <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00121">nav_hybrid_goto()</a>, <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00157">nav_hybrid_route()</a>, and <a class="el" href="oneloop__andi_8c_source.html#l02857">reshape_wind()</a>.</p>
 
 </div>
 </div>
@@ -2295,7 +2316,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00250">250</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00260">260</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2311,9 +2332,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00285">285</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00295">295</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00723">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00785">guidance_indi_run_mode()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00307">send_guidance_indi_hybrid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00741">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00803">guidance_indi_run_mode()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00317">send_guidance_indi_hybrid()</a>.</p>
 
 </div>
 </div>
@@ -2329,9 +2350,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00248">248</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00258">258</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02857">reshape_wind()</a>, <a class="el" href="rotwing__state_8c_source.html#l00303">rotwing_state_periodic()</a>, and <a class="el" href="rotwing__state_8c_source.html#l00186">send_rotating_wing_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="oneloop__andi_8c_source.html#l02857">reshape_wind()</a>, <a class="el" href="rotwing__state_8c_source.html#l00303">rotwing_state_periodic()</a>, and <a class="el" href="rotwing__state_8c_source.html#l00186">send_rotating_wing_state()</a>.</p>
 
 </div>
 </div>
@@ -2347,9 +2368,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00217">217</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00227">227</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -2365,9 +2386,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00216">216</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00226">226</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -2416,7 +2437,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00112">112</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00712">bound_vz_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00723">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00871">guidance_indi_get_liftd()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00392">guidance_set_max_climb_speed()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00397">guidance_set_max_descend_speed()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00383">guidance_set_min_max_airspeed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00730">bound_vz_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00741">guidance_indi_controller()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00889">guidance_indi_get_liftd()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00402">guidance_set_max_climb_speed()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00407">guidance_set_max_descend_speed()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00393">guidance_set_min_max_airspeed()</a>.</p>
 
 </div>
 </div>
@@ -2432,7 +2453,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00281">281</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00291">291</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2448,9 +2469,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00227">227</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00237">237</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00808">guidance_indi_init_filters()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00835">guidance_indi_propagate_filters()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00826">guidance_indi_init_filters()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00853">guidance_indi_propagate_filters()</a>.</p>
 
 </div>
 </div>
@@ -2466,9 +2487,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00278">278</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00288">288</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00808">guidance_indi_init_filters()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00826">guidance_indi_init_filters()</a>.</p>
 
 </div>
 </div>
@@ -2484,9 +2505,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00173">173</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00183">183</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00586">compute_accel_from_speed_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>.</p>
 
 </div>
 </div>
@@ -2502,9 +2523,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00280">280</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00290">290</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00373">guidance_indi_enter()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00383">guidance_indi_enter()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -2520,7 +2541,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00209">209</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00219">219</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2536,9 +2557,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00210">210</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00220">220</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -2572,9 +2593,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00292">292</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00302">302</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00785">guidance_indi_run_mode()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00903">vel_sp_cb()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00803">guidance_indi_run_mode()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00921">vel_sp_cb()</a>.</p>
 
 </div>
 </div>
@@ -2590,7 +2611,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00206">206</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00216">216</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2606,7 +2627,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00228">228</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00238">238</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2622,7 +2643,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00176">176</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00186">186</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2638,9 +2659,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00169">169</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00179">179</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -2656,7 +2677,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00283">283</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00293">293</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2672,7 +2693,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00282">282</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00292">292</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
 </div>
 </div>
@@ -2688,9 +2709,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00293">293</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00303">303</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00785">guidance_indi_run_mode()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00903">vel_sp_cb()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00803">guidance_indi_run_mode()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00921">vel_sp_cb()</a>.</p>
 
 </div>
 </div>
@@ -2706,9 +2727,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00274">274</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00284">284</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid__tailsitter_8c_source.html#l00041">guidance_indi_calcg_wing()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00409">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid__tailsitter_8c_source.html#l00041">guidance_indi_calcg_wing()</a>, and <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
 
 </div>
 </div>
@@ -2724,9 +2745,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00290">290</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid_8c_source.html#l00300">300</a> of file <a class="el" href="guidance__indi__hybrid_8c_source.html">guidance_indi_hybrid.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00341">guidance_indi_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00351">guidance_indi_init()</a>.</p>
 
 </div>
 </div>

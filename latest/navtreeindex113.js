@@ -1,5 +1,14 @@
 var NAVTREEINDEX113 =
 {
+"mag__qmc5883l_8h.html":[9,0,1,0,6,65,70],
+"mag__qmc5883l_8h.html#a18aac3e370220c20ef23ed52efbe7e4a":[9,0,1,0,6,65,70,2],
+"mag__qmc5883l_8h.html#a99c1fa81cceb58e6385111d0dabbe22b":[9,0,1,0,6,65,70,3],
+"mag__qmc5883l_8h.html#ab3fc47c5702d86d3c40d1beb68bb5855":[9,0,1,0,6,65,70,4],
+"mag__qmc5883l_8h.html#add8408e3650fa4ee6ce7d6d86188e244":[9,0,1,0,6,65,70,1],
+"mag__qmc5883l_8h.html#afcb14eb0425acd1a1884a0fc8f43b981":[9,0,1,0,6,65,70,0],
+"mag__qmc5883l_8h_source.html":[9,0,1,0,6,65,70],
+"mag__rm3100_8c.html":[9,0,1,0,6,65,71],
+"mag__rm3100_8c.html#a0fac4c25d6c4caddf405bfd0ba17f9bc":[9,0,1,0,6,65,71,3],
 "mag__rm3100_8c.html#a1121426da7223ee434eb9a05e2c6dd7c":[9,0,1,0,6,65,71,9],
 "mag__rm3100_8c.html#a26ab3fdf595f92d12032e6842bfaef21":[9,0,1,0,6,65,71,10],
 "mag__rm3100_8c.html#a2ca4ca8e54b5afb5fd63a416f0eb759f":[9,0,1,0,6,65,71,2],
@@ -240,14 +249,5 @@ var NAVTREEINDEX113 =
 "matekF765-WING_8h.html#a7ea27a1248fdb7ecc776cc16d56d52b8":[9,0,1,0,1,11,0,1,55],
 "matekF765-WING_8h.html#a80e7b8968c15db17c6f362802e0cce05":[9,0,1,0,1,11,0,1,33],
 "matekF765-WING_8h.html#a81a706c185f561248908b837ec5fd9d2":[9,0,1,0,1,11,0,1,101],
-"matekF765-WING_8h.html#a829f2071c863d3cbee8fc282ec1fe373":[9,0,1,0,1,11,0,1,104],
-"matekF765-WING_8h.html#a8498429e77239ef33e38cf77eeafdb02":[9,0,1,0,1,11,0,1,64],
-"matekF765-WING_8h.html#a871d43c3d2837b5d0719389e347aa300":[9,0,1,0,1,11,0,1,56],
-"matekF765-WING_8h.html#a87537e4413a12b7b177ea61d489c2621":[9,0,1,0,1,11,0,1,26],
-"matekF765-WING_8h.html#a8899afdbd830cb0b81968fc660291934":[9,0,1,0,1,11,0,1,128],
-"matekF765-WING_8h.html#a8faef81f6f3f71405b3f2351cef48ab2":[9,0,1,0,1,11,0,1,36],
-"matekF765-WING_8h.html#a9404a32cb825740fea57ccf6fe10bb32":[9,0,1,0,1,11,0,1,71],
-"matekF765-WING_8h.html#a94fa241ceca04635f282e09bdd829f5f":[9,0,1,0,1,11,0,1,11],
-"matekF765-WING_8h.html#a9e51c24a0d742a25ba8d5e92b6d88d65":[9,0,1,0,1,11,0,1,122],
-"matekF765-WING_8h.html#a9f35b196f10e4942483d526f7f25df31":[9,0,1,0,1,11,0,1,43]
+"matekF765-WING_8h.html#a829f2071c863d3cbee8fc282ec1fe373":[9,0,1,0,1,11,0,1,104]
 };

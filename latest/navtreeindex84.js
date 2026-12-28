@@ -1,5 +1,14 @@
 var NAVTREEINDEX84 =
 {
+"holybro_2kakute__f7_2mcuconf__board_8h.html#afdcca99bb25db402521d082866c475dc":[9,0,1,0,1,7,0,2,174],
+"holybro_2kakute__f7_2mcuconf__board_8h.html#afe588bf112fc8f8a22c767aa3d3bcbb7":[9,0,1,0,1,7,0,2,254],
+"holybro_2kakute__f7_2mcuconf__board_8h.html#affb519ca907542b6bff9104700c0009d":[9,0,1,0,1,7,0,2,152],
+"holybro_2kakute__f7_2mcuconf__board_8h.html#affe3cd1e77dffcc0fc2de6db32042715":[9,0,1,0,1,7,0,2,86],
+"holybro_2kakute__f7_2mcuconf__board_8h_source.html":[9,0,1,0,1,7,0,2],
+"holybro__kakute__f7_8h.html":[9,0,1,0,1,7,0,1],
+"holybro__kakute__f7_8h.html#a00cbc08b2249df24b1d43d5ca62df28e":[9,0,1,0,1,7,0,1,0],
+"holybro__kakute__f7_8h.html#a04c5c824d2e42577ce405f8126d5d3f3":[9,0,1,0,1,7,0,1,43],
+"holybro__kakute__f7_8h.html#a09bc02b7a8383e70a06ebdc7aa25f750":[9,0,1,0,1,7,0,1,33],
 "holybro__kakute__f7_8h.html#a0bbce43be56577bdd23c83ec945fb44c":[9,0,1,0,1,7,0,1,40],
 "holybro__kakute__f7_8h.html#a0ceadf6a913477832e04b0cb7cd17210":[9,0,1,0,1,7,0,1,3],
 "holybro__kakute__f7_8h.html#a0d5b57671b99c1c787bce7ea23b44133":[9,0,1,0,1,7,0,1,39],
@@ -240,14 +249,5 @@ var NAVTREEINDEX84 =
 "hott__gam_8h.html#af74712bb1835f15936ee45d4582e67b8":[9,0,1,0,6,35,3,0,9],
 "hott__gam_8h.html#afc500a83bbae4a659998f85c25332c39":[9,0,1,0,6,35,3,0,2],
 "hott__gam_8h.html#aff8fde2f2ed129e1be76f8768f677393":[9,0,1,0,6,35,3,0,11],
-"hott__gam_8h.html#structHOTT__GAM__MSG":[9,0,1,0,6,35,3,0],
-"hott__gam_8h_source.html":[9,0,1,0,6,35,3],
-"humid__dpicco_8c.html":[9,0,1,0,6,44,15],
-"humid__dpicco_8c.html#a21d3360f2dd2927961136f5a596a7c6f":[9,0,1,0,6,44,15,2],
-"humid__dpicco_8c.html#a391a1143f33daa4944c30d58e6be93ff":[9,0,1,0,6,44,15,6],
-"humid__dpicco_8c.html#a3a5ccb0f1a64b16fe8f823beccc3b1cd":[9,0,1,0,6,44,15,0],
-"humid__dpicco_8c.html#a6e3e12fe9e161831e968d30afb48197f":[9,0,1,0,6,44,15,1],
-"humid__dpicco_8c.html#a90595ebb9b16becacd49a56614c8a51d":[9,0,1,0,6,44,15,7],
-"humid__dpicco_8c.html#a97d55136395826e61d57497ff78bb203":[9,0,1,0,6,44,15,8],
-"humid__dpicco_8c.html#aa5d92a1b06d3b655cc24cf681c8530a0":[9,0,1,0,6,44,15,3]
+"hott__gam_8h.html#structHOTT__GAM__MSG":[9,0,1,0,6,35,3,0]
 };

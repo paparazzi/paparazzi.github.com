@@ -1,5 +1,14 @@
 var NAVTREEINDEX97 =
 {
+"invensense2__regs_8h.html#af9209c067f334871f75ca14144d0940e":[9,0,1,0,7,50,114],
+"invensense2__regs_8h.html#af92bde3b41eed415eac60656272c82ec":[9,0,1,0,7,50,76],
+"invensense2__regs_8h.html#afea8fe37f73ebe1143dea3cdfca94cd0":[9,0,1,0,7,50,78],
+"invensense2__regs_8h_source.html":[9,0,1,0,7,50],
+"invensense3_8c.html":[9,0,1,0,7,51],
+"invensense3_8c.html#a093eeae8c07ad20b3509de9a4f0855a7":[9,0,1,0,7,51,13],
+"invensense3_8c.html#a0b9771396c3e1f672d42ea863cd624f1":[9,0,1,0,7,51,6],
+"invensense3_8c.html#a25083776f3711c5e750fc136b7f09727":[9,0,1,0,7,51,16],
+"invensense3_8c.html#a363e556f61f810084dc65879b7ca3179":[9,0,1,0,7,51,4],
 "invensense3_8c.html#a3a484845052c48c8385a4d83e0a56ebb":[9,0,1,0,7,51,11],
 "invensense3_8c.html#a49ec590377787766b3a1cc27e7a7ff17":[9,0,1,0,7,51,15],
 "invensense3_8c.html#a4bc109166400ec27a89ad1ea9de76e9d":[9,0,1,0,7,51,12],
@@ -240,14 +249,5 @@ var NAVTREEINDEX97 =
 "invensense3__regs_8h.html#a036e887d3bdd983690635043859710cc":[9,0,1,0,7,56,87],
 "invensense3__regs_8h.html#a03fccba1b45971e4a8ac22de7a9c1685":[9,0,1,0,7,56,142],
 "invensense3__regs_8h.html#a0773899ccd20e25444ac42bc5d13b514":[9,0,1,0,7,56,90],
-"invensense3__regs_8h.html#a07e746eaf91f8c73eeef096ceed99bfb":[9,0,1,0,7,56,53],
-"invensense3__regs_8h.html#a095d0855f19d3eae0b4b9b79e681434f":[9,0,1,0,7,56,128],
-"invensense3__regs_8h.html#a0ad725e4128a9930946a28b4ceef450f":[9,0,1,0,7,56,71],
-"invensense3__regs_8h.html#a0afe3e341fb6be69804b745d64b85aa7":[9,0,1,0,7,56,58],
-"invensense3__regs_8h.html#a0b1896109d3cc2542316ccd046b7cac2":[9,0,1,0,7,56,75],
-"invensense3__regs_8h.html#a0f609711b348ddbef6efbd3cfcf8be50":[9,0,1,0,7,56,118],
-"invensense3__regs_8h.html#a10d6d35419e0313d52b3fab66f0bbbe3":[9,0,1,0,7,56,54],
-"invensense3__regs_8h.html#a12f7456d08749936370a2067c41bb339":[9,0,1,0,7,56,139],
-"invensense3__regs_8h.html#a162b8c7b5776e14f4b6906703169a5a5":[9,0,1,0,7,56,91],
-"invensense3__regs_8h.html#a16f4c217273e403f0d685ec320ded50e":[9,0,1,0,7,56,88]
+"invensense3__regs_8h.html#a07e746eaf91f8c73eeef096ceed99bfb":[9,0,1,0,7,56,53]
 };

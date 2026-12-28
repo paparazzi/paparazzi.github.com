@@ -1,5 +1,14 @@
 var NAVTREEINDEX110 =
 {
+"lsm303d__regs_8h.html#a3ef39ec1a9111b4374cf072c094a31a2":[9,0,1,0,7,81,75],
+"lsm303d__regs_8h.html#a461733a4e727c11a78dd51941388f432":[9,0,1,0,7,81,48],
+"lsm303d__regs_8h.html#a47b61a4180ea58d69c30876ab44570e8":[9,0,1,0,7,81,62],
+"lsm303d__regs_8h.html#a4a8ab784d392dd835ba05ef450fd4b99":[9,0,1,0,7,81,61],
+"lsm303d__regs_8h.html#a4ab51f1cb3718310b33e0126d9d6939a":[9,0,1,0,7,81,108],
+"lsm303d__regs_8h.html#a4e0e8d668dc8767c0127b41142472533":[9,0,1,0,7,81,20],
+"lsm303d__regs_8h.html#a4f77e177ec78cc4af221960b41c79bb5":[9,0,1,0,7,81,17],
+"lsm303d__regs_8h.html#a530e3838f85c144e4ba71528d2a020bb":[9,0,1,0,7,81,31],
+"lsm303d__regs_8h.html#a5362632425d092688bb8302f9dcf2a87":[9,0,1,0,7,81,4],
 "lsm303d__regs_8h.html#a546446b67fa91c5ab114ec15a780928a":[9,0,1,0,7,81,99],
 "lsm303d__regs_8h.html#a5ca3805d93271d8404abd049f48582b9":[9,0,1,0,7,81,106],
 "lsm303d__regs_8h.html#a5e0b1287936f34bb34c6506eb553343d":[9,0,1,0,7,81,76],
@@ -240,14 +249,5 @@ var NAVTREEINDEX110 =
 "lsm303dlhc__regs_8h.html#a90e76c0d6e5b670e4d37b532fa7cd49b":[9,0,1,0,7,87,81],
 "lsm303dlhc__regs_8h.html#a99484b5fc182492c4fe6074064ed1bf2":[9,0,1,0,7,87,82],
 "lsm303dlhc__regs_8h.html#a9a918b75293309bb6aafabfe5383f1f4":[9,0,1,0,7,87,13],
-"lsm303dlhc__regs_8h.html#a9da81ec729b62b73c8b6362ef11f4dc8":[9,0,1,0,7,87,10],
-"lsm303dlhc__regs_8h.html#a9eb077a108c6c3d4062aa928b4881d71":[9,0,1,0,7,87,4],
-"lsm303dlhc__regs_8h.html#a9fbcd4cb3ab8e429f39e17cffacfb4b1":[9,0,1,0,7,87,74],
-"lsm303dlhc__regs_8h.html#aa18d26331fd317dbb98e8787af992a67":[9,0,1,0,7,87,70],
-"lsm303dlhc__regs_8h.html#aa67c03d31dcee8e8adf399556fb6a662":[9,0,1,0,7,87,68],
-"lsm303dlhc__regs_8h.html#aac684067560432e54fdf0fad55eeee2b":[9,0,1,0,7,87,33],
-"lsm303dlhc__regs_8h.html#ab55c0e5600a6d0d5695e859ad1ceace8":[9,0,1,0,7,87,29],
-"lsm303dlhc__regs_8h.html#ab6702ffe0a54bcc175678335f062d6d1":[9,0,1,0,7,87,5],
-"lsm303dlhc__regs_8h.html#abb7e3183a9fa035bf8fe95330157f50c":[9,0,1,0,7,87,37],
-"lsm303dlhc__regs_8h.html#abc286861163e0312eadae77f3c3cf571":[9,0,1,0,7,87,77]
+"lsm303dlhc__regs_8h.html#a9da81ec729b62b73c8b6362ef11f4dc8":[9,0,1,0,7,87,10]
 };
