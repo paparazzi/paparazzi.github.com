@@ -1,6 +1,5 @@
 var NAVTREEINDEX139 =
 {
-"module__telemetry_superbitrf.html#functions__telemetry_superbitrf":[1,121,1],
 "module__telemetry_superbitrf.html#module_load_example__telemetry_superbitrf":[1,121,0],
 "module__telemetry_superbitrf.html#module_xml__telemetry_superbitrf":[1,121,1,0],
 "module__telemetry_transparent.html":[1,122],
@@ -183,8 +182,9 @@ var NAVTREEINDEX139 =
 "module__wing_rotation_controller_servo.html#module_xml__wing_rotation_controller_servo":[1,389,1,0],
 "module__wls.html":[1,533],
 "module__wls.html#configuration__wls":[1,533,1],
+"module__wls.html#define":[1,533,1,0],
 "module__wls.html#module_load_example__wls":[1,533,0],
-"module__wls.html#module_xml__wls":[1,533,1,0],
+"module__wls.html#module_xml__wls":[1,533,1,1],
 "module__xtend_rssi.html":[1,130],
 "module__xtend_rssi.html#configuration__xtend_rssi":[1,130,1],
 "module__xtend_rssi.html#functions__xtend_rssi":[1,130,2],
