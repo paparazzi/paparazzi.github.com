@@ -1,6 +1,14 @@
 var NAVTREEINDEX137 =
 {
-"module__optical_flow_landing.html#module_xml__optical_flow_landing":[1,105,2,0],
+"module__optical_flow_landing.html#configuration__optical_flow_landing":[1,105,1],
+"module__optical_flow_landing.html#define":[1,105,1,0],
+"module__optical_flow_landing.html#files":[1,105,3],
+"module__optical_flow_landing.html#functions__optical_flow_landing":[1,105,2],
+"module__optical_flow_landing.html#headers":[1,105,3,0],
+"module__optical_flow_landing.html#init_functions":[1,105,2,0],
+"module__optical_flow_landing.html#module_load_example__optical_flow_landing":[1,105,0],
+"module__optical_flow_landing.html#module_xml__optical_flow_landing":[1,105,3,2],
+"module__optical_flow_landing.html#sources":[1,105,3,1],
 "module__optical_flow_mateksys_3901_l0x.html":[1,368],
 "module__optical_flow_mateksys_3901_l0x.html#configuration__optical_flow_mateksys_3901_l0x":[1,368,1],
 "module__optical_flow_mateksys_3901_l0x.html#functions__optical_flow_mateksys_3901_l0x":[1,368,2],
@@ -115,11 +123,9 @@ var NAVTREEINDEX137 =
 "module__px4flow.html#module_xml__px4flow":[1,369,2,0],
 "module__px4flow_i2c.html":[1,370],
 "module__px4flow_i2c.html#configuration__px4flow_i2c":[1,370,1],
-"module__px4flow_i2c.html#configure":[1,370,1,0],
 "module__px4flow_i2c.html#functions__px4flow_i2c":[1,370,2],
 "module__px4flow_i2c.html#module_load_example__px4flow_i2c":[1,370,0],
-"module__px4flow_i2c.html#module_xml__px4flow_i2c":[1,370,2,1],
-"module__px4flow_i2c.html#periodic_functions":[1,370,2,0],
+"module__px4flow_i2c.html#module_xml__px4flow_i2c":[1,370,2,0],
 "module__radio_control_cc2500_frsky.html":[1,373],
 "module__radio_control_cc2500_frsky.html#configuration__radio_control_cc2500_frsky":[1,373,1],
 "module__radio_control_cc2500_frsky.html#functions__radio_control_cc2500_frsky":[1,373,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX137 =
 "module__servo_tester.html#functions__servo_tester":[1,525,2],
 "module__servo_tester.html#module_load_example__servo_tester":[1,525,0],
 "module__servo_tester.html#module_xml__servo_tester":[1,525,2,0],
-"module__settings.html":[1,78],
-"module__settings.html#datalink_functions__settings":[1,78,2],
-"module__settings.html#event_functions":[1,78,1,1],
-"module__settings.html#files":[1,78,3],
-"module__settings.html#functions__settings":[1,78,1],
-"module__settings.html#headers":[1,78,3,0],
-"module__settings.html#init_functions":[1,78,1,0]
+"module__settings.html":[1,78]
 };

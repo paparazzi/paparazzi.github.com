@@ -1,5 +1,7 @@
 var NAVTREEINDEX136 =
 {
+"module__mag_uavcan.html#module_xml__mag_uavcan":[1,430,2,0],
+"module__math.html":[1,508],
 "module__math.html#functions__math":[1,508,1],
 "module__math.html#module_load_example__math":[1,508,0],
 "module__math.html#module_xml__math":[1,508,1,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX136 =
 "module__optical_flow_hover.html#module_load_example__optical_flow_hover":[1,104,0],
 "module__optical_flow_hover.html#module_xml__optical_flow_hover":[1,104,1,0],
 "module__optical_flow_landing.html":[1,105],
-"module__optical_flow_landing.html#configuration__optical_flow_landing":[1,105,1],
-"module__optical_flow_landing.html#functions__optical_flow_landing":[1,105,2],
-"module__optical_flow_landing.html#module_load_example__optical_flow_landing":[1,105,0]
+"module__optical_flow_landing.html#af_section":[1,105,1,1]
 };

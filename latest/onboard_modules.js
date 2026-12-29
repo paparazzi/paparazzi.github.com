@@ -541,14 +541,8 @@ var onboard_modules =
     ] ],
     [ "settings module", "module__settings.html", [
       [ "Example for airframe file", "module__settings.html#module_load_example__settings", null ],
-      [ "Module functions", "module__settings.html#functions__settings", [
-        [ "Init Functions", "module__settings.html#init_functions", null ],
-        [ "Event Functions", "module__settings.html#event_functions", null ]
-      ] ],
-      [ "Datalink Functions", "module__settings.html#datalink_functions__settings", null ],
-      [ "Files", "module__settings.html#files", [
-        [ "Header Files", "module__settings.html#headers", null ],
-        [ "Source Files", "module__settings.html#sources", null ],
+      [ "Module functions", "module__settings.html#functions__settings", null ],
+      [ "Datalink Functions", "module__settings.html#datalink_functions__settings", [
         [ "Raw settings.xml file:", "module__settings.html#module_xml__settings", null ]
       ] ]
     ] ],
@@ -725,8 +719,16 @@ var onboard_modules =
     ] ],
     [ "optical_flow_landing module", "module__optical_flow_landing.html", [
       [ "Example for airframe file", "module__optical_flow_landing.html#module_load_example__optical_flow_landing", null ],
-      [ "Module configuration options", "module__optical_flow_landing.html#configuration__optical_flow_landing", null ],
+      [ "Module configuration options", "module__optical_flow_landing.html#configuration__optical_flow_landing", [
+        [ "Define Options", "module__optical_flow_landing.html#define", null ],
+        [ "Airframe file section", "module__optical_flow_landing.html#af_section", null ]
+      ] ],
       [ "Module functions", "module__optical_flow_landing.html#functions__optical_flow_landing", [
+        [ "Init Functions", "module__optical_flow_landing.html#init_functions", null ]
+      ] ],
+      [ "Files", "module__optical_flow_landing.html#files", [
+        [ "Header Files", "module__optical_flow_landing.html#headers", null ],
+        [ "Source Files", "module__optical_flow_landing.html#sources", null ],
         [ "Raw optical_flow_landing.xml file:", "module__optical_flow_landing.html#module_xml__optical_flow_landing", null ]
       ] ]
     ] ],
@@ -1106,7 +1108,9 @@ var onboard_modules =
     ] ],
     [ "gps_mediatek_diy module", "module__gps_mediatek_diy.html", [
       [ "Example for airframe file", "module__gps_mediatek_diy.html#module_load_example__gps_mediatek_diy", null ],
-      [ "Module configuration options", "module__gps_mediatek_diy.html#configuration__gps_mediatek_diy", null ],
+      [ "Module configuration options", "module__gps_mediatek_diy.html#configuration__gps_mediatek_diy", [
+        [ "Configure Options", "module__gps_mediatek_diy.html#configure", null ]
+      ] ],
       [ "Module functions", "module__gps_mediatek_diy.html#functions__gps_mediatek_diy", [
         [ "Raw gps_mediatek_diy.xml file:", "module__gps_mediatek_diy.html#module_xml__gps_mediatek_diy", null ]
       ] ]
@@ -1240,7 +1244,6 @@ var onboard_modules =
     [ "guidance_indi_fully_actuated module", "module__guidance_indi_fully_actuated.html", [
       [ "Example for airframe file", "module__guidance_indi_fully_actuated.html#module_load_example__guidance_indi_fully_actuated", null ],
       [ "Module configuration options", "module__guidance_indi_fully_actuated.html#configuration__guidance_indi_fully_actuated", [
-        [ "Airframe file section", "module__guidance_indi_fully_actuated.html#af_section", null ],
         [ "Raw guidance_indi_fully_actuated.xml file:", "module__guidance_indi_fully_actuated.html#module_xml__guidance_indi_fully_actuated", null ]
       ] ]
     ] ],
@@ -1385,12 +1388,12 @@ var onboard_modules =
       [ "Example for airframe file", "module__imu_aspirin_v1_5.html#module_load_example__imu_aspirin_v1_5", null ]
     ] ],
     [ "imu_aspirin_v2.1 module", "module__imu_aspirin_v2_1.html", [
-      [ "Example for airframe file", "module__imu_aspirin_v2_1.html#module_load_example__imu_aspirin_v2_1", [
-        [ ".1 Raw imu_aspirin_v2.1.xml file:", "module__imu_aspirin_v2_1.html#module_xml__imu_aspirin_v2", null ]
-      ] ]
+      [ "Example for airframe file", "module__imu_aspirin_v2_1.html#module_load_example__imu_aspirin_v2_1", null ]
     ] ],
     [ "imu_aspirin_v2.2 module", "module__imu_aspirin_v2_2.html", [
-      [ "Example for airframe file", "module__imu_aspirin_v2_2.html#module_load_example__imu_aspirin_v2_2", null ]
+      [ "Example for airframe file", "module__imu_aspirin_v2_2.html#module_load_example__imu_aspirin_v2_2", [
+        [ ".2 Raw imu_aspirin_v2.2.xml file:", "module__imu_aspirin_v2_2.html#module_xml__imu_aspirin_v2", null ]
+      ] ]
     ] ],
     [ "imu_aspirin_v2_common module", "module__imu_aspirin_v2_common.html", [
       [ "Example for airframe file", "module__imu_aspirin_v2_common.html#module_load_example__imu_aspirin_v2_common", null ],
@@ -1507,6 +1510,8 @@ var onboard_modules =
       [ "Example for airframe file", "module__imu_mpu9250_spi.html#module_load_example__imu_mpu9250_spi", null ],
       [ "Module configuration options", "module__imu_mpu9250_spi.html#configuration__imu_mpu9250_spi", null ],
       [ "Module functions", "module__imu_mpu9250_spi.html#functions__imu_mpu9250_spi", [
+        [ "Event Functions", "module__imu_mpu9250_spi.html#event_functions", null ],
+        [ "Periodic Functions", "module__imu_mpu9250_spi.html#periodic_functions", null ],
         [ "Raw imu_mpu9250_spi.xml file:", "module__imu_mpu9250_spi.html#module_xml__imu_mpu9250_spi", null ]
       ] ]
     ] ],
@@ -2409,11 +2414,8 @@ var onboard_modules =
     ] ],
     [ "px4flow_i2c module", "module__px4flow_i2c.html", [
       [ "Example for airframe file", "module__px4flow_i2c.html#module_load_example__px4flow_i2c", null ],
-      [ "Module configuration options", "module__px4flow_i2c.html#configuration__px4flow_i2c", [
-        [ "Configure Options", "module__px4flow_i2c.html#configure", null ]
-      ] ],
+      [ "Module configuration options", "module__px4flow_i2c.html#configuration__px4flow_i2c", null ],
       [ "Module functions", "module__px4flow_i2c.html#functions__px4flow_i2c", [
-        [ "Periodic Functions", "module__px4flow_i2c.html#periodic_functions", null ],
         [ "Raw px4flow_i2c.xml file:", "module__px4flow_i2c.html#module_xml__px4flow_i2c", null ]
       ] ]
     ] ],
@@ -3512,7 +3514,6 @@ var onboard_modules =
     [ "wls module", "module__wls.html", [
       [ "Example for airframe file", "module__wls.html#module_load_example__wls", null ],
       [ "Module configuration options", "module__wls.html#configuration__wls", [
-        [ "Define Options", "module__wls.html#define", null ],
         [ "Raw wls.xml file:", "module__wls.html#module_xml__wls", null ]
       ] ]
     ] ]
