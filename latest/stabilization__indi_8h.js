@@ -31,6 +31,7 @@ var stabilization__indi_8h =
     [ "indi_use_adaptive", "stabilization__indi_8h.html#abf1ef333c752f3f24a26a3efaede5fea", null ],
     [ "stab_thrust_filt", "stabilization__indi_8h.html#aa2dc2fdd06aac281feb4d10e1e8b3a22", null ],
     [ "stabilization_indi_filter_freq", "stabilization__indi_8h.html#ae6a63eb7e63c2850386999bda201f719", null ],
+    [ "stabilization_indi_max_r", "stabilization__indi_8h.html#a9463b6dc805d94933021b5c5c27c9fde", null ],
     [ "stablization_indi_yaw_dist_limit", "stabilization__indi_8h.html#aa9b259b8bcede01f9497459615608d78", null ],
     [ "thrust_bx_act_dyn", "stabilization__indi_8h.html#af99a0439f0598bdbce1ad28854646f6e", null ],
     [ "thrust_bx_eff", "stabilization__indi_8h.html#af7b49650aef8a59b88d8b9e68aabb915", null ],

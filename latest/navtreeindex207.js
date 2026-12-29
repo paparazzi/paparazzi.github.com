@@ -1,5 +1,8 @@
 var NAVTREEINDEX207 =
 {
+"structDSHOTDriver.html#a3760849831455c2dc6a5e1e229286f2a":[8,0,483,8],
+"structDSHOTDriver.html#a3b35fde29418ecbf8e38120484c2b058":[8,0,483,9],
+"structDSHOTDriver.html#a46537453cfb72dbafb999399c52dfbb1":[8,0,483,7],
 "structDSHOTDriver.html#a7daea2f55abfadd7969e78a714bbed61":[8,0,483,10],
 "structDSHOTDriver.html#a88717bf24f98fe712d23c49106ba60fc":[8,0,483,3],
 "structDSHOTDriver.html#a8af9e29758141560572c026b7c7d2a40":[8,0,483,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX207 =
 "sys__id__chirp_8h.html#a30a32b86811617f6c4fbd754c01ecbb8":[9,0,1,0,6,72,9,17],
 "sys__id__chirp_8h.html#a5231f5464d0fb971765403cf0660e84b":[9,0,1,0,6,72,9,0],
 "sys__id__chirp_8h.html#a55a00756598af234fef88aa923bf2ddc":[9,0,1,0,6,72,9,3],
-"sys__id__chirp_8h.html#a6ebafc065526c16bc690eecab1bd7283":[9,0,1,0,6,72,9,10],
-"sys__id__chirp_8h.html#a7a6c12c89f553927efebc882475406ac":[9,0,1,0,6,72,9,8],
-"sys__id__chirp_8h.html#a8569efaa80f55a624419f84f3d62919f":[9,0,1,0,6,72,9,18],
-"sys__id__chirp_8h.html#a99145d6a206c6a6ed79d059a59c46428":[9,0,1,0,6,72,9,16]
+"sys__id__chirp_8h.html#a6ebafc065526c16bc690eecab1bd7283":[9,0,1,0,6,72,9,10]
 };

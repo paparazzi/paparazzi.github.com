@@ -10,6 +10,7 @@ var stabilization__indi_8c =
     [ "STABILIZATION_INDI_FILT_CUTOFF_Q", "stabilization__indi_8c.html#a51a4671d083da69c010c0985faf4d2f3", null ],
     [ "STABILIZATION_INDI_FILT_CUTOFF_R", "stabilization__indi_8c.html#abae06312debbf68b936cfb6eb0ad8913", null ],
     [ "STABILIZATION_INDI_FILTER_RATES_SECOND_ORDER", "stabilization__indi_8c.html#ad93af02050486dd73aca05113149dcd4", null ],
+    [ "STABILIZATION_INDI_MAX_R", "stabilization__indi_8c.html#abacc20368230ddb3afc1c707c3d11bce", null ],
     [ "STABILIZATION_INDI_THROTTLE_LIMIT_AIRSPEED_FWD", "stabilization__indi_8c.html#a291a2f242c128d34b15df433ee64fad0", null ],
     [ "STABILIZATION_INDI_USE_ADAPTIVE", "stabilization__indi_8c.html#aae3f28dbc891ee36062112c9df52b2d6", null ],
     [ "STABILIZATION_INDI_WLS_GAMMA_N", "stabilization__indi_8c.html#af6b3be137799c6e8b3e1322821dfbc02", null ],
@@ -95,6 +96,7 @@ var stabilization__indi_8c =
     [ "stab_thrust_filt", "stabilization__indi_8c.html#aa2dc2fdd06aac281feb4d10e1e8b3a22", null ],
     [ "stabilization_att_indi_cmd", "stabilization__indi_8c.html#a1ab1b3a18a465440c67159c392970573", null ],
     [ "stabilization_indi_filter_freq", "stabilization__indi_8c.html#ae6a63eb7e63c2850386999bda201f719", null ],
+    [ "stabilization_indi_max_r", "stabilization__indi_8c.html#a9463b6dc805d94933021b5c5c27c9fde", null ],
     [ "stablization_indi_yaw_dist_limit", "stabilization__indi_8c.html#aa9b259b8bcede01f9497459615608d78", null ],
     [ "wls_stab_p", "stabilization__indi_8c.html#a546e72854d2955d0296f0fb5455be6e5", null ]
 ];
