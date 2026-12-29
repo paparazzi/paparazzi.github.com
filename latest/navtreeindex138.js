@@ -1,5 +1,8 @@
 var NAVTREEINDEX138 =
 {
+"module__settings.html#functions__settings":[1,78,1],
+"module__settings.html#headers":[1,78,3,0],
+"module__settings.html#init_functions":[1,78,1,0],
 "module__settings.html#module_load_example__settings":[1,78,0],
 "module__settings.html#module_xml__settings":[1,78,3,2],
 "module__settings.html#sources":[1,78,3,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX138 =
 "module__telemetry_secure_common.html#module_xml__telemetry_secure_common":[1,119,1,0],
 "module__telemetry_sim.html":[1,120],
 "module__telemetry_sim.html#functions__telemetry_sim":[1,120,1],
-"module__telemetry_sim.html#module_load_example__telemetry_sim":[1,120,0],
-"module__telemetry_sim.html#module_xml__telemetry_sim":[1,120,1,0],
-"module__telemetry_superbitrf.html":[1,121],
-"module__telemetry_superbitrf.html#functions__telemetry_superbitrf":[1,121,1]
+"module__telemetry_sim.html#module_load_example__telemetry_sim":[1,120,0]
 };

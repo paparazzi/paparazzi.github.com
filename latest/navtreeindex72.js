@@ -1,5 +1,8 @@
 var NAVTREEINDEX72 =
 {
+"group__math__algebra__int.html#gad448a76f8cfc378e1914e23c12a47af8":[6,8,1,3,53],
+"group__math__algebra__int.html#gad4cbdc80c8904b9311665840799e31c0":[6,8,1,3,142],
+"group__math__algebra__int.html#gad9229f480252ce5dfb80f1c5882bb303":[6,8,1,3,45],
 "group__math__algebra__int.html#gadbfc0b131c9491fa6b97162ed79657f1":[6,8,1,3,102],
 "group__math__algebra__int.html#gadd5a4a809573bc2b30e1dfa3ceb59545":[6,8,1,3,83],
 "group__math__algebra__int.html#gadec7ae4944fea25c0388e37ad983fe22":[6,8,1,3,113],
@@ -246,8 +249,5 @@ var NAVTREEINDEX72 =
 "group__math__orientation__representation.html#a2f18ced65428f3d06b94d6f33e4e00c8":[6,8,0,0,0],
 "group__math__orientation__representation.html#a67db4b57551efc60a23d304820aa6292":[6,8,0,0,4],
 "group__math__orientation__representation.html#a74e63a71a7d35e89ea968c2e2c0b7369":[6,8,0,0,7],
-"group__math__orientation__representation.html#a9a12faf04660fa348b0d5e474051c2fc":[6,8,0,0,5],
-"group__math__orientation__representation.html#ac3014e532f5ca710919668e1dd48c791":[6,8,0,0,6],
-"group__math__orientation__representation.html#acc74be27aa566179912974b1df329e34":[6,8,0,0,2],
-"group__math__orientation__representation.html#ae5c1f10412db95ffca8c6f309997ac2a":[6,8,0,0,1]
+"group__math__orientation__representation.html#a9a12faf04660fa348b0d5e474051c2fc":[6,8,0,0,5]
 };

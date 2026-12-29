@@ -1,5 +1,8 @@
 var NAVTREEINDEX163 =
 {
+"obstacle__avoidance_8c.html#af7cd7da20697c8f45a444a2441d4f4d1":[9,0,1,0,6,48,2,19],
+"obstacle__avoidance_8c.html#afb4f90a66f93fdb70da178189b76b6a2":[9,0,1,0,6,48,2,4],
+"obstacle__avoidance_8c.html#afe030233882d14003e15fba4b0d13719":[9,0,1,0,6,48,2,63],
 "obstacle__avoidance_8c_source.html":[9,0,1,0,6,48,2],
 "obstacle__avoidance_8h.html":[9,0,1,0,6,48,3],
 "obstacle__avoidance_8h.html#a156dd5c713412e468c2ba8ff9c528bc4":[9,0,1,0,6,48,3,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX163 =
 "oneloop__andi_8c.html#ac6efbd7cb31299825024e640bd300ab7":[9,0,1,0,3,1,1,0,90],
 "oneloop__andi_8c.html#ac7ad5a3b20e1f22a591e9a39f0c1cfc9":[9,0,1,0,3,1,1,0,102],
 "oneloop__andi_8c.html#ac90a1e45f9780aa31045749e77a4479e":[9,0,1,0,3,1,1,0,47],
-"oneloop__andi_8c.html#acabb86f48bc32521a2b9f351d1f463a1":[9,0,1,0,3,1,1,0,185],
-"oneloop__andi_8c.html#acae0258231eeae5ebf534d6e6b8b37b4":[9,0,1,0,3,1,1,0,72],
-"oneloop__andi_8c.html#acc726e0c657cfeaae1f81dc88d0fbdba":[9,0,1,0,3,1,1,0,118],
-"oneloop__andi_8c.html#accb008a2b3851434c56824df7b7b8c15":[9,0,1,0,3,1,1,0,50]
+"oneloop__andi_8c.html#acabb86f48bc32521a2b9f351d1f463a1":[9,0,1,0,3,1,1,0,185]
 };

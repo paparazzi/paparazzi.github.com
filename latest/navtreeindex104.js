@@ -1,5 +1,8 @@
 var NAVTREEINDEX104 =
 {
+"linear__flow__fit_8h.html#ad96c136057bf95b8ca88d210c453dae3":[9,0,1,0,6,12,2,2,3],
+"linear__flow__fit_8h.html#aeba589f04c023b2920fbd03d91fe4856":[9,0,1,0,6,12,2,2,0,10],
+"linear__flow__fit_8h.html#structlinear__flow__fit__info":[9,0,1,0,6,12,2,2,0],
 "linear__flow__fit_8h_source.html":[9,0,1,0,6,12,2,2],
 "linear__kalman__filter_8c.html":[9,0,1,0,2,6],
 "linear__kalman__filter_8c.html#a51d10a775815d028e0790e88e98578e3":[9,0,1,0,2,6,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX104 =
 "lis302dl__regs_8h.html#a70823d83f2f2f6447353f23bb7c0faed":[9,0,1,0,7,71,6],
 "lis302dl__regs_8h.html#a72031c26142ebe1e96c4994fecf7a608":[9,0,1,0,7,71,9],
 "lis302dl__regs_8h.html#a72031c26142ebe1e96c4994fecf7a608a6c50ce73cba917e8d9486de36c3238b0":[9,0,1,0,7,71,9,1],
-"lis302dl__regs_8h.html#a72031c26142ebe1e96c4994fecf7a608ae2580b7a0f540836133c12ede97e687c":[9,0,1,0,7,71,9,0],
-"lis302dl__regs_8h.html#a7b6c402349beeec8ba821e1e1513e3aa":[9,0,1,0,7,71,3],
-"lis302dl__regs_8h.html#a7fa4ad944c5f3305f5bf07001d0c8c88":[9,0,1,0,7,71,8],
-"lis302dl__regs_8h.html#a83d12f50a7879226359a9cd82a54f808":[9,0,1,0,7,71,7]
+"lis302dl__regs_8h.html#a72031c26142ebe1e96c4994fecf7a608ae2580b7a0f540836133c12ede97e687c":[9,0,1,0,7,71,9,0]
 };

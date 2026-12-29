@@ -1,5 +1,8 @@
 var NAVTREEINDEX204 =
 {
+"stabilization__attitude__heli__indi_8h.html#a968e30fa01e3e2f461d8289f5aa4dd5f":[9,0,1,0,3,1,2,12,10],
+"stabilization__attitude__heli__indi_8h.html#a9d00d719368783c77bb3b5a866521954":[9,0,1,0,3,1,2,12,1,14],
+"stabilization__attitude__heli__indi_8h.html#ab2b95b36439327dbf4f413b555f62f53":[9,0,1,0,3,1,2,12,15],
 "stabilization__attitude__heli__indi_8h.html#ab3315b4aebd5d92cdeb1007e44445c1d":[9,0,1,0,3,1,2,12,0,0],
 "stabilization__attitude__heli__indi_8h.html#ab7463bda911c0b6a7f32809a614fc9c4":[9,0,1,0,3,1,2,12,1,16],
 "stabilization__attitude__heli__indi_8h.html#abb68fdf339c1b49aacc0459b1b51ea49":[9,0,1,0,3,1,2,12,1,11],
@@ -246,8 +249,5 @@ var NAVTREEINDEX204 =
 "stabilization__attitude__ref__euler__int_8c.html#a95f98b339a01a7d6844acb5a0dceb926":[9,0,1,0,3,1,2,30,5],
 "stabilization__attitude__ref__euler__int_8c.html#aa2941d3d67e37b8762d12eb56c349d78":[9,0,1,0,3,1,2,30,12],
 "stabilization__attitude__ref__euler__int_8c.html#aae3bc71c17408186daa1e4675c574edf":[9,0,1,0,3,1,2,30,29],
-"stabilization__attitude__ref__euler__int_8c.html#abd4a56cc72ad97fefe95cae5f11b5924":[9,0,1,0,3,1,2,30,13],
-"stabilization__attitude__ref__euler__int_8c.html#ac45f26bd8ff0228f320ed655d17777d5":[9,0,1,0,3,1,2,30,28],
-"stabilization__attitude__ref__euler__int_8c.html#ac57c1d722e1b973e0e9891338bf1d2c0":[9,0,1,0,3,1,2,30,0],
-"stabilization__attitude__ref__euler__int_8c.html#ad997fd15a0c0e3656449580fe279a7ff":[9,0,1,0,3,1,2,30,22]
+"stabilization__attitude__ref__euler__int_8c.html#abd4a56cc72ad97fefe95cae5f11b5924":[9,0,1,0,3,1,2,30,13]
 };

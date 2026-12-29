@@ -1,5 +1,8 @@
 var NAVTREEINDEX234 =
 {
+"wind__estimator_8h.html#a36c24690b669f887f364661d4e56c977":[9,0,1,0,6,44,54,0,4],
+"wind__estimator_8h.html#a522a42367833ed2b89d93db1a65c60a0":[9,0,1,0,6,44,54,5],
+"wind__estimator_8h.html#a58fc46363127f443aa4d2c3d07426277":[9,0,1,0,6,44,54,0,1],
 "wind__estimator_8h.html#a6d738b207e828d54537e1ea30e75dbec":[9,0,1,0,6,44,54,9],
 "wind__estimator_8h.html#a719b3c2a8935c41f4487f1254284a665":[9,0,1,0,6,44,54,0,9],
 "wind__estimator_8h.html#a76abfd1db477f1492273deec4c8233ad":[9,0,1,0,6,44,54,10],

@@ -1,5 +1,8 @@
 var NAVTREEINDEX108 =
 {
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2bc2adc3f0b24eadf5705b40f03b7648":[9,0,1,0,1,10,0,0,1,187],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2bf6f75268559ffdb5d7f9b53a319267":[9,0,1,0,1,10,0,0,1,243],
+"lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2c23ca2f86fdf0dee176c1f762d2b2dc":[9,0,1,0,1,10,0,0,1,105],
 "lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2e86000358460638b91377b49baf2a58":[9,0,1,0,1,10,0,0,1,132],
 "lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2f21ba8c5368006a26a3e5e1d7e60fdb":[9,0,1,0,1,10,0,0,1,101],
 "lisa__mxs_2chibios_2v1_80_2mcuconf__board_8h.html#a2fc47be2589d2a861f2a7e94048d7035":[9,0,1,0,1,10,0,0,1,14],
@@ -246,8 +249,5 @@ var NAVTREEINDEX108 =
 "logger__file_8h.html":[9,0,1,0,6,42,6],
 "logger__file_8h.html#a43fc7cc11653aeca3ffbc6a22a383eb0":[9,0,1,0,6,42,6,2],
 "logger__file_8h.html#a61d6da065f21ff3b0317135f1f4d5367":[9,0,1,0,6,42,6,0],
-"logger__file_8h.html#ac15c2262d562fe07b457e6b7cc00d6ca":[9,0,1,0,6,42,6,1],
-"logger__file_8h_source.html":[9,0,1,0,6,42,6],
-"logger__utils_8c.html":[9,0,1,0,6,42,7],
-"logger__utils_8c.html#aa61bd0100b29a1d1b88fb80efa47f771":[9,0,1,0,6,42,7,0]
+"logger__file_8h.html#ac15c2262d562fe07b457e6b7cc00d6ca":[9,0,1,0,6,42,6,1]
 };

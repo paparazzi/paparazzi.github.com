@@ -1,5 +1,8 @@
 var NAVTREEINDEX137 =
 {
+"module__optical_flow_landing.html#configuration__optical_flow_landing":[1,105,1],
+"module__optical_flow_landing.html#functions__optical_flow_landing":[1,105,2],
+"module__optical_flow_landing.html#module_load_example__optical_flow_landing":[1,105,0],
 "module__optical_flow_landing.html#module_xml__optical_flow_landing":[1,105,2,0],
 "module__optical_flow_mateksys_3901_l0x.html":[1,368],
 "module__optical_flow_mateksys_3901_l0x.html#configuration__optical_flow_mateksys_3901_l0x":[1,368,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX137 =
 "module__settings.html":[1,78],
 "module__settings.html#datalink_functions__settings":[1,78,2],
 "module__settings.html#event_functions":[1,78,1,1],
-"module__settings.html#files":[1,78,3],
-"module__settings.html#functions__settings":[1,78,1],
-"module__settings.html#headers":[1,78,3,0],
-"module__settings.html#init_functions":[1,78,1,0]
+"module__settings.html#files":[1,78,3]
 };

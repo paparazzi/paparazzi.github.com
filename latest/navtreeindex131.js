@@ -1,5 +1,8 @@
 var NAVTREEINDEX131 =
 {
+"module__aoa_t4.html":[1,403],
+"module__aoa_t4.html#configuration__aoa_t4":[1,403,1],
+"module__aoa_t4.html#functions__aoa_t4":[1,403,2],
 "module__aoa_t4.html#module_load_example__aoa_t4":[1,403,0],
 "module__aoa_t4.html#module_xml__aoa_t4":[1,403,2,0],
 "module__approach_moving_target.html":[1,87],
@@ -246,8 +249,5 @@ var NAVTREEINDEX131 =
 "module__cv_detect_color_object.html#module_load_example__cv_detect_color_object":[1,57,0],
 "module__cv_detect_color_object.html#module_xml__cv_detect_color_object":[1,57,2,0],
 "module__cv_detect_contour.html":[1,58],
-"module__cv_detect_contour.html#configuration__cv_detect_contour":[1,58,1],
-"module__cv_detect_contour.html#functions__cv_detect_contour":[1,58,2],
-"module__cv_detect_contour.html#module_load_example__cv_detect_contour":[1,58,0],
-"module__cv_detect_contour.html#module_xml__cv_detect_contour":[1,58,2,0]
+"module__cv_detect_contour.html#configuration__cv_detect_contour":[1,58,1]
 };

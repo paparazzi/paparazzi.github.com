@@ -1,5 +1,8 @@
 var NAVTREEINDEX197 =
 {
+"sensors__hitl_8c.html#a18428bf984166238838fe9d1a4842b5e":[9,0,1,0,6,65,84,3],
+"sensors__hitl_8c.html#a26ffc6c13392c0ebfb456dc0697a66d8":[9,0,1,0,6,65,84,0,1],
+"sensors__hitl_8c.html#a2e965a44a3faef0df7d56cbed4f8b575":[9,0,1,0,6,65,84,4],
 "sensors__hitl_8c.html#a3137bcd7fe852e73e021b5ce46b66d04":[9,0,1,0,6,65,84,12],
 "sensors__hitl_8c.html#a3d2ef80efbb3f4c7c13ecbe3a21e0b8b":[9,0,1,0,6,65,84,9],
 "sensors__hitl_8c.html#a3eda401c67dfeee490285016ec944e48":[9,0,1,0,6,65,84,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX197 =
 "sim_2mcu__periph_2can__arch_8c.html#a2f09363e050004def961b40646deab36":[9,0,1,0,0,2,0,2,0,0],
 "sim_2mcu__periph_2can__arch_8c.html#a7618a9da5cabc542968e30eb6eefb19b":[9,0,1,0,0,0,0,2,0,3],
 "sim_2mcu__periph_2can__arch_8c.html#a7618a9da5cabc542968e30eb6eefb19b":[9,0,1,0,0,1,0,2,0,3],
-"sim_2mcu__periph_2can__arch_8c.html#a7618a9da5cabc542968e30eb6eefb19b":[9,0,1,0,0,2,0,2,0,3],
-"sim_2mcu__periph_2can__arch_8c.html#abbd1b292d736823c4d4244898076463d":[9,0,1,0,0,0,0,2,0,4],
-"sim_2mcu__periph_2can__arch_8c.html#abbd1b292d736823c4d4244898076463d":[9,0,1,0,0,1,0,2,0,4],
-"sim_2mcu__periph_2can__arch_8c.html#abbd1b292d736823c4d4244898076463d":[9,0,1,0,0,2,0,2,0,4]
+"sim_2mcu__periph_2can__arch_8c.html#a7618a9da5cabc542968e30eb6eefb19b":[9,0,1,0,0,2,0,2,0,3]
 };
