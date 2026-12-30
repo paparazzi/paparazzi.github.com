@@ -94,7 +94,7 @@ $(function(){initNavTree('module__guidance_indi_hybrid_tailsitter.html','',''); 
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><b>Guidance controller for hybrid tailsitter vehicles</b></p>
-<p>No detailed description...</p>
+<p>Set ATTITUDE_EULER_ORDER to ZXY in the GCS section of the airframe: the ground station then shows the attitude in ZXY Euler angles, whose heading stays defined at 90 deg pitch (default: ZYX).</p>
 <h1 class="doxsection"><a class="anchor" id="module_load_example__guidance_indi_hybrid_tailsitter"></a>
 Example for airframe file</h1>
 <p>Add to your firmware section: </p><div class="fragment"><div class="line">&lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;guidance_indi_hybrid_tailsitter&quot;</span>/&gt;</div>
@@ -119,6 +119,9 @@ Raw guidance_indi_hybrid_tailsitter.xml file:</h2>
 <div class="line">  &lt;<span class="keywordtype">doc</span>&gt;</div>
 <div class="line">    &lt;<span class="keywordtype">description</span>&gt;</div>
 <div class="line">      <span class="keyword">Guidance</span> <span class="keyword">controller</span> <span class="keyword">for</span> <span class="keyword">hybrid</span> <span class="keyword">tailsitter</span> <span class="keyword">vehicles</span></div>
+<div class="line"> </div>
+<div class="line">      <span class="keyword">Set</span> <span class="keyword">ATTITUDE_EULER_ORDER</span> <span class="keyword">to</span> <span class="keyword">ZXY</span> <span class="keyword">in</span> <span class="keyword">the</span> <span class="keyword">GCS</span> <span class="keyword">section</span> <span class="keyword">of</span> <span class="keyword">the</span> <span class="keyword">airframe:</span> <span class="keyword">the</span> <span class="keyword">ground</span> <span class="keyword">station</span> <span class="keyword">then</span> <span class="keyword">shows</span></div>
+<div class="line">      <span class="keyword">the</span> <span class="keyword">attitude</span> <span class="keyword">in</span> <span class="keyword">ZXY</span> <span class="keyword">Euler</span> <span class="keyword">angles</span>, <span class="keyword">whose</span> <span class="keyword">heading</span> <span class="keyword">stays</span> <span class="keyword">defined</span> <span class="keyword">at</span> 90 <span class="keyword">deg</span> <span class="keyword">pitch</span> (<span class="keyword">default:</span> <span class="keyword">ZYX</span>).</div>
 <div class="line">    &lt;/<span class="keywordtype">description</span>&gt;</div>
 <div class="line">  &lt;/<span class="keywordtype">doc</span>&gt;</div>
 <div class="line">  &lt;<span class="keywordtype">dep</span>&gt;</div>
