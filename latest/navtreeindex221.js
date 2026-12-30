@@ -1,5 +1,6 @@
 var NAVTREEINDEX221 =
 {
+"temp__adc_8c.html#a266db1bf5ea82dcb94e97eb562c18473":[9,0,1,0,6,65,86,8],
 "temp__adc_8c.html#a2df8ccf86808a610221d62f6609dc964":[9,0,1,0,6,65,86,1],
 "temp__adc_8c.html#a4c68e25d2f3d54188bf998fb8876fe06":[9,0,1,0,6,65,86,3],
 "temp__adc_8c.html#a4e1b89c9202d5c936b64de16a67eed62":[9,0,1,0,6,65,86,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX221 =
 "tfmini__i2c_8c.html#a4109f92df2764650a22bf2f7d57fea1e":[9,0,1,0,6,40,7,14],
 "tfmini__i2c_8c.html#a426a4cca0f6e3ba5d7f3e7aa1e8f2f36":[9,0,1,0,6,40,7,39],
 "tfmini__i2c_8c.html#a4a573c2c69ac39dfce35b7e498c09145":[9,0,1,0,6,40,7,24],
-"tfmini__i2c_8c.html#a4bbe8dd7623fb05fdec9ed503992a668":[9,0,1,0,6,40,7,25],
-"tfmini__i2c_8c.html#a4c55f9bf14885f061b06c6199d546148":[9,0,1,0,6,40,7,10]
+"tfmini__i2c_8c.html#a4bbe8dd7623fb05fdec9ed503992a668":[9,0,1,0,6,40,7,25]
 };

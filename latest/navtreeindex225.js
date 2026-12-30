@@ -1,5 +1,6 @@
 var NAVTREEINDEX225 =
 {
+"tmotor_2aiof7_2v1_2mcuconf__board_8h.html#a23231ac10c4ceeb7c91b581665807226":[9,0,1,0,1,15,0,0,1,288],
 "tmotor_2aiof7_2v1_2mcuconf__board_8h.html#a25122dae8d088e5f5a12926e43d78efb":[9,0,1,0,1,15,0,0,1,247],
 "tmotor_2aiof7_2v1_2mcuconf__board_8h.html#a25ae1883bb7e0dd48fbf677fa777c041":[9,0,1,0,1,15,0,0,1,202],
 "tmotor_2aiof7_2v1_2mcuconf__board_8h.html#a2617c2198da4fd10839e0745b85e3905":[9,0,1,0,1,15,0,0,1,220],
@@ -248,6 +249,5 @@ var NAVTREEINDEX225 =
 "tmotor_2aiof7_2v1_2mcuconf__board_8h_source.html":[9,0,1,0,1,15,0,0,1],
 "todo.html":[4],
 "topics.html":[6],
-"traffic__info_8c.html":[9,0,1,0,6,46,15],
-"traffic__info_8c.html#a50d3aab8b829d507ebca8080ebc742c2":[9,0,1,0,6,46,15,9]
+"traffic__info_8c.html":[9,0,1,0,6,46,15]
 };

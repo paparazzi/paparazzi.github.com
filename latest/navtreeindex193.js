@@ -1,5 +1,6 @@
 var NAVTREEINDEX193 =
 {
+"rover_2navigation_8c.html#a64a3814d1672e69989f80701a0ff5749":[9,0,1,0,3,2,9,6],
 "rover_2navigation_8c.html#a66999fe9753ffaa9c972ca15d9fc3333":[9,0,1,0,3,2,9,10],
 "rover_2navigation_8c.html#a7254173fb2381632e0554d801cc59897":[9,0,1,0,3,2,9,13],
 "rover_2navigation_8c.html#a7369d742619e7cbb1b71ec46f845f06e":[9,0,1,0,3,2,9,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX193 =
 "rover__guidance__steering_8h.html#a4aa67d601f9015d5558cbf924c125263":[9,0,1,0,3,2,0,5,19],
 "rover__guidance__steering_8h.html#a4dd411d8ddbf79b1853055422bd74726":[9,0,1,0,3,2,0,5,12],
 "rover__guidance__steering_8h.html#a4df08d33248e3499169ed183f69242d9":[9,0,1,0,3,2,0,5,4],
-"rover__guidance__steering_8h.html#a7101c08477da045a45739605723b960c":[9,0,1,0,3,2,0,5,15],
-"rover__guidance__steering_8h.html#a7954103e48b8c4df15f16c7ad40996bb":[9,0,1,0,3,2,0,5,1,1]
+"rover__guidance__steering_8h.html#a7101c08477da045a45739605723b960c":[9,0,1,0,3,2,0,5,15]
 };

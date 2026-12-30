@@ -1,5 +1,6 @@
 var NAVTREEINDEX198 =
 {
+"sim_2mcu__periph_2can__arch_8c.html#a1f11657f548db795cb7d1a98ded2f2d7":[9,0,1,0,0,0,0,2,0,1],
 "sim_2mcu__periph_2can__arch_8c.html#a1f11657f548db795cb7d1a98ded2f2d7":[9,0,1,0,0,1,0,2,0,1],
 "sim_2mcu__periph_2can__arch_8c.html#a1f11657f548db795cb7d1a98ded2f2d7":[9,0,1,0,0,2,0,2,0,1],
 "sim_2mcu__periph_2can__arch_8c.html#a2f09363e050004def961b40646deab36":[9,0,1,0,0,0,0,2,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX198 =
 "sim_2modules_2core_2threads__arch_8c.html#a7d27768d3a0e4c4ede337ac2d07b59ba":[9,0,1,0,0,2,1,1,4,9],
 "sim_2modules_2core_2threads__arch_8c.html#a8b8615d4563d998989f78e14a471e298":[9,0,1,0,0,2,1,1,4,5],
 "sim_2modules_2core_2threads__arch_8c.html#a95125cfa7b5fa884f4b72a1cee15fc34":[9,0,1,0,0,2,1,1,4,6],
-"sim_2modules_2core_2threads__arch_8c.html#aad258928b2bc2dcc369d6e879c03fe2d":[9,0,1,0,0,2,1,1,4,18],
-"sim_2modules_2core_2threads__arch_8c.html#adac5ca0ee18e60e92d4dfff06ed3fca2":[9,0,1,0,0,2,1,1,4,2]
+"sim_2modules_2core_2threads__arch_8c.html#aad258928b2bc2dcc369d6e879c03fe2d":[9,0,1,0,0,2,1,1,4,18]
 };

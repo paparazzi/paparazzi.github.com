@@ -1,5 +1,6 @@
 var NAVTREEINDEX235 =
 {
+"xsens__parser_8h.html#af174d6cd94fda273df23563c16e21b57":[9,0,1,0,6,37,58,18],
 "xsens__parser_8h.html#af7b9faabc17bf7ec5926e45080b01171":[9,0,1,0,6,37,58,6],
 "xsens__parser_8h.html#af887fa0d4f09868b11edbf01356683e2":[9,0,1,0,6,37,58,13],
 "xsens__parser_8h.html#structXsensParser":[9,0,1,0,6,37,58,0],

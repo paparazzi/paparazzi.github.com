@@ -1,5 +1,6 @@
 var NAVTREEINDEX197 =
 {
+"search__map_8h.html#a83f831e14f17eaa63a321fb0e4a4d080":[9,0,1,0,6,64,3,0,0],
 "search__map_8h.html#a8abc91edd3464dcb283d0fac15f43e69":[9,0,1,0,6,64,3,3],
 "search__map_8h.html#adc47819186c1d284856779ba6633b6ae":[9,0,1,0,6,64,3,6],
 "search__map_8h.html#aedab5a1ce0790e57111194113a34b111":[9,0,1,0,6,64,3,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX197 =
 "sim_2mcu__periph_2adc__arch_8c_source.html":[9,0,1,0,0,2,0,0],
 "sim_2mcu__periph_2adc__arch_8h.html":[9,0,1,0,0,2,0,1],
 "sim_2mcu__periph_2adc__arch_8h_source.html":[9,0,1,0,0,2,0,1],
-"sim_2mcu__periph_2can__arch_8c.html":[9,0,1,0,0,2,0,2],
-"sim_2mcu__periph_2can__arch_8c.html#a1f11657f548db795cb7d1a98ded2f2d7":[9,0,1,0,0,0,0,2,0,1]
+"sim_2mcu__periph_2can__arch_8c.html":[9,0,1,0,0,2,0,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX162 =
 {
+"nucleo_2144__f767zi_2mcuconf__board_8h.html#aaad3d45e3630b5efb746260aedba2bd2":[9,0,1,0,1,12,0,1,62],
 "nucleo_2144__f767zi_2mcuconf__board_8h.html#aab9d5547752dc673dc08c01b257bbc5e":[9,0,1,0,1,12,0,1,46],
 "nucleo_2144__f767zi_2mcuconf__board_8h.html#aabfa36b9db553bd0fec3aecc3cc9a54a":[9,0,1,0,1,12,0,1,149],
 "nucleo_2144__f767zi_2mcuconf__board_8h.html#aacacec5795cca34be3ff692ffb8f1a13":[9,0,1,0,1,12,0,1,161],
@@ -248,6 +249,5 @@ var NAVTREEINDEX162 =
 "obstacle__avoidance_8c.html#ae86a3e0897c702be857c4fe8ece3e237":[9,0,1,0,6,48,2,37],
 "obstacle__avoidance_8c.html#aeaa1545f2bd5eb0a0bfdea9e1419be01":[9,0,1,0,6,48,2,36],
 "obstacle__avoidance_8c.html#aedea9242ba41a4e570586e68755af4ca":[9,0,1,0,6,48,2,10],
-"obstacle__avoidance_8c.html#af150f558613032f3351661d746ee624f":[9,0,1,0,6,48,2,82],
-"obstacle__avoidance_8c.html#af7cd7da20697c8f45a444a2441d4f4d1":[9,0,1,0,6,48,2,19]
+"obstacle__avoidance_8c.html#af150f558613032f3351661d746ee624f":[9,0,1,0,6,48,2,82]
 };
