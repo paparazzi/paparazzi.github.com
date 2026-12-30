@@ -230,11 +230,13 @@ var searchData=
   ['dshots_5f2streams_227',['DSHOTS_2STREAMS',['../dshot__rpmCapture_8h.html#a1f799bb07406e0f20329ff15763eb8cd',1,'dshot_rpmCapture.h']]],
   ['dshots_5f3streams_228',['DSHOTS_3STREAMS',['../dshot__rpmCapture_8h.html#ae870cbb20c4aff555035114cd13dbe91',1,'dshot_rpmCapture.h']]],
   ['dshots_5f4streams_229',['DSHOTS_4STREAMS',['../dshot__rpmCapture_8h.html#a555b6fdf575310a2e10709588e60e82e',1,'dshot_rpmCapture.h']]],
-  ['dust_5fgp2y_5fidle_230',['DUST_GP2Y_IDLE',['../dust__gp2y_8h.html#ac91199bdae26b9c9acdb40f2c5ce939f',1,'dust_gp2y.h']]],
-  ['dust_5fgp2y_5funinit_231',['DUST_GP2Y_UNINIT',['../dust__gp2y_8h.html#a6d1021179c89e3dd53e89f9ad50be6f0',1,'dust_gp2y.h']]],
-  ['dw_5fget_5fck_232',['DW_GET_CK',['../dw1000__range__arduino_8c.html#ac5b039ee60472b103a7f4700df3c2c18',1,'dw1000_range_arduino.c']]],
-  ['dw_5fget_5fdata_233',['DW_GET_DATA',['../dw1000__range__arduino_8c.html#a98810b1219ec5aef683946308d57efe4',1,'dw1000_range_arduino.c']]],
-  ['dw_5fnb_5fdata_234',['DW_NB_DATA',['../dw1000__range__arduino_8c.html#a308a53ebcdddb66f2ddb2e28e07877a0',1,'dw1000_range_arduino.c']]],
-  ['dw_5fstx_235',['DW_STX',['../dw1000__range__arduino_8c.html#a6ddf3fead3cab5e3ad54f71bcc9db105',1,'dw1000_range_arduino.c']]],
-  ['dw_5fwait_5fstx_236',['DW_WAIT_STX',['../dw1000__range__arduino_8c.html#a78bc3f05360ee4ac175b9e45689d80e9',1,'dw1000_range_arduino.c']]]
+  ['dt_5ffrac_230',['DT_FRAC',['../stabilization__attitude__ref__euler__int_8c.html#aa6385e0c5a2762d7a6999adec38ef367',1,'DT_FRAC:&#160;stabilization_attitude_ref_euler_int.c'],['../stabilization__attitude__ref__quat__int_8c.html#aa6385e0c5a2762d7a6999adec38ef367',1,'DT_FRAC:&#160;stabilization_attitude_ref_quat_int.c']]],
+  ['dt_5fmul_5fshift_231',['DT_MUL_SHIFT',['../stabilization__attitude__ref__euler__int_8c.html#ace32eeaf16d6b2cf9524a9942d0887a7',1,'DT_MUL_SHIFT:&#160;stabilization_attitude_ref_euler_int.c'],['../stabilization__attitude__ref__quat__int_8c.html#ace32eeaf16d6b2cf9524a9942d0887a7',1,'DT_MUL_SHIFT:&#160;stabilization_attitude_ref_quat_int.c']]],
+  ['dust_5fgp2y_5fidle_232',['DUST_GP2Y_IDLE',['../dust__gp2y_8h.html#ac91199bdae26b9c9acdb40f2c5ce939f',1,'dust_gp2y.h']]],
+  ['dust_5fgp2y_5funinit_233',['DUST_GP2Y_UNINIT',['../dust__gp2y_8h.html#a6d1021179c89e3dd53e89f9ad50be6f0',1,'dust_gp2y.h']]],
+  ['dw_5fget_5fck_234',['DW_GET_CK',['../dw1000__range__arduino_8c.html#ac5b039ee60472b103a7f4700df3c2c18',1,'dw1000_range_arduino.c']]],
+  ['dw_5fget_5fdata_235',['DW_GET_DATA',['../dw1000__range__arduino_8c.html#a98810b1219ec5aef683946308d57efe4',1,'dw1000_range_arduino.c']]],
+  ['dw_5fnb_5fdata_236',['DW_NB_DATA',['../dw1000__range__arduino_8c.html#a308a53ebcdddb66f2ddb2e28e07877a0',1,'dw1000_range_arduino.c']]],
+  ['dw_5fstx_237',['DW_STX',['../dw1000__range__arduino_8c.html#a6ddf3fead3cab5e3ad54f71bcc9db105',1,'dw1000_range_arduino.c']]],
+  ['dw_5fwait_5fstx_238',['DW_WAIT_STX',['../dw1000__range__arduino_8c.html#a78bc3f05360ee4ac175b9e45689d80e9',1,'dw1000_range_arduino.c']]]
 ];

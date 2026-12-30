@@ -141,8 +141,10 @@ $(function(){initNavTree('attitude__ref__saturate__naive_8h.html','',''); });
 <area shape="rect" title="Naive attitude reference saturation." alt="" coords="464,5,681,67"/>
 <area shape="rect" href="stabilization__attitude__ref__euler__float_8h.html" title=" " alt="" coords="199,115,368,194"/>
 <area shape="poly" title=" " alt="" coords="481,75,370,121,367,117,485,72"/>
-<area shape="rect" href="stabilization__attitude__ref__quat__float_8h.html" title="Rotorcraft attitude reference generation." alt="" coords="488,115,657,194"/>
-<area shape="poly" title=" " alt="" coords="574,80,575,116,570,114,571,85"/>
+<area shape="rect" href="stabilization__attitude__ref__euler__int_8c.html" title="Rotorcraft attitude reference generation (euler int version)." alt="" coords="392,115,561,194"/>
+<area shape="poly" title=" " alt="" coords="540,77,511,116,507,113,536,81"/>
+<area shape="rect" href="stabilization__attitude__ref__quat__float_8h.html" title="Rotorcraft attitude reference generation." alt="" coords="585,115,755,194"/>
+<area shape="poly" title=" " alt="" coords="608,76,640,115,635,114,607,82"/>
 <area shape="rect" href="stabilization__attitude__ref__quat__int_8h.html" title="Rotorcraft attitude reference generation." alt="" coords="2145,115,2315,194"/>
 <area shape="poly" title=" " alt="" coords="696,43,2146,145,2144,150,696,49"/>
 <area shape="rect" href="stabilization__attitude__euler__float_8c.html" title="Rotorcraft attitude stabilization in euler float version." alt="" coords="5,242,175,320"/>
@@ -150,9 +152,9 @@ $(function(){initNavTree('attitude__ref__saturate__naive_8h.html','',''); });
 <area shape="rect" href="stabilization__attitude__ref__euler__float_8c.html" title="Rotorcraft attitude reference generation in euler float version." alt="" coords="199,242,368,320"/>
 <area shape="poly" title=" " alt="" coords="284,207,286,242,281,240,282,212"/>
 <area shape="rect" href="stabilization__attitude__quat__float_8h.html" title="Rotorcraft attitude stabilization in quaternion float version." alt="" coords="392,242,561,320"/>
-<area shape="poly" title=" " alt="" coords="536,204,508,243,505,239,532,208"/>
+<area shape="poly" title=" " alt="" coords="599,201,538,243,535,239,595,204"/>
 <area shape="rect" href="stabilization__attitude__ref__quat__float_8c.html" title="Rotorcraft attitude reference generation." alt="" coords="585,242,755,320"/>
-<area shape="poly" title=" " alt="" coords="613,204,642,242,637,241,612,209"/>
+<area shape="poly" title=" " alt="" coords="671,207,672,242,668,240,669,212"/>
 <area shape="rect" href="stabilization__attitude__quat__float_8c.html" title="Quaternion attitude stabilization (floating point)." alt="" coords="327,368,496,447"/>
 <area shape="poly" title=" " alt="" coords="451,332,434,370,430,366,447,336"/>
 <area shape="rect" href="oneloop__andi_8h.html" title=" " alt="" coords="907,250,1105,312"/>
@@ -378,7 +380,7 @@ max_rate</td>
 
 <p class="definition">Definition at line <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00043">43</a> of file <a class="el" href="attitude__ref__saturate__naive_8h_source.html">attitude_ref_saturate_naive.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00058">attitude_ref_float_saturate_naive()</a>, and <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00071">attitude_ref_int_saturate_naive()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>, <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00058">attitude_ref_float_saturate_naive()</a>, and <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00071">attitude_ref_int_saturate_naive()</a>.</p>
 
 </div>
 </div>
@@ -476,7 +478,7 @@ max_rate</td>
 
 <p class="reference">References <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00039">Int32RefSat::max_accel</a>, <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00038">Int32RefSat::max_rate</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00180">Int32Rates::p</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00181">Int32Rates::q</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00182">Int32Rates::r</a>, <a class="el" href="pprz__algebra_8h_source.html#l00413">RATES_BOUND_BOX_ABS</a>, and <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00043">SATURATE_SPEED_TRIM_ACCEL</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__quat__int_8c_source.html#l00097">attitude_ref_quat_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__quat__int_8c_source.html#l00109">attitude_ref_quat_int_update()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>

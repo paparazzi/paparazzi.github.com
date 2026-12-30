@@ -1,120 +1,120 @@
 <map id="stabilization_attitude_run" name="stabilization_attitude_run">
-<area shape="rect" id="Node000001" title="Attitude control run function." alt="" coords="5,1212,193,1240"/>
+<area shape="rect" id="Node000001" title="Attitude control run function." alt="" coords="5,1272,193,1300"/>
 <area shape="rect" id="Node000002" href="$stabilization__attitude__ref__euler__float_8c.html#aa06a66885cd25a47ac9efc8664f29f0a" title=" " alt="" coords="273,23,410,67"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,1212,104,1020,124,695,142,519,166,354,198,214,217,158,238,114,256,92,281,74,278,78,260,96,243,117,222,160,203,215,172,355,148,519,130,695,109,1020,103,1212"/>
-<area shape="rect" id="Node000004" href="$stabilization__attitude__ref__euler__int_8c.html#a041606d24b535f7020178ae487e069d5" title="Propagate reference model." alt="" coords="273,436,410,481"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="99,1212,110,1078,135,864,154,751,177,646,205,559,221,524,239,498,261,481,258,486,243,501,226,527,210,561,183,648,159,752,141,865,115,1079,104,1212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,1272,103,1071,110,909,122,727,139,542,164,367,179,289,196,220,216,161,238,114,256,92,281,74,278,78,260,96,243,117,221,163,202,221,184,290,169,368,145,542,127,728,115,909,108,1071,103,1272"/>
+<area shape="rect" id="Node000004" href="$stabilization__attitude__ref__euler__int_8c.html#ac477b373657a9f149fb26ad787b6d146" title="Propagate reference model." alt="" coords="273,531,410,575"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="99,1272,111,1144,137,941,156,833,179,733,207,650,222,618,239,593,261,576,258,580,243,596,227,620,211,652,184,735,161,834,142,941,116,1144,104,1272"/>
 <area shape="rect" id="Node000005" href="$stabilization__attitude__ref__quat__float_8c.html#a6246617981d4269af34291dafdd9f1e3" title=" " alt="" coords="257,221,426,266"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="99,1212,110,1054,137,793,156,653,179,521,206,409,222,363,238,328,261,298,292,273,289,278,265,301,243,330,227,365,212,410,184,522,161,653,142,794,116,1055,104,1213"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="98,1272,109,1104,135,825,153,675,177,534,205,414,221,366,238,328,261,298,291,273,289,278,265,301,243,330,226,368,210,416,182,535,159,676,140,826,114,1104,104,1272"/>
 <area shape="rect" id="Node000010" href="$group__math__algebra__float.html#ga4dad39bc71fee81ee8ca15406c70abb5" title="Composition (multiplication) of two quaternions." alt="" coords="510,334,666,362"/>
-<area shape="poly" id="edge27_Node000001_Node000010" title=" " alt="" coords="98,1212,102,1055,109,934,120,801,138,667,162,544,178,490,195,443,216,405,239,376,268,354,302,338,337,328,374,322,447,320,514,329,510,332,447,326,374,327,338,333,304,343,271,359,243,380,220,408,200,445,183,492,167,545,143,668,125,802,114,935,107,1055,103,1212"/>
+<area shape="poly" id="edge28_Node000001_Node000010" title=" " alt="" coords="98,1272,105,1120,126,872,144,740,168,618,199,517,218,477,239,447,265,422,294,402,327,385,361,372,430,354,496,347,492,351,431,360,362,377,329,390,297,406,268,426,243,451,223,480,204,518,174,619,150,741,132,872,110,1120,103,1273"/>
 <area shape="rect" id="Node000013" href="$group__math__algebra__float.html#ga8c87c4af5df3d13c6eb0bd8b8e97721a" title=" " alt="" coords="495,386,680,414"/>
-<area shape="poly" id="edge28_Node000001_Node000013" title=" " alt="" coords="98,1212,103,1063,111,948,123,822,140,695,165,579,180,528,197,484,217,448,239,422,270,400,304,384,340,374,378,369,452,370,520,381,515,384,452,375,378,375,341,379,305,389,272,404,242,426,221,451,202,486,185,530,170,580,145,696,128,823,116,949,109,1063,103,1212"/>
-<area shape="rect" id="Node000014" href="$stabilization__attitude__ref__quat__int_8c.html#a20f0b5f27a66365eac7b4ed8af49960c" title="Propagate reference." alt="" coords="263,641,420,686"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="97,1212,99,1127,105,1064,115,993,132,917,157,841,192,768,239,703,252,693,250,698,243,707,197,771,162,843,137,918,120,994,110,1065,104,1127,103,1212"/>
-<area shape="rect" id="Node000018" href="$group__math__algebra__int.html#gae4cd7dd8ca63cfe3aed0eb7c3857ac9a" title="Composition (multiplication) of two quaternions." alt="" coords="508,710,668,738"/>
-<area shape="poly" id="edge31_Node000001_Node000018" title=" " alt="" coords="97,1212,99,1134,105,1078,115,1015,132,950,158,885,193,826,214,799,239,775,267,755,297,739,363,719,430,711,494,711,490,715,430,716,364,724,299,744,269,759,242,779,218,803,197,829,162,888,137,951,120,1016,110,1079,104,1135,103,1212"/>
-<area shape="rect" id="Node000019" href="$group__math__algebra__int.html#ga00267cacb602945fc6cfb054492460fa" title="normalize a quaternion inplace" alt="" coords="506,438,669,466"/>
-<area shape="poly" id="edge32_Node000001_Node000019" title=" " alt="" coords="99,1212,110,1086,135,886,154,781,177,684,205,603,221,572,239,549,262,527,285,514,308,506,332,503,382,501,442,490,524,468,520,472,444,496,383,506,332,508,310,512,288,519,266,531,243,552,226,575,210,605,182,685,159,782,140,887,115,1086,104,1213"/>
-<area shape="rect" id="Node000022" href="$group__math__algebra__int.html#ga7af214127cdc156466db26fd3497ce84" title=" " alt="" coords="493,762,682,790"/>
-<area shape="poly" id="edge33_Node000001_Node000022" title=" " alt="" coords="98,1212,103,1142,110,1091,121,1036,139,978,164,921,196,869,239,824,265,806,294,791,355,772,418,763,480,762,475,766,418,768,356,777,296,796,268,810,242,828,201,872,168,923,144,979,126,1037,115,1092,108,1142,103,1212"/>
-<area shape="rect" id="Node000023" href="$stabilization__attitude__quat__float_8c.html#abcf3f74ddd37dcf51e0df255d22c4a23" title=" " alt="" coords="282,1134,402,1162"/>
-<area shape="poly" id="edge21_Node000001_Node000023" title=" " alt="" coords="134,1210,240,1172,270,1164,266,1168,242,1177,138,1214"/>
-<area shape="rect" id="Node000024" href="$stabilization__attitude__quat__int_8c.html#a5f08e1e27279036002bf2b3c2a2bed07" title=" " alt="" coords="282,1186,402,1214"/>
-<area shape="poly" id="edge22_Node000001_Node000024" title=" " alt="" coords="192,1214,268,1206,265,1210,195,1218"/>
-<area shape="rect" id="Node000025" href="$stabilization__attitude__quat__float_8c.html#a112d2235c054e7eadd1659fa0a78e4f4" title=" " alt="" coords="284,1238,400,1266"/>
-<area shape="poly" id="edge23_Node000001_Node000025" title=" " alt="" coords="192,1234,270,1242,266,1246,195,1238"/>
-<area shape="rect" id="Node000026" href="$stabilization__attitude__quat__int_8c.html#a875fc7c74f5183e8724d1c742cd52f66" title=" " alt="" coords="284,1290,400,1318"/>
-<area shape="poly" id="edge24_Node000001_Node000026" title=" " alt="" coords="136,1238,241,1274,271,1284,266,1287,240,1280,139,1243"/>
-<area shape="rect" id="Node000027" href="$autopilot_8c.html#a6b52f0f9cd2cbf420a77029513ea6f35" title="get motors status" alt="" coords="250,1342,434,1370"/>
-<area shape="poly" id="edge25_Node000001_Node000027" title=" " alt="" coords="115,1238,170,1282,205,1306,242,1327,261,1335,256,1338,239,1331,202,1311,167,1286,117,1243"/>
-<area shape="rect" id="Node000028" href="$group__math__algebra__float.html#ga0f036208343a764a0c1616264dbe31ca" title="initialises a quaternion to identity" alt="" coords="739,664,883,692"/>
-<area shape="poly" id="edge26_Node000001_Node000028" title=" " alt="" coords="99,1212,114,1099,142,924,161,832,184,747,210,676,224,649,239,627,262,604,285,589,308,580,332,574,382,566,411,559,442,548,465,535,490,525,545,512,590,504,634,507,686,525,724,550,756,583,781,618,799,651,794,651,776,621,751,587,720,555,683,530,633,512,590,510,546,517,492,530,468,540,444,553,412,564,383,571,333,579,310,585,288,594,266,608,243,631,228,651,214,678,189,748,166,833,147,925,119,1100,105,1212"/>
-<area shape="rect" id="Node000029" href="$group__math__algebra__int.html#ga6102185fc581099e1e256c3df37fd08d" title="Composition (multiplication) of two quaternions." alt="" coords="262,1394,422,1422"/>
-<area shape="poly" id="edge29_Node000001_Node000029" title=" " alt="" coords="109,1238,161,1307,199,1346,242,1379,255,1387,251,1389,239,1383,195,1350,157,1310,110,1243"/>
-<area shape="rect" id="Node000030" href="$group__math__algebra__int.html#ga698f3fc474f66517868238f6f6b08fca" title="initialises a quaternion to identity" alt="" coords="737,1040,885,1068"/>
-<area shape="poly" id="edge30_Node000001_Node000030" title=" " alt="" coords="112,1211,165,1164,200,1139,240,1120,304,1099,360,1088,411,1083,459,1084,558,1087,616,1086,684,1078,736,1070,732,1073,685,1084,617,1091,558,1093,458,1089,411,1089,361,1093,305,1104,242,1125,203,1144,168,1168,116,1213"/>
-<area shape="rect" id="Node000031" href="$group__math__algebra__int.html#ga6298f55d272675b9b71dcb3fcbcf4a8a" title="rotate 3D vector by rotation matrix." alt="" coords="273,1446,410,1474"/>
-<area shape="poly" id="edge34_Node000001_Node000031" title=" " alt="" coords="105,1238,125,1278,154,1330,193,1385,216,1409,242,1431,261,1442,256,1444,239,1435,213,1413,189,1388,149,1333,121,1280,106,1243"/>
-<area shape="rect" id="Node000032" href="$group__math__algebra__int.html#gacfc26794de76e31720d5c9252474de9e" title="a = b" alt="" coords="278,1498,406,1526"/>
-<area shape="poly" id="edge35_Node000001_Node000032" title=" " alt="" coords="104,1238,121,1287,147,1353,187,1423,213,1455,242,1483,266,1497,261,1499,239,1487,209,1459,183,1426,142,1355,116,1289,104,1243"/>
-<area shape="rect" id="Node000033" href="$group__math__algebra__int.html#ga8bcf9ab6539a0f247684f9ccd83fe492" title="o = a &#45; b" alt="" coords="283,1550,400,1578"/>
-<area shape="poly" id="edge36_Node000001_Node000033" title=" " alt="" coords="102,1238,116,1295,140,1375,159,1419,181,1461,209,1501,242,1535,271,1552,266,1554,239,1539,205,1504,177,1464,154,1421,135,1377,111,1297,102,1243"/>
-<area shape="rect" id="Node000034" href="$group__math__algebra__int.html#ga113549f173dc15cbeafbb1cb2092f2b3" title="o = a + b" alt="" coords="280,1602,404,1630"/>
-<area shape="poly" id="edge37_Node000001_Node000034" title=" " alt="" coords="101,1238,112,1304,134,1397,152,1449,175,1499,205,1546,242,1587,268,1603,263,1605,239,1591,201,1550,171,1502,147,1451,129,1399,107,1305,101,1243"/>
-<area shape="rect" id="Node000035" href="$pprz__trig__int_8c.html#a728b04d5a78d866cd79c86b0c3c6c5a0" title=" " alt="" coords="286,1703,398,1731"/>
-<area shape="poly" id="edge38_Node000001_Node000035" title=" " alt="" coords="100,1238,107,1318,113,1373,124,1436,142,1502,166,1567,199,1629,243,1683,256,1694,274,1704,269,1705,253,1698,239,1687,195,1632,161,1570,136,1504,119,1437,108,1374,101,1318,100,1243"/>
-<area shape="rect" id="Node000036" href="$pprz__trig__int_8c.html#aab62d96cc0a5f76ed59b60d27332d663" title=" " alt="" coords="534,1674,642,1702"/>
-<area shape="poly" id="edge40_Node000001_Node000036" title=" " alt="" coords="100,1238,107,1313,113,1365,124,1422,142,1482,166,1540,199,1594,242,1639,262,1650,290,1659,362,1673,443,1681,520,1686,515,1688,443,1686,361,1678,288,1665,260,1655,239,1643,195,1597,161,1543,137,1484,119,1424,108,1366,101,1314,100,1243"/>
-<area shape="rect" id="Node000037" href="$rpm__sensor_8c.html#a9a1ae07808a3f9b217e667660e4fd41a" title=" " alt="" coords="263,1755,421,1783"/>
-<area shape="poly" id="edge41_Node000001_Node000037" title=" " alt="" coords="102,1238,120,1340,150,1491,169,1570,191,1642,216,1701,243,1741,252,1749,247,1750,239,1744,211,1704,186,1644,164,1572,145,1493,115,1341,102,1243"/>
-<area shape="rect" id="Node000039" href="$stabilization_8c.html#a149e8580cd750bf54e879e86bc85bcd5" title=" " alt="" coords="267,151,417,179"/>
-<area shape="poly" id="edge43_Node000001_Node000039" title=" " alt="" coords="98,1212,102,1032,109,890,121,732,138,571,163,421,178,354,196,295,216,246,239,207,251,194,270,184,267,188,255,198,243,211,221,248,201,297,183,355,168,422,143,571,126,732,115,891,108,1032,103,1212"/>
-<area shape="rect" id="Node000050" href="$stabilization_8c.html#ac41f248e6265fdcd678691661a7f3c10" title=" " alt="" coords="513,914,662,942"/>
-<area shape="poly" id="edge46_Node000001_Node000050" title=" " alt="" coords="99,1212,106,1151,128,1064,146,1017,170,972,201,932,239,899,276,880,316,870,357,867,399,869,477,884,543,906,538,909,476,889,398,874,357,872,317,875,278,885,242,903,205,935,174,975,151,1019,133,1065,112,1152,104,1212"/>
-<area shape="rect" id="Node000051" href="$stabilization_8c.html#af997ac8db0c8ededc57d411e8caa47b2" title=" " alt="" coords="518,838,657,866"/>
-<area shape="poly" id="edge49_Node000001_Node000051" title=" " alt="" coords="98,1212,104,1146,112,1100,124,1050,142,998,166,947,198,902,239,864,271,845,307,832,343,824,381,820,454,822,519,833,515,836,453,827,381,826,344,830,308,837,274,850,242,868,202,905,171,950,147,1000,129,1051,117,1101,109,1147,103,1212"/>
-<area shape="rect" id="Node000057" href="$stabilization_8c.html#a933a2abf3187537a85e675731038606c" title=" " alt="" coords="518,990,657,1018"/>
-<area shape="poly" id="edge52_Node000001_Node000057" title=" " alt="" coords="104,1211,121,1175,150,1127,190,1078,213,1056,239,1039,271,1023,304,1011,374,997,442,991,505,993,501,996,442,997,375,1002,306,1017,273,1028,242,1043,217,1061,193,1082,155,1130,126,1177,109,1213"/>
-<area shape="rect" id="Node000059" href="$stabilization__indi_8c.html#aad408aa55ec7cd11f1354db45fa08c39" title=" " alt="" coords="276,913,408,958"/>
-<area shape="poly" id="edge55_Node000001_Node000059" title=" " alt="" coords="102,1212,118,1167,146,1104,186,1036,211,1004,239,975,263,960,261,964,242,979,215,1007,190,1039,151,1106,123,1169,107,1213"/>
-<area shape="rect" id="Node000114" href="$group__state__attitude.html#gab5f063833fdba859ce42593112551463" title="Get vehicle body attitude quaternion (float)." alt="" coords="491,1042,684,1070"/>
-<area shape="poly" id="edge65_Node000001_Node000114" title=" " alt="" coords="106,1211,126,1181,156,1143,194,1105,239,1076,297,1055,359,1044,419,1040,477,1041,473,1044,419,1045,359,1049,299,1060,242,1081,197,1110,160,1147,130,1184,111,1213"/>
-<area shape="rect" id="Node000118" href="$group__state__acceleration.html#gafd59b768a512d6ef454bf882fb5f9101" title="Get acceleration in NED coordinates (int)." alt="" coords="267,1807,416,1835"/>
-<area shape="poly" id="edge60_Node000001_Node000118" title=" " alt="" coords="102,1238,119,1349,147,1516,166,1603,188,1683,214,1749,228,1774,243,1792,256,1804,251,1805,239,1796,224,1777,209,1751,183,1685,161,1604,141,1517,113,1350,102,1243"/>
-<area shape="rect" id="Node000090" href="$group__state__rate.html#gaf712020339c342d39ce714802ab155c0" title="Get vehicle body angular rate (float)." alt="" coords="262,1859,422,1887"/>
-<area shape="poly" id="edge61_Node000001_Node000090" title=" " alt="" coords="102,1238,117,1357,143,1540,162,1636,185,1724,212,1796,227,1824,243,1845,251,1853,246,1854,239,1848,222,1827,207,1798,180,1725,157,1637,138,1541,111,1358,101,1243"/>
-<area shape="rect" id="Node000122" href="$group__state__rate.html#gaa06b41002d0092717b594a99b2bf7582" title="Get vehicle body angular rate (int)." alt="" coords="263,1911,421,1939"/>
-<area shape="poly" id="edge62_Node000001_Node000122" title=" " alt="" coords="101,1238,115,1366,140,1564,159,1668,182,1765,210,1844,226,1874,243,1897,252,1906,247,1906,239,1900,221,1877,205,1846,177,1766,154,1670,135,1565,110,1366,101,1243"/>
-<area shape="rect" id="Node000041" href="$group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682" title="Get vehicle body attitude euler angles (float)." alt="" coords="241,1963,443,1991"/>
-<area shape="poly" id="edge63_Node000001_Node000041" title=" " alt="" coords="101,1238,113,1375,137,1589,156,1702,179,1806,208,1891,225,1924,243,1949,247,1954,242,1954,239,1952,220,1927,203,1893,174,1807,151,1703,132,1590,108,1376,101,1243"/>
-<area shape="rect" id="Node000046" href="$group__state__attitude.html#ga40d15f52fa56369375a61cdf41ed970a" title="Get vehicle body attitude euler angles (int)." alt="" coords="241,2015,442,2043"/>
-<area shape="poly" id="edge64_Node000001_Node000046" title=" " alt="" coords="101,1238,112,1383,134,1613,153,1734,176,1846,206,1939,224,1974,243,2001,247,2006,242,2006,239,2004,219,1977,201,1941,171,1848,147,1735,129,1614,107,1384,101,1243"/>
-<area shape="rect" id="Node000124" href="$group__state__attitude.html#ga0f4332db7889a3b90f3f2fe4cbe0d2fb" title="Get vehicle body attitude quaternion (int)." alt="" coords="246,2067,438,2095"/>
-<area shape="poly" id="edge66_Node000001_Node000124" title=" " alt="" coords="101,1238,110,1392,131,1638,149,1767,173,1887,204,1986,222,2024,243,2053,247,2058,242,2058,239,2056,218,2027,199,1988,168,1889,144,1768,126,1638,105,1393,101,1243"/>
-<area shape="rect" id="Node000128" href="$group__state__attitude.html#ga573863695fd1d07537756dbea2a0aa2e" title="Get vehicle body attitude rotation matrix (int)." alt="" coords="244,2119,440,2147"/>
-<area shape="poly" id="edge67_Node000001_Node000128" title=" " alt="" coords="101,1238,109,1400,116,1524,128,1661,146,1800,170,1928,185,1984,202,2034,221,2074,243,2105,247,2110,242,2109,239,2108,217,2077,197,2036,180,1986,165,1929,141,1800,123,1661,111,1524,103,1400,100,1243"/>
-<area shape="rect" id="Node000093" href="$stabilization_8c.html#aff1c34e4df8582150dd77b44ae73a1db" title=" " alt="" coords="276,2171,408,2199"/>
-<area shape="poly" id="edge68_Node000001_Node000093" title=" " alt="" coords="101,1238,107,1408,114,1540,125,1685,143,1832,167,1969,183,2029,200,2081,220,2124,243,2156,264,2174,259,2173,239,2160,216,2127,195,2083,178,2030,162,1970,137,1833,120,1686,109,1540,102,1409,100,1243"/>
+<area shape="poly" id="edge29_Node000001_Node000013" title=" " alt="" coords="98,1272,108,1132,132,905,150,785,174,673,203,581,220,544,239,517,263,492,290,471,352,439,417,418,482,406,478,410,419,423,354,444,293,475,266,496,243,520,225,547,208,583,179,675,156,786,137,906,113,1132,104,1273"/>
+<area shape="rect" id="Node000014" href="$stabilization__attitude__ref__quat__int_8c.html#a20f0b5f27a66365eac7b4ed8af49960c" title="Propagate reference." alt="" coords="263,651,420,695"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="99,1272,115,1163,144,996,163,908,186,827,211,759,239,713,252,702,250,707,243,716,216,762,191,829,168,910,149,997,120,1164,105,1272"/>
+<area shape="rect" id="Node000019" href="$group__math__algebra__int.html#gae4cd7dd8ca63cfe3aed0eb7c3857ac9a" title="Composition (multiplication) of two quaternions." alt="" coords="508,711,668,739"/>
+<area shape="poly" id="edge32_Node000001_Node000019" title=" " alt="" coords="100,1271,114,1172,143,1021,162,942,185,871,210,813,224,790,239,774,266,753,297,737,362,717,430,710,494,711,490,714,430,715,364,723,299,742,269,758,242,778,228,793,215,815,190,873,168,944,148,1022,120,1172,105,1272"/>
+<area shape="rect" id="Node000020" href="$group__math__algebra__int.html#ga00267cacb602945fc6cfb054492460fa" title="normalize a quaternion inplace" alt="" coords="506,438,669,466"/>
+<area shape="poly" id="edge33_Node000001_Node000020" title=" " alt="" coords="99,1272,110,1150,136,959,155,858,178,765,206,688,222,659,239,636,264,617,289,608,314,606,340,608,365,610,390,609,416,602,441,586,453,573,460,560,464,532,470,503,477,489,489,475,496,472,493,476,493,479,481,492,475,505,470,533,465,562,457,576,445,590,418,607,391,614,365,615,339,613,314,612,290,613,266,622,243,640,226,662,211,691,183,766,160,859,141,959,116,1151,104,1273"/>
+<area shape="rect" id="Node000023" href="$group__math__algebra__int.html#ga7af214127cdc156466db26fd3497ce84" title=" " alt="" coords="493,763,682,791"/>
+<area shape="poly" id="edge34_Node000001_Node000023" title=" " alt="" coords="97,1272,98,1193,103,1135,113,1070,130,1002,156,936,191,875,214,848,239,823,265,804,293,789,354,770,418,762,479,762,475,765,418,767,356,775,295,794,268,809,242,827,218,851,196,878,161,938,135,1004,119,1071,108,1135,103,1193,102,1272"/>
+<area shape="rect" id="Node000024" href="$stabilization__attitude__quat__float_8c.html#abcf3f74ddd37dcf51e0df255d22c4a23" title=" " alt="" coords="282,1194,402,1222"/>
+<area shape="poly" id="edge22_Node000001_Node000024" title=" " alt="" coords="134,1270,240,1232,270,1224,266,1228,242,1237,138,1274"/>
+<area shape="rect" id="Node000025" href="$stabilization__attitude__quat__int_8c.html#a5f08e1e27279036002bf2b3c2a2bed07" title=" " alt="" coords="282,1246,402,1274"/>
+<area shape="poly" id="edge23_Node000001_Node000025" title=" " alt="" coords="192,1274,268,1266,265,1270,195,1278"/>
+<area shape="rect" id="Node000026" href="$stabilization__attitude__quat__float_8c.html#a112d2235c054e7eadd1659fa0a78e4f4" title=" " alt="" coords="284,1298,400,1326"/>
+<area shape="poly" id="edge24_Node000001_Node000026" title=" " alt="" coords="192,1294,270,1302,266,1306,195,1298"/>
+<area shape="rect" id="Node000027" href="$stabilization__attitude__quat__int_8c.html#a875fc7c74f5183e8724d1c742cd52f66" title=" " alt="" coords="284,1350,400,1378"/>
+<area shape="poly" id="edge25_Node000001_Node000027" title=" " alt="" coords="136,1298,241,1334,271,1344,266,1347,240,1340,139,1303"/>
+<area shape="rect" id="Node000028" href="$autopilot_8c.html#a6b52f0f9cd2cbf420a77029513ea6f35" title="get motors status" alt="" coords="250,1402,434,1430"/>
+<area shape="poly" id="edge26_Node000001_Node000028" title=" " alt="" coords="115,1298,170,1342,205,1366,242,1387,261,1395,256,1398,239,1391,202,1371,167,1346,117,1303"/>
+<area shape="rect" id="Node000029" href="$group__math__algebra__float.html#ga0f036208343a764a0c1616264dbe31ca" title="initialises a quaternion to identity" alt="" coords="739,927,883,955"/>
+<area shape="poly" id="edge27_Node000001_Node000029" title=" " alt="" coords="98,1272,104,1205,111,1159,123,1108,141,1056,165,1005,198,960,239,923,277,907,328,898,390,894,459,896,601,907,726,925,722,928,600,913,459,901,390,900,329,903,278,912,242,927,202,963,170,1008,146,1058,128,1109,116,1160,109,1206,103,1272"/>
+<area shape="rect" id="Node000030" href="$group__math__algebra__int.html#ga6102185fc581099e1e256c3df37fd08d" title="Composition (multiplication) of two quaternions." alt="" coords="262,1454,422,1482"/>
+<area shape="poly" id="edge30_Node000001_Node000030" title=" " alt="" coords="109,1298,161,1367,199,1406,242,1439,255,1447,251,1449,239,1443,195,1410,157,1370,110,1303"/>
+<area shape="rect" id="Node000031" href="$group__math__algebra__int.html#ga698f3fc474f66517868238f6f6b08fca" title="initialises a quaternion to identity" alt="" coords="737,1091,885,1119"/>
+<area shape="poly" id="edge31_Node000001_Node000031" title=" " alt="" coords="112,1271,165,1224,201,1199,240,1180,304,1158,360,1146,410,1140,458,1139,558,1140,616,1137,684,1129,735,1121,730,1124,685,1134,617,1143,558,1145,458,1144,411,1145,361,1151,305,1163,242,1185,203,1204,168,1228,117,1273"/>
+<area shape="rect" id="Node000032" href="$group__math__algebra__int.html#ga6298f55d272675b9b71dcb3fcbcf4a8a" title="rotate 3D vector by rotation matrix." alt="" coords="273,1506,410,1534"/>
+<area shape="poly" id="edge35_Node000001_Node000032" title=" " alt="" coords="105,1298,125,1338,154,1390,193,1445,216,1469,242,1491,261,1502,256,1504,239,1495,213,1473,189,1448,149,1393,121,1340,106,1303"/>
+<area shape="rect" id="Node000033" href="$group__math__algebra__int.html#gacfc26794de76e31720d5c9252474de9e" title="a = b" alt="" coords="278,1558,406,1586"/>
+<area shape="poly" id="edge36_Node000001_Node000033" title=" " alt="" coords="104,1298,121,1347,147,1413,187,1483,213,1515,242,1543,266,1557,261,1559,239,1547,209,1519,183,1486,142,1415,116,1349,104,1303"/>
+<area shape="rect" id="Node000034" href="$group__math__algebra__int.html#ga8bcf9ab6539a0f247684f9ccd83fe492" title="o = a &#45; b" alt="" coords="283,1610,400,1638"/>
+<area shape="poly" id="edge37_Node000001_Node000034" title=" " alt="" coords="102,1298,116,1355,140,1435,159,1479,181,1521,209,1561,242,1595,271,1612,266,1614,239,1599,205,1564,177,1524,154,1481,135,1437,111,1357,102,1303"/>
+<area shape="rect" id="Node000035" href="$group__math__algebra__int.html#ga113549f173dc15cbeafbb1cb2092f2b3" title="o = a + b" alt="" coords="280,1662,404,1690"/>
+<area shape="poly" id="edge38_Node000001_Node000035" title=" " alt="" coords="101,1298,112,1364,134,1457,152,1509,175,1559,205,1606,242,1647,268,1663,263,1665,239,1651,201,1610,171,1562,147,1511,129,1459,107,1365,101,1303"/>
+<area shape="rect" id="Node000036" href="$pprz__trig__int_8c.html#a728b04d5a78d866cd79c86b0c3c6c5a0" title=" " alt="" coords="286,1763,398,1791"/>
+<area shape="poly" id="edge39_Node000001_Node000036" title=" " alt="" coords="100,1298,107,1378,113,1433,124,1496,142,1562,166,1627,199,1689,243,1743,256,1754,274,1764,269,1765,253,1758,239,1747,195,1692,161,1630,136,1564,119,1497,108,1434,101,1378,100,1303"/>
+<area shape="rect" id="Node000037" href="$pprz__trig__int_8c.html#aab62d96cc0a5f76ed59b60d27332d663" title=" " alt="" coords="534,1738,642,1766"/>
+<area shape="poly" id="edge41_Node000001_Node000037" title=" " alt="" coords="100,1298,107,1373,113,1425,125,1482,142,1542,166,1600,200,1654,242,1699,262,1710,289,1720,362,1734,443,1743,520,1749,515,1751,443,1748,361,1740,288,1725,260,1715,239,1703,195,1657,162,1602,137,1544,119,1483,108,1426,102,1373,100,1303"/>
+<area shape="rect" id="Node000038" href="$rpm__sensor_8c.html#a9a1ae07808a3f9b217e667660e4fd41a" title=" " alt="" coords="263,1815,421,1843"/>
+<area shape="poly" id="edge42_Node000001_Node000038" title=" " alt="" coords="102,1298,120,1400,150,1551,169,1630,191,1702,216,1761,243,1801,252,1809,247,1810,239,1804,211,1764,186,1704,164,1632,145,1553,115,1401,102,1303"/>
+<area shape="rect" id="Node000040" href="$stabilization_8c.html#a149e8580cd750bf54e879e86bc85bcd5" title=" " alt="" coords="267,151,417,179"/>
+<area shape="poly" id="edge43_Node000001_Node000040" title=" " alt="" coords="98,1272,101,1083,107,932,118,764,135,593,160,434,175,363,194,300,215,248,239,207,251,194,270,184,267,188,255,198,243,211,219,250,199,302,181,364,165,435,140,594,123,765,112,933,106,1083,103,1272"/>
+<area shape="rect" id="Node000051" href="$stabilization_8c.html#ac41f248e6265fdcd678691661a7f3c10" title=" " alt="" coords="513,839,662,867"/>
+<area shape="poly" id="edge46_Node000001_Node000051" title=" " alt="" coords="97,1272,100,1197,105,1143,116,1084,133,1023,158,963,193,909,215,885,239,864,272,845,307,831,344,823,382,819,456,822,523,834,518,837,456,827,383,825,345,828,309,836,274,849,242,868,218,889,197,912,163,966,138,1024,121,1085,111,1144,105,1197,103,1272"/>
+<area shape="rect" id="Node000052" href="$stabilization_8c.html#af997ac8db0c8ededc57d411e8caa47b2" title=" " alt="" coords="518,964,657,992"/>
+<area shape="poly" id="edge49_Node000001_Node000052" title=" " alt="" coords="99,1272,106,1211,128,1124,146,1077,170,1032,201,992,239,959,275,940,314,930,355,925,396,926,473,938,539,958,534,960,472,943,395,931,355,930,315,935,277,945,242,963,205,995,174,1035,151,1079,133,1125,112,1212,104,1272"/>
+<area shape="rect" id="Node000058" href="$stabilization_8c.html#a933a2abf3187537a85e675731038606c" title=" " alt="" coords="518,1040,657,1068"/>
+<area shape="poly" id="edge52_Node000001_Node000058" title=" " alt="" coords="104,1271,121,1235,150,1187,190,1137,213,1116,239,1097,271,1081,304,1069,374,1053,442,1046,505,1046,501,1049,442,1051,375,1058,306,1074,273,1086,242,1102,217,1120,194,1141,155,1190,126,1237,109,1273"/>
+<area shape="rect" id="Node000060" href="$stabilization__indi_8c.html#aad408aa55ec7cd11f1354db45fa08c39" title=" " alt="" coords="276,973,408,1018"/>
+<area shape="poly" id="edge55_Node000001_Node000060" title=" " alt="" coords="102,1272,118,1227,146,1164,186,1096,211,1064,239,1035,263,1020,261,1024,242,1039,215,1067,190,1099,151,1166,123,1229,107,1273"/>
+<area shape="rect" id="Node000115" href="$group__state__attitude.html#gab5f063833fdba859ce42593112551463" title="Get vehicle body attitude quaternion (float)." alt="" coords="491,1092,684,1120"/>
+<area shape="poly" id="edge65_Node000001_Node000115" title=" " alt="" coords="106,1271,126,1241,156,1204,194,1166,239,1136,297,1114,358,1101,419,1095,478,1096,473,1099,419,1101,359,1107,299,1119,242,1141,198,1170,160,1207,131,1244,111,1273"/>
+<area shape="rect" id="Node000119" href="$group__state__acceleration.html#gafd59b768a512d6ef454bf882fb5f9101" title="Get acceleration in NED coordinates (int)." alt="" coords="267,1867,416,1895"/>
+<area shape="poly" id="edge60_Node000001_Node000119" title=" " alt="" coords="102,1298,119,1409,147,1576,166,1663,188,1743,214,1809,228,1834,243,1852,256,1864,251,1865,239,1856,224,1837,209,1811,183,1745,161,1664,141,1577,113,1410,102,1303"/>
+<area shape="rect" id="Node000091" href="$group__state__rate.html#gaf712020339c342d39ce714802ab155c0" title="Get vehicle body angular rate (float)." alt="" coords="262,1919,422,1947"/>
+<area shape="poly" id="edge61_Node000001_Node000091" title=" " alt="" coords="102,1298,117,1417,143,1600,162,1696,185,1784,212,1856,227,1884,243,1905,251,1913,246,1914,239,1908,222,1887,207,1858,180,1785,157,1697,138,1601,111,1418,101,1303"/>
+<area shape="rect" id="Node000123" href="$group__state__rate.html#gaa06b41002d0092717b594a99b2bf7582" title="Get vehicle body angular rate (int)." alt="" coords="263,1971,421,1999"/>
+<area shape="poly" id="edge62_Node000001_Node000123" title=" " alt="" coords="101,1298,115,1426,140,1624,159,1728,182,1825,210,1904,226,1934,243,1957,252,1966,247,1966,239,1960,221,1937,205,1906,177,1826,154,1730,135,1625,110,1426,101,1303"/>
+<area shape="rect" id="Node000042" href="$group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682" title="Get vehicle body attitude euler angles (float)." alt="" coords="241,2023,443,2051"/>
+<area shape="poly" id="edge63_Node000001_Node000042" title=" " alt="" coords="101,1298,113,1435,137,1649,156,1762,179,1866,208,1951,225,1984,243,2009,247,2014,242,2014,239,2012,220,1987,203,1953,174,1867,151,1763,132,1650,108,1436,101,1303"/>
+<area shape="rect" id="Node000047" href="$group__state__attitude.html#ga40d15f52fa56369375a61cdf41ed970a" title="Get vehicle body attitude euler angles (int)." alt="" coords="241,2075,442,2103"/>
+<area shape="poly" id="edge64_Node000001_Node000047" title=" " alt="" coords="101,1298,112,1443,134,1673,153,1794,176,1906,206,1999,224,2034,243,2061,247,2066,242,2066,239,2064,219,2037,201,2001,171,1908,147,1795,129,1674,107,1444,101,1303"/>
+<area shape="rect" id="Node000125" href="$group__state__attitude.html#ga0f4332db7889a3b90f3f2fe4cbe0d2fb" title="Get vehicle body attitude quaternion (int)." alt="" coords="246,2127,438,2155"/>
+<area shape="poly" id="edge66_Node000001_Node000125" title=" " alt="" coords="101,1298,110,1452,131,1698,149,1827,173,1947,204,2046,222,2084,243,2113,247,2118,242,2118,239,2116,218,2087,199,2048,168,1949,144,1828,126,1698,105,1453,101,1303"/>
+<area shape="rect" id="Node000129" href="$group__state__attitude.html#ga573863695fd1d07537756dbea2a0aa2e" title="Get vehicle body attitude rotation matrix (int)." alt="" coords="244,2179,440,2207"/>
+<area shape="poly" id="edge67_Node000001_Node000129" title=" " alt="" coords="101,1298,109,1460,116,1584,128,1721,146,1860,170,1988,185,2044,202,2094,221,2134,243,2165,247,2170,242,2169,239,2168,217,2137,197,2096,180,2046,165,1989,141,1860,123,1721,111,1584,103,1460,100,1303"/>
+<area shape="rect" id="Node000094" href="$stabilization_8c.html#aff1c34e4df8582150dd77b44ae73a1db" title=" " alt="" coords="276,2231,408,2259"/>
+<area shape="poly" id="edge68_Node000001_Node000094" title=" " alt="" coords="101,1298,107,1468,114,1600,125,1745,143,1892,167,2029,183,2089,200,2141,220,2184,243,2216,264,2234,259,2233,239,2220,216,2187,195,2143,178,2090,162,2030,137,1893,120,1746,109,1600,102,1469,100,1303"/>
 <area shape="rect" id="Node000003" href="$attitude__ref__saturate__naive_8h.html#aa0f93b3e44169518f24759b497a97275" title=" " alt="" coords="521,5,654,50"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="409,38,507,32,504,35,413,42"/>
 <area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="400,219,423,205,441,189,452,172,459,156,463,125,468,93,476,77,489,60,509,48,506,52,493,64,480,80,473,95,468,126,464,158,457,175,445,192,426,209,405,222"/>
 <area shape="rect" id="Node000006" href="$group__math__algebra__float.html#gac08624b7b2fa5bd211e23494fe604a20" title="euler rotation &#39;ZYX&#39;" alt="" coords="511,74,664,102"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="396,219,420,205,441,188,456,169,463,150,472,131,489,112,501,107,498,111,493,116,476,134,468,152,461,172,445,192,423,209,400,223"/>
-<area shape="rect" id="Node000007" href="$group__math__algebra__float.html#ga796f99261d7c235ca19cc86c82a40b97" title="Composition (multiplication) of two quaternions." alt="" coords="523,230,652,258"/>
-<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="425,242,509,242,505,245,428,246"/>
-<area shape="rect" id="Node000008" href="$group__math__algebra__float.html#gaf5b1b0d8dc344dd30ed573818c7b54dc" title="Quaternion derivative from rotational velocity." alt="" coords="508,282,667,310"/>
-<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="425,259,506,277,502,280,428,264"/>
-<area shape="rect" id="Node000009" href="$group__math__algebra__float.html#ga5e22d0d8f07dc252fe110470d27fa779" title="Delta rotation quaternion with constant angular rates." alt="" coords="506,126,670,154"/>
-<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="384,219,490,164,515,157,511,161,492,169,388,222"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="396,219,420,205,441,188,456,169,463,150,472,131,489,112,501,107,498,111,493,116,476,134,468,152,461,172,445,192,423,209,400,222"/>
+<area shape="rect" id="Node000007" href="$group__math__algebra__float.html#ga796f99261d7c235ca19cc86c82a40b97" title="Composition (multiplication) of two quaternions." alt="" coords="523,126,652,154"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="384,219,490,164,515,157,511,161,492,169,388,222"/>
+<area shape="rect" id="Node000008" href="$group__math__algebra__float.html#gaf5b1b0d8dc344dd30ed573818c7b54dc" title="Quaternion derivative from rotational velocity." alt="" coords="508,178,667,206"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="425,224,506,207,502,211,429,228"/>
+<area shape="rect" id="Node000009" href="$group__math__algebra__float.html#ga5e22d0d8f07dc252fe110470d27fa779" title="Delta rotation quaternion with constant angular rates." alt="" coords="506,230,670,258"/>
+<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="425,242,492,242,488,245,428,246"/>
 <area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="381,264,434,292,492,319,515,328,511,330,490,323,432,297,383,269"/>
-<area shape="rect" id="Node000011" href="$group__math__algebra__float.html#ga010393da7c94f197d0161a0071862041" title=" " alt="" coords="508,178,667,206"/>
-<area shape="poly" id="edge11_Node000005_Node000011" title=" " alt="" coords="425,224,506,207,502,211,429,228"/>
+<area shape="rect" id="Node000011" href="$group__math__algebra__float.html#ga010393da7c94f197d0161a0071862041" title=" " alt="" coords="508,282,667,310"/>
+<area shape="poly" id="edge11_Node000005_Node000011" title=" " alt="" coords="425,259,506,277,502,280,428,264"/>
 <area shape="poly" id="edge12_Node000005_Node000013" title=" " alt="" coords="362,264,419,318,454,346,492,371,509,379,504,381,490,375,451,351,415,322,364,269"/>
-<area shape="rect" id="Node000015" href="$attitude__ref__saturate__naive_8h.html#aa1855c3eb78fd1895bb5306acd70ba17" title=" " alt="" coords="496,591,679,635"/>
-<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="419,645,483,633,480,637,423,649"/>
-<area shape="rect" id="Node000016" href="$group__math__algebra__int.html#ga02ccc32cb7b533e0c7cf18140fb7104e" title=" " alt="" coords="732,902,890,930"/>
-<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="419,650,482,647,551,651,621,666,655,679,686,696,710,715,732,738,766,790,790,843,805,887,800,887,785,845,762,793,728,741,707,719,683,701,652,684,620,671,550,657,482,652,422,655"/>
-<area shape="rect" id="Node000017" href="$group__math__algebra__int.html#ga90e7e0443a18285afae399ee6fdfe29e" title="Quaternion derivative from rotational velocity." alt="" coords="506,539,669,567"/>
-<area shape="poly" id="edge16_Node000014_Node000017" title=" " alt="" coords="374,639,428,607,490,576,510,570,506,574,492,581,430,611,379,643"/>
-<area shape="poly" id="edge17_Node000014_Node000018" title=" " alt="" coords="420,681,515,704,511,707,422,685"/>
-<area shape="poly" id="edge18_Node000014_Node000019" title=" " alt="" coords="365,640,489,526,557,473,554,478,493,530,369,642"/>
-<area shape="poly" id="edge20_Node000014_Node000022" title=" " alt="" coords="376,684,431,716,492,747,514,756,509,758,490,751,428,721,378,689"/>
-<area shape="rect" id="Node000020" href="$group__math__algebra__int.html#ga1dac7ce8c769898ccda119edb55f52ef" title="Norm of a quaternion." alt="" coords="745,438,877,466"/>
-<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="668,449,732,450,728,453,671,454"/>
-<area shape="poly" id="edge39_Node000035_Node000036" title=" " alt="" coords="397,1708,520,1694,516,1697,399,1713"/>
-<area shape="rect" id="Node000038" href="$pwm__input_8c.html#aac481cd63da992c694d29285978e7384" title=" " alt="" coords="503,1747,672,1791"/>
-<area shape="poly" id="edge42_Node000037_Node000038" title=" " alt="" coords="421,1766,490,1768,485,1770,422,1772"/>
-<area shape="poly" id="edge44_Node000039_Node000006" title=" " alt="" coords="381,149,490,112,520,104,517,108,492,117,385,152"/>
-<area shape="poly" id="edge45_Node000039_Node000039" title=" " alt="" coords="300,151,294,142,299,133,315,127,342,125,370,127,387,135,382,137,369,132,342,130,316,132,302,137,299,142,305,150"/>
-<area shape="poly" id="edge47_Node000050_Node000016" title=" " alt="" coords="661,921,719,919,715,922,664,926"/>
-<area shape="poly" id="edge48_Node000050_Node000050" title=" " alt="" coords="549,914,543,905,548,895,563,889,588,887,614,890,629,898,624,899,613,895,588,892,564,894,552,899,548,905,554,913"/>
-<area shape="poly" id="edge50_Node000051_Node000028" title=" " alt="" coords="620,835,683,799,740,749,789,702,786,706,744,753,686,803,624,839"/>
-<area shape="poly" id="edge51_Node000051_Node000051" title=" " alt="" coords="549,838,543,829,548,819,563,813,588,811,614,814,629,822,624,823,613,819,588,816,564,818,552,823,548,829,554,837"/>
-<area shape="poly" id="edge53_Node000057_Node000030" title=" " alt="" coords="651,1016,735,1035,730,1038,653,1021"/>
-<area shape="poly" id="edge54_Node000057_Node000057" title=" " alt="" coords="549,990,543,981,548,971,563,965,588,963,614,966,629,974,624,975,613,971,588,968,564,970,552,975,548,981,554,989"/>
-<area shape="poly" id="edge56_Node000059_Node000050" title=" " alt="" coords="407,931,499,929,495,932,410,936"/>
-<area shape="poly" id="edge57_Node000059_Node000051" title=" " alt="" coords="397,911,490,876,519,868,515,872,492,881,400,915"/>
-<area shape="poly" id="edge58_Node000059_Node000057" title=" " alt="" coords="407,951,523,984,518,987,409,956"/>
-<area shape="poly" id="edge59_Node000059_Node000114" title=" " alt="" coords="373,956,428,992,492,1027,513,1036,508,1038,490,1031,425,997,374,961"/>
+<area shape="rect" id="Node000015" href="$attitude__ref__saturate__naive_8h.html#aa1855c3eb78fd1895bb5306acd70ba17" title=" " alt="" coords="496,489,679,534"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="413,648,441,630,457,609,464,588,472,566,489,544,497,540,494,545,493,548,476,569,469,590,462,611,445,634,417,652"/>
+<area shape="rect" id="Node000016" href="$stabilization__attitude__ref__quat__int_8c.html#a7f11f2620ea4dcb1b3b3739fb398d2f2" title="x * dt, carrying the truncated bits over to the next step in rem, so small increments are not lost (d..." alt="" coords="534,558,641,586"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="402,648,442,629,465,612,490,596,521,585,518,589,492,601,468,617,444,634,406,652"/>
+<area shape="rect" id="Node000017" href="$group__math__algebra__int.html#ga02ccc32cb7b533e0c7cf18140fb7104e" title=" " alt="" coords="732,750,890,778"/>
+<area shape="poly" id="edge16_Node000014_Node000017" title=" " alt="" coords="419,668,546,673,616,682,685,697,734,716,778,741,773,742,732,721,684,702,615,687,546,678,422,673"/>
+<area shape="rect" id="Node000018" href="$group__math__algebra__int.html#ga90e7e0443a18285afae399ee6fdfe29e" title="Quaternion derivative from rotational velocity." alt="" coords="506,610,669,638"/>
+<area shape="poly" id="edge17_Node000014_Node000018" title=" " alt="" coords="419,655,502,639,498,643,423,659"/>
+<area shape="poly" id="edge18_Node000014_Node000019" title=" " alt="" coords="420,687,506,706,501,709,422,692"/>
+<area shape="poly" id="edge19_Node000014_Node000020" title=" " alt="" coords="417,649,441,630,454,611,461,592,463,553,466,514,474,494,489,475,495,472,493,476,493,479,478,497,471,515,468,553,466,593,459,613,445,634,422,652"/>
+<area shape="poly" id="edge21_Node000014_Node000023" title=" " alt="" coords="381,694,434,721,492,748,515,757,510,759,490,753,432,726,383,698"/>
+<area shape="rect" id="Node000021" href="$group__math__algebra__int.html#ga1dac7ce8c769898ccda119edb55f52ef" title="Norm of a quaternion." alt="" coords="745,438,877,466"/>
+<area shape="poly" id="edge20_Node000020_Node000021" title=" " alt="" coords="668,449,732,450,728,453,671,454"/>
+<area shape="poly" id="edge40_Node000036_Node000037" title=" " alt="" coords="397,1769,520,1757,516,1760,399,1774"/>
+<area shape="poly" id="edge44_Node000040_Node000006" title=" " alt="" coords="381,149,490,112,520,104,517,108,492,117,385,152"/>
+<area shape="poly" id="edge45_Node000040_Node000040" title=" " alt="" coords="300,151,294,142,299,133,315,127,342,125,370,127,387,135,382,137,369,132,342,130,316,132,302,137,299,142,305,150"/>
+<area shape="poly" id="edge47_Node000051_Node000017" title=" " alt="" coords="623,837,762,782,758,786,626,841"/>
+<area shape="poly" id="edge48_Node000051_Node000051" title=" " alt="" coords="549,839,543,830,548,821,563,815,588,813,614,815,629,823,624,825,613,820,588,818,564,820,552,825,548,830,554,838"/>
+<area shape="poly" id="edge50_Node000052_Node000029" title=" " alt="" coords="656,965,726,954,722,957,659,969"/>
+<area shape="poly" id="edge51_Node000052_Node000052" title=" " alt="" coords="549,964,543,956,548,946,563,940,588,938,614,940,629,948,624,950,613,945,588,943,564,945,552,950,548,955,554,964"/>
+<area shape="poly" id="edge53_Node000058_Node000031" title=" " alt="" coords="651,1066,735,1086,730,1088,653,1071"/>
+<area shape="poly" id="edge54_Node000058_Node000058" title=" " alt="" coords="549,1040,543,1032,548,1022,563,1016,588,1014,614,1016,629,1024,624,1026,613,1021,588,1019,564,1021,552,1026,548,1031,554,1040"/>
+<area shape="poly" id="edge56_Node000060_Node000051" title=" " alt="" coords="380,971,551,873,548,877,384,975"/>
+<area shape="poly" id="edge57_Node000060_Node000052" title=" " alt="" coords="407,989,504,983,500,986,410,993"/>
+<area shape="poly" id="edge58_Node000060_Node000058" title=" " alt="" coords="407,1009,514,1035,509,1038,409,1014"/>
+<area shape="poly" id="edge59_Node000060_Node000115" title=" " alt="" coords="377,1016,431,1047,492,1077,514,1086,509,1088,490,1082,429,1052,379,1021"/>
 </map>

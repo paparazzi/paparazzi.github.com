@@ -1,8 +1,8 @@
 var stabilization__attitude__ref__euler__int_8c =
 [
     [ "ANGLE_REF_NORMALIZE", "stabilization__attitude__ref__euler__int_8c.html#ac57c1d722e1b973e0e9891338bf1d2c0", null ],
-    [ "F_UPDATE", "stabilization__attitude__ref__euler__int_8c.html#aee7d09b1675203f5dc871c83754e06e8", null ],
-    [ "F_UPDATE_RES", "stabilization__attitude__ref__euler__int_8c.html#a3f8d6b617f4443c111163584c48c9794", null ],
+    [ "DT_FRAC", "stabilization__attitude__ref__euler__int_8c.html#aa6385e0c5a2762d7a6999adec38ef367", null ],
+    [ "DT_MUL_SHIFT", "stabilization__attitude__ref__euler__int_8c.html#ace32eeaf16d6b2cf9524a9942d0887a7", null ],
     [ "OMEGA_2_P", "stabilization__attitude__ref__euler__int_8c.html#a2ac5bff782c48503fe18b885f38f0f90", null ],
     [ "OMEGA_2_P_RES", "stabilization__attitude__ref__euler__int_8c.html#a70e98c203db1343234472c83f4e7247c", null ],
     [ "OMEGA_2_Q", "stabilization__attitude__ref__euler__int_8c.html#a95f98b339a01a7d6844acb5a0dceb926", null ],
@@ -30,5 +30,5 @@ var stabilization__attitude__ref__euler__int_8c =
     [ "ZETA_Q", "stabilization__attitude__ref__euler__int_8c.html#a608ba2cf6b2f506c7a5a19cfe514f278", null ],
     [ "ZETA_R", "stabilization__attitude__ref__euler__int_8c.html#ac45f26bd8ff0228f320ed655d17777d5", null ],
     [ "attitude_ref_euler_int_init", "stabilization__attitude__ref__euler__int_8c.html#aae3bc71c17408186daa1e4675c574edf", null ],
-    [ "attitude_ref_euler_int_update", "stabilization__attitude__ref__euler__int_8c.html#a041606d24b535f7020178ae487e069d5", null ]
+    [ "attitude_ref_euler_int_update", "stabilization__attitude__ref__euler__int_8c.html#ac477b373657a9f149fb26ad787b6d146", null ]
 ];

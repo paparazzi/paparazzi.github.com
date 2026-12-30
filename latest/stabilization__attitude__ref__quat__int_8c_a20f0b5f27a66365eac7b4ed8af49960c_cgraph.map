@@ -1,19 +1,21 @@
 <map id="attitude_ref_quat_int_update" name="attitude_ref_quat_int_update">
-<area shape="rect" id="Node000001" title="Propagate reference." alt="" coords="5,144,163,189"/>
+<area shape="rect" id="Node000001" title="Propagate reference." alt="" coords="5,169,163,214"/>
 <area shape="rect" id="Node000002" href="$attitude__ref__saturate__naive_8h.html#aa1855c3eb78fd1895bb5306acd70ba17" title=" " alt="" coords="214,5,396,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,142,152,101,209,60,223,55,219,59,212,65,155,105,110,145"/>
-<area shape="rect" id="Node000003" href="$group__math__algebra__int.html#ga02ccc32cb7b533e0c7cf18140fb7104e" title=" " alt="" coords="227,74,384,102"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="135,141,210,112,237,105,233,108,212,117,138,146"/>
-<area shape="rect" id="Node000004" href="$group__math__algebra__int.html#ga90e7e0443a18285afae399ee6fdfe29e" title="Quaternion derivative from rotational velocity." alt="" coords="224,126,387,154"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="162,154,211,150,206,153,164,159"/>
-<area shape="rect" id="Node000005" href="$group__math__algebra__int.html#gae4cd7dd8ca63cfe3aed0eb7c3857ac9a" title="Composition (multiplication) of two quaternions." alt="" coords="225,178,386,206"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="163,173,212,180,207,182,163,178"/>
-<area shape="rect" id="Node000006" href="$group__math__algebra__int.html#ga00267cacb602945fc6cfb054492460fa" title="normalize a quaternion inplace" alt="" coords="224,230,386,258"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="139,187,212,214,238,225,233,225,210,220,138,192"/>
-<area shape="rect" id="Node000009" href="$group__math__algebra__int.html#ga7af214127cdc156466db26fd3497ce84" title=" " alt="" coords="211,282,400,310"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="108,187,154,228,212,267,229,276,223,276,209,271,151,232,107,192"/>
-<area shape="rect" id="Node000007" href="$group__math__algebra__int.html#ga1dac7ce8c769898ccda119edb55f52ef" title="Norm of a quaternion." alt="" coords="448,230,579,258"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="387,241,435,243,429,244,387,246"/>
-<area shape="rect" id="Node000008" href="$group__math__algebra__int.html#ga4f101a6e0a22ac1b90f36fe8bf97d702" title=" " alt="" coords="627,230,714,258"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="580,241,614,244,609,244,580,246"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,167,146,114,176,85,209,60,221,55,217,59,212,65,179,90,150,118,104,171"/>
+<area shape="rect" id="Node000003" href="$stabilization__attitude__ref__quat__int_8c.html#a7f11f2620ea4dcb1b3b3739fb398d2f2" title="x * dt, carrying the truncated bits over to the next step in rem, so small increments are not lost (d..." alt="" coords="252,74,358,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,167,159,138,210,112,240,103,235,106,212,117,162,143,119,171"/>
+<area shape="rect" id="Node000004" href="$group__math__algebra__int.html#ga02ccc32cb7b533e0c7cf18140fb7104e" title=" " alt="" coords="227,126,384,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="162,171,231,156,227,159,164,176"/>
+<area shape="rect" id="Node000005" href="$group__math__algebra__int.html#ga90e7e0443a18285afae399ee6fdfe29e" title="Quaternion derivative from rotational velocity." alt="" coords="224,178,387,206"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="162,189,211,190,206,193,164,194"/>
+<area shape="rect" id="Node000006" href="$group__math__algebra__int.html#gae4cd7dd8ca63cfe3aed0eb7c3857ac9a" title="Composition (multiplication) of two quaternions." alt="" coords="225,230,386,258"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="163,207,231,225,226,227,163,213"/>
+<area shape="rect" id="Node000007" href="$group__math__algebra__int.html#ga00267cacb602945fc6cfb054492460fa" title="normalize a quaternion inplace" alt="" coords="224,282,386,310"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="117,212,162,240,212,267,233,276,227,277,210,271,159,245,117,217"/>
+<area shape="rect" id="Node000010" href="$group__math__algebra__int.html#ga7af214127cdc156466db26fd3497ce84" title=" " alt="" coords="211,334,400,362"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="102,212,149,266,179,295,212,319,226,328,221,327,209,323,175,299,145,270,100,217"/>
+<area shape="rect" id="Node000008" href="$group__math__algebra__int.html#ga1dac7ce8c769898ccda119edb55f52ef" title="Norm of a quaternion." alt="" coords="448,282,579,310"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="387,293,435,295,429,296,387,298"/>
+<area shape="rect" id="Node000009" href="$group__math__algebra__int.html#ga4f101a6e0a22ac1b90f36fe8bf97d702" title=" " alt="" coords="627,282,714,310"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="580,293,614,296,609,296,580,298"/>
 </map>

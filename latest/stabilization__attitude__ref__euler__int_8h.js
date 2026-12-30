@@ -7,5 +7,5 @@ var stabilization__attitude__ref__euler__int_8h =
     ] ],
     [ "attitude_ref_euler_int_enter", "stabilization__attitude__ref__euler__int_8h.html#a3bd67d73d13be2503c211c5a6f7909d1", null ],
     [ "attitude_ref_euler_int_init", "stabilization__attitude__ref__euler__int_8h.html#aae3bc71c17408186daa1e4675c574edf", null ],
-    [ "attitude_ref_euler_int_update", "stabilization__attitude__ref__euler__int_8h.html#a041606d24b535f7020178ae487e069d5", null ]
+    [ "attitude_ref_euler_int_update", "stabilization__attitude__ref__euler__int_8h.html#ac477b373657a9f149fb26ad787b6d146", null ]
 ];

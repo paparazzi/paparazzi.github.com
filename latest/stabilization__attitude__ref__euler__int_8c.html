@@ -97,6 +97,7 @@ $(function(){initNavTree('stabilization__attitude__ref__euler__int_8c.html','','
 <p>Rotorcraft attitude reference generation (euler int version).  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="stabilization__attitude__ref__euler__int_8h_source.html">firmwares/rotorcraft/stabilization/stabilization_attitude_ref_euler_int.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="attitude__ref__saturate__naive_8h_source.html">firmwares/rotorcraft/stabilization/attitude_ref_saturate_naive.h</a>&quot;</code><br />
 <code>#include &quot;generated/airframe.h&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for stabilization_attitude_ref_euler_int.c:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -104,31 +105,41 @@ $(function(){initNavTree('stabilization__attitude__ref__euler__int_8c.html','','
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="stabilization__attitude__ref__euler__int_8c__incl.png" border="0" usemap="#asw_2airborne_2firmwares_2rotorcraft_2stabilization_2stabilization__attitude__ref__euler__int_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2firmwares_2rotorcraft_2stabilization_2stabilization__attitude__ref__euler__int_8c" id="asw_2airborne_2firmwares_2rotorcraft_2stabilization_2stabilization__attitude__ref__euler__int_8c">
-<area shape="rect" title="Rotorcraft attitude reference generation (euler int version)." alt="" coords="201,5,370,84"/>
-<area shape="rect" href="stabilization__attitude__ref__euler__int_8h.html" title="Rotorcraft attitude reference generation (euler int version)." alt="" coords="92,132,282,194"/>
-<area shape="poly" title=" " alt="" coords="251,87,225,122,220,118,254,82"/>
-<area shape="rect" title=" " alt="" coords="306,149,465,177"/>
-<area shape="poly" title=" " alt="" coords="319,82,367,137,362,138,319,87"/>
-<area shape="rect" href="stabilization__attitude__ref__int_8h.html" title="Rotorcraft attitude reference generation API." alt="" coords="107,242,267,286"/>
-<area shape="poly" title=" " alt="" coords="188,192,190,227,184,226,186,197"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="97,334,277,362"/>
-<area shape="poly" title=" " alt="" coords="188,284,190,320,184,318,186,289"/>
-<area shape="rect" title=" " alt="" coords="72,486,126,513"/>
-<area shape="poly" title=" " alt="" coords="96,361,51,379,30,393,13,411,9,421,8,429,18,447,37,464,61,479,56,481,34,468,14,450,3,431,4,419,9,409,27,389,48,375,99,357"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="199,410,354,438"/>
-<area shape="poly" title=" " alt="" coords="204,360,251,400,246,400,202,365"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="23,410,175,438"/>
-<area shape="poly" title=" " alt="" coords="169,364,128,402,124,398,173,361"/>
-<area shape="rect" title=" " alt="" coords="378,410,447,438"/>
-<area shape="poly" title=" " alt="" coords="228,360,365,405,361,408,227,365"/>
-<area shape="poly" title=" " alt="" coords="247,438,141,484,139,479,242,438"/>
-<area shape="rect" title=" " alt="" coords="154,486,217,513"/>
-<area shape="poly" title=" " alt="" coords="263,437,215,478,212,473,258,439"/>
-<area shape="rect" title=" " alt="" coords="241,486,311,513"/>
-<area shape="poly" title=" " alt="" coords="278,436,279,471,274,468,274,440"/>
-<area shape="rect" title=" " alt="" coords="336,486,403,513"/>
-<area shape="poly" title=" " alt="" coords="294,436,344,476,339,476,292,441"/>
-<area shape="poly" title=" " alt="" coords="101,436,101,471,97,469,97,440"/>
+<area shape="rect" title="Rotorcraft attitude reference generation (euler int version)." alt="" coords="354,5,524,84"/>
+<area shape="rect" href="stabilization__attitude__ref__euler__int_8h.html" title="Rotorcraft attitude reference generation (euler int version)." alt="" coords="199,132,388,194"/>
+<area shape="poly" title=" " alt="" coords="389,86,345,124,341,120,392,83"/>
+<area shape="rect" href="attitude__ref__saturate__naive_8h.html" title="Naive attitude reference saturation." alt="" coords="371,242,533,303"/>
+<area shape="poly" title=" " alt="" coords="443,82,452,227,447,225,440,86"/>
+<area shape="rect" title=" " alt="" coords="476,149,636,177"/>
+<area shape="poly" title=" " alt="" coords="478,82,535,138,530,138,478,87"/>
+<area shape="rect" href="stabilization__attitude__ref__int_8h.html" title="Rotorcraft attitude reference generation API." alt="" coords="187,250,346,295"/>
+<area shape="poly" title=" " alt="" coords="287,192,278,236,273,234,285,196"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="177,351,356,379"/>
+<area shape="poly" title=" " alt="" coords="268,293,269,337,264,335,266,297"/>
+<area shape="rect" title=" " alt="" coords="168,503,222,530"/>
+<area shape="poly" title=" " alt="" coords="257,378,239,402,223,428,210,459,202,489,198,486,205,457,218,426,235,399,252,381"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="325,427,480,455"/>
+<area shape="poly" title=" " alt="" coords="292,377,368,419,363,420,291,382"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="5,427,158,455"/>
+<area shape="poly" title=" " alt="" coords="232,382,129,424,127,419,235,378"/>
+<area shape="rect" title=" " alt="" coords="232,427,302,455"/>
+<area shape="poly" title=" " alt="" coords="268,377,269,413,264,410,265,382"/>
+<area shape="poly" title=" " alt="" coords="368,455,237,503,235,498,363,455"/>
+<area shape="rect" title=" " alt="" coords="448,503,510,530"/>
+<area shape="poly" title=" " alt="" coords="417,453,457,493,452,491,415,458"/>
+<area shape="rect" title=" " alt="" coords="353,503,423,530"/>
+<area shape="poly" title=" " alt="" coords="402,453,396,489,392,486,398,457"/>
+<area shape="rect" title=" " alt="" coords="534,503,602,530"/>
+<area shape="poly" title=" " alt="" coords="433,453,528,496,522,496,432,458"/>
+<area shape="poly" title=" " alt="" coords="103,453,165,493,160,495,101,458"/>
+<area shape="poly" title=" " alt="" coords="388,305,309,346,306,342,393,302"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="422,351,613,379"/>
+<area shape="poly" title=" " alt="" coords="475,301,502,339,496,338,473,306"/>
+<area shape="poly" title=" " alt="" coords="499,379,437,421,435,416,495,381"/>
+<area shape="poly" title=" " alt="" coords="516,378,488,489,484,486,512,381"/>
+<area shape="poly" title=" " alt="" coords="523,377,561,489,556,487,520,381"/>
+<area shape="rect" title=" " alt="" coords="606,427,762,455"/>
+<area shape="poly" title=" " alt="" coords="548,377,643,420,638,420,547,382"/>
 </map>
 </div>
 </div>
@@ -136,8 +147,9 @@ $(function(){initNavTree('stabilization__attitude__ref__euler__int_8c.html','','
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:a3f8d6b617f4443c111163584c48c9794" id="r_a3f8d6b617f4443c111163584c48c9794"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f8d6b617f4443c111163584c48c9794">F_UPDATE_RES</a>&#160;&#160;&#160;9</td></tr>
-<tr class="memitem:aee7d09b1675203f5dc871c83754e06e8" id="r_aee7d09b1675203f5dc871c83754e06e8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee7d09b1675203f5dc871c83754e06e8">F_UPDATE</a>&#160;&#160;&#160;(1&lt;&lt;<a class="el" href="#a3f8d6b617f4443c111163584c48c9794">F_UPDATE_RES</a>)</td></tr>
+<tr class="memitem:aa6385e0c5a2762d7a6999adec38ef367" id="r_aa6385e0c5a2762d7a6999adec38ef367"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6385e0c5a2762d7a6999adec38ef367">DT_FRAC</a>&#160;&#160;&#160;24</td></tr>
+<tr class="memdesc:aa6385e0c5a2762d7a6999adec38ef367"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolution of the integration step (1/512 s is exactly 1 &lt;&lt; 15).  <br /></td></tr>
+<tr class="memitem:ace32eeaf16d6b2cf9524a9942d0887a7" id="r_ace32eeaf16d6b2cf9524a9942d0887a7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace32eeaf16d6b2cf9524a9942d0887a7">DT_MUL_SHIFT</a>(_x,  _dt,  _s)</td></tr>
 <tr class="memitem:aa2941d3d67e37b8762d12eb56c349d78" id="r_aa2941d3d67e37b8762d12eb56c349d78"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2941d3d67e37b8762d12eb56c349d78">REF_ACCEL_MAX_P</a>&#160;&#160;&#160;<a class="el" href="group__math__algebra__int.html#gaa6bb9343d0a10947a0824bc67cf4a47d">BFP_OF_REAL</a>(<a class="el" href="stabilization__attitude__ref__defaults_8h.html#a2d8869da9ca51d8a998d2c8fef5390fd">STABILIZATION_ATTITUDE_REF_MAX_PDOT</a>, <a class="el" href="stabilization__attitude__ref__int_8h.html#a94a3fc964bb686c26cc9fe01d9c7a50f">REF_ACCEL_FRAC</a>)</td></tr>
 <tr class="memitem:abd4a56cc72ad97fefe95cae5f11b5924" id="r_abd4a56cc72ad97fefe95cae5f11b5924"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd4a56cc72ad97fefe95cae5f11b5924">REF_ACCEL_MAX_Q</a>&#160;&#160;&#160;<a class="el" href="group__math__algebra__int.html#gaa6bb9343d0a10947a0824bc67cf4a47d">BFP_OF_REAL</a>(<a class="el" href="stabilization__attitude__ref__defaults_8h.html#a34edb0d630dcaa2a9b73a8049f9bc323">STABILIZATION_ATTITUDE_REF_MAX_QDOT</a>, <a class="el" href="stabilization__attitude__ref__int_8h.html#a94a3fc964bb686c26cc9fe01d9c7a50f">REF_ACCEL_FRAC</a>)</td></tr>
 <tr class="memitem:a51e82f953cec8b116f7f07a25bb6dae2" id="r_a51e82f953cec8b116f7f07a25bb6dae2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51e82f953cec8b116f7f07a25bb6dae2">REF_ACCEL_MAX_R</a>&#160;&#160;&#160;<a class="el" href="group__math__algebra__int.html#gaa6bb9343d0a10947a0824bc67cf4a47d">BFP_OF_REAL</a>(<a class="el" href="stabilization__attitude__ref__defaults_8h.html#a6624598661dcb539004e9f6584008da7">STABILIZATION_ATTITUDE_REF_MAX_RDOT</a>, <a class="el" href="stabilization__attitude__ref__int_8h.html#a94a3fc964bb686c26cc9fe01d9c7a50f">REF_ACCEL_FRAC</a>)</td></tr>
@@ -169,8 +181,8 @@ Macros</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:aae3bc71c17408186daa1e4675c574edf" id="r_aae3bc71c17408186daa1e4675c574edf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae3bc71c17408186daa1e4675c574edf">attitude_ref_euler_int_init</a> (struct <a class="el" href="stabilization__attitude__ref__euler__int_8h.html#structAttRefEulerInt">AttRefEulerInt</a> *<a class="el" href="temp__tcouple__adc_8c.html#a241f0aa542718c2480a4fa6ce56070f7">ref</a>)</td></tr>
-<tr class="memitem:a041606d24b535f7020178ae487e069d5" id="r_a041606d24b535f7020178ae487e069d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a041606d24b535f7020178ae487e069d5">attitude_ref_euler_int_update</a> (struct <a class="el" href="stabilization__attitude__ref__euler__int_8h.html#structAttRefEulerInt">AttRefEulerInt</a> *<a class="el" href="temp__tcouple__adc_8c.html#a241f0aa542718c2480a4fa6ce56070f7">ref</a>, struct <a class="el" href="group__math__algebra__int.html#structInt32Eulers">Int32Eulers</a> *sp_euler)</td></tr>
-<tr class="memdesc:a041606d24b535f7020178ae487e069d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Propagate reference model.  <br /></td></tr>
+<tr class="memitem:ac477b373657a9f149fb26ad787b6d146" id="r_ac477b373657a9f149fb26ad787b6d146"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac477b373657a9f149fb26ad787b6d146">attitude_ref_euler_int_update</a> (struct <a class="el" href="stabilization__attitude__ref__euler__int_8h.html#structAttRefEulerInt">AttRefEulerInt</a> *<a class="el" href="temp__tcouple__adc_8c.html#a241f0aa542718c2480a4fa6ce56070f7">ref</a>, struct <a class="el" href="group__math__algebra__int.html#structInt32Eulers">Int32Eulers</a> *sp_euler, float dt)</td></tr>
+<tr class="memdesc:ac477b373657a9f149fb26ad787b6d146"><td class="mdescLeft">&#160;</td><td class="mdescRight">Propagate reference model.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Rotorcraft attitude reference generation (euler int version). </p>
@@ -195,46 +207,65 @@ Functions</h2></td></tr>
 <div class="line">    while (_a &gt;  <a class="code hl_define" href="#a2a439d1023dcffd458271d54cace5a95">REF_ANGLE_PI</a>)  _a -= <a class="code hl_define" href="#a7c98c2da7c74ef04118c3145232e8d26">REF_ANGLE_TWO_PI</a>; \</div>
 <div class="line">    while (_a &lt; -<a class="code hl_define" href="#a2a439d1023dcffd458271d54cace5a95">REF_ANGLE_PI</a>)  _a += <a class="code hl_define" href="#a7c98c2da7c74ef04118c3145232e8d26">REF_ANGLE_TWO_PI</a>; \</div>
 <div class="line">  }</div>
-<div class="ttc" id="astabilization__attitude__ref__euler__int_8c_html_a2a439d1023dcffd458271d54cace5a95"><div class="ttname"><a href="#a2a439d1023dcffd458271d54cace5a95">REF_ANGLE_PI</a></div><div class="ttdeci">#define REF_ANGLE_PI</div><div class="ttdef"><b>Definition</b> <a href="stabilization__attitude__ref__euler__int_8c_source.html#l00064">stabilization_attitude_ref_euler_int.c:64</a></div></div>
-<div class="ttc" id="astabilization__attitude__ref__euler__int_8c_html_a7c98c2da7c74ef04118c3145232e8d26"><div class="ttname"><a href="#a7c98c2da7c74ef04118c3145232e8d26">REF_ANGLE_TWO_PI</a></div><div class="ttdeci">#define REF_ANGLE_TWO_PI</div><div class="ttdef"><b>Definition</b> <a href="stabilization__attitude__ref__euler__int_8c_source.html#l00065">stabilization_attitude_ref_euler_int.c:65</a></div></div>
+<div class="ttc" id="astabilization__attitude__ref__euler__int_8c_html_a2a439d1023dcffd458271d54cace5a95"><div class="ttname"><a href="#a2a439d1023dcffd458271d54cace5a95">REF_ANGLE_PI</a></div><div class="ttdeci">#define REF_ANGLE_PI</div><div class="ttdef"><b>Definition</b> <a href="stabilization__attitude__ref__euler__int_8c_source.html#l00066">stabilization_attitude_ref_euler_int.c:66</a></div></div>
+<div class="ttc" id="astabilization__attitude__ref__euler__int_8c_html_a7c98c2da7c74ef04118c3145232e8d26"><div class="ttname"><a href="#a7c98c2da7c74ef04118c3145232e8d26">REF_ANGLE_TWO_PI</a></div><div class="ttdeci">#define REF_ANGLE_TWO_PI</div><div class="ttdef"><b>Definition</b> <a href="stabilization__attitude__ref__euler__int_8c_source.html#l00067">stabilization_attitude_ref_euler_int.c:67</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00066">66</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00068">68</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
-<a id="aee7d09b1675203f5dc871c83754e06e8" name="aee7d09b1675203f5dc871c83754e06e8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee7d09b1675203f5dc871c83754e06e8">&#9670;&#160;</a></span>F_UPDATE</h2>
+<a id="aa6385e0c5a2762d7a6999adec38ef367" name="aa6385e0c5a2762d7a6999adec38ef367"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6385e0c5a2762d7a6999adec38ef367">&#9670;&#160;</a></span>DT_FRAC</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define F_UPDATE&#160;&#160;&#160;(1&lt;&lt;<a class="el" href="#a3f8d6b617f4443c111163584c48c9794">F_UPDATE_RES</a>)</td>
+          <td class="memname">#define DT_FRAC&#160;&#160;&#160;24</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00032">32</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p>Resolution of the integration step (1/512 s is exactly 1 &lt;&lt; 15). </p>
+
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00033">33</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>, <a class="el" href="stabilization__attitude__ref__quat__int_8c_source.html#l00109">attitude_ref_quat_int_update()</a>, and <a class="el" href="stabilization__attitude__ref__quat__int_8c_source.html#l00096">dt_mul_carry()</a>.</p>
 
 </div>
 </div>
-<a id="a3f8d6b617f4443c111163584c48c9794" name="a3f8d6b617f4443c111163584c48c9794"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3f8d6b617f4443c111163584c48c9794">&#9670;&#160;</a></span>F_UPDATE_RES</h2>
+<a id="ace32eeaf16d6b2cf9524a9942d0887a7" name="ace32eeaf16d6b2cf9524a9942d0887a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace32eeaf16d6b2cf9524a9942d0887a7">&#9670;&#160;</a></span>DT_MUL_SHIFT</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define F_UPDATE_RES&#160;&#160;&#160;9</td>
+          <td class="memname">#define DT_MUL_SHIFT</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_dt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_s</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">((<a class="code hl_typedef" href="vl53l1__types_8h.html#a32f2e37ee053cf2ce8ca28d1f74630e5">int32_t</a>)(((int64_t)(_x) * (_dt)) &gt;&gt; (<a class="code hl_define" href="#aa6385e0c5a2762d7a6999adec38ef367">DT_FRAC</a> + (_s))))</div>
+<div class="ttc" id="astabilization__attitude__ref__euler__int_8c_html_aa6385e0c5a2762d7a6999adec38ef367"><div class="ttname"><a href="#aa6385e0c5a2762d7a6999adec38ef367">DT_FRAC</a></div><div class="ttdeci">#define DT_FRAC</div><div class="ttdoc">Resolution of the integration step (1/512 s is exactly 1 &lt;&lt; 15).</div><div class="ttdef"><b>Definition</b> <a href="stabilization__attitude__ref__euler__int_8c_source.html#l00033">stabilization_attitude_ref_euler_int.c:33</a></div></div>
+<div class="ttc" id="avl53l1__types_8h_html_a32f2e37ee053cf2ce8ca28d1f74630e5"><div class="ttname"><a href="vl53l1__types_8h.html#a32f2e37ee053cf2ce8ca28d1f74630e5">int32_t</a></div><div class="ttdeci">int int32_t</div><div class="ttdoc">Typedef defining 32 bit int type.</div><div class="ttdef"><b>Definition</b> <a href="vl53l1__types_8h_source.html#l00083">vl53l1_types.h:83</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00034">34</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00031">31</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>, and <a class="el" href="stabilization__attitude__ref__quat__int_8c_source.html#l00097">attitude_ref_quat_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -250,9 +281,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00047">47</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00049">49</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -268,9 +299,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00046">46</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00048">48</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -286,9 +317,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00054">54</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00056">56</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -304,9 +335,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00053">53</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00055">55</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -322,9 +353,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00061">61</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00063">63</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -340,9 +371,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00060">60</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00062">62</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -358,7 +389,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00042">42</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00044">44</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -374,7 +405,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00049">49</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00051">51</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -390,7 +421,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00056">56</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00058">58</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -406,9 +437,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00034">34</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00036">36</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -424,9 +455,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00035">35</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00037">37</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -442,9 +473,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00036">36</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00038">38</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -460,7 +491,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00064">64</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00066">66</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -476,7 +507,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00065">65</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00067">67</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -492,7 +523,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00038">38</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00040">40</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -508,7 +541,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00039">39</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00041">41</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -524,7 +559,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00040">40</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00042">42</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -540,9 +577,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00045">45</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00047">47</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -558,9 +595,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00044">44</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00046">46</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -576,9 +613,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00052">52</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00054">54</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -594,9 +631,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00051">51</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00053">53</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -612,9 +649,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00059">59</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00061">61</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -630,9 +667,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00058">58</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00060">60</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">attitude_ref_euler_int_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">attitude_ref_euler_int_update()</a>.</p>
 
 </div>
 </div>
@@ -648,7 +685,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00043">43</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00045">45</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -664,7 +701,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00050">50</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00052">52</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -680,7 +717,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00057">57</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00059">59</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 </div>
 </div>
@@ -700,7 +737,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00073">73</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00075">75</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
 <p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00550">INT_EULERS_ZERO</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00576">INT_RATES_ZERO</a>, and <a class="el" href="temp__tcouple__adc_8c_source.html#l00049">ref</a>.</p>
 
@@ -719,8 +756,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a041606d24b535f7020178ae487e069d5" name="a041606d24b535f7020178ae487e069d5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a041606d24b535f7020178ae487e069d5">&#9670;&#160;</a></span>attitude_ref_euler_int_update()</h2>
+<a id="ac477b373657a9f149fb26ad787b6d146" name="ac477b373657a9f149fb26ad787b6d146"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac477b373657a9f149fb26ad787b6d146">&#9670;&#160;</a></span>attitude_ref_euler_int_update()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -733,25 +770,35 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">struct <a class="el" href="group__math__algebra__int.html#structInt32Eulers">Int32Eulers</a> *</td>          <td class="paramname"><span class="paramname"><em>sp_euler</em></span>&#160;)</td>
+          <td class="paramtype">struct <a class="el" href="group__math__algebra__int.html#structInt32Eulers">Int32Eulers</a> *</td>          <td class="paramname"><span class="paramname"><em>sp_euler</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>dt</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Propagate reference model. </p>
-<p>FIXME: has hardcoded timestep (512Hz via fixed F_UPDATE_RES) </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dt</td><td>integration step in seconds </td></tr>
+  </table>
+  </dd>
+</dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00084">84</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00086">86</a> of file <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html">stabilization_attitude_ref_euler_int.c</a>.</p>
 
-<p class="reference">References <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00066">ANGLE_REF_NORMALIZE</a>, <a class="el" href="pprz__algebra_8h_source.html#l00281">EULERS_ADD</a>, <a class="el" href="pprz__algebra_8h_source.html#l00295">EULERS_DIFF</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00031">F_UPDATE_RES</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00116">INT32_ANGLE_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00559">INT32_EULERS_LSHIFT</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00047">OMEGA_2_P</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00046">OMEGA_2_P_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00054">OMEGA_2_Q</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00053">OMEGA_2_Q_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00061">OMEGA_2_R</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00060">OMEGA_2_R_RES</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00147">Int32Eulers::phi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00149">Int32Eulers::psi</a>, <a class="el" href="pprz__algebra_8h_source.html#l00344">RATES_ADD</a>, <a class="el" href="pprz__algebra_8h_source.html#l00407">RATES_BOUND_BOX</a>, <a class="el" href="pprz__algebra_8h_source.html#l00358">RATES_SUM</a>, <a class="el" href="temp__tcouple__adc_8c_source.html#l00049">ref</a>, <a class="el" href="stabilization__attitude__ref__int_8h_source.html#l00032">REF_ACCEL_FRAC</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00034">REF_ACCEL_MAX_P</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00035">REF_ACCEL_MAX_Q</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00036">REF_ACCEL_MAX_R</a>, <a class="el" href="stabilization__attitude__ref__int_8h_source.html#l00034">REF_ANGLE_FRAC</a>, <a class="el" href="stabilization__attitude__ref__int_8h_source.html#l00033">REF_RATE_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00148">Int32Eulers::theta</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00045">ZETA_OMEGA_P</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00044">ZETA_OMEGA_P_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00052">ZETA_OMEGA_Q</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00051">ZETA_OMEGA_Q_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00059">ZETA_OMEGA_R</a>, and <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00058">ZETA_OMEGA_R_RES</a>.</p>
+<p class="reference">References <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00068">ANGLE_REF_NORMALIZE</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00206">BFP_OF_REAL</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00033">DT_FRAC</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00034">DT_MUL_SHIFT</a>, <a class="el" href="pprz__algebra_8h_source.html#l00281">EULERS_ADD</a>, <a class="el" href="pprz__algebra_8h_source.html#l00295">EULERS_DIFF</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00116">INT32_ANGLE_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00559">INT32_EULERS_LSHIFT</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00049">OMEGA_2_P</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00048">OMEGA_2_P_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00056">OMEGA_2_Q</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00055">OMEGA_2_Q_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00063">OMEGA_2_R</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00062">OMEGA_2_R_RES</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00147">Int32Eulers::phi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00149">Int32Eulers::psi</a>, <a class="el" href="pprz__algebra_8h_source.html#l00344">RATES_ADD</a>, <a class="el" href="pprz__algebra_8h_source.html#l00407">RATES_BOUND_BOX</a>, <a class="el" href="pprz__algebra_8h_source.html#l00358">RATES_SUM</a>, <a class="el" href="temp__tcouple__adc_8c_source.html#l00049">ref</a>, <a class="el" href="stabilization__attitude__ref__int_8h_source.html#l00032">REF_ACCEL_FRAC</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00036">REF_ACCEL_MAX_P</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00037">REF_ACCEL_MAX_Q</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00038">REF_ACCEL_MAX_R</a>, <a class="el" href="stabilization__attitude__ref__int_8h_source.html#l00034">REF_ANGLE_FRAC</a>, <a class="el" href="stabilization__attitude__ref__int_8h_source.html#l00033">REF_RATE_FRAC</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00040">REF_RATE_MAX_P</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00041">REF_RATE_MAX_Q</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00042">REF_RATE_MAX_R</a>, <a class="el" href="attitude__ref__saturate__naive_8h_source.html#l00043">SATURATE_SPEED_TRIM_ACCEL</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00148">Int32Eulers::theta</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00047">ZETA_OMEGA_P</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00046">ZETA_OMEGA_P_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00054">ZETA_OMEGA_Q</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00053">ZETA_OMEGA_Q_RES</a>, <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00061">ZETA_OMEGA_R</a>, and <a class="el" href="stabilization__attitude__ref__euler__int_8c_source.html#l00060">ZETA_OMEGA_R_RES</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="stabilization__attitude__euler__int_8c_source.html#l00180">stabilization_attitude_run()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-2-content" class="dyncontent" style="display:none;">
-<div class="center"><img src="stabilization__attitude__ref__euler__int_8c_a041606d24b535f7020178ae487e069d5_icgraph.png" border="0" usemap="#astabilization__attitude__ref__euler__int_8c_a041606d24b535f7020178ae487e069d5_icgraph" loading="lazy" alt=""/></div>
-<map name="astabilization__attitude__ref__euler__int_8c_a041606d24b535f7020178ae487e069d5_icgraph" id="astabilization__attitude__ref__euler__int_8c_a041606d24b535f7020178ae487e069d5_icgraph">
+<div class="center"><img src="stabilization__attitude__ref__euler__int_8c_ac477b373657a9f149fb26ad787b6d146_icgraph.png" border="0" usemap="#astabilization__attitude__ref__euler__int_8c_ac477b373657a9f149fb26ad787b6d146_icgraph" loading="lazy" alt=""/></div>
+<map name="astabilization__attitude__ref__euler__int_8c_ac477b373657a9f149fb26ad787b6d146_icgraph" id="astabilization__attitude__ref__euler__int_8c_ac477b373657a9f149fb26ad787b6d146_icgraph">
 <area shape="rect" title="Propagate reference model." alt="" coords="241,5,378,50"/>
 <area shape="rect" href="stabilization__attitude__euler__int_8c.html#a08849596f1ed44740256f2f07c988f9d" title="Attitude control run function." alt="" coords="5,14,193,42"/>
 <area shape="poly" title=" " alt="" coords="222,28,193,30,193,25,228,27"/>

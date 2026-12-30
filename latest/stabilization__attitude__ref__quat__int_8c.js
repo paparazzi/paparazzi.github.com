@@ -1,6 +1,7 @@
 var stabilization__attitude__ref__quat__int_8c =
 [
-    [ "F_UPDATE_RES", "stabilization__attitude__ref__quat__int_8c.html#a3f8d6b617f4443c111163584c48c9794", null ],
+    [ "DT_FRAC", "stabilization__attitude__ref__quat__int_8c.html#aa6385e0c5a2762d7a6999adec38ef367", null ],
+    [ "DT_MUL_SHIFT", "stabilization__attitude__ref__quat__int_8c.html#ace32eeaf16d6b2cf9524a9942d0887a7", null ],
     [ "OFFSET_AND_ROUND", "stabilization__attitude__ref__quat__int_8c.html#a4ece5643f8a37a6718b4918214b44fd2", null ],
     [ "TWO_OMEGA_2_RES", "stabilization__attitude__ref__quat__int_8c.html#ac3271118ba1c7174b53b4e1431168d11", null ],
     [ "TWO_ZETA_OMEGA_RES", "stabilization__attitude__ref__quat__int_8c.html#a49456a984e7be973086f7847d21690ba", null ],
@@ -21,6 +22,7 @@ var stabilization__attitude__ref__quat__int_8c =
     [ "attitude_ref_quat_int_set_zeta_q", "stabilization__attitude__ref__quat__int_8c.html#a9b60788f9066e912599fb2459289dfe4", null ],
     [ "attitude_ref_quat_int_set_zeta_r", "stabilization__attitude__ref__quat__int_8c.html#a6e006eef843ed6542b195d97de9aefaf", null ],
     [ "attitude_ref_quat_int_update", "stabilization__attitude__ref__quat__int_8c.html#a20f0b5f27a66365eac7b4ed8af49960c", null ],
+    [ "dt_mul_carry", "stabilization__attitude__ref__quat__int_8c.html#a7f11f2620ea4dcb1b3b3739fb398d2f2", null ],
     [ "update_ref_model", "stabilization__attitude__ref__quat__int_8c.html#a6bedc159cb8a8c40bc1ea0b3a5c7af06", null ],
     [ "update_ref_model_p", "stabilization__attitude__ref__quat__int_8c.html#a096c00deb25b569b3f9959e3c5fb27ae", null ],
     [ "update_ref_model_q", "stabilization__attitude__ref__quat__int_8c.html#af97dcdb2c66f8d1d6f92473ff835fa9d", null ],
