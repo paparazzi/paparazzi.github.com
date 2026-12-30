@@ -1,5 +1,11 @@
 var NAVTREEINDEX234 =
 {
+"wind__estimator_8c.html#ad526e7cf6b003e5a0f09e397d2621a59":[9,0,1,0,6,44,53,3],
+"wind__estimator_8c.html#aeba75f12b0ae0a57b4269345a348e779":[9,0,1,0,6,44,53,19],
+"wind__estimator_8c.html#aef47ecdb4891dcddae581a60f2aa8964":[9,0,1,0,6,44,53,29],
+"wind__estimator_8c.html#af175c7aace58699751294cb06ccfa87b":[9,0,1,0,6,44,53,18],
+"wind__estimator_8c.html#afe5ad97c48defa2cbe70c2aa8ebfe2c0":[9,0,1,0,6,44,53,10],
+"wind__estimator_8c_source.html":[9,0,1,0,6,44,53],
 "wind__estimator_8h.html":[9,0,1,0,6,44,54],
 "wind__estimator_8h.html#a0a4f52d63873704d3581f69f44d71751":[9,0,1,0,6,44,54,3],
 "wind__estimator_8h.html#a1929777051168286cce7032efbbe3162":[9,0,1,0,6,44,54,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX234 =
 "xsens__parser_8h.html#af7b9faabc17bf7ec5926e45080b01171":[9,0,1,0,6,37,58,6],
 "xsens__parser_8h.html#af887fa0d4f09868b11edbf01356683e2":[9,0,1,0,6,37,58,13],
 "xsens__parser_8h.html#structXsensParser":[9,0,1,0,6,37,58,0],
-"xsens__parser_8h_source.html":[9,0,1,0,6,37,58],
-"xtend__rssi_8c.html":[9,0,1,0,6,15,35],
-"xtend__rssi_8c.html#a5939b041a4e8ee6044d5ccde8feee330":[9,0,1,0,6,15,35,1],
-"xtend__rssi_8c.html#aaa55d9916a48b8e26f5e4ddaeca4cac5":[9,0,1,0,6,15,35,2],
-"xtend__rssi_8c.html#ac1a8e8fba0278c75b157856120bdbe12":[9,0,1,0,6,15,35,0],
-"xtend__rssi_8c_source.html":[9,0,1,0,6,15,35],
-"xtend__rssi_8h.html":[9,0,1,0,6,15,36]
+"xsens__parser_8h_source.html":[9,0,1,0,6,37,58]
 };

@@ -1,6 +1,7 @@
 var stabilization__indi_8c =
 [
     [ "INDI_ALLOWED_G_FACTOR", "stabilization__indi_8c.html#adacf5bd2509f3caeba0785cacdc7b67b", null ],
+    [ "INDI_THRUST_Z_ROW", "stabilization__indi_8c.html#aed6dd79de2b5eb451813c746cf2ceaed", null ],
     [ "STABILIZATION_INDI_ACT_IS_SERVO", "stabilization__indi_8c.html#aae5cacbd2542f19b799e0b19c2bc1245", null ],
     [ "STABILIZATION_INDI_ACT_IS_THRUSTER_X", "stabilization__indi_8c.html#a55c7c32eb3c63bedb3e7d3f7d002b2e8", null ],
     [ "STABILIZATION_INDI_ACT_IS_THRUSTER_Y", "stabilization__indi_8c.html#abce4b1dc92832f77be9a86ca02be9ce0", null ],
@@ -23,6 +24,7 @@ var stabilization__indi_8c =
     [ "calc_g2_element", "stabilization__indi_8c.html#a5907834221e4b598caf344f032ef5326", null ],
     [ "filter_rates", "stabilization__indi_8c.html#a8415032ccb0b6ba9c6ae11c74c0dfc15", null ],
     [ "init_filters", "stabilization__indi_8c.html#a67634853e23c82935e3dba180cc5995b", null ],
+    [ "init_rate_filter", "stabilization__indi_8c.html#adce16726a86c6851721de02fb69bf7b6", null ],
     [ "lms_estimation", "stabilization__indi_8c.html#ad4a81c601235942469d940e7ac5f400e", null ],
     [ "send_ahrs_ref_quat", "stabilization__indi_8c.html#a0b0a909dbd9646ea76aa4e91b1e52474", null ],
     [ "send_att_full_indi", "stabilization__indi_8c.html#ad854757cb491da05f012d96819c99046", null ],
@@ -44,7 +46,9 @@ var stabilization__indi_8c =
     [ "stabilization_indi_rate_controller", "stabilization__indi_8c.html#ad00f39c158ac79c1c9d9a7ab6e208206", null ],
     [ "stabilization_indi_rate_run", "stabilization__indi_8c.html#aae752b3cc69a5ad88f6729b3ea17d233", null ],
     [ "stabilization_indi_set_wls_settings", "stabilization__indi_8c.html#a28a3aa7ed36fb838f27a1d7533793ef2", null ],
-    [ "stabilization_indi_update_filt_freq", "stabilization__indi_8c.html#a8021b702bcac984446af046b0691e578", null ],
+    [ "stabilization_indi_update_filt_cutoff_p", "stabilization__indi_8c.html#a64bd01e55a3a10195dc05fdefef29fd3", null ],
+    [ "stabilization_indi_update_filt_cutoff_q", "stabilization__indi_8c.html#a87c0f3d70e25860fa01247595d1aeea5", null ],
+    [ "stabilization_indi_update_filt_cutoff_r", "stabilization__indi_8c.html#a51644ec61ff267a0c1f6b9a9b52d01f0", null ],
     [ "sum_g1_g2", "stabilization__indi_8c.html#aca7717126654b267ab68c107719e12d2", null ],
     [ "acceleration_lowpass_filter", "stabilization__indi_8c.html#a0389a2b16a008beb79bb79b0ec6a1943", null ],
     [ "act_dyn_discrete", "stabilization__indi_8c.html#ab035369ed04b28d724833c9884d88ea4", null ],
@@ -95,7 +99,7 @@ var stabilization__indi_8c =
     [ "stab_att_sp_quat", "stabilization__indi_8c.html#acec5709f25760d7094e4f0c9bb5be2ec", null ],
     [ "stab_thrust_filt", "stabilization__indi_8c.html#aa2dc2fdd06aac281feb4d10e1e8b3a22", null ],
     [ "stabilization_att_indi_cmd", "stabilization__indi_8c.html#a1ab1b3a18a465440c67159c392970573", null ],
-    [ "stabilization_indi_filter_freq", "stabilization__indi_8c.html#ae6a63eb7e63c2850386999bda201f719", null ],
+    [ "stabilization_indi_filt_cutoff", "stabilization__indi_8c.html#aec038416aad0f47a359edc0a2b542b43", null ],
     [ "stabilization_indi_max_r", "stabilization__indi_8c.html#a9463b6dc805d94933021b5c5c27c9fde", null ],
     [ "stablization_indi_yaw_dist_limit", "stabilization__indi_8c.html#aa9b259b8bcede01f9497459615608d78", null ],
     [ "wls_stab_p", "stabilization__indi_8c.html#a546e72854d2955d0296f0fb5455be6e5", null ]
