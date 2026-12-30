@@ -196,6 +196,8 @@ Macros</h2></td></tr>
 <tr class="memitem:a4531ee774c9d527018070ea34331b6ca" id="r_a4531ee774c9d527018070ea34331b6ca"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4531ee774c9d527018070ea34331b6ca">GPS_VALID_VEL_NED_BIT</a>&#160;&#160;&#160;4</td></tr>
 <tr class="memitem:a8b875bead4dd17451916e12dd62e80bc" id="r_a8b875bead4dd17451916e12dd62e80bc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b875bead4dd17451916e12dd62e80bc">GPS_VALID_HMSL_BIT</a>&#160;&#160;&#160;5</td></tr>
 <tr class="memitem:ae8fb92d17057871cd091ad4bc190c56f" id="r_ae8fb92d17057871cd091ad4bc190c56f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8fb92d17057871cd091ad4bc190c56f">GPS_VALID_COURSE_BIT</a>&#160;&#160;&#160;6</td></tr>
+<tr class="memitem:ad791a1da1272a75107e7513e8a4faf59" id="r_ad791a1da1272a75107e7513e8a4faf59"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad791a1da1272a75107e7513e8a4faf59">GPS_VALID_VEL_NED_H_BIT</a>&#160;&#160;&#160;7</td></tr>
+<tr class="memdesc:ad791a1da1272a75107e7513e8a4faf59"><td class="mdescLeft">&#160;</td><td class="mdescRight">horizontal NED velocity only: no vertical velocity (ned_vel.z = 0) and no sacc  <br /></td></tr>
 <tr class="memitem:a63f1b81cf4a1e8e0fe80f065224826fe" id="r_a63f1b81cf4a1e8e0fe80f065224826fe"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63f1b81cf4a1e8e0fe80f065224826fe">GPS_NB_CHANNELS</a>&#160;&#160;&#160;40</td></tr>
 <tr class="memitem:a1ce9bc2123c1b46863e7e455a1fa71c9" id="r_a1ce9bc2123c1b46863e7e455a1fa71c9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ce9bc2123c1b46863e7e455a1fa71c9">GPS_MODE_AUTO</a>&#160;&#160;&#160;0</td></tr>
 <tr class="memitem:a47c3b3836887db3e9c72f1fc2724aa8a" id="r_a47c3b3836887db3e9c72f1fc2724aa8a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47c3b3836887db3e9c72f1fc2724aa8a">GPS_MODE_PRIMARY</a>&#160;&#160;&#160;1</td></tr>
@@ -279,7 +281,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <div class="textblock"><p>data structure for Space Vehicle Information of a single satellite </p>
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00080">80</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00081">81</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -335,7 +337,7 @@ Satellite ID. </td></tr>
 </div><div class="memdoc">
 <div class="textblock"><p>data structure for GPS information </p>
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00090">90</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00091">91</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 </div><div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for GpsState:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -536,7 +538,7 @@ GPS week. </td></tr>
 </div><div class="memdoc">
 <div class="textblock"><p>data structure for GPS time sync </p>
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00124">124</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00125">125</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -573,7 +575,7 @@ fractional ns remainder of tow [ms], range -500000 .. 500000 </td></tr>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00130">130</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00131">131</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 </div><div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for RelPosNED:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -658,7 +660,7 @@ Time of week (GPS) in ms. </td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">_x ## _ID</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00069">69</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00070">70</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 </div>
 </div>
@@ -677,9 +679,9 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#abd879364f7117b6105b1ed65d6a3d3e8">__GpsId</a>(_x)</div>
-<div class="ttc" id="agps_8h_html_abd879364f7117b6105b1ed65d6a3d3e8"><div class="ttname"><a href="#abd879364f7117b6105b1ed65d6a3d3e8">__GpsId</a></div><div class="ttdeci">#define __GpsId(_x)</div><div class="ttdef"><b>Definition</b> <a href="gps_8h_source.html#l00069">gps.h:69</a></div></div>
+<div class="ttc" id="agps_8h_html_abd879364f7117b6105b1ed65d6a3d3e8"><div class="ttname"><a href="#abd879364f7117b6105b1ed65d6a3d3e8">__GpsId</a></div><div class="ttdeci">#define __GpsId(_x)</div><div class="ttdef"><b>Definition</b> <a href="gps_8h_source.html#l00070">gps.h:70</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00070">70</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00071">71</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 </div>
 </div>
@@ -795,7 +797,7 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00060">60</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00061">61</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 </div>
 </div>
@@ -811,7 +813,7 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00061">61</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00062">62</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 </div>
 </div>
@@ -827,7 +829,7 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00062">62</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00063">63</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 </div>
 </div>
@@ -843,7 +845,7 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00057">57</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00058">58</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__ubx_8c_source.html#l00397">gps_ubx_parse_nav_sat()</a>, <a class="el" href="gps__ubx_8c_source.html#l00381">gps_ubx_parse_nav_svinfo()</a>, <a class="el" href="mavlink_8c_source.html#l00802">mavlink_send_gps_status()</a>, <a class="el" href="xsens700_8c_source.html#l00141">parse_xsens700_msg()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="gps_8c_source.html#l00136">send_svinfo_available()</a>, and <a class="el" href="gps_8c_source.html#l00112">send_svinfo_id()</a>.</p>
 
@@ -863,7 +865,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p>GPS timeout in seconds in case of communication loss with GPS module. </p>
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00179">179</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00180">180</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00292">gps_periodic_check()</a>.</p>
 
@@ -901,7 +903,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00053">53</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__intermcu_8c_source.html#l00043">gps_intermcu_parse_IMCU_REMOTE_GPS()</a>, <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00311">gps_ubx_parse_nav_posllh()</a>, <a class="el" href="gps__ubx_8c_source.html#l00328">gps_ubx_parse_nav_posutm()</a>, <a class="el" href="gps__ubx_8c_source.html#l00201">gps_ubx_parse_nav_pvt()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="gps__nmea_8c_source.html#l00407">nmea_parse_GGA()</a>, <a class="el" href="xsens700_8c_source.html#l00141">parse_xsens700_msg()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="gps__piksi_8c_source.html#l00173">sbp_pos_llh_callback()</a>, <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>, <a class="el" href="gps__sirf_8c_source.html#l00197">sirf_parse_41()</a>, <a class="el" href="traffic__info_8c_source.html#l00108">update_geoid_height()</a>, <a class="el" href="gps_8c_source.html#l00591">utm_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00616">utm_int_from_gps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__intermcu_8c_source.html#l00043">gps_intermcu_parse_IMCU_REMOTE_GPS()</a>, <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00311">gps_ubx_parse_nav_posllh()</a>, <a class="el" href="gps__ubx_8c_source.html#l00328">gps_ubx_parse_nav_posutm()</a>, <a class="el" href="gps__ubx_8c_source.html#l00201">gps_ubx_parse_nav_pvt()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="gps__nmea_8c_source.html#l00407">nmea_parse_GGA()</a>, <a class="el" href="xsens700_8c_source.html#l00141">parse_xsens700_msg()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="gps__piksi_8c_source.html#l00173">sbp_pos_llh_callback()</a>, <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>, <a class="el" href="gps__sirf_8c_source.html#l00197">sirf_parse_41()</a>, <a class="el" href="traffic__info_8c_source.html#l00108">update_geoid_height()</a>, <a class="el" href="gps_8c_source.html#l00593">utm_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00618">utm_int_from_gps()</a>.</p>
 
 </div>
 </div>
@@ -919,7 +921,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00048">48</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00507">ecef_int_from_gps()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__intermcu_8c_source.html#l00043">gps_intermcu_parse_IMCU_REMOTE_GPS()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00296">gps_ubx_parse_nav_posecef()</a>, <a class="el" href="gps__ubx_8c_source.html#l00264">gps_ubx_parse_nav_sol()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="gps_8c_source.html#l00478">lla_int_from_gps()</a>, <a class="el" href="gps__nmea_8c_source.html#l00407">nmea_parse_GGA()</a>, <a class="el" href="gps__piksi_8c_source.html#l00131">sbp_pos_ecef_callback()</a>, and <a class="el" href="gps__sirf_8c_source.html#l00232">sirf_parse_2()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00507">ecef_int_from_gps()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__intermcu_8c_source.html#l00043">gps_intermcu_parse_IMCU_REMOTE_GPS()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00296">gps_ubx_parse_nav_posecef()</a>, <a class="el" href="gps__ubx_8c_source.html#l00264">gps_ubx_parse_nav_sol()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="gps_8c_source.html#l00478">lla_int_from_gps()</a>, <a class="el" href="gps__nmea_8c_source.html#l00407">nmea_parse_GGA()</a>, <a class="el" href="gps__furuno_8c_source.html#l00104">nmea_parse_perdcrv()</a>, <a class="el" href="gps__piksi_8c_source.html#l00131">sbp_pos_ecef_callback()</a>, and <a class="el" href="gps__sirf_8c_source.html#l00232">sirf_parse_2()</a>.</p>
 
 </div>
 </div>
@@ -937,7 +939,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00049">49</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00507">ecef_int_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00311">gps_ubx_parse_nav_posllh()</a>, <a class="el" href="gps__ubx_8c_source.html#l00201">gps_ubx_parse_nav_pvt()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="gps_8c_source.html#l00478">lla_int_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00571">ned_vel_int_from_gps()</a>, <a class="el" href="gps__nmea_8c_source.html#l00407">nmea_parse_GGA()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="gps__piksi_8c_source.html#l00173">sbp_pos_llh_callback()</a>, <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>, <a class="el" href="gps__sirf_8c_source.html#l00197">sirf_parse_41()</a>, <a class="el" href="traffic__info_8c_source.html#l00108">update_geoid_height()</a>, <a class="el" href="gps_8c_source.html#l00591">utm_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00616">utm_int_from_gps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00507">ecef_int_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00311">gps_ubx_parse_nav_posllh()</a>, <a class="el" href="gps__ubx_8c_source.html#l00201">gps_ubx_parse_nav_pvt()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="gps_8c_source.html#l00478">lla_int_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00572">ned_vel_int_from_gps()</a>, <a class="el" href="gps__nmea_8c_source.html#l00407">nmea_parse_GGA()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="gps__piksi_8c_source.html#l00173">sbp_pos_llh_callback()</a>, <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>, <a class="el" href="gps__sirf_8c_source.html#l00197">sirf_parse_41()</a>, <a class="el" href="traffic__info_8c_source.html#l00108">update_geoid_height()</a>, <a class="el" href="gps_8c_source.html#l00593">utm_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00618">utm_int_from_gps()</a>.</p>
 
 </div>
 </div>
@@ -955,7 +957,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00050">50</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps__ubx_8c_source.html#l00328">gps_ubx_parse_nav_posutm()</a>, <a class="el" href="common__nav_8c_source.html#l00107">nav_reset_utm_zone()</a>, <a class="el" href="gps_8c_source.html#l00591">utm_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00616">utm_int_from_gps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps__ubx_8c_source.html#l00328">gps_ubx_parse_nav_posutm()</a>, <a class="el" href="common__nav_8c_source.html#l00107">nav_reset_utm_zone()</a>, <a class="el" href="gps_8c_source.html#l00593">utm_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00618">utm_int_from_gps()</a>.</p>
 
 </div>
 </div>
@@ -973,7 +975,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00051">51</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__intermcu_8c_source.html#l00043">gps_intermcu_parse_IMCU_REMOTE_GPS()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00264">gps_ubx_parse_nav_sol()</a>, <a class="el" href="gps__ubx_8c_source.html#l00347">gps_ubx_parse_velecef()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="gps_8c_source.html#l00571">ned_vel_int_from_gps()</a>, <a class="el" href="gps__piksi_8c_source.html#l00157">sbp_vel_ecef_callback()</a>, <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>, and <a class="el" href="gps__sirf_8c_source.html#l00232">sirf_parse_2()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__intermcu_8c_source.html#l00043">gps_intermcu_parse_IMCU_REMOTE_GPS()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00264">gps_ubx_parse_nav_sol()</a>, <a class="el" href="gps__ubx_8c_source.html#l00347">gps_ubx_parse_velecef()</a>, <a class="el" href="gps__udp_8c_source.html#l00052">gps_udp_parse()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="gps_8c_source.html#l00572">ned_vel_int_from_gps()</a>, <a class="el" href="gps__piksi_8c_source.html#l00157">sbp_vel_ecef_callback()</a>, <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>, and <a class="el" href="gps__sirf_8c_source.html#l00232">sirf_parse_2()</a>.</p>
 
 </div>
 </div>
@@ -991,7 +993,27 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00052">52</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00766">gps_ubx_msg()</a>, <a class="el" href="gps__ubx_8c_source.html#l00201">gps_ubx_parse_nav_pvt()</a>, <a class="el" href="gps__ubx_8c_source.html#l00361">gps_ubx_parse_nav_velned()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="gps_8c_source.html#l00571">ned_vel_int_from_gps()</a>, <a class="el" href="xsens700_8c_source.html#l00141">parse_xsens700_msg()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="gps__piksi_8c_source.html#l00205">sbp_vel_ned_callback()</a>, and <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="gps__datalink_8c_source.html#l00071">gps_datalink_publish()</a>, <a class="el" href="gps__sim__nps_8c_source.html#l00058">gps_feed_value()</a>, <a class="el" href="gps__mtk_8c_source.html#l00208">gps_mtk_read_message()</a>, <a class="el" href="gps__skytraq_8c_source.html#l00127">gps_skytraq_read_message()</a>, <a class="el" href="gps__uavcan_8c_source.html#l00043">gps_uavcan_cb()</a>, <a class="el" href="gps__ubx_8c_source.html#l00766">gps_ubx_msg()</a>, <a class="el" href="gps__ubx_8c_source.html#l00201">gps_ubx_parse_nav_pvt()</a>, <a class="el" href="gps__ubx_8c_source.html#l00361">gps_ubx_parse_nav_velned()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="gps_8c_source.html#l00572">ned_vel_int_from_gps()</a>, <a class="el" href="xsens700_8c_source.html#l00141">parse_xsens700_msg()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="gps__piksi_8c_source.html#l00205">sbp_vel_ned_callback()</a>, and <a class="el" href="sensors__hitl_8c_source.html#l00111">sensors_hitl_parse_HITL_GPS()</a>.</p>
+
+</div>
+</div>
+<a id="ad791a1da1272a75107e7513e8a4faf59" name="ad791a1da1272a75107e7513e8a4faf59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad791a1da1272a75107e7513e8a4faf59">&#9670;&#160;</a></span>GPS_VALID_VEL_NED_H_BIT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPS_VALID_VEL_NED_H_BIT&#160;&#160;&#160;7</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>horizontal NED velocity only: no vertical velocity (ned_vel.z = 0) and no sacc </p>
+
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00055">55</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="ins__int_8c_source.html#l00419">ins_int_update_gps()</a>, <a class="el" href="gps_8c_source.html#l00572">ned_vel_int_from_gps()</a>, and <a class="el" href="gps__furuno_8c_source.html#l00104">nmea_parse_perdcrv()</a>.</p>
 
 </div>
 </div>
@@ -1012,9 +1034,9 @@ Time of week (GPS) in ms. </td></tr>
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_function" href="gps_8c.html#adacd42babc7bbccac91aaffd58e2ae0d">gps_fix_valid</a>()</div>
 <div class="ttc" id="agps_8c_html_adacd42babc7bbccac91aaffd58e2ae0d"><div class="ttname"><a href="gps_8c.html#adacd42babc7bbccac91aaffd58e2ae0d">gps_fix_valid</a></div><div class="ttdeci">bool gps_fix_valid(void)</div><div class="ttdoc">Check if GPS fix is valid.</div><div class="ttdef"><b>Definition</b> <a href="gps_8c_source.html#l00308">gps.c:308</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00170">170</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00171">171</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alt__filter_8c_source.html#l00061">alt_filter_periodic()</a>, <a class="el" href="cloud__sensor_8c_source.html#l00397">cloud_sensor_callback()</a>, <a class="el" href="geo__mag_8c_source.html#l00051">geo_mag_periodic()</a>, <a class="el" href="gps_8h_source.html#l00188">gps_has_been_good()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01518">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01295">reset_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00251">reset_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01346">reset_vertical_ref()</a>, and <a class="el" href="ins__int_8c_source.html#l00275">reset_vertical_ref()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alt__filter_8c_source.html#l00061">alt_filter_periodic()</a>, <a class="el" href="cloud__sensor_8c_source.html#l00397">cloud_sensor_callback()</a>, <a class="el" href="geo__mag_8c_source.html#l00051">geo_mag_periodic()</a>, <a class="el" href="gps_8h_source.html#l00189">gps_has_been_good()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01518">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01295">reset_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00251">reset_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01346">reset_vertical_ref()</a>, and <a class="el" href="ins__int_8c_source.html#l00275">reset_vertical_ref()</a>.</p>
 
 </div>
 </div>
@@ -1033,9 +1055,9 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#ab91d045f7db5c7a42a180037818885b4">_GpsId</a>(_x)</div>
-<div class="ttc" id="agps_8h_html_ab91d045f7db5c7a42a180037818885b4"><div class="ttname"><a href="#ab91d045f7db5c7a42a180037818885b4">_GpsId</a></div><div class="ttdeci">#define _GpsId(_x)</div><div class="ttdef"><b>Definition</b> <a href="gps_8h_source.html#l00070">gps.h:70</a></div></div>
+<div class="ttc" id="agps_8h_html_ab91d045f7db5c7a42a180037818885b4"><div class="ttname"><a href="#ab91d045f7db5c7a42a180037818885b4">_GpsId</a></div><div class="ttdeci">#define _GpsId(_x)</div><div class="ttdef"><b>Definition</b> <a href="gps_8h_source.html#l00071">gps.h:71</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00071">71</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00072">72</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 </div>
 </div>
@@ -1054,9 +1076,9 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">!<a class="code hl_define" href="#aae01b53fbd555bc8954b7ba297cb2cae">GpsFixValid</a>()</div>
-<div class="ttc" id="agps_8h_html_aae01b53fbd555bc8954b7ba297cb2cae"><div class="ttname"><a href="#aae01b53fbd555bc8954b7ba297cb2cae">GpsFixValid</a></div><div class="ttdeci">#define GpsFixValid()</div><div class="ttdef"><b>Definition</b> <a href="gps_8h_source.html#l00170">gps.h:170</a></div></div>
+<div class="ttc" id="agps_8h_html_aae01b53fbd555bc8954b7ba297cb2cae"><div class="ttname"><a href="#aae01b53fbd555bc8954b7ba297cb2cae">GpsFixValid</a></div><div class="ttdeci">#define GpsFixValid()</div><div class="ttdef"><b>Definition</b> <a href="gps_8h_source.html#l00171">gps.h:171</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00172">172</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00173">173</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="rotorcraft_2autopilot__static_8c_source.html#l00412">autopilot_failsafe_checks()</a>, and <a class="el" href="rotorcraft_2autopilot__static_8c_source.html#l00348">autopilot_static_on_rc_frame()</a>.</p>
 
@@ -1074,7 +1096,7 @@ Time of week (GPS) in ms. </td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00065">65</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00066">66</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00377">gps_init()</a>.</p>
 
@@ -1184,7 +1206,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00507">507</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8c_source.html#l00507">ecef_int_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00392">ecef_of_lla_i()</a>, <a class="el" href="gps_8h_source.html#l00094">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00048">GPS_VALID_POS_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00095">GpsState::lla_pos</a>, and <a class="el" href="gps_8h_source.html#l00091">GpsState::valid_fields</a>.</p>
+<p class="reference">References <a class="el" href="gps_8c_source.html#l00507">ecef_int_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00392">ecef_of_lla_i()</a>, <a class="el" href="gps_8h_source.html#l00095">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00048">GPS_VALID_POS_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00096">GpsState::lla_pos</a>, and <a class="el" href="gps_8h_source.html#l00092">GpsState::valid_fields</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00494">ecef_float_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00507">ecef_int_from_gps()</a>, <a class="el" href="ins__flow_8c_source.html#l01456">gps_cb()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00083">gps_cb()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00424">gps_cb()</a>, <a class="el" href="intermcu__fbw_8c_source.html#l00224">gps_cb()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00281">ins_float_invariant_reset_ref()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00448">ins_float_invariant_update_gps()</a>, <a class="el" href="ins__int_8c_source.html#l00419">ins_int_update_gps()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00166">ins_module_update_gps()</a>, <a class="el" href="ins__flow_8c_source.html#l00658">reset_cb()</a>, <a class="el" href="ins__skeleton_8c_source.html#l00089">reset_cb()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00179">reset_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00251">reset_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00595">reset_ref()</a>, and <a class="el" href="gps_8c_source.html#l00200">send_gps_int()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -1392,7 +1414,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00536">536</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__geodetic__int_8c_source.html#l00225">ecef_of_ned_vect_i()</a>, <a class="el" href="gps_8h_source.html#l00094">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00098">GpsState::ecef_vel</a>, <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00051">GPS_VALID_VEL_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00052">GPS_VALID_VEL_NED_BIT</a>, <a class="el" href="gps_8h_source.html#l00095">GpsState::lla_pos</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00060">ltp_def_from_ecef_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="gps_8h_source.html#l00099">GpsState::ned_vel</a>, and <a class="el" href="gps_8h_source.html#l00091">GpsState::valid_fields</a>.</p>
+<p class="reference">References <a class="el" href="pprz__geodetic__int_8c_source.html#l00225">ecef_of_ned_vect_i()</a>, <a class="el" href="gps_8h_source.html#l00095">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00099">GpsState::ecef_vel</a>, <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00051">GPS_VALID_VEL_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00052">GPS_VALID_VEL_NED_BIT</a>, <a class="el" href="gps_8h_source.html#l00055">GPS_VALID_VEL_NED_H_BIT</a>, <a class="el" href="gps_8h_source.html#l00096">GpsState::lla_pos</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00060">ltp_def_from_ecef_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="gps_8h_source.html#l00100">GpsState::ned_vel</a>, and <a class="el" href="gps_8h_source.html#l00092">GpsState::valid_fields</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00523">ecef_vel_float_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00536">ecef_vel_int_from_gps()</a>, <a class="el" href="ins__flow_8c_source.html#l01456">gps_cb()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00083">gps_cb()</a>, <a class="el" href="intermcu__fbw_8c_source.html#l00224">gps_cb()</a>, <a class="el" href="ins__int_8c_source.html#l00419">ins_int_update_gps()</a>, and <a class="el" href="gps_8c_source.html#l00200">send_gps_int()</a>.</p>
 <div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -1507,11 +1529,11 @@ Time of week (GPS) in ms. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>number of days since navigation epoch </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00653">653</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00655">655</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8c_source.html#l00645">month_days</a>.</p>
+<p class="reference">References <a class="el" href="gps_8c_source.html#l00647">month_days</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00663">gps_week_number()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00665">gps_week_number()</a>.</p>
 <div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1562,7 +1584,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00308">308</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="gps_8c_source.html#l00074">gps</a>, <a class="el" href="gps_8h_source.html#l00044">GPS_FIX_3D</a>, and <a class="el" href="gps_8h_source.html#l00198">gps_time_since_last_3dfix()</a>.</p>
+<p class="reference">References <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="gps_8c_source.html#l00074">gps</a>, <a class="el" href="gps_8h_source.html#l00044">GPS_FIX_3D</a>, and <a class="el" href="gps_8h_source.html#l00199">gps_time_since_last_3dfix()</a>.</p>
 <div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-12-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1602,9 +1624,9 @@ Time of week (GPS) in ms. </td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00188">188</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00189">189</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8h_source.html#l00170">GpsFixValid</a>.</p>
+<p class="reference">References <a class="el" href="gps_8h_source.html#l00171">GpsFixValid</a>.</p>
 
 </div>
 </div>
@@ -1635,7 +1657,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00377">377</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="chibios_2mcu__periph_2gpio__arch_8c_source.html#l00033">gpio_setup_output()</a>, <a class="el" href="gps_8c_source.html#l00074">gps</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00236">gps_cb()</a>, <a class="el" href="gps_8c_source.html#l00082">gps_disable_fix</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00129">gps_ev</a>, <a class="el" href="gps_8h_source.html#l00042">GPS_FIX_NONE</a>, <a class="el" href="gps_8c_source.html#l00361">gps_relpos_cb()</a>, <a class="el" href="gps_8c_source.html#l00360">gps_relpos_ev</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00052">LED_OFF</a>, <a class="el" href="gps_8h_source.html#l00065">MULTI_GPS_MODE</a>, <a class="el" href="gps_8c_source.html#l00081">multi_gps_mode</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="gps_8c_source.html#l00152">send_gps()</a>, <a class="el" href="gps_8c_source.html#l00200">send_gps_int()</a>, <a class="el" href="gps_8c_source.html#l00231">send_gps_lla()</a>, <a class="el" href="gps_8c_source.html#l00178">send_gps_relpos()</a>, <a class="el" href="gps_8c_source.html#l00254">send_gps_sol()</a>, and <a class="el" href="gps_8c_source.html#l00124">send_svinfo()</a>.</p>
+<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="chibios_2mcu__periph_2gpio__arch_8c_source.html#l00033">gpio_setup_output()</a>, <a class="el" href="gps_8c_source.html#l00074">gps</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00236">gps_cb()</a>, <a class="el" href="gps_8c_source.html#l00082">gps_disable_fix</a>, <a class="el" href="ahrs__float__cmpl__wrapper_8c_source.html#l00129">gps_ev</a>, <a class="el" href="gps_8h_source.html#l00042">GPS_FIX_NONE</a>, <a class="el" href="gps_8c_source.html#l00361">gps_relpos_cb()</a>, <a class="el" href="gps_8c_source.html#l00360">gps_relpos_ev</a>, <a class="el" href="chibios_2led__hw_8h_source.html#l00052">LED_OFF</a>, <a class="el" href="gps_8h_source.html#l00066">MULTI_GPS_MODE</a>, <a class="el" href="gps_8c_source.html#l00081">multi_gps_mode</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="gps_8c_source.html#l00152">send_gps()</a>, <a class="el" href="gps_8c_source.html#l00200">send_gps_int()</a>, <a class="el" href="gps_8c_source.html#l00231">send_gps_lla()</a>, <a class="el" href="gps_8c_source.html#l00178">send_gps_relpos()</a>, <a class="el" href="gps_8c_source.html#l00254">send_gps_sol()</a>, and <a class="el" href="gps_8c_source.html#l00124">send_svinfo()</a>.</p>
 <div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1937,7 +1959,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00292">292</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8h_source.html#l00092">GpsState::comp_id</a>, <a class="el" href="gps_8h_source.html#l00109">GpsState::fix</a>, <a class="el" href="gps_8c_source.html#l00074">gps</a>, <a class="el" href="gps_8h_source.html#l00042">GPS_FIX_NONE</a>, <a class="el" href="gps_8h_source.html#l00179">GPS_TIMEOUT</a>, <a class="el" href="gps_8h_source.html#l00119">GpsState::last_msg_time</a>, and <a class="el" href="sys__time_8h_source.html#l00080">sys_time::nb_sec</a>.</p>
+<p class="reference">References <a class="el" href="gps_8h_source.html#l00093">GpsState::comp_id</a>, <a class="el" href="gps_8h_source.html#l00110">GpsState::fix</a>, <a class="el" href="gps_8c_source.html#l00074">gps</a>, <a class="el" href="gps_8h_source.html#l00042">GPS_FIX_NONE</a>, <a class="el" href="gps_8h_source.html#l00180">GPS_TIMEOUT</a>, <a class="el" href="gps_8h_source.html#l00120">GpsState::last_msg_time</a>, and <a class="el" href="sys__time_8h_source.html#l00080">sys_time::nb_sec</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__ubx_8c_source.html#l00796">gps_ubx_periodic_check()</a>, and <a class="el" href="uwb__positioning_8c_source.html#l00520">uwb_positioning_periodic()</a>.</p>
 <div id="dynsection-18" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
@@ -2004,7 +2026,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p>Returns the time since last 3D fix in seconds (float). </p>
 
-<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00198">198</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8h_source.html#l00199">199</a> of file <a class="el" href="gps_8h_source.html">gps.h</a>.</p>
 
 <p class="reference">References <a class="el" href="sys__time_8h_source.html#l00088">sys_time::cpu_ticks_per_sec</a>, and <a class="el" href="gps_8c_source.html#l00074">gps</a>.</p>
 
@@ -2146,9 +2168,9 @@ Time of week (GPS) in ms. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>number of weeks since navigation epoch </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00663">663</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00665">665</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8c_source.html#l00653">gps_day_number()</a>.</p>
+<p class="reference">References <a class="el" href="gps_8c_source.html#l00655">gps_day_number()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="gps__ubx_8c_source.html#l00201">gps_ubx_parse_nav_pvt()</a>.</p>
 <div id="dynsection-22" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -2285,7 +2307,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00478">478</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8h_source.html#l00094">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00048">GPS_VALID_POS_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8c_source.html#l00478">lla_int_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00363">lla_of_ecef_i()</a>, <a class="el" href="gps_8h_source.html#l00095">GpsState::lla_pos</a>, and <a class="el" href="gps_8h_source.html#l00091">GpsState::valid_fields</a>.</p>
+<p class="reference">References <a class="el" href="gps_8h_source.html#l00095">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00048">GPS_VALID_POS_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8c_source.html#l00478">lla_int_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00363">lla_of_ecef_i()</a>, <a class="el" href="gps_8h_source.html#l00096">GpsState::lla_pos</a>, and <a class="el" href="gps_8h_source.html#l00092">GpsState::valid_fields</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00281">ins_float_invariant_reset_ref()</a>, <a class="el" href="gps_8c_source.html#l00465">lla_float_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00478">lla_int_from_gps()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01295">reset_ref()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00179">reset_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00251">reset_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00595">reset_ref()</a>, and <a class="el" href="ins__int_8c_source.html#l00275">reset_vertical_ref()</a>.</p>
 <div id="dynsection-26" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -2381,11 +2403,11 @@ Time of week (GPS) in ms. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>ned velocity in float (m/s) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00558">558</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00559">559</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8c_source.html#l00558">ned_vel_float_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00571">ned_vel_int_from_gps()</a>, and <a class="el" href="pprz__geodetic__int_8h_source.html#l00160">VECT3_FLOAT_OF_CM</a>.</p>
+<p class="reference">References <a class="el" href="gps_8c_source.html#l00559">ned_vel_float_from_gps()</a>, <a class="el" href="gps_8c_source.html#l00572">ned_vel_int_from_gps()</a>, and <a class="el" href="pprz__geodetic__int_8h_source.html#l00160">VECT3_FLOAT_OF_CM</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ahrs__float__dcm_8c_source.html#l00176">ahrs_dcm_update_gps()</a>, <a class="el" href="ahrs__float__cmpl_8c_source.html#l00389">ahrs_fc_update_gps()</a>, <a class="el" href="ahrs__int__cmpl__quat_8c_source.html#l00526">ahrs_icq_update_gps()</a>, <a class="el" href="modules_2ins_2ins__arduimu_8c_source.html#l00069">ArduIMU_periodicGPS()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00051">gps_cb()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00424">gps_cb()</a>, <a class="el" href="ins__xsens_8c_source.html#l00088">gps_cb()</a>, <a class="el" href="ins__xsens700_8c_source.html#l00090">gps_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00212">ins_alt_float_update_gps()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00448">ins_float_invariant_update_gps()</a>, and <a class="el" href="gps_8c_source.html#l00558">ned_vel_float_from_gps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ahrs__float__dcm_8c_source.html#l00176">ahrs_dcm_update_gps()</a>, <a class="el" href="ahrs__float__cmpl_8c_source.html#l00389">ahrs_fc_update_gps()</a>, <a class="el" href="ahrs__int__cmpl__quat_8c_source.html#l00526">ahrs_icq_update_gps()</a>, <a class="el" href="modules_2ins_2ins__arduimu_8c_source.html#l00069">ArduIMU_periodicGPS()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01942">gps_cb()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00051">gps_cb()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00424">gps_cb()</a>, <a class="el" href="ins__xsens_8c_source.html#l00088">gps_cb()</a>, <a class="el" href="ins__xsens700_8c_source.html#l00090">gps_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00212">ins_alt_float_update_gps()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00448">ins_float_invariant_update_gps()</a>, and <a class="el" href="gps_8c_source.html#l00559">ned_vel_float_from_gps()</a>.</p>
 <div id="dynsection-28" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-28-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2538,11 +2560,11 @@ Time of week (GPS) in ms. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>ned velocity in cm/s </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00571">571</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00572">572</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="gps_8h_source.html#l00094">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00098">GpsState::ecef_vel</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00051">GPS_VALID_VEL_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00052">GPS_VALID_VEL_NED_BIT</a>, <a class="el" href="gps_8h_source.html#l00095">GpsState::lla_pos</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00060">ltp_def_from_ecef_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00186">ned_of_ecef_vect_i()</a>, <a class="el" href="gps_8h_source.html#l00099">GpsState::ned_vel</a>, <a class="el" href="gps_8c_source.html#l00571">ned_vel_int_from_gps()</a>, and <a class="el" href="gps_8h_source.html#l00091">GpsState::valid_fields</a>.</p>
+<p class="reference">References <a class="el" href="gps_8h_source.html#l00095">GpsState::ecef_pos</a>, <a class="el" href="gps_8h_source.html#l00099">GpsState::ecef_vel</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00051">GPS_VALID_VEL_ECEF_BIT</a>, <a class="el" href="gps_8h_source.html#l00052">GPS_VALID_VEL_NED_BIT</a>, <a class="el" href="gps_8h_source.html#l00055">GPS_VALID_VEL_NED_H_BIT</a>, <a class="el" href="gps_8h_source.html#l00096">GpsState::lla_pos</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00060">ltp_def_from_ecef_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00186">ned_of_ecef_vect_i()</a>, <a class="el" href="gps_8h_source.html#l00100">GpsState::ned_vel</a>, <a class="el" href="gps_8c_source.html#l00572">ned_vel_int_from_gps()</a>, and <a class="el" href="gps_8h_source.html#l00092">GpsState::valid_fields</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00558">ned_vel_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00571">ned_vel_int_from_gps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00559">ned_vel_float_from_gps()</a>, and <a class="el" href="gps_8c_source.html#l00572">ned_vel_int_from_gps()</a>.</p>
 <div id="dynsection-30" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-30-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2701,11 +2723,11 @@ Time of week (GPS) in ms. </td></tr>
 <dl class="section return"><dt>Returns</dt><dd>utm position in float, altitude hmsl.</dd></dl>
 <p>Convenience function to get utm position in float from GPS structure. </p>
 
-<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00591">591</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00593">593</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__geodetic__float_8h_source.html#l00084">UtmCoor_f::alt</a>, <a class="el" href="gps_8h_source.html#l00053">GPS_VALID_HMSL_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00050">GPS_VALID_POS_UTM_BIT</a>, <a class="el" href="gps_8c_source.html#l00591">utm_float_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00252">UTM_FLOAT_OF_BFP</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00423">utm_of_lla_i()</a>, <a class="el" href="pprz__geodetic__wgs84_8h_source.html#l00106">wgs84_ellipsoid_to_geoid_i()</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00085">UtmCoor_f::zone</a>, and <a class="el" href="pprz__geodetic__int_8h_source.html#l00090">UtmCoor_i::zone</a>.</p>
+<p class="reference">References <a class="el" href="pprz__geodetic__float_8h_source.html#l00084">UtmCoor_f::alt</a>, <a class="el" href="gps_8h_source.html#l00053">GPS_VALID_HMSL_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00050">GPS_VALID_POS_UTM_BIT</a>, <a class="el" href="gps_8c_source.html#l00593">utm_float_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8h_source.html#l00252">UTM_FLOAT_OF_BFP</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00423">utm_of_lla_i()</a>, <a class="el" href="pprz__geodetic__wgs84_8h_source.html#l00106">wgs84_ellipsoid_to_geoid_i()</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00085">UtmCoor_f::zone</a>, and <a class="el" href="pprz__geodetic__int_8h_source.html#l00090">UtmCoor_i::zone</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00051">gps_cb()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00424">gps_cb()</a>, <a class="el" href="ins__xsens_8c_source.html#l00088">gps_cb()</a>, <a class="el" href="ins__xsens700_8c_source.html#l00090">gps_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00212">ins_alt_float_update_gps()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00281">ins_float_invariant_reset_ref()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00448">ins_float_invariant_update_gps()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00129">reset_ref()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00079">reset_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00595">reset_ref()</a>, and <a class="el" href="gps_8c_source.html#l00591">utm_float_from_gps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00051">gps_cb()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00424">gps_cb()</a>, <a class="el" href="ins__xsens_8c_source.html#l00088">gps_cb()</a>, <a class="el" href="ins__xsens700_8c_source.html#l00090">gps_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00212">ins_alt_float_update_gps()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00281">ins_float_invariant_reset_ref()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00448">ins_float_invariant_update_gps()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00129">reset_ref()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00079">reset_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00595">reset_ref()</a>, and <a class="el" href="gps_8c_source.html#l00593">utm_float_from_gps()</a>.</p>
 <div id="dynsection-32" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-32-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2833,11 +2855,11 @@ Time of week (GPS) in ms. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>utm position in fixed point (cm), altitude hmsl (mm). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00616">616</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00618">618</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__geodetic__int_8h_source.html#l00089">UtmCoor_i::alt</a>, <a class="el" href="gps_8h_source.html#l00053">GPS_VALID_HMSL_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00050">GPS_VALID_POS_UTM_BIT</a>, <a class="el" href="pprz__geodetic_8h_source.html#l00076">UTM_COPY</a>, <a class="el" href="gps_8c_source.html#l00616">utm_int_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00423">utm_of_lla_i()</a>, <a class="el" href="pprz__geodetic__wgs84_8h_source.html#l00106">wgs84_ellipsoid_to_geoid_i()</a>, and <a class="el" href="pprz__geodetic__int_8h_source.html#l00090">UtmCoor_i::zone</a>.</p>
+<p class="reference">References <a class="el" href="pprz__geodetic__int_8h_source.html#l00089">UtmCoor_i::alt</a>, <a class="el" href="gps_8h_source.html#l00053">GPS_VALID_HMSL_BIT</a>, <a class="el" href="gps_8h_source.html#l00049">GPS_VALID_POS_LLA_BIT</a>, <a class="el" href="gps_8h_source.html#l00050">GPS_VALID_POS_UTM_BIT</a>, <a class="el" href="pprz__geodetic_8h_source.html#l00076">UTM_COPY</a>, <a class="el" href="gps_8c_source.html#l00618">utm_int_from_gps()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00423">utm_of_lla_i()</a>, <a class="el" href="pprz__geodetic__wgs84_8h_source.html#l00106">wgs84_ellipsoid_to_geoid_i()</a>, and <a class="el" href="pprz__geodetic__int_8h_source.html#l00090">UtmCoor_i::zone</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00152">send_gps()</a>, and <a class="el" href="gps_8c_source.html#l00616">utm_int_from_gps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gps_8c_source.html#l00152">send_gps()</a>, and <a class="el" href="gps_8c_source.html#l00618">utm_int_from_gps()</a>.</p>
 <div id="dynsection-34" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-34-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2908,7 +2930,7 @@ Time of week (GPS) in ms. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gps_8c_source.html#l00074">74</a> of file <a class="el" href="gps_8c_source.html">gps.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="airspeed__ets_8c_source.html#l00145">airspeed_ets_read_event()</a>, <a class="el" href="alt__filter_8c_source.html#l00061">alt_filter_periodic()</a>, <a class="el" href="modules_2ins_2ins__arduimu_8c_source.html#l00069">ArduIMU_periodicGPS()</a>, <a class="el" href="fixedwing_2autopilot__static_8c_source.html#l00216">autopilot_failsafe_checks()</a>, <a class="el" href="baro__apogee_8c_source.html#l00075">baro_apogee_event()</a>, <a class="el" href="baro__sim_8c_source.html#l00041">baro_sim_periodic()</a>, <a class="el" href="gps__nmea__send_8c_source.html#l00105">build_nmea_sentence()</a>, <a class="el" href="nav__fish_8c_source.html#l00403">calculate_new_heading()</a>, <a class="el" href="cloud__sensor_8c_source.html#l00397">cloud_sensor_callback()</a>, <a class="el" href="max7456_8c_source.html#l00644">draw_osd()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00654">error_output()</a>, <a class="el" href="formation_8c_source.html#l00124">formation_flight()</a>, <a class="el" href="generic__com_8c_source.html#l00070">generic_com_periodic()</a>, <a class="el" href="geo__mag_8c_source.html#l00059">geo_mag_event()</a>, <a class="el" href="gps__piksi_8c_source.html#l00283">get_fix_mode()</a>, <a class="el" href="gps_8c_source.html#l00321">gps_cb()</a>, <a class="el" href="gps_8c_source.html#l00308">gps_fix_valid()</a>, <a class="el" href="gps_8c_source.html#l00377">gps_init()</a>, <a class="el" href="gps__nmea__send_8c_source.html#l00221">gps_nmea_get_system_date_str()</a>, <a class="el" href="gps_8c_source.html#l00292">gps_periodic_check()</a>, <a class="el" href="gps__sim_8c_source.html#l00025">gps_sim_init()</a>, <a class="el" href="gps__sim_8c_source.html#l00030">gps_sim_publish()</a>, <a class="el" href="gps_8h_source.html#l00198">gps_time_since_last_3dfix()</a>, <a class="el" href="ins__vectornav__wrapper_8c_source.html#l00031">gps_vectornav_init()</a>, <a class="el" href="gsm_8c_source.html#l00397">gsm_send_report_continue()</a>, <a class="el" href="hf__float_8c_source.html#l00541">hff_update_gps()</a>, <a class="el" href="max7456_8c_source.html#l00264">home_direction()</a>, <a class="el" href="humid__sht_8c_source.html#l00316">humid_sht_periodic()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01518">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00281">ins_float_invariant_reset_ref()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00301">ins_float_invariant_reset_vertical_ref()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00116">ins_vectornav_monitor()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00230">ins_vectornav_set_pacc()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00221">ins_vectornav_set_sacc()</a>, <a class="el" href="mavlink_8c_source.html#l00764">mavlink_send_gps_raw_int()</a>, <a class="el" href="mavlink_8c_source.html#l00802">mavlink_send_gps_status()</a>, <a class="el" href="meteo__stick_8c_source.html#l00171">meteo_stick_send_data()</a>, <a class="el" href="meteo__france__DAQ_8c_source.html#l00092">mf_daq_send_report()</a>, <a class="el" href="mf__ptu_8c_source.html#l00095">mf_ptu_periodic()</a>, <a class="el" href="common__nav_8c_source.html#l00107">nav_reset_utm_zone()</a>, <a class="el" href="nps__sensor__gps_8c_source.html#l00010">nps_sensor_gps_init()</a>, <a class="el" href="nps__sensor__gps_8c_source.html#l00039">nps_sensor_gps_run_step()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="potential_8c_source.html#l00058">potential_task()</a>, <a class="el" href="exif__module_8c_source.html#l00038">push_gps_to_vision()</a>, <a class="el" href="e__identification__fr_8c_source.html#l00064">put_alt()</a>, <a class="el" href="gps__nmea__send_8c_source.html#l00082">recover_gps_data()</a>, <a class="el" href="ins__flow_8c_source.html#l00658">reset_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00129">reset_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01295">reset_ref()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00179">reset_ref()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00079">reset_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00251">reset_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00595">reset_ref()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00140">reset_vertical_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01346">reset_vertical_ref()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00190">reset_vertical_ref()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00086">reset_vertical_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00275">reset_vertical_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00614">reset_vertical_ref()</a>, <a class="el" href="traffic__info_8c_source.html#l00057">send_acinfo_lla()</a>, <a class="el" href="cloud__sensor_8c_source.html#l00218">send_cloud_sensor_data()</a>, <a class="el" href="rotorcraft_2autopilot__firmware_8c_source.html#l00193">send_fp_min()</a>, <a class="el" href="gps_8c_source.html#l00152">send_gps()</a>, <a class="el" href="gps_8c_source.html#l00200">send_gps_int()</a>, <a class="el" href="gps_8c_source.html#l00231">send_gps_lla()</a>, <a class="el" href="gps_8c_source.html#l00254">send_gps_sol()</a>, <a class="el" href="autopilot_8c_source.html#l00097">send_minimal_com()</a>, <a class="el" href="rotorcraft_2autopilot__firmware_8c_source.html#l00114">send_status()</a>, <a class="el" href="gps_8c_source.html#l00124">send_svinfo()</a>, <a class="el" href="gps_8c_source.html#l00136">send_svinfo_available()</a>, <a class="el" href="gps_8c_source.html#l00112">send_svinfo_id()</a>, <a class="el" href="tfmini__nps_8c_source.html#l00083">sim_overwrite_lidar()</a>, <a class="el" href="nav__smooth_8c_source.html#l00183">snav_on_time()</a>, <a class="el" href="tcas_8c_source.html#l00117">tcas_periodic_task_1Hz()</a>, <a class="el" href="temp__temod_8c_source.html#l00074">temod_event()</a>, and <a class="el" href="traffic__info_8c_source.html#l00108">update_geoid_height()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="airspeed__ets_8c_source.html#l00145">airspeed_ets_read_event()</a>, <a class="el" href="alt__filter_8c_source.html#l00061">alt_filter_periodic()</a>, <a class="el" href="modules_2ins_2ins__arduimu_8c_source.html#l00069">ArduIMU_periodicGPS()</a>, <a class="el" href="fixedwing_2autopilot__static_8c_source.html#l00216">autopilot_failsafe_checks()</a>, <a class="el" href="baro__apogee_8c_source.html#l00075">baro_apogee_event()</a>, <a class="el" href="baro__sim_8c_source.html#l00041">baro_sim_periodic()</a>, <a class="el" href="gps__nmea__send_8c_source.html#l00105">build_nmea_sentence()</a>, <a class="el" href="nav__fish_8c_source.html#l00403">calculate_new_heading()</a>, <a class="el" href="cloud__sensor_8c_source.html#l00397">cloud_sensor_callback()</a>, <a class="el" href="max7456_8c_source.html#l00644">draw_osd()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00654">error_output()</a>, <a class="el" href="formation_8c_source.html#l00124">formation_flight()</a>, <a class="el" href="generic__com_8c_source.html#l00070">generic_com_periodic()</a>, <a class="el" href="geo__mag_8c_source.html#l00059">geo_mag_event()</a>, <a class="el" href="gps__piksi_8c_source.html#l00283">get_fix_mode()</a>, <a class="el" href="gps_8c_source.html#l00321">gps_cb()</a>, <a class="el" href="gps_8c_source.html#l00308">gps_fix_valid()</a>, <a class="el" href="gps_8c_source.html#l00377">gps_init()</a>, <a class="el" href="gps__nmea__send_8c_source.html#l00221">gps_nmea_get_system_date_str()</a>, <a class="el" href="gps_8c_source.html#l00292">gps_periodic_check()</a>, <a class="el" href="gps__sim_8c_source.html#l00025">gps_sim_init()</a>, <a class="el" href="gps__sim_8c_source.html#l00030">gps_sim_publish()</a>, <a class="el" href="gps_8h_source.html#l00199">gps_time_since_last_3dfix()</a>, <a class="el" href="ins__vectornav__wrapper_8c_source.html#l00031">gps_vectornav_init()</a>, <a class="el" href="gsm_8c_source.html#l00397">gsm_send_report_continue()</a>, <a class="el" href="hf__float_8c_source.html#l00541">hff_update_gps()</a>, <a class="el" href="max7456_8c_source.html#l00264">home_direction()</a>, <a class="el" href="humid__sht_8c_source.html#l00316">humid_sht_periodic()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01518">ins_ekf2_gnss_alt_align()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00281">ins_float_invariant_reset_ref()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00301">ins_float_invariant_reset_vertical_ref()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00116">ins_vectornav_monitor()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00248">ins_vectornav_propagate()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00230">ins_vectornav_set_pacc()</a>, <a class="el" href="ins__vectornav_8c_source.html#l00221">ins_vectornav_set_sacc()</a>, <a class="el" href="mavlink_8c_source.html#l00764">mavlink_send_gps_raw_int()</a>, <a class="el" href="mavlink_8c_source.html#l00802">mavlink_send_gps_status()</a>, <a class="el" href="meteo__stick_8c_source.html#l00171">meteo_stick_send_data()</a>, <a class="el" href="meteo__france__DAQ_8c_source.html#l00092">mf_daq_send_report()</a>, <a class="el" href="mf__ptu_8c_source.html#l00095">mf_ptu_periodic()</a>, <a class="el" href="common__nav_8c_source.html#l00107">nav_reset_utm_zone()</a>, <a class="el" href="nps__sensor__gps_8c_source.html#l00010">nps_sensor_gps_init()</a>, <a class="el" href="nps__sensor__gps_8c_source.html#l00039">nps_sensor_gps_run_step()</a>, <a class="el" href="xsens_8c_source.html#l00184">parse_xsens_msg()</a>, <a class="el" href="potential_8c_source.html#l00058">potential_task()</a>, <a class="el" href="exif__module_8c_source.html#l00038">push_gps_to_vision()</a>, <a class="el" href="e__identification__fr_8c_source.html#l00064">put_alt()</a>, <a class="el" href="gps__nmea__send_8c_source.html#l00082">recover_gps_data()</a>, <a class="el" href="ins__flow_8c_source.html#l00658">reset_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00129">reset_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01295">reset_ref()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00179">reset_ref()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00079">reset_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00251">reset_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00595">reset_ref()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00140">reset_vertical_ref()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01346">reset_vertical_ref()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00190">reset_vertical_ref()</a>, <a class="el" href="ins__gps__passthrough__utm_8c_source.html#l00086">reset_vertical_ref()</a>, <a class="el" href="ins__int_8c_source.html#l00275">reset_vertical_ref()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00614">reset_vertical_ref()</a>, <a class="el" href="traffic__info_8c_source.html#l00057">send_acinfo_lla()</a>, <a class="el" href="cloud__sensor_8c_source.html#l00218">send_cloud_sensor_data()</a>, <a class="el" href="rotorcraft_2autopilot__firmware_8c_source.html#l00193">send_fp_min()</a>, <a class="el" href="gps_8c_source.html#l00152">send_gps()</a>, <a class="el" href="gps_8c_source.html#l00200">send_gps_int()</a>, <a class="el" href="gps_8c_source.html#l00231">send_gps_lla()</a>, <a class="el" href="gps_8c_source.html#l00254">send_gps_sol()</a>, <a class="el" href="autopilot_8c_source.html#l00097">send_minimal_com()</a>, <a class="el" href="rotorcraft_2autopilot__firmware_8c_source.html#l00114">send_status()</a>, <a class="el" href="gps_8c_source.html#l00124">send_svinfo()</a>, <a class="el" href="gps_8c_source.html#l00136">send_svinfo_available()</a>, <a class="el" href="gps_8c_source.html#l00112">send_svinfo_id()</a>, <a class="el" href="tfmini__nps_8c_source.html#l00083">sim_overwrite_lidar()</a>, <a class="el" href="nav__smooth_8c_source.html#l00183">snav_on_time()</a>, <a class="el" href="tcas_8c_source.html#l00117">tcas_periodic_task_1Hz()</a>, <a class="el" href="temp__temod_8c_source.html#l00074">temod_event()</a>, and <a class="el" href="traffic__info_8c_source.html#l00108">update_geoid_height()</a>.</p>
 
 </div>
 </div>

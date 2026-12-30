@@ -1,65 +1,71 @@
 <map id="stateGetLlaOrigin_f" name="stateGetLlaOrigin_f">
-<area shape="rect" id="Node000001" title="Get the LLA position of the frame origin (float)." alt="" coords="5,161,153,189"/>
-<area shape="poly" id="edge34_Node000001_Node000001" title=" " alt="" coords="54,161,50,152,53,143,63,137,79,135,96,137,106,145,101,146,94,142,79,140,65,142,57,146,55,152,59,161"/>
-<area shape="rect" id="Node000002" href="$e__identification__fr_8c.html#ae42fb17fa70ad0cb94e7ebee1f24073c" title=" " alt="" coords="201,161,239,189"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,173,188,174,183,176,154,178"/>
-<area shape="rect" id="Node000003" href="$e__identification__fr_8c.html#af46aee3f4ea5943261ce0a748645d5ab" title=" " alt="" coords="334,5,400,33"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="222,160,242,104,261,72,285,44,321,27,317,30,289,48,265,75,247,106,227,162"/>
-<area shape="rect" id="Node000004" href="$e__identification__fr_8c.html#ad38b113b8c749a0ad70f3226ce4be6c8" title=" " alt="" coords="287,57,447,85"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="228,159,251,128,285,96,299,90,295,94,289,100,255,131,232,163"/>
-<area shape="rect" id="Node000007" href="$e__identification__fr_8c.html#abe4d49e345383266eb45de2d01dc9998" title=" " alt="" coords="334,161,400,189"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="239,173,321,174,316,176,240,178"/>
-<area shape="rect" id="Node000019" href="$e__identification__fr_8c.html#ab86f66c5c2a551aabe930fff3a5120d3" title=" " alt="" coords="299,213,436,241"/>
-<area shape="poly" id="edge19_Node000002_Node000019" title=" " alt="" coords="239,180,288,198,310,207,305,208,286,203,240,185"/>
-<area shape="rect" id="Node000024" href="$e__identification__fr_8c.html#a58d75f9f286ae788eb5a93131c69b9cf" title=" " alt="" coords="333,109,402,137"/>
-<area shape="poly" id="edge27_Node000002_Node000024" title=" " alt="" coords="238,166,286,147,320,138,315,140,288,152,241,170"/>
-<area shape="rect" id="Node000025" href="$e__identification__fr_8c.html#ad697ac22d1fafd997a6033c81aac40c9" title=" " alt="" coords="326,279,409,306"/>
-<area shape="poly" id="edge29_Node000002_Node000025" title=" " alt="" coords="231,187,256,218,289,250,319,271,314,271,285,255,252,222,230,192"/>
-<area shape="rect" id="Node000028" href="$uart_8c.html#a70569087d789605493bce97141e1664f" title=" " alt="" coords="307,331,427,358"/>
-<area shape="poly" id="edge32_Node000002_Node000028" title=" " alt="" coords="225,187,245,250,264,285,289,316,296,323,291,322,285,320,259,288,240,252,223,192"/>
-<area shape="rect" id="Node000005" href="$group__state__velocity.html#ga1396b84069296dc0353f25281a472c08" title="Get norm of horizontal ground speed (float)." alt="" coords="495,41,728,69"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="447,63,482,63,477,65,449,68"/>
-<area shape="rect" id="Node000006" href="$group__state__velocity.html#ga990849172b82f2e3bc1ab9da2395c9c4" title=" " alt="" coords="776,17,965,62"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="728,45,762,45,757,47,729,51"/>
-<area shape="rect" id="Node000008" href="$group__state__position.html#ga709cb674566082d71719884e61f21cb6" title="Get position in LLA coordinates (int)." alt="" coords="532,109,691,137"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="400,166,531,140,526,142,401,171"/>
-<area shape="rect" id="Node000009" href="$group__state__position.html#gad0fedf046f198eace06305e56fc7a0f8" title="Calculate LLA (int) from any other available representation." alt="" coords="788,85,953,113"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="691,113,775,108,770,109,692,118"/>
-<area shape="rect" id="Node000010" href="$group__math__geodetic__int.html#gaaeff7441301129ca712e828b9b4f474e" title="Convert a local ENU position to ECEF." alt="" coords="1247,56,1388,84"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="933,82,964,71,987,56,997,49,1012,43,1075,33,1138,33,1198,39,1253,52,1247,52,1198,45,1138,38,1075,38,1014,48,1000,54,990,61,966,76,935,87"/>
-<area shape="rect" id="Node000012" href="$group__math__geodetic__int.html#gaf92579b72a2adb1aaac73fae89553fca" title="Convert a local NED position to ECEF." alt="" coords="1019,57,1160,85"/>
-<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="952,86,1006,82,1001,83,954,91"/>
-<area shape="rect" id="Node000013" href="$group__math__geodetic__int.html#gaea47a32071c2427f895fcb1df32c4e23" title="Convert a ECEF to LLA." alt="" coords="1038,159,1141,186"/>
-<area shape="poly" id="edge13_Node000009_Node000013" title=" " alt="" coords="925,111,966,123,1041,153,1036,152,964,128,925,116"/>
-<area shape="rect" id="Node000016" href="$pprz__geodetic__float_8c.html#a30c2e47ec9a898079c04e8b08496b455" title=" " alt="" coords="1039,220,1141,248"/>
-<area shape="poly" id="edge16_Node000009_Node000016" title=" " alt="" coords="943,111,967,124,984,142,992,160,1000,178,1015,196,1037,213,1032,212,1011,200,995,181,987,162,979,145,963,128,942,116"/>
-<area shape="rect" id="Node000011" href="$group__math__geodetic__int.html#gaabe6e63048c95afdffdd4a581dc5f2b8" title="Rotate a vector from ENU to ECEF." alt="" coords="1469,56,1615,84"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1388,67,1456,70,1450,70,1389,72"/>
-<area shape="poly" id="edge12_Node000012_Node000010" title=" " alt="" coords="1160,68,1234,70,1229,71,1161,73"/>
-<area shape="rect" id="Node000014" href="$group__math__geodetic__double.html#ga9d3464ccabcd97db9fb4e1c7d25dfe16" title=" " alt="" coords="1264,160,1371,188"/>
-<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="1141,170,1251,173,1246,174,1142,175"/>
-<area shape="rect" id="Node000015" href="$pprz__geodetic__float_8c.html#adecd186d51b41b09f0cad928c0d2f68e" title=" " alt="" coords="1265,108,1370,136"/>
-<area shape="poly" id="edge15_Node000013_Node000015" title=" " alt="" coords="1141,159,1248,137,1253,136,1142,164"/>
-<area shape="rect" id="Node000017" href="$pprz__geodetic__float_8c.html#a28b6e05c87f50f1e5290e36407095fb6" title=" " alt="" coords="1214,280,1421,308"/>
-<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="1141,246,1215,266,1245,276,1240,276,1214,271,1141,251"/>
-<area shape="rect" id="Node000018" href="$pprz__geodetic__float_8c.html#a21ea1b369f7d4abd984fb89c488dde24" title=" " alt="" coords="1248,212,1387,256"/>
-<area shape="poly" id="edge18_Node000016_Node000018" title=" " alt="" coords="1141,231,1235,234,1230,234,1141,236"/>
-<area shape="poly" id="edge20_Node000019_Node000016" title=" " alt="" coords="436,225,495,226,1024,231,1021,235,495,231,437,231"/>
-<area shape="rect" id="Node000020" href="$nav_2waypoints_8c.html#a3c92e53204c086a9e9104c84fe8b09ac" title="Get LLA coordinates of waypoint." alt="" coords="545,189,678,217"/>
-<area shape="poly" id="edge21_Node000019_Node000020" title=" " alt="" coords="436,218,532,210,527,212,437,223"/>
-<area shape="rect" id="Node000021" href="$nav_2waypoints_8c.html#a10acece8582506367e9e9df3694bf31b" title="update global LLA coordinates from its ENU coordinates" alt="" coords="797,137,944,165"/>
-<area shape="poly" id="edge22_Node000020_Node000021" title=" " alt="" coords="678,187,786,168,781,169,679,193"/>
-<area shape="rect" id="Node000023" href="$nav_2waypoints_8c.html#a4f584367219ec09db0e1df24c85e7a1b" title=" " alt="" coords="797,189,944,217"/>
-<area shape="poly" id="edge26_Node000020_Node000023" title=" " alt="" coords="678,201,784,203,779,204,678,206"/>
-<area shape="poly" id="edge23_Node000021_Node000010" title=" " alt="" coords="944,135,1234,85,1229,86,945,140"/>
-<area shape="poly" id="edge24_Node000021_Node000013" title=" " alt="" coords="944,156,1025,166,1020,166,945,161"/>
-<area shape="rect" id="Node000022" href="$group__state__position.html#gae010636a0c8b446e239ca8c2d3318d0e" title="Get the coordinate NED frame origin (int)." alt="" coords="1013,272,1166,300"/>
-<area shape="poly" id="edge25_Node000021_Node000022" title=" " alt="" coords="944,163,967,176,984,196,992,217,999,238,1015,257,1023,265,1018,264,1011,261,994,240,987,219,980,199,963,180,943,168"/>
-<area shape="poly" id="edge28_Node000024_Node000008" title=" " alt="" coords="402,121,519,122,514,124,403,126"/>
-<area shape="rect" id="Node000026" href="$group__state__velocity.html#ga6f8b83126a235daea584aa9ce97f7fac" title="Get dir of horizontal ground speed (float)." alt="" coords="504,291,719,318"/>
-<area shape="poly" id="edge30_Node000025_Node000026" title=" " alt="" coords="409,292,491,298,485,299,410,297"/>
-<area shape="rect" id="Node000027" href="$group__state__velocity.html#gad9b7b6ea39d5a4ee3e824f97204c4bb5" title=" " alt="" coords="776,292,965,336"/>
-<area shape="poly" id="edge31_Node000026_Node000027" title=" " alt="" coords="720,306,763,310,757,310,720,311"/>
-<area shape="rect" id="Node000029" href="$linux_2mcu__periph_2uart__arch_8c.html#a33e2bacaecae6e2adcd64c2cc6bb73a0" title=" " alt="" coords="556,343,667,370"/>
-<area shape="poly" id="edge33_Node000028_Node000029" title=" " alt="" coords="428,345,543,353,537,353,428,350"/>
+<area shape="rect" id="Node000001" title="Get the LLA position of the frame origin (float)." alt="" coords="5,184,153,212"/>
+<area shape="poly" id="edge37_Node000001_Node000001" title=" " alt="" coords="54,184,50,175,53,166,63,160,79,157,96,160,106,167,101,169,94,165,79,163,65,165,57,169,55,175,59,183"/>
+<area shape="rect" id="Node000002" href="$e__identification__fr_8c.html#ae42fb17fa70ad0cb94e7ebee1f24073c" title=" " alt="" coords="201,184,239,212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,195,188,197,183,199,154,200"/>
+<area shape="rect" id="Node000003" href="$e__identification__fr_8c.html#af46aee3f4ea5943261ce0a748645d5ab" title=" " alt="" coords="334,28,400,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="222,182,242,127,261,95,285,66,321,49,317,53,289,71,265,98,247,129,227,185"/>
+<area shape="rect" id="Node000004" href="$e__identification__fr_8c.html#ad38b113b8c749a0ad70f3226ce4be6c8" title=" " alt="" coords="287,80,447,108"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="228,182,251,150,285,118,299,113,295,116,289,123,255,154,232,186"/>
+<area shape="rect" id="Node000010" href="$e__identification__fr_8c.html#abe4d49e345383266eb45de2d01dc9998" title=" " alt="" coords="334,184,400,212"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="239,195,321,197,316,199,240,200"/>
+<area shape="rect" id="Node000022" href="$e__identification__fr_8c.html#ab86f66c5c2a551aabe930fff3a5120d3" title=" " alt="" coords="299,236,436,264"/>
+<area shape="poly" id="edge22_Node000002_Node000022" title=" " alt="" coords="239,202,288,221,310,230,305,231,286,226,240,208"/>
+<area shape="rect" id="Node000027" href="$e__identification__fr_8c.html#a58d75f9f286ae788eb5a93131c69b9cf" title=" " alt="" coords="333,132,402,160"/>
+<area shape="poly" id="edge30_Node000002_Node000027" title=" " alt="" coords="238,188,286,170,320,160,315,163,288,175,241,193"/>
+<area shape="rect" id="Node000028" href="$e__identification__fr_8c.html#ad697ac22d1fafd997a6033c81aac40c9" title=" " alt="" coords="326,301,409,329"/>
+<area shape="poly" id="edge32_Node000002_Node000028" title=" " alt="" coords="231,209,256,241,289,273,319,294,314,294,285,277,252,245,230,214"/>
+<area shape="rect" id="Node000031" href="$uart_8c.html#a70569087d789605493bce97141e1664f" title=" " alt="" coords="307,353,427,381"/>
+<area shape="poly" id="edge35_Node000002_Node000031" title=" " alt="" coords="225,210,245,273,264,308,289,339,296,346,291,345,285,342,259,311,240,275,223,215"/>
+<area shape="rect" id="Node000005" href="$group__state__velocity.html#ga1396b84069296dc0353f25281a472c08" title="Get norm of horizontal ground speed (float)." alt="" coords="495,53,728,81"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="447,83,482,81,477,83,449,88"/>
+<area shape="rect" id="Node000006" href="$group__state__velocity.html#ga990849172b82f2e3bc1ab9da2395c9c4" title=" " alt="" coords="776,18,965,63"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="728,53,762,51,757,53,729,58"/>
+<area shape="rect" id="Node000007" href="$group__state__velocity.html#ga440e1db9aa0854e8cea50670d7055450" title=" " alt="" coords="1013,5,1173,33"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="965,29,1000,28,995,29,966,34"/>
+<area shape="rect" id="Node000008" href="$pprz__geodetic__float_8c.html#ac36c2e51de3064e3919a1f58f884342e" title=" " alt="" coords="1251,5,1398,33"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1174,17,1238,19,1233,20,1174,22"/>
+<area shape="rect" id="Node000009" href="$pprz__geodetic__float_8c.html#ac44c5ea35811dcd7f50fb3741d0c12ad" title=" " alt="" coords="1476,5,1623,33"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1398,17,1463,19,1457,20,1399,22"/>
+<area shape="rect" id="Node000011" href="$group__state__position.html#ga709cb674566082d71719884e61f21cb6" title="Get position in LLA coordinates (int)." alt="" coords="532,132,691,160"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="400,188,531,162,526,164,401,193"/>
+<area shape="rect" id="Node000012" href="$group__state__position.html#gad0fedf046f198eace06305e56fc7a0f8" title="Calculate LLA (int) from any other available representation." alt="" coords="788,108,953,136"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="691,136,775,130,770,131,692,141"/>
+<area shape="rect" id="Node000013" href="$group__math__geodetic__int.html#gaaeff7441301129ca712e828b9b4f474e" title="Convert a local ENU position to ECEF." alt="" coords="1254,107,1395,134"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="953,119,1241,120,1235,121,953,124"/>
+<area shape="rect" id="Node000015" href="$group__math__geodetic__int.html#gaf92579b72a2adb1aaac73fae89553fca" title="Convert a local NED position to ECEF." alt="" coords="1023,57,1164,85"/>
+<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="934,105,1017,88,1012,90,935,110"/>
+<area shape="rect" id="Node000016" href="$group__math__geodetic__int.html#gaea47a32071c2427f895fcb1df32c4e23" title="Convert a ECEF to LLA." alt="" coords="1042,209,1145,237"/>
+<area shape="poly" id="edge16_Node000012_Node000016" title=" " alt="" coords="931,134,966,146,1016,171,1061,201,1056,200,1014,176,964,151,931,139"/>
+<area shape="rect" id="Node000019" href="$pprz__geodetic__float_8c.html#a30c2e47ec9a898079c04e8b08496b455" title=" " alt="" coords="1042,263,1144,290"/>
+<area shape="poly" id="edge19_Node000012_Node000019" title=" " alt="" coords="946,134,967,146,979,159,986,172,992,197,998,223,1004,235,1015,247,1030,259,1025,258,1011,250,1000,238,993,224,987,199,981,174,974,162,963,151,945,139"/>
+<area shape="rect" id="Node000014" href="$group__math__geodetic__int.html#gaabe6e63048c95afdffdd4a581dc5f2b8" title="Rotate a vector from ENU to ECEF." alt="" coords="1476,107,1623,134"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1395,118,1464,120,1458,121,1396,123"/>
+<area shape="poly" id="edge15_Node000015_Node000013" title=" " alt="" coords="1161,83,1244,103,1239,103,1161,88"/>
+<area shape="rect" id="Node000017" href="$group__math__geodetic__double.html#ga9d3464ccabcd97db9fb4e1c7d25dfe16" title=" " alt="" coords="1271,159,1378,186"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="1145,209,1253,188,1258,187,1146,215"/>
+<area shape="rect" id="Node000018" href="$pprz__geodetic__float_8c.html#adecd186d51b41b09f0cad928c0d2f68e" title=" " alt="" coords="1272,211,1377,238"/>
+<area shape="poly" id="edge18_Node000016_Node000018" title=" " alt="" coords="1145,221,1259,224,1254,224,1145,226"/>
+<area shape="rect" id="Node000020" href="$pprz__geodetic__float_8c.html#a28b6e05c87f50f1e5290e36407095fb6" title=" " alt="" coords="1221,263,1428,290"/>
+<area shape="poly" id="edge20_Node000019_Node000020" title=" " alt="" coords="1145,274,1209,276,1203,277,1145,279"/>
+<area shape="rect" id="Node000021" href="$pprz__geodetic__float_8c.html#a21ea1b369f7d4abd984fb89c488dde24" title=" " alt="" coords="1255,314,1394,359"/>
+<area shape="poly" id="edge21_Node000019_Node000021" title=" " alt="" coords="1145,287,1242,315,1237,314,1144,292"/>
+<area shape="poly" id="edge23_Node000022_Node000019" title=" " alt="" coords="436,250,1028,272,1026,277,436,255"/>
+<area shape="rect" id="Node000023" href="$nav_2waypoints_8c.html#a3c92e53204c086a9e9104c84fe8b09ac" title="Get LLA coordinates of waypoint." alt="" coords="545,212,678,240"/>
+<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="436,240,532,233,527,234,437,246"/>
+<area shape="rect" id="Node000024" href="$nav_2waypoints_8c.html#a10acece8582506367e9e9df3694bf31b" title="update global LLA coordinates from its ENU coordinates" alt="" coords="797,160,944,188"/>
+<area shape="poly" id="edge25_Node000023_Node000024" title=" " alt="" coords="678,210,786,191,781,192,679,215"/>
+<area shape="rect" id="Node000026" href="$nav_2waypoints_8c.html#a4f584367219ec09db0e1df24c85e7a1b" title=" " alt="" coords="797,212,944,240"/>
+<area shape="poly" id="edge29_Node000023_Node000026" title=" " alt="" coords="678,223,784,225,779,226,678,228"/>
+<area shape="poly" id="edge26_Node000024_Node000013" title=" " alt="" coords="944,163,1241,130,1236,131,945,168"/>
+<area shape="poly" id="edge27_Node000024_Node000016" title=" " alt="" coords="936,186,1029,208,1024,209,936,191"/>
+<area shape="rect" id="Node000025" href="$group__state__position.html#gae010636a0c8b446e239ca8c2d3318d0e" title="Get the coordinate NED frame origin (int)." alt="" coords="1017,315,1170,342"/>
+<area shape="poly" id="edge28_Node000024_Node000025" title=" " alt="" coords="945,185,967,198,979,211,986,224,992,250,998,276,1004,288,1015,300,1022,307,1016,306,1011,304,1000,291,993,277,987,251,981,226,974,214,963,203,944,191"/>
+<area shape="poly" id="edge31_Node000027_Node000011" title=" " alt="" coords="402,143,519,145,514,147,403,148"/>
+<area shape="rect" id="Node000029" href="$group__state__velocity.html#ga6f8b83126a235daea584aa9ce97f7fac" title="Get dir of horizontal ground speed (float)." alt="" coords="504,313,719,341"/>
+<area shape="poly" id="edge33_Node000028_Node000029" title=" " alt="" coords="409,315,491,321,485,321,410,320"/>
+<area shape="rect" id="Node000030" href="$group__state__velocity.html#gad9b7b6ea39d5a4ee3e824f97204c4bb5" title=" " alt="" coords="776,314,965,359"/>
+<area shape="poly" id="edge34_Node000029_Node000030" title=" " alt="" coords="720,328,763,332,757,333,720,334"/>
+<area shape="rect" id="Node000032" href="$linux_2mcu__periph_2uart__arch_8c.html#a33e2bacaecae6e2adcd64c2cc6bb73a0" title=" " alt="" coords="556,365,667,393"/>
+<area shape="poly" id="edge36_Node000031_Node000032" title=" " alt="" coords="428,367,543,376,537,376,428,373"/>
 </map>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX135 =
 {
+"module__ins.html":[1,237],
 "module__ins.html#module_load_example__ins":[1,237,0],
 "module__ins.html#module_xml__ins":[1,237,0,0],
 "module__ins_alt_float.html":[1,238],
@@ -248,6 +249,5 @@ var NAVTREEINDEX135 =
 "module__mag_rm3100.html#module_load_example__mag_rm3100":[1,429,0],
 "module__mag_rm3100.html#module_xml__mag_rm3100":[1,429,2,0],
 "module__mag_uavcan.html":[1,430],
-"module__mag_uavcan.html#configuration__mag_uavcan":[1,430,1],
-"module__mag_uavcan.html#functions__mag_uavcan":[1,430,2]
+"module__mag_uavcan.html#configuration__mag_uavcan":[1,430,1]
 };

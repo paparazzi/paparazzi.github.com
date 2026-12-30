@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"linear__flow__fit_8h.html#ac6c693cb960e25ed823b5fba184d6537":[9,0,1,0,6,12,2,2,0,3],
 "linear__flow__fit_8h.html#ace7b27b919d91c34b4731583b369ee48":[9,0,1,0,6,12,2,2,0,7],
 "linear__flow__fit_8h.html#ad12e4852190617513c8e859456f45494":[9,0,1,0,6,12,2,2,0,1],
 "linear__flow__fit_8h.html#ad96c136057bf95b8ca88d210c453dae3":[9,0,1,0,6,12,2,2,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "lis302dl__regs_8h.html":[9,0,1,0,7,71],
 "lis302dl__regs_8h.html#a5725e7a6dc0fb0686a772eb736fc7a01":[9,0,1,0,7,71,5],
 "lis302dl__regs_8h.html#a608ba5b2e7c444cb9d469a7ed8c753ae":[9,0,1,0,7,71,2],
-"lis302dl__regs_8h.html#a70823d83f2f2f6447353f23bb7c0faed":[9,0,1,0,7,71,6],
-"lis302dl__regs_8h.html#a72031c26142ebe1e96c4994fecf7a608":[9,0,1,0,7,71,9]
+"lis302dl__regs_8h.html#a70823d83f2f2f6447353f23bb7c0faed":[9,0,1,0,7,71,6]
 };

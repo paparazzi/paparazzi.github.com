@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"mag__qmc5883l_8c.html#ad8d8e11c7ba3358f330e39a14568d0db":[9,0,1,0,6,65,69,2],
 "mag__qmc5883l_8c.html#add8408e3650fa4ee6ce7d6d86188e244":[9,0,1,0,6,65,69,9],
 "mag__qmc5883l_8c.html#afcb14eb0425acd1a1884a0fc8f43b981":[9,0,1,0,6,65,69,8],
 "mag__qmc5883l_8c_source.html":[9,0,1,0,6,65,69],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "matekF765-WING_8h.html#a7769af3a5d7785eb756c5d0378ed7051":[9,0,1,0,1,11,0,1,41],
 "matekF765-WING_8h.html#a781fe04b3bde53d0b15b6eefbc1a8794":[9,0,1,0,1,11,0,1,29],
 "matekF765-WING_8h.html#a787b5d0dff7658e5e923331317635545":[9,0,1,0,1,11,0,1,50],
-"matekF765-WING_8h.html#a7afe2958e694b8dbafb9ba80c136e703":[9,0,1,0,1,11,0,1,32],
-"matekF765-WING_8h.html#a7ea27a1248fdb7ecc776cc16d56d52b8":[9,0,1,0,1,11,0,1,55]
+"matekF765-WING_8h.html#a7afe2958e694b8dbafb9ba80c136e703":[9,0,1,0,1,11,0,1,32]
 };

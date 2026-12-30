@@ -1,5 +1,6 @@
 var NAVTREEINDEX134 =
 {
+"module__guidance_rover_steering.html#module_xml__guidance_rover_steering":[1,196,1,0],
 "module__gumstix_qr_code_spi_link.html":[1,499],
 "module__gumstix_qr_code_spi_link.html#functions__gumstix_qr_code_spi_link":[1,499,1],
 "module__gumstix_qr_code_spi_link.html#module_load_example__gumstix_qr_code_spi_link":[1,499,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX134 =
 "module__imu_xsens.html#configuration__imu_xsens":[1,236,1],
 "module__imu_xsens.html#functions__imu_xsens":[1,236,2],
 "module__imu_xsens.html#module_load_example__imu_xsens":[1,236,0],
-"module__imu_xsens.html#module_xml__imu_xsens":[1,236,2,0],
-"module__ins.html":[1,237]
+"module__imu_xsens.html#module_xml__imu_xsens":[1,236,2,0]
 };

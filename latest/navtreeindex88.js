@@ -1,5 +1,6 @@
 var NAVTREEINDEX88 =
 {
+"imu__aspirin_8h.html#aeafeb2e52542aacfde056216e597ab1a":[9,0,1,0,6,36,5,5],
 "imu__aspirin_8h.html#afe2fe8a7f14fa2170a07ff995a3e11c3":[9,0,1,0,6,36,5,0,2],
 "imu__aspirin_8h.html#structImuAspirin":[9,0,1,0,6,36,5,0],
 "imu__aspirin_8h_source.html":[9,0,1,0,6,36,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX88 =
 "imu__mpu60x0__i2c_8c.html#a4b597e78018eec2ee4c53ba739b298c6":[9,0,1,0,6,36,26,5],
 "imu__mpu60x0__i2c_8c.html#a6ef56483ca23c6683a59ace0472ace4c":[9,0,1,0,6,36,26,0],
 "imu__mpu60x0__i2c_8c.html#ad17d2b5d68bee1716b36c12a01cb1b31":[9,0,1,0,6,36,26,3],
-"imu__mpu60x0__i2c_8c.html#adc64a57ef94d3c388f4960b8e3ac952c":[9,0,1,0,6,36,26,6],
-"imu__mpu60x0__i2c_8c.html#af73dd4e827a45e228591fa1760febdae":[9,0,1,0,6,36,26,2]
+"imu__mpu60x0__i2c_8c.html#adc64a57ef94d3c388f4960b8e3ac952c":[9,0,1,0,6,36,26,6]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX133 =
 {
+"module__filter_1euro_imu.html#functions__filter_1euro_imu":[1,199,2],
 "module__filter_1euro_imu.html#module_load_example__filter_1euro_imu":[1,199,0],
 "module__filter_1euro_imu.html#module_xml__filter_1euro_imu":[1,199,2,0],
 "module__flight_benchmark.html":[1,35],
@@ -248,6 +249,5 @@ var NAVTREEINDEX133 =
 "module__guidance_rover_holonomic.html#module_xml__guidance_rover_holonomic":[1,195,1,0],
 "module__guidance_rover_steering.html":[1,196],
 "module__guidance_rover_steering.html#functions__guidance_rover_steering":[1,196,1],
-"module__guidance_rover_steering.html#module_load_example__guidance_rover_steering":[1,196,0],
-"module__guidance_rover_steering.html#module_xml__guidance_rover_steering":[1,196,1,0]
+"module__guidance_rover_steering.html#module_load_example__guidance_rover_steering":[1,196,0]
 };

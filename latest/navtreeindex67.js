@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"gps__skytraq_8h.html#a95bd474dc1a381b94c842a6c0b3073c4":[9,0,1,0,6,29,23,0,0],
 "gps__skytraq_8h.html#a9738beece2cc87861088fee196e15326":[9,0,1,0,6,29,23,0,3],
 "gps__skytraq_8h.html#a9cde3b4d641a915eae9d372fe0998778":[9,0,1,0,6,29,23,0,6],
 "gps__skytraq_8h.html#ac1bd9d7f19aed868e8f05341c6fd0676":[9,0,1,0,6,29,23,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "gps__ubx__ucenter_8c.html#ab7343253cd91b62bfa9d666f9a9b0320":[9,0,1,0,6,29,30,7],
 "gps__ubx__ucenter_8c.html#ab74e3048b2f7e0567cadcd56dad557f8":[9,0,1,0,6,29,30,9],
 "gps__ubx__ucenter_8c.html#ab91004201f6cfaad6576499e645c2606":[9,0,1,0,6,29,30,76],
-"gps__ubx__ucenter_8c.html#ab9aa18b1e00f53f983be44115151c92a":[9,0,1,0,6,29,30,66],
-"gps__ubx__ucenter_8c.html#ac0ff9d6eae1164d129297e1ed38482bb":[9,0,1,0,6,29,30,58]
+"gps__ubx__ucenter_8c.html#ab9aa18b1e00f53f983be44115151c92a":[9,0,1,0,6,29,30,66]
 };

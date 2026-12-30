@@ -1,5 +1,6 @@
 var NAVTREEINDEX189 =
 {
+"r8lib__min_8c.html#abd6a2ff6da5741932ef4a7f7948b9768":[9,0,1,0,4,0,2,7],
 "r8lib__min_8c.html#ae73c30e1658d722ce9ff2e671db331ca":[9,0,1,0,4,0,2,4],
 "r8lib__min_8c_source.html":[9,0,1,0,4,0,2],
 "r8lib__min_8h.html":[9,0,1,0,4,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX189 =
 "ring__buffer_8c.html#afa91b7fb42b04ec1aa11c0eb608e7e01":[9,0,1,0,8,4,4],
 "ring__buffer_8c_source.html":[9,0,1,0,8,4],
 "ring__buffer_8h.html":[9,0,1,0,8,5],
-"ring__buffer_8h.html#a1a7e43f900ef14f1b440e47f60c4a415":[9,0,1,0,8,5,2],
-"ring__buffer_8h.html#a1e87b0eda557a7710193193857b088f8":[9,0,1,0,8,5,0,3]
+"ring__buffer_8h.html#a1a7e43f900ef14f1b440e47f60c4a415":[9,0,1,0,8,5,2]
 };

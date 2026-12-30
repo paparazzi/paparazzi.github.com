@@ -1,5 +1,6 @@
 var NAVTREEINDEX201 =
 {
+"spa06__regs_8h.html#a5568a41fb039eeda17108c957a170445":[9,0,1,0,7,135,48],
 "spa06__regs_8h.html#a5588e97dba207580dcccacf1960a29c7":[9,0,1,0,7,135,50],
 "spa06__regs_8h.html#a578032d5b05df98c0e9044ae741d825e":[9,0,1,0,7,135,26],
 "spa06__regs_8h.html#a59ffb8fb424b888dc755360c0f33553b":[9,0,1,0,7,135,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX201 =
 "stabilization_8c.html#ad9100967a3aba7417a3e6f0ed2111dac":[9,0,1,0,3,1,23,35],
 "stabilization_8c.html#adacfd2a58a8ac37617466c2bcde0f312":[9,0,1,0,3,1,23,3],
 "stabilization_8c.html#adfc80da254aa5bbac3fc038eaaa3d9ad":[9,0,1,0,3,1,23,27],
-"stabilization_8c.html#ae0ff25590456201a3c9ff1dc7ea13415":[9,0,1,0,3,1,23,42],
-"stabilization_8c.html#ae2d2dc9d742cd2ce9038f6ea0ef4b96a":[9,0,1,0,3,1,23,13]
+"stabilization_8c.html#ae0ff25590456201a3c9ff1dc7ea13415":[9,0,1,0,3,1,23,42]
 };

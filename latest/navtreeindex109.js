@@ -1,5 +1,6 @@
 var NAVTREEINDEX109 =
 {
+"logger__file_8h.html#a43fc7cc11653aeca3ffbc6a22a383eb0":[9,0,1,0,6,42,6,2],
 "logger__file_8h.html#a61d6da065f21ff3b0317135f1f4d5367":[9,0,1,0,6,42,6,0],
 "logger__file_8h.html#ac15c2262d562fe07b457e6b7cc00d6ca":[9,0,1,0,6,42,6,1],
 "logger__file_8h_source.html":[9,0,1,0,6,42,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX109 =
 "lsm303d__regs_8h.html#a317978e9b7bb702fd3476f8e1e2f6521":[9,0,1,0,7,81,18],
 "lsm303d__regs_8h.html#a31c1e5bc74aef64f6dd80b4983115ad8":[9,0,1,0,7,81,19],
 "lsm303d__regs_8h.html#a350008431e7ec13e27b0ef8b8ffee628":[9,0,1,0,7,81,101],
-"lsm303d__regs_8h.html#a35ebaae2643ff22c3b5bd09465879318":[9,0,1,0,7,81,29],
-"lsm303d__regs_8h.html#a36939cf50203d6bed257c7fe3668ebe0":[9,0,1,0,7,81,74]
+"lsm303d__regs_8h.html#a35ebaae2643ff22c3b5bd09465879318":[9,0,1,0,7,81,29]
 };

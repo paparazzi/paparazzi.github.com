@@ -1,5 +1,6 @@
 var NAVTREEINDEX170 =
 {
+"paparazzi_messages.html#CIRCLE":[2,0,19],
 "paparazzi_messages.html#CIRCLE_STATUS":[2,2,18],
 "paparazzi_messages.html#COMMANDS":[2,0,70],
 "paparazzi_messages.html#COMMANDS_RAW":[2,1,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX170 =
 "paparazzi_messages.html#TUNE_VERT":[2,0,151],
 "paparazzi_messages.html#UART_ERRORS":[2,0,149],
 "paparazzi_messages.html#UBLOX_INFO":[2,0,54],
-"paparazzi_messages.html#VECTORNAV_INFO":[2,0,21],
-"paparazzi_messages.html#VERT_LOOP":[2,0,99]
+"paparazzi_messages.html#VECTORNAV_INFO":[2,0,21]
 };

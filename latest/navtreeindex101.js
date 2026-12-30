@@ -1,5 +1,6 @@
 var NAVTREEINDEX101 =
 {
+"l3g4200_8h.html#unionL3g4200_8data":[9,0,1,0,7,64,2],
 "l3g4200_8h_source.html":[9,0,1,0,7,64],
 "l3g4200__regs_8h.html":[9,0,1,0,7,65],
 "l3g4200__regs_8h.html#a00f850e8b10e86a2cd47fc4f667ed111":[9,0,1,0,7,65,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX101 =
 "lia_2chibios_2v1_81_2board_8h.html#ae2a2de6309f53c472915a4ec002a94d5":[9,0,1,0,1,8,0,0,0,27],
 "lia_2chibios_2v1_81_2board_8h.html#ae6eef5f45ba39c8c7c0b65487b2bc35a":[9,0,1,0,1,8,0,0,0,70],
 "lia_2chibios_2v1_81_2board_8h.html#ae74a702840b15e71530a2716b1ef497c":[9,0,1,0,1,8,0,0,0,65],
-"lia_2chibios_2v1_81_2board_8h.html#ae7a2417096c8215257d073da4d6d4c5f":[9,0,1,0,1,8,0,0,0,62],
-"lia_2chibios_2v1_81_2board_8h.html#aea0fdd84de1bf0f6a332cb07eac8e052":[9,0,1,0,1,8,0,0,0,6]
+"lia_2chibios_2v1_81_2board_8h.html#ae7a2417096c8215257d073da4d6d4c5f":[9,0,1,0,1,8,0,0,0,62]
 };

@@ -71,6 +71,7 @@ var gps_8h =
     [ "GPS_VALID_POS_UTM_BIT", "gps_8h.html#af31d3878b9af5c7c81cc659483a0ade2", null ],
     [ "GPS_VALID_VEL_ECEF_BIT", "gps_8h.html#a44ba829d5293a0bdac16d9a92a93c47f", null ],
     [ "GPS_VALID_VEL_NED_BIT", "gps_8h.html#a4531ee774c9d527018070ea34331b6ca", null ],
+    [ "GPS_VALID_VEL_NED_H_BIT", "gps_8h.html#ad791a1da1272a75107e7513e8a4faf59", null ],
     [ "GpsFixValid", "gps_8h.html#aae01b53fbd555bc8954b7ba297cb2cae", null ],
     [ "GpsId", "gps_8h.html#a43f1fa070e4a5ab9c05f5e8d34eaa4fd", null ],
     [ "GpsIsLost", "gps_8h.html#a3081afe8b82d023c748c40dfc49ff2f7", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX226 =
 {
+"traffic__info_8c.html#a613e84a3cdf3fbb12be8f2de43e6bff1":[9,0,1,0,6,46,15,13],
 "traffic__info_8c.html#adc09508a7a14d47c2d28cb1190a3cd48":[9,0,1,0,6,46,15,14],
 "traffic__info_8c_source.html":[9,0,1,0,6,46,15],
 "traffic__info_8h.html":[9,0,1,0,6,46,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX226 =
 "uavcan_8c.html#acee378e8bbac045295a43107e02dff2e":[9,0,1,0,6,76,0,1],
 "uavcan_8c.html#ae5140a66e4d2d1166229eac0ebb40869":[9,0,1,0,6,76,0,6],
 "uavcan_8c.html#ae5399417963e16078d01d41ed695522a":[9,0,1,0,6,76,0,4],
-"uavcan_8c.html#ae6564f0d7339faf0cc6f70d1bde4b8ad":[9,0,1,0,6,76,0,3],
-"uavcan_8c_source.html":[9,0,1,0,6,76,0]
+"uavcan_8c.html#ae6564f0d7339faf0cc6f70d1bde4b8ad":[9,0,1,0,6,76,0,3]
 };

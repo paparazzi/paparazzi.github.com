@@ -1,5 +1,6 @@
 var NAVTREEINDEX139 =
 {
+"module__telemetry_sim.html#module_load_example__telemetry_sim":[1,120,0],
 "module__telemetry_sim.html#module_xml__telemetry_sim":[1,120,1,0],
 "module__telemetry_superbitrf.html":[1,121],
 "module__telemetry_superbitrf.html#functions__telemetry_superbitrf":[1,121,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX139 =
 "modules_2actuators_2actuators_8h.html#structact__feedback__t_1_1act__feedback__set__t":[9,0,1,0,6,0,1,0,0],
 "modules_2actuators_2actuators_8h.html#structact__feedback__t_1_1act__feedback__set__t":[9,0,1,0,6,0,1,1],
 "modules_2actuators_2actuators_8h_source.html":[9,0,1,0,6,0,1],
-"modules_2adcs_2mcp355x_8h.html":[9,0,1,0,6,1,6],
-"modules_2adcs_2mcp355x_8h_source.html":[9,0,1,0,6,1,6]
+"modules_2adcs_2mcp355x_8h.html":[9,0,1,0,6,1,6]
 };

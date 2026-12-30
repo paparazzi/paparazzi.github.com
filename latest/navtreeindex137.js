@@ -1,5 +1,6 @@
 var NAVTREEINDEX137 =
 {
+"module__optical_flow_landing.html":[1,105],
 "module__optical_flow_landing.html#configuration__optical_flow_landing":[1,105,1],
 "module__optical_flow_landing.html#functions__optical_flow_landing":[1,105,2],
 "module__optical_flow_landing.html#module_load_example__optical_flow_landing":[1,105,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX137 =
 "module__servo_tester.html#module_xml__servo_tester":[1,525,2,0],
 "module__settings.html":[1,78],
 "module__settings.html#datalink_functions__settings":[1,78,2],
-"module__settings.html#event_functions":[1,78,1,1],
-"module__settings.html#files":[1,78,3]
+"module__settings.html#event_functions":[1,78,1,1]
 };

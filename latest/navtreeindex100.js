@@ -1,5 +1,6 @@
 var NAVTREEINDEX100 =
 {
+"jevois_8c.html#ad29a2f3a311c4adb39f30e6598517114":[9,0,1,0,6,65,0,0,4],
 "jevois_8c.html#adfd0559dc6ad82fac1d6c635f0a84682":[9,0,1,0,6,65,0,0,1,1],
 "jevois_8c.html#ae7c0a60712036dc7f1583b9954230c89":[9,0,1,0,6,65,0,0,9],
 "jevois_8c.html#ae85595e13dd1f413553d6c92e0a8c040":[9,0,1,0,6,65,0,0,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX100 =
 "l3g4200_8h.html#afd88e11802e033a953ddf464d775161d":[9,0,1,0,7,64,3],
 "l3g4200_8h.html#affef29745f5a82cfc679e157c57b9c40":[9,0,1,0,7,64,10],
 "l3g4200_8h.html#structL3g4200":[9,0,1,0,7,64,1],
-"l3g4200_8h.html#structL3g4200Config":[9,0,1,0,7,64,0],
-"l3g4200_8h.html#unionL3g4200_8data":[9,0,1,0,7,64,2]
+"l3g4200_8h.html#structL3g4200Config":[9,0,1,0,7,64,0]
 };

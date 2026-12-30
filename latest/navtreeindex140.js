@@ -1,5 +1,6 @@
 var NAVTREEINDEX140 =
 {
+"modules_2adcs_2mcp355x_8h_source.html":[9,0,1,0,6,1,6],
 "modules_2datalink_2superbitrf_8c.html":[9,0,1,0,6,15,23],
 "modules_2datalink_2superbitrf_8c.html#a00d1177de3911f3af7caa59f1b50298f":[9,0,1,0,6,15,23,23],
 "modules_2datalink_2superbitrf_8c.html#a06a950af7255fea459d7c6de8c8c0cad":[9,0,1,0,6,15,23,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX140 =
 "motor__mixing__types_8h.html#ae0bde1580d898b2d8c86cedcbe5470db":[9,0,1,0,6,0,36,6],
 "motor__mixing__types_8h.html#af50ca1da1df13c87ebd266722d1220af":[9,0,1,0,6,0,36,8],
 "motor__mixing__types_8h.html#afab49a83c7c75338e61f7fd6503e0c0c":[9,0,1,0,6,0,36,12],
-"motor__mixing__types_8h_source.html":[9,0,1,0,6,0,36],
-"mpl3115_8c.html":[9,0,1,0,7,96]
+"motor__mixing__types_8h_source.html":[9,0,1,0,6,0,36]
 };

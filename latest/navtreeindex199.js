@@ -1,5 +1,6 @@
 var NAVTREEINDEX199 =
 {
+"sim_2modules_2core_2threads__arch_8c.html#addd38f598de51416b8fd53904920d8f9":[9,0,1,0,0,2,1,1,4,15],
 "sim_2modules_2core_2threads__arch_8c.html#adea608f141ee222f13bb3867854572d1":[9,0,1,0,0,2,1,1,4,11],
 "sim_2modules_2core_2threads__arch_8c.html#ae0d3a7352bf2da42a851d82dc4f34dcd":[9,0,1,0,0,1,1,1,1,0,0],
 "sim_2modules_2core_2threads__arch_8c.html#ae0d3a7352bf2da42a851d82dc4f34dcd":[9,0,1,0,0,2,1,1,4,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX199 =
 "softi2c_8h_source.html":[9,0,1,0,5,13],
 "sonar__adc_8c.html":[9,0,1,0,6,67,2],
 "sonar__adc_8c.html#a0769aeb81f7af15e4e202176f71e9d21":[9,0,1,0,6,67,2,14],
-"sonar__adc_8c.html#a28728102be970e0e486af15cc540c564":[9,0,1,0,6,67,2,6],
-"sonar__adc_8c.html#a2b514354ec4e9489a17525bd4fd5e541":[9,0,1,0,6,67,2,15]
+"sonar__adc_8c.html#a28728102be970e0e486af15cc540c564":[9,0,1,0,6,67,2,6]
 };

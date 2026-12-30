@@ -1,5 +1,6 @@
 var NAVTREEINDEX89 =
 {
+"imu__mpu60x0__i2c_8c.html#af73dd4e827a45e228591fa1760febdae":[9,0,1,0,6,36,26,2],
 "imu__mpu60x0__i2c_8c_source.html":[9,0,1,0,6,36,26],
 "imu__mpu60x0__i2c_8h.html":[9,0,1,0,6,36,27],
 "imu__mpu60x0__i2c_8h.html#a06d943f6ded5d400bb6cbb7dec54d00f":[9,0,1,0,6,36,27,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX89 =
 "input__capture__arch_8c.html#a3ab90e4a00396e79e479a4a65ecaa72d":[9,0,1,0,0,0,0,11,0],
 "input__capture__arch_8c.html#a3aefdcefd7899f9ed06d0a9941bd9a6e":[9,0,1,0,0,0,0,11,24],
 "input__capture__arch_8c.html#a44bf84a33bf0f2e4a104f1aa64b1951f":[9,0,1,0,0,0,0,11,16],
-"input__capture__arch_8c.html#a453d5d32bb5964f53b55c03fd461ec67":[9,0,1,0,0,0,0,11,25],
-"input__capture__arch_8c.html#a4aacfdd6c9dcd4ed974d26f27c6e87d7":[9,0,1,0,0,0,0,11,14]
+"input__capture__arch_8c.html#a453d5d32bb5964f53b55c03fd461ec67":[9,0,1,0,0,0,0,11,25]
 };

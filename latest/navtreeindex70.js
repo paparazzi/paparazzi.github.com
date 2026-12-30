@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"group__math__algebra__double.html#a1e604dfad58d149b370252ea98f36888":[6,8,1,2,1,1],
 "group__math__algebra__double.html#a1f8142e3dfe541de26dc117698007423":[6,8,1,2,4,0],
 "group__math__algebra__double.html#a308df6fc15a5092f850ed3294a34ae84":[6,8,1,2,2,1],
 "group__math__algebra__double.html#a37b5d6d0b3733ce3ea196f6c8082eaef":[6,8,1,2,6,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "group__math__algebra__generic.html#ga347df966f27dace81b154c97456482dd":[6,8,1,1,23],
 "group__math__algebra__generic.html#ga387c18418c58cec896203d82d019e05f":[6,8,1,1,45],
 "group__math__algebra__generic.html#ga3be0e4a76ae654a7b0afa0f4c22a0c55":[6,8,1,1,39],
-"group__math__algebra__generic.html#ga3e1d5e693e55ff1f5f34ed1079dca76e":[6,8,1,1,93],
-"group__math__algebra__generic.html#ga3f3302835b5631d50ea560180ebf7e59":[6,8,1,1,68]
+"group__math__algebra__generic.html#ga3e1d5e693e55ff1f5f34ed1079dca76e":[6,8,1,1,93]
 };

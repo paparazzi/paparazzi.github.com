@@ -1,5 +1,6 @@
 var NAVTREEINDEX171 =
 {
+"paparazzi_messages.html#VERT_LOOP":[2,0,99],
 "paparazzi_messages.html#VFF":[2,0,113],
 "paparazzi_messages.html#VFF_EXTENDED":[2,0,112],
 "paparazzi_messages.html#VIDEO_ROI":[2,1,55],
@@ -248,6 +249,5 @@ var NAVTREEINDEX171 =
 "pdec_8c.html#aa0ba7480f8a448204af5cfedf4083a02":[9,0,1,0,6,16,6,22],
 "pdec_8c.html#aa2632d255fd59168c978e21bcfff5114":[9,0,1,0,6,16,6,8,5],
 "pdec_8c.html#ab2ab4de9eae062259b615fc1d89356ac":[9,0,1,0,6,16,6,3,2],
-"pdec_8c.html#ac050672f6c90a7210bac847d4e0f5c57":[9,0,1,0,6,16,6,8,0],
-"pdec_8c.html#ac425c1ca9da56ced0b777ca7223292db":[9,0,1,0,6,16,6,2,1]
+"pdec_8c.html#ac050672f6c90a7210bac847d4e0f5c57":[9,0,1,0,6,16,6,8,0]
 };

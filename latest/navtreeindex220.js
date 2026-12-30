@@ -1,5 +1,6 @@
 var NAVTREEINDEX220 =
 {
+"tawaki_8h.html#afd8cee2fb7cfce1b91317be24260b39c":[9,0,1,0,1,14,0,0,1,165],
 "tawaki_8h.html#afe9c0c4cb75f1c36995b5d548b23e6cf":[9,0,1,0,1,14,0,0,1,134],
 "tawaki_8h_source.html":[9,0,1,0,1,14,0,0,1],
 "tawaki__v2_80_8h.html":[9,0,1,0,1,14,0,3,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX220 =
 "temp__adc_8c.html":[9,0,1,0,6,65,86],
 "temp__adc_8c.html#a0ce7f593e572bd6e02324239b0c80119":[9,0,1,0,6,65,86,7],
 "temp__adc_8c.html#a0f5ed2486df124dccfe05f2dc3b032e7":[9,0,1,0,6,65,86,2],
-"temp__adc_8c.html#a266db1bf5ea82dcb94e97eb562c18473":[9,0,1,0,6,65,86,8],
-"temp__adc_8c.html#a2df8ccf86808a610221d62f6609dc964":[9,0,1,0,6,65,86,1]
+"temp__adc_8c.html#a266db1bf5ea82dcb94e97eb562c18473":[9,0,1,0,6,65,86,8]
 };
