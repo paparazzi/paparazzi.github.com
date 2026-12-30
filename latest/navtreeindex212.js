@@ -1,5 +1,12 @@
 var NAVTREEINDEX212 =
 {
+"tawaki_2chibios_2v1_80_2board_8h.html#a3ec0d2e84a765584a587d765302cefd4":[9,0,1,0,1,14,0,1,0,246],
+"tawaki_2chibios_2v1_80_2board_8h.html#a3ed50810d476eec14455af45039f78f6":[9,0,1,0,1,14,0,1,0,330],
+"tawaki_2chibios_2v1_80_2board_8h.html#a3f048f9054514013f562dc8b476886d0":[9,0,1,0,1,14,0,1,0,214],
+"tawaki_2chibios_2v1_80_2board_8h.html#a3f6c0c2e22d72a76b38116852774d637":[9,0,1,0,1,14,0,1,0,423],
+"tawaki_2chibios_2v1_80_2board_8h.html#a3faa165e8da3ec2799a8f56605df3bd2":[9,0,1,0,1,14,0,1,0,312],
+"tawaki_2chibios_2v1_80_2board_8h.html#a40209933b84b34d0eb77e2997229667f":[9,0,1,0,1,14,0,1,0,242],
+"tawaki_2chibios_2v1_80_2board_8h.html#a40a136862c9d24930236f2b9586e959b":[9,0,1,0,1,14,0,1,0,238],
 "tawaki_2chibios_2v1_80_2board_8h.html#a41045e1a3870d3eb864a2f34b03fc120":[9,0,1,0,1,14,0,1,0,314],
 "tawaki_2chibios_2v1_80_2board_8h.html#a429f51639d95c80f87313ebbe49b413d":[9,0,1,0,1,14,0,1,0,253],
 "tawaki_2chibios_2v1_80_2board_8h.html#a42f2ef726fc7a48b6038eee382c93c63":[9,0,1,0,1,14,0,1,0,481],
@@ -242,12 +249,5 @@ var NAVTREEINDEX212 =
 "tawaki_2chibios_2v1_80_2board_8h.html#aab61eeaa2c0616a7e4c0f0c250cb6d3b":[9,0,1,0,1,14,0,1,0,67],
 "tawaki_2chibios_2v1_80_2board_8h.html#aab8038de3d21529a7480df46cc7e6cff":[9,0,1,0,1,14,0,1,0,226],
 "tawaki_2chibios_2v1_80_2board_8h.html#aac8d81f4dcaccc62e3ce20a8ee1efd9d":[9,0,1,0,1,14,0,1,0,110],
-"tawaki_2chibios_2v1_80_2board_8h.html#aacae5f2ece1c97ebcf350821165fae68":[9,0,1,0,1,14,0,1,0,356],
-"tawaki_2chibios_2v1_80_2board_8h.html#aad04be48709eddb0e215dbe9ee1bd511":[9,0,1,0,1,14,0,1,0,70],
-"tawaki_2chibios_2v1_80_2board_8h.html#aad7ccbfca9d4bd146d0d48ad6473912e":[9,0,1,0,1,14,0,1,0,444],
-"tawaki_2chibios_2v1_80_2board_8h.html#aad98b9168836e3221989de95ffe90040":[9,0,1,0,1,14,0,1,0,321],
-"tawaki_2chibios_2v1_80_2board_8h.html#aaddc843efed03effa9394c3892a74eec":[9,0,1,0,1,14,0,1,0,162],
-"tawaki_2chibios_2v1_80_2board_8h.html#aae5f458b9f230693fafe40f0b3c916ea":[9,0,1,0,1,14,0,1,0,340],
-"tawaki_2chibios_2v1_80_2board_8h.html#aaf91e689e472afc97bbb7bff17ee7c9d":[9,0,1,0,1,14,0,1,0,171],
-"tawaki_2chibios_2v1_80_2board_8h.html#ab0bab4508d226cfea95d7d7a5ddd7c97":[9,0,1,0,1,14,0,1,0,228]
+"tawaki_2chibios_2v1_80_2board_8h.html#aacae5f2ece1c97ebcf350821165fae68":[9,0,1,0,1,14,0,1,0,356]
 };

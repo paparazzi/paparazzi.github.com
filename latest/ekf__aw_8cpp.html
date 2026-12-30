@@ -94,6 +94,7 @@ $(function(){initNavTree('ekf__aw_8cpp.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="ekf__aw_8h_source.html">modules/meteo/ekf_aw.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
 <code>#include &quot;std.h&quot;</code><br />
@@ -106,49 +107,53 @@ $(function(){initNavTree('ekf__aw_8cpp.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="ekf__aw_8cpp__incl.png" border="0" usemap="#asw_2airborne_2modules_2meteo_2ekf__aw_8cpp" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2meteo_2ekf__aw_8cpp" id="asw_2airborne_2modules_2meteo_2ekf__aw_8cpp">
-<area shape="rect" title=" " alt="" coords="696,5,853,50"/>
-<area shape="rect" href="ekf__aw_8h.html" title=" " alt="" coords="443,98,629,126"/>
-<area shape="poly" title=" " alt="" coords="709,52,589,95,587,90,714,49"/>
-<area shape="rect" title=" " alt="" coords="620,418,673,445"/>
-<area shape="poly" title=" " alt="" coords="757,49,740,74,725,99,705,145,700,195,700,282,696,316,688,349,663,406,660,402,683,348,691,315,695,281,695,195,700,144,720,97,736,71,753,52"/>
-<area shape="rect" title=" " alt="" coords="22,418,90,445"/>
-<area shape="poly" title=" " alt="" coords="693,31,505,40,391,49,277,63,173,84,87,113,54,130,29,149,13,171,8,195,8,281,11,315,20,348,44,403,39,405,15,349,6,316,3,282,3,194,8,169,25,146,51,125,85,108,171,79,276,58,391,44,505,34,698,28"/>
-<area shape="rect" title=" " alt="" coords="735,98,814,126"/>
-<area shape="poly" title=" " alt="" coords="776,48,777,84,772,81,773,53"/>
-<area shape="rect" title=" " alt="" coords="838,98,903,126"/>
-<area shape="poly" title=" " alt="" coords="800,48,846,88,841,87,799,53"/>
-<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="927,98,1100,126"/>
-<area shape="poly" title=" " alt="" coords="838,48,964,92,958,93,838,53"/>
-<area shape="rect" title=" " alt="" coords="1124,98,1254,126"/>
-<area shape="poly" title=" " alt="" coords="854,42,1112,94,1106,95,854,47"/>
-<area shape="poly" title=" " alt="" coords="546,123,585,183,606,223,624,266,641,338,648,403,643,400,636,339,619,267,601,226,580,186,544,128"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="218,266,409,294"/>
-<area shape="poly" title=" " alt="" coords="484,128,438,148,391,176,355,214,329,255,325,251,351,211,388,172,436,143,488,125"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="401,174,551,218"/>
-<area shape="poly" title=" " alt="" coords="528,125,503,163,499,159,524,128"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="93,342,211,370"/>
-<area shape="poly" title=" " alt="" coords="282,296,195,338,193,333,287,293"/>
-<area shape="rect" title=" " alt="" coords="305,418,367,445"/>
-<area shape="poly" title=" " alt="" coords="348,292,381,312,395,325,406,341,410,361,403,379,390,396,372,411,370,406,386,393,399,377,405,360,402,343,391,328,377,316,347,297"/>
-<area shape="poly" title=" " alt="" coords="215,286,182,294,146,305,113,322,83,344,73,357,67,372,59,403,55,401,61,370,69,354,79,340,110,317,144,300,181,289,220,284"/>
-<area shape="rect" title=" " alt="" coords="235,342,392,370"/>
-<area shape="poly" title=" " alt="" coords="315,292,316,328,311,325,312,297"/>
-<area shape="poly" title=" " alt="" coords="211,365,223,367,606,422,603,427,222,372,211,370"/>
-<area shape="poly" title=" " alt="" coords="185,368,293,411,288,413,184,373"/>
-<area shape="rect" title=" " alt="" coords="117,418,187,445"/>
-<area shape="poly" title=" " alt="" coords="154,368,154,403,150,401,150,372"/>
-<area shape="poly" title=" " alt="" coords="137,369,87,410,84,406,132,371"/>
-<area shape="poly" title=" " alt="" coords="471,217,467,255,469,275,474,293,501,332,535,364,572,390,609,412,603,411,570,395,532,368,497,335,470,295,463,276,462,255,468,221"/>
-<area shape="poly" title=" " alt="" coords="430,220,354,261,352,257,435,218"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="484,266,609,294"/>
-<area shape="poly" title=" " alt="" coords="495,216,528,255,523,254,494,221"/>
-<area shape="poly" title=" " alt="" coords="950,125,896,147,847,176,821,199,802,222,778,268,756,316,740,343,718,371,677,410,674,406,714,368,736,340,751,314,773,265,798,219,817,196,844,172,894,142,945,127"/>
-<area shape="rect" title=" " alt="" coords="1101,182,1187,210"/>
-<area shape="poly" title=" " alt="" coords="1035,124,1113,174,1108,173,1034,129"/>
-<area shape="rect" title=" " alt="" coords="857,182,927,210"/>
-<area shape="poly" title=" " alt="" coords="996,125,925,176,922,171,991,127"/>
-<area shape="rect" title=" " alt="" coords="950,182,1076,210"/>
-<area shape="poly" title=" " alt="" coords="1015,124,1016,168,1011,165,1012,128"/>
+<area shape="rect" title=" " alt="" coords="693,5,850,50"/>
+<area shape="rect" href="ekf__aw_8h.html" title=" " alt="" coords="186,98,371,126"/>
+<area shape="poly" title=" " alt="" coords="690,44,374,97,372,92,694,40"/>
+<area shape="rect" title=" " alt="" coords="533,418,586,445"/>
+<area shape="poly" title=" " alt="" coords="760,49,730,115,718,154,713,195,713,282,710,330,702,350,687,371,668,389,646,403,602,422,600,417,644,399,665,385,683,368,698,347,705,329,708,281,708,195,713,153,725,113,756,52"/>
+<area shape="rect" title=" " alt="" coords="350,418,417,445"/>
+<area shape="poly" title=" " alt="" coords="690,32,604,45,557,56,512,72,472,93,440,120,419,154,414,173,412,195,412,282,405,347,393,404,389,401,400,346,406,281,406,195,408,172,414,151,436,116,469,88,510,67,555,51,603,40,695,30"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="548,342,673,370"/>
+<area shape="poly" title=" " alt="" coords="741,49,716,74,694,99,662,159,640,222,625,281,616,328,612,325,620,280,635,221,658,157,689,97,712,70,737,52"/>
+<area shape="rect" title=" " alt="" coords="944,98,1023,126"/>
+<area shape="poly" title=" " alt="" coords="828,48,938,92,933,92,828,53"/>
+<area shape="rect" title=" " alt="" coords="1047,98,1112,126"/>
+<area shape="poly" title=" " alt="" coords="851,47,1035,97,1029,98,851,52"/>
+<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="748,98,920,126"/>
+<area shape="poly" title=" " alt="" coords="789,48,818,86,812,85,787,53"/>
+<area shape="rect" title=" " alt="" coords="1136,98,1266,126"/>
+<area shape="poly" title=" " alt="" coords="851,41,1123,95,1118,96,851,47"/>
+<area shape="poly" title=" " alt="" coords="304,124,341,144,376,172,432,231,480,296,548,404,543,403,476,299,427,235,372,176,338,149,305,129"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="32,266,223,294"/>
+<area shape="poly" title=" " alt="" coords="257,128,232,149,203,175,170,216,145,255,140,252,166,213,199,172,228,145,260,124"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="212,174,363,218"/>
+<area shape="poly" title=" " alt="" coords="281,124,286,159,281,157,279,129"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="204,342,321,370"/>
+<area shape="poly" title=" " alt="" coords="152,292,228,334,223,335,151,297"/>
+<area shape="rect" title=" " alt="" coords="47,418,109,445"/>
+<area shape="poly" title=" " alt="" coords="75,297,41,315,25,328,13,343,9,360,15,377,28,393,46,408,41,410,24,396,10,379,3,360,8,341,21,324,38,311,78,292"/>
+<area shape="poly" title=" " alt="" coords="224,291,281,310,309,323,335,340,360,370,377,404,372,402,356,373,331,344,307,328,279,315,224,297"/>
+<area shape="rect" title=" " alt="" coords="23,342,179,370"/>
+<area shape="poly" title=" " alt="" coords="124,292,113,329,108,326,121,297"/>
+<area shape="poly" title=" " alt="" coords="316,368,520,419,515,421,315,373"/>
+<area shape="poly" title=" " alt="" coords="232,370,125,415,123,410,227,370"/>
+<area shape="rect" title=" " alt="" coords="227,418,297,445"/>
+<area shape="poly" title=" " alt="" coords="264,368,264,403,260,400,260,372"/>
+<area shape="poly" title=" " alt="" coords="285,368,352,410,347,409,283,373"/>
+<area shape="poly" title=" " alt="" coords="320,216,385,264,440,315,493,368,536,408,531,407,490,372,437,319,382,268,320,222"/>
+<area shape="poly" title=" " alt="" coords="243,221,168,261,165,257,247,217"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="247,266,371,294"/>
+<area shape="poly" title=" " alt="" coords="294,216,304,252,299,250,292,221"/>
+<area shape="poly" title=" " alt="" coords="604,369,579,407,576,402,599,371"/>
+<area shape="poly" title=" " alt="" coords="572,370,433,417,431,412,567,371"/>
+<area shape="poly" title=" " alt="" coords="824,125,806,149,789,175,777,203,771,229,768,277,761,323,750,347,731,372,702,395,668,411,633,422,602,429,601,423,632,417,666,406,699,390,727,368,745,344,756,322,763,277,766,229,772,202,784,172,801,146,819,128"/>
+<area shape="rect" title=" " alt="" coords="1042,182,1128,210"/>
+<area shape="poly" title=" " alt="" coords="879,124,1030,171,1040,177,1034,176,1028,176,879,129"/>
+<area shape="rect" title=" " alt="" coords="798,182,868,210"/>
+<area shape="poly" title=" " alt="" coords="836,124,836,168,831,165,832,128"/>
+<area shape="rect" title=" " alt="" coords="891,182,1017,210"/>
+<area shape="poly" title=" " alt="" coords="854,124,925,173,920,173,853,129"/>
 </map>
 </div>
 </div>
@@ -301,7 +306,7 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:addf4c35e9bf28bf503482f5d298ad609" id="r_addf4c35e9bf28bf503482f5d298ad609"><td class="memItemLeft" align="right" valign="top">static const matrix::Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#addf4c35e9bf28bf503482f5d298ad609">gravity</a> (0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a>, 0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a>, 9.81<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a>)</td></tr>
+<tr class="memitem:acd6d269357726ab8aebcd69b2a7fd108" id="r_acd6d269357726ab8aebcd69b2a7fd108"><td class="memItemLeft" align="right" valign="top">static const matrix::Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd6d269357726ab8aebcd69b2a7fd108">gravity</a> (0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a>, 0.<a class="el" href="wedgebug_8c.html#a05fd2dba3354a98f1a00b7c7ffc12b13">f</a>,(float) <a class="el" href="group__math__isa.html#ga424ead36e871a77d13e408450460bc81">PPRZ_ISA_GRAVITY</a>)</td></tr>
 <tr class="memitem:aaa4b68d093ae1235cfd1a1916ba56c78" id="r_aaa4b68d093ae1235cfd1a1916ba56c78"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa4b68d093ae1235cfd1a1916ba56c78">fx_fuselage</a> (float *<a class="el" href="mag__calib__gyro__ekf_8c.html#a255e1f310041f6f0cac33ddbc44d91b1">skew</a>, float *aoa, float *u)</td></tr>
 <tr class="memitem:a8eeaafa50b4d7bc0f85a1392ff0ed564" id="r_a8eeaafa50b4d7bc0f85a1392ff0ed564"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8eeaafa50b4d7bc0f85a1392ff0ed564">fx_elevator</a> (float *elevator_angle, float *V_a)</td></tr>
 <tr class="memitem:a32dfacd5a11f0b31a36d5bb0d2742b5b" id="r_a32dfacd5a11f0b31a36d5bb0d2742b5b"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32dfacd5a11f0b31a36d5bb0d2742b5b">fx_wing</a> (float *<a class="el" href="mag__calib__gyro__ekf_8c.html#a255e1f310041f6f0cac33ddbc44d91b1">skew</a>, float *aoa, float *u)</td></tr>
@@ -342,8 +347,8 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:aee059ab19561c68dc05a6eb230c0e9cf" id="r_aee059ab19561c68dc05a6eb230c0e9cf"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="ekf__aw_8h.html#structekfAwParameters">ekfAwParameters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee059ab19561c68dc05a6eb230c0e9cf">ekf_aw_params</a></td></tr>
 <tr class="memitem:aa46b0d30b456e28c932cbab30f20c605" id="r_aa46b0d30b456e28c932cbab30f20c605"><td class="memItemLeft" align="right" valign="top">static struct <a class="el" href="#structekfAwPrivate">ekfAwPrivate</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa46b0d30b456e28c932cbab30f20c605">ekf_aw_private</a></td></tr>
-<tr class="memitem:a6fddc70e5c5cb4d77e0b6280159ec720" id="r_a6fddc70e5c5cb4d77e0b6280159ec720"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fddc70e5c5cb4d77e0b6280159ec720">deg2rad</a> = M_PI / 180.0</td></tr>
-<tr class="memitem:ae168c9b0e96c37abda7aaa4cf4389ad8" id="r_ae168c9b0e96c37abda7aaa4cf4389ad8"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae168c9b0e96c37abda7aaa4cf4389ad8">rad2deg</a> = 180.0 / M_PI</td></tr>
+<tr class="memitem:a6fddc70e5c5cb4d77e0b6280159ec720" id="r_a6fddc70e5c5cb4d77e0b6280159ec720"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fddc70e5c5cb4d77e0b6280159ec720">deg2rad</a> = RadOfDeg(1.0)</td></tr>
+<tr class="memitem:ae168c9b0e96c37abda7aaa4cf4389ad8" id="r_ae168c9b0e96c37abda7aaa4cf4389ad8"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae168c9b0e96c37abda7aaa4cf4389ad8">rad2deg</a> = DegOfRad(1.0)</td></tr>
 </table>
 <hr/><h2 id="header-inline_5Fclasses" class="groupheader">Data Structure Documentation</h2>
 <a name="structekfAwState" id="structekfAwState"></a>
@@ -358,7 +363,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00043">43</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00044">44</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -395,7 +400,7 @@ wind</td>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00050">50</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00051">51</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -456,7 +461,7 @@ skew</td>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00061">61</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00062">62</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -493,7 +498,7 @@ V_pitot</td>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00068">68</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00069">69</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -542,7 +547,7 @@ wing</td>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00077">77</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00078">78</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 </div><div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for ekfAwPrivate:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -635,9 +640,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00382">382</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00383">383</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01392">ekf_aw_get_elevator_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01374">ekf_aw_get_fuselage_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01295">ekf_aw_get_health()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01401">ekf_aw_get_hover_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01313">ekf_aw_get_innov_accel_filt()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01304">ekf_aw_get_innov_V_gnd()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01323">ekf_aw_get_innov_V_pitot()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01329">ekf_aw_get_meas_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01285">ekf_aw_get_offset()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01359">ekf_aw_get_process_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01410">ekf_aw_get_pusher_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01265">ekf_aw_get_speed_body()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01344">ekf_aw_get_state_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01275">ekf_aw_get_wind_ned()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01383">ekf_aw_get_wing_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01447">ekf_aw_reset_health()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01440">ekf_aw_set_offset()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01426">ekf_aw_set_speed_body()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01433">ekf_aw_set_wind()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00552">ekf_aw_update_params()</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00404">init_ekf_aw_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01393">ekf_aw_get_elevator_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01375">ekf_aw_get_fuselage_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01296">ekf_aw_get_health()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01402">ekf_aw_get_hover_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01314">ekf_aw_get_innov_accel_filt()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01305">ekf_aw_get_innov_V_gnd()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01324">ekf_aw_get_innov_V_pitot()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01330">ekf_aw_get_meas_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01286">ekf_aw_get_offset()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01360">ekf_aw_get_process_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01411">ekf_aw_get_pusher_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01266">ekf_aw_get_speed_body()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01345">ekf_aw_get_state_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01276">ekf_aw_get_wind_ned()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01384">ekf_aw_get_wing_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01448">ekf_aw_reset_health()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01441">ekf_aw_set_offset()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01427">ekf_aw_set_speed_body()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01434">ekf_aw_set_wind()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00553">ekf_aw_update_params()</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00405">init_ekf_aw_state()</a>.</p>
 
 </div>
 </div>
@@ -653,9 +658,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00337">337</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00338">338</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -671,9 +676,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00340">340</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00341">341</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -689,9 +694,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00318">318</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00319">319</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -707,9 +712,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00312">312</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00313">313</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -725,9 +730,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00315">315</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00316">316</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -743,9 +748,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00326">326</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00327">327</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -761,9 +766,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00323">323</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00324">324</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -779,9 +784,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00309">309</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00310">310</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -797,9 +802,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00303">303</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00304">304</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -815,9 +820,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00306">306</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00307">307</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -833,9 +838,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00356">356</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00357">357</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -851,9 +856,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00331">331</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00332">332</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -869,9 +874,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00334">334</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00335">335</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -887,9 +892,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00163">163</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00164">164</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -905,9 +910,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00219">219</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00220">220</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -923,9 +928,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00170">170</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00171">171</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -941,9 +946,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00183">183</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00184">184</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -959,9 +964,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00209">209</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00210">210</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -977,9 +982,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00193">193</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00194">194</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -995,9 +1000,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00236">236</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00237">237</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1013,9 +1018,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00295">295</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00296">296</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1031,9 +1036,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00253">253</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00254">254</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1049,9 +1054,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00279">279</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00280">280</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1067,9 +1072,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00266">266</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00267">267</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1085,9 +1090,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00166">166</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00167">167</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1103,9 +1108,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00222">222</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00223">223</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1121,9 +1126,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00173">173</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00174">174</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1139,9 +1144,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00186">186</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00187">187</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1157,9 +1162,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00212">212</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00213">213</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1175,9 +1180,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00196">196</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00197">197</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1193,9 +1198,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00239">239</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00240">240</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1211,9 +1216,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00298">298</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00299">299</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1229,9 +1234,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00256">256</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00257">257</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1247,9 +1252,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00282">282</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00283">283</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1265,9 +1270,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00269">269</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00270">270</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1283,9 +1288,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00225">225</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00226">226</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1301,9 +1306,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00176">176</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00177">177</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1319,9 +1324,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00189">189</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00190">190</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1337,9 +1342,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00215">215</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00216">216</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1355,9 +1360,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00199">199</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00200">200</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1373,9 +1378,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00242">242</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00243">243</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1391,9 +1396,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00259">259</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00260">260</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1409,9 +1414,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00285">285</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00286">286</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1427,9 +1432,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00272">272</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00273">273</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1445,9 +1450,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00179">179</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00180">180</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1463,9 +1468,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00202">202</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00203">203</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1481,9 +1486,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00245">245</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00246">246</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1499,9 +1504,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00262">262</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00263">263</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1517,9 +1522,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00288">288</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00289">289</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1535,9 +1540,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00275">275</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00276">276</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1553,9 +1558,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00205">205</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00206">206</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1571,9 +1576,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00248">248</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00249">249</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1589,9 +1594,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00291">291</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00292">292</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1607,9 +1612,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00230">230</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00231">231</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1625,9 +1630,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00233">233</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00234">234</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1643,9 +1648,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00110">110</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00111">111</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00404">init_ekf_aw_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00405">init_ekf_aw_state()</a>.</p>
 
 </div>
 </div>
@@ -1661,9 +1666,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00113">113</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00114">114</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00404">init_ekf_aw_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00405">init_ekf_aw_state()</a>.</p>
 
 </div>
 </div>
@@ -1679,9 +1684,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00107">107</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00108">108</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00404">init_ekf_aw_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00405">init_ekf_aw_state()</a>.</p>
 
 </div>
 </div>
@@ -1697,9 +1702,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00150">150</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00151">151</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1715,9 +1720,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00093">93</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00094">94</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1733,9 +1738,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00096">96</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00097">97</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1751,9 +1756,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00099">99</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00100">100</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1769,9 +1774,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00102">102</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00103">103</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1787,9 +1792,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00121">121</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00122">122</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1805,9 +1810,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00124">124</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00125">125</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1823,9 +1828,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00127">127</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00128">128</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1841,9 +1846,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00118">118</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00119">119</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1859,9 +1864,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00130">130</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00131">131</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1877,9 +1882,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00345">345</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00346">346</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -1895,9 +1900,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00348">348</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00349">349</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -1913,9 +1918,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00351">351</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00352">352</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -1931,7 +1936,7 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00147">147</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00148">148</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -1947,9 +1952,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00138">138</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00139">139</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1965,9 +1970,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00141">141</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00142">142</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -1983,9 +1988,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00144">144</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00145">145</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -2001,9 +2006,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00153">153</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00154">154</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -2019,9 +2024,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00158">158</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00159">159</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>.</p>
 
 </div>
 </div>
@@ -2037,9 +2042,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00135">135</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00136">136</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -2056,7 +2061,7 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00019">19</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00020">20</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -2072,7 +2077,7 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00030">30</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00031">31</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -2088,7 +2093,7 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00040">40</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00041">41</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -2117,7 +2122,7 @@ state</td>
 <tr><td class="fieldname"><a id="a726ed8820bd14d8cb45a0ece1921de11aefb23f61123765011fc18f5b3bd6a706" name="a726ed8820bd14d8cb45a0ece1921de11aefb23f61123765011fc18f5b3bd6a706"></a>EKF_AW_COV_SIZE&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00012">12</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00013">13</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -2148,7 +2153,7 @@ state</td>
 <tr><td class="fieldname"><a id="a16c351c9a4f57d20e316a37400868c70af478518da2a9e62e4275963b9cfc4507" name="a16c351c9a4f57d20e316a37400868c70af478518da2a9e62e4275963b9cfc4507"></a>EKF_AW_Q_SIZE&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00022">22</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00023">23</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -2174,7 +2179,7 @@ state</td>
 <tr><td class="fieldname"><a id="a613967b72799cff2ad75e88f0a22140da3d9ed7eaae7d96deb33cdfe0f8819d30" name="a613967b72799cff2ad75e88f0a22140da3d9ed7eaae7d96deb33cdfe0f8819d30"></a>EKF_AW_R_SIZE&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00033">33</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00034">34</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -2194,11 +2199,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01392">1392</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01393">1393</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2228,11 +2233,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01374">1374</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01375">1375</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2262,11 +2267,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01295">1295</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01296">1296</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01295">ekf_aw_get_health()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01296">ekf_aw_get_health()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01295">ekf_aw_get_health()</a>, <a class="el" href="ekf__aw_8h.html#a3953b960339d56596fcb9175445a563d">ekf_aw_get_process_cov()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01296">ekf_aw_get_health()</a>, <a class="el" href="ekf__aw_8h.html#a3953b960339d56596fcb9175445a563d">ekf_aw_get_process_cov()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2309,11 +2314,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01401">1401</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01402">1402</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2343,11 +2348,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01313">1313</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01314">1314</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01313">ekf_aw_get_innov_accel_filt()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01314">ekf_aw_get_innov_accel_filt()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01313">ekf_aw_get_innov_accel_filt()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01314">ekf_aw_get_innov_accel_filt()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2388,11 +2393,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01304">1304</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01305">1305</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01304">ekf_aw_get_innov_V_gnd()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01305">ekf_aw_get_innov_V_gnd()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01304">ekf_aw_get_innov_V_gnd()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01305">ekf_aw_get_innov_V_gnd()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2433,11 +2438,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01323">1323</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01324">1324</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2467,11 +2472,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01329">1329</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01330">1330</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00037">EKF_AW_R_SIZE</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00038">EKF_AW_R_SIZE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-12-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2501,11 +2506,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01285">1285</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01286">1286</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01285">ekf_aw_get_offset()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01286">ekf_aw_get_offset()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01285">ekf_aw_get_offset()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01286">ekf_aw_get_offset()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2546,11 +2551,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01419">1419</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01420">1420</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 <div id="dynsection-15" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-15-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2580,11 +2585,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01359">1359</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01360">1360</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00027">EKF_AW_Q_SIZE</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00028">EKF_AW_Q_SIZE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-16" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-16-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2614,11 +2619,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01410">1410</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01411">1411</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-17" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-17-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2648,11 +2653,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01265">1265</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01266">1266</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01265">ekf_aw_get_speed_body()</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01266">ekf_aw_get_speed_body()</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01265">ekf_aw_get_speed_body()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01266">ekf_aw_get_speed_body()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-18" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-18-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2693,11 +2698,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01344">1344</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01345">1345</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00016">EKF_AW_COV_SIZE</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00017">EKF_AW_COV_SIZE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-20" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-20-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2727,11 +2732,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01275">1275</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01276">1276</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01275">ekf_aw_get_wind_ned()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01276">ekf_aw_get_wind_ned()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01275">ekf_aw_get_wind_ned()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01276">ekf_aw_get_wind_ned()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-21" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-21-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2772,11 +2777,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01383">1383</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01384">1384</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-23" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-23-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2813,11 +2818,11 @@ state</td>
 <p>&lt; filtered accel measurement noise</p>
 <p>&lt; airspeed measurement noise</p>
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00457">457</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00458">458</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00163">EKF_AW_K1_FX_DRAG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00219">EKF_AW_K1_FX_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00170">EKF_AW_K1_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00183">EKF_AW_K1_FX_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00209">EKF_AW_K1_FX_PUSH</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00193">EKF_AW_K1_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00236">EKF_AW_K1_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00295">EKF_AW_K1_FZ_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00253">EKF_AW_K1_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00279">EKF_AW_K1_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00266">EKF_AW_K1_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00166">EKF_AW_K2_FX_DRAG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00222">EKF_AW_K2_FX_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00173">EKF_AW_K2_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00186">EKF_AW_K2_FX_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00212">EKF_AW_K2_FX_PUSH</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00196">EKF_AW_K2_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00239">EKF_AW_K2_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00298">EKF_AW_K2_FZ_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00256">EKF_AW_K2_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00282">EKF_AW_K2_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00269">EKF_AW_K2_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00225">EKF_AW_K3_FX_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00176">EKF_AW_K3_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00189">EKF_AW_K3_FX_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00215">EKF_AW_K3_FX_PUSH</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00199">EKF_AW_K3_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00242">EKF_AW_K3_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00259">EKF_AW_K3_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00285">EKF_AW_K3_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00272">EKF_AW_K3_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00179">EKF_AW_K4_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00202">EKF_AW_K4_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00245">EKF_AW_K4_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00262">EKF_AW_K4_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00288">EKF_AW_K4_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00275">EKF_AW_K4_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00205">EKF_AW_K5_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00248">EKF_AW_K5_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00291">EKF_AW_K5_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00230">EKF_AW_K_FY_BETA</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00233">EKF_AW_K_FY_V</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00150">EKF_AW_PROPAGATE_OFFSET</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00093">EKF_AW_Q_ACCEL</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00096">EKF_AW_Q_GYRO</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00099">EKF_AW_Q_MU</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00102">EKF_AW_Q_OFFSET</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00121">EKF_AW_R_ACCEL_FILT_X</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00124">EKF_AW_R_ACCEL_FILT_Y</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00127">EKF_AW_R_ACCEL_FILT_Z</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00118">EKF_AW_R_V_GND</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00130">EKF_AW_R_V_PITOT</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00138">EKF_AW_USE_MODEL_BASED_X</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00141">EKF_AW_USE_MODEL_BASED_Y</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00144">EKF_AW_USE_MODEL_BASED_Z</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00153">EKF_AW_USE_PITOT</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00158">EKF_AW_VEHICLE_MASS</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00404">init_ekf_aw_state()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00164">EKF_AW_K1_FX_DRAG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00220">EKF_AW_K1_FX_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00171">EKF_AW_K1_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00184">EKF_AW_K1_FX_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00210">EKF_AW_K1_FX_PUSH</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00194">EKF_AW_K1_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00237">EKF_AW_K1_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00296">EKF_AW_K1_FZ_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00254">EKF_AW_K1_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00280">EKF_AW_K1_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00267">EKF_AW_K1_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00167">EKF_AW_K2_FX_DRAG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00223">EKF_AW_K2_FX_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00174">EKF_AW_K2_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00187">EKF_AW_K2_FX_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00213">EKF_AW_K2_FX_PUSH</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00197">EKF_AW_K2_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00240">EKF_AW_K2_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00299">EKF_AW_K2_FZ_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00257">EKF_AW_K2_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00283">EKF_AW_K2_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00270">EKF_AW_K2_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00226">EKF_AW_K3_FX_ELEV</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00177">EKF_AW_K3_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00190">EKF_AW_K3_FX_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00216">EKF_AW_K3_FX_PUSH</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00200">EKF_AW_K3_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00243">EKF_AW_K3_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00260">EKF_AW_K3_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00286">EKF_AW_K3_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00273">EKF_AW_K3_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00180">EKF_AW_K4_FX_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00203">EKF_AW_K4_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00246">EKF_AW_K4_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00263">EKF_AW_K4_FZ_FUSELAGE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00289">EKF_AW_K4_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00276">EKF_AW_K4_FZ_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00206">EKF_AW_K5_FX_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00249">EKF_AW_K5_FY_WING</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00292">EKF_AW_K5_FZ_HOVER</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00231">EKF_AW_K_FY_BETA</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00234">EKF_AW_K_FY_V</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00151">EKF_AW_PROPAGATE_OFFSET</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00094">EKF_AW_Q_ACCEL</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00097">EKF_AW_Q_GYRO</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00100">EKF_AW_Q_MU</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00103">EKF_AW_Q_OFFSET</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00122">EKF_AW_R_ACCEL_FILT_X</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00125">EKF_AW_R_ACCEL_FILT_Y</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00128">EKF_AW_R_ACCEL_FILT_Z</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00119">EKF_AW_R_V_GND</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00131">EKF_AW_R_V_PITOT</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00139">EKF_AW_USE_MODEL_BASED_X</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00142">EKF_AW_USE_MODEL_BASED_Y</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00145">EKF_AW_USE_MODEL_BASED_Z</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00154">EKF_AW_USE_PITOT</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00159">EKF_AW_VEHICLE_MASS</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00405">init_ekf_aw_state()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 <div id="dynsection-24" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-24-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2909,11 +2914,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00591">591</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00592">592</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00388">deg2rad</a>, <a class="el" href="pprz__geodetic__utm_8h_source.html#l00040">E</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00337">EKF_AW_AOA_MAX_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00340">EKF_AW_AOA_MIN_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00318">EKF_AW_AX_SCHED_END_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00312">EKF_AW_AX_SCHED_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00315">EKF_AW_AX_SCHED_START_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00326">EKF_AW_AZ_QUICK_CONV_ACCEL_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00323">EKF_AW_AZ_QUICK_CONV_MU_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00309">EKF_AW_AZ_SCHED_END_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00303">EKF_AW_AZ_SCHED_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00306">EKF_AW_AZ_SCHED_START_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00016">EKF_AW_COV_SIZE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00356">EKF_AW_DEBUG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00331">EKF_AW_ELEV_MAX_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00334">EKF_AW_ELEV_MIN_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_mu_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_mu_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_a_x_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_a_y_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_a_z_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00037">EKF_AW_R_SIZE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00345">EKF_AW_SKEW_POLY_0</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00348">EKF_AW_SKEW_POLY_1</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00351">EKF_AW_SKEW_POLY_2</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00135">EKF_AW_WING_INSTALLED</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01469">fx_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01456">fx_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01502">fx_fy_hover()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01516">fx_pusher()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01480">fx_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01537">fy_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01562">fz_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01550">fz_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01592">fz_hover()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01572">fz_wing()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="ins__mekf__wind_8cpp.html#a2bf4b5bc0789c828d12dc95c7ed7b98d">gravity()</a>, <a class="el" href="undistort__image_8c_source.html#l00041">K</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00094">FloatRates::p</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00095">FloatRates::q</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00096">FloatRates::r</a>, <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00389">deg2rad</a>, <a class="el" href="pprz__geodetic__utm_8h_source.html#l00041">E</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00338">EKF_AW_AOA_MAX_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00341">EKF_AW_AOA_MIN_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00319">EKF_AW_AX_SCHED_END_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00313">EKF_AW_AX_SCHED_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00316">EKF_AW_AX_SCHED_START_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00327">EKF_AW_AZ_QUICK_CONV_ACCEL_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00324">EKF_AW_AZ_QUICK_CONV_MU_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00310">EKF_AW_AZ_SCHED_END_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00304">EKF_AW_AZ_SCHED_GAIN</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00307">EKF_AW_AZ_SCHED_START_DEG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00017">EKF_AW_COV_SIZE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00357">EKF_AW_DEBUG</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00332">EKF_AW_ELEV_MAX_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00335">EKF_AW_ELEV_MIN_ANGLE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_mu_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_mu_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00036">EKF_AW_R_a_x_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00036">EKF_AW_R_a_y_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00036">EKF_AW_R_a_z_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00038">EKF_AW_R_SIZE</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00346">EKF_AW_SKEW_POLY_0</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00349">EKF_AW_SKEW_POLY_1</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00352">EKF_AW_SKEW_POLY_2</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00136">EKF_AW_WING_INSTALLED</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01470">fx_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01457">fx_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01503">fx_fy_hover()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01517">fx_pusher()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01481">fx_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01538">fy_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01563">fz_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01551">fz_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01593">fz_hover()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01573">fz_wing()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="ins__mekf__wind_8cpp.html#aad18a6d8d2ad304debb563b992991279">gravity()</a>, <a class="el" href="undistort__image_8c_source.html#l00041">K</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00094">FloatRates::p</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00095">FloatRates::q</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00096">FloatRates::r</a>, <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-26" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-26-summary" class="dynsummary" style="display:block;">
 </div>
@@ -2945,7 +2950,7 @@ state</td>
 <area shape="poly" title=" " alt="" coords="80,316,95,282,120,237,152,189,193,148,219,135,215,139,196,152,156,193,124,240,100,284,85,318"/>
 <area shape="rect" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="195,575,340,602"/>
 <area shape="poly" title=" " alt="" coords="81,343,95,386,118,444,151,506,172,534,196,560,203,567,198,566,193,564,168,538,146,509,113,446,90,388,80,348"/>
-<area shape="rect" href="ins__mekf__wind_8cpp.html#a2bf4b5bc0789c828d12dc95c7ed7b98d" title=" " alt="" coords="234,627,301,654"/>
+<area shape="rect" href="ins__mekf__wind_8cpp.html#aad18a6d8d2ad304debb563b992991279" title=" " alt="" coords="234,627,301,654"/>
 <area shape="poly" title=" " alt="" coords="79,342,91,394,111,466,126,505,145,544,169,580,196,612,222,630,216,629,193,616,164,583,141,546,121,507,106,468,86,396,79,348"/>
 <area shape="rect" href="nav__fish_8c.html#ab74daa0c9784c63e060bfb98cc06fbf5" title="sign function" alt="" coords="391,161,439,189"/>
 <area shape="poly" title=" " alt="" coords="316,173,377,174,373,177,318,178"/>
@@ -2989,9 +2994,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00584">584</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00585">585</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00404">init_ekf_aw_state()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00405">init_ekf_aw_state()</a>.</p>
 <div id="dynsection-28" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-28-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3023,9 +3028,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01447">1447</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01448">1448</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>.</p>
 
 </div>
 </div>
@@ -3044,9 +3049,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01440">1440</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01441">1441</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
 
 </div>
 </div>
@@ -3065,11 +3070,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01426">1426</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01427">1427</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-29" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-29-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3099,9 +3104,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01433">1433</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01434">1434</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
 
 </div>
 </div>
@@ -3120,11 +3125,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00552">552</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00553">553</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00023">EKF_AW_Q_accel_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00023">EKF_AW_Q_accel_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00023">EKF_AW_Q_accel_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00024">EKF_AW_Q_gyro_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00024">EKF_AW_Q_gyro_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00024">EKF_AW_Q_gyro_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_k_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_k_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_k_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_mu_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_mu_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_mu_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_a_x_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_a_y_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_a_z_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00034">EKF_AW_R_V_gnd_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00034">EKF_AW_R_V_gnd_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00034">EKF_AW_R_V_gnd_z_index</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00036">EKF_AW_R_V_pitot_index</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00024">EKF_AW_Q_accel_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00024">EKF_AW_Q_accel_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00024">EKF_AW_Q_accel_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_gyro_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_gyro_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00025">EKF_AW_Q_gyro_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00027">EKF_AW_Q_k_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00027">EKF_AW_Q_k_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00027">EKF_AW_Q_k_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_mu_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_mu_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00026">EKF_AW_Q_mu_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00036">EKF_AW_R_a_x_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00036">EKF_AW_R_a_y_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00036">EKF_AW_R_a_z_filt_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_V_gnd_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_V_gnd_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00035">EKF_AW_R_V_gnd_z_index</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00037">EKF_AW_R_V_pitot_index</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00404">init_ekf_aw_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00405">init_ekf_aw_state()</a>.</p>
 <div id="dynsection-30" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-30-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3164,11 +3169,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01469">1469</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01470">1470</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-31" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-31-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3209,11 +3214,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01456">1456</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01457">1457</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-32" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-32-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3262,11 +3267,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01502">1502</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01503">1503</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, and <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, and <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-34" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-34-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3313,11 +3318,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01516">1516</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01517">1517</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-36" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-36-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3358,11 +3363,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01480">1480</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01481">1481</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-37" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-37-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3416,11 +3421,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01537">1537</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01538">1538</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-39" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-39-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3469,11 +3474,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01562">1562</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01563">1563</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-41" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-41-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3514,11 +3519,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01550">1550</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01551">1551</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-42" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-42-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3565,11 +3570,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01592">1592</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01593">1593</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-44" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-44-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3610,11 +3615,11 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01572">1572</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l01573">1573</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00377">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00378">ekf_aw_params</a>, <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>, and <a class="el" href="mag__calib__gyro__ekf_8c_source.html#l00035">skew()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 <div id="dynsection-45" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-45-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3644,8 +3649,8 @@ state</td>
 
 </div>
 </div>
-<a id="addf4c35e9bf28bf503482f5d298ad609" name="addf4c35e9bf28bf503482f5d298ad609"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#addf4c35e9bf28bf503482f5d298ad609">&#9670;&#160;</a></span>gravity()</h2>
+<a id="acd6d269357726ab8aebcd69b2a7fd108" name="acd6d269357726ab8aebcd69b2a7fd108"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd6d269357726ab8aebcd69b2a7fd108">&#9670;&#160;</a></span>gravity()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3666,7 +3671,7 @@ state</td>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">9.</td>          <td class="paramname"><span class="paramname"><em>81f</em></span>&#160;)</td>
+          <td class="paramtype">(float)</td>          <td class="paramname"><span class="paramname"><em>PPRZ_ISA_GRAVITY</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -3675,6 +3680,8 @@ state</td>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>.</p>
 
 </div>
 </div>
@@ -3701,11 +3708,11 @@ state</td>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00404">404</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00405">405</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00382">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00015">EKF_AW_k_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00015">EKF_AW_k_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00015">EKF_AW_k_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00014">EKF_AW_mu_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00014">EKF_AW_mu_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00014">EKF_AW_mu_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00110">EKF_AW_P0_MU</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00113">EKF_AW_P0_OFFSET</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00107">EKF_AW_P0_V_BODY</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00013">EKF_AW_u_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00552">ekf_aw_update_params()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00013">EKF_AW_v_index</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00013">EKF_AW_w_index</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw_8cpp_source.html#l00383">eawp</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00016">EKF_AW_k_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00016">EKF_AW_k_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00016">EKF_AW_k_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00015">EKF_AW_mu_x_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00015">EKF_AW_mu_y_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00015">EKF_AW_mu_z_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00111">EKF_AW_P0_MU</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00114">EKF_AW_P0_OFFSET</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00108">EKF_AW_P0_V_BODY</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00014">EKF_AW_u_index</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00553">ekf_aw_update_params()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00014">EKF_AW_v_index</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00014">EKF_AW_w_index</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00584">ekf_aw_reset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l00585">ekf_aw_reset()</a>.</p>
 <div id="dynsection-47" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-47-summary" class="dynsummary" style="display:block;">
 </div>
@@ -3743,14 +3750,14 @@ state</td>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float deg2rad = M_PI / 180.0</td>
+          <td class="memname">float deg2rad = RadOfDeg(1.0)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00388">388</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00389">389</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>.</p>
 
 </div>
 </div>
@@ -3766,9 +3773,9 @@ state</td>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00377">377</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00378">378</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01419">ekf_aw_get_param_handle()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00552">ekf_aw_update_params()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01469">fx_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01456">fx_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01502">fx_fy_hover()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01516">fx_pusher()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01480">fx_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01537">fy_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01562">fz_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01550">fz_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01592">fz_hover()</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01572">fz_wing()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw_8cpp_source.html#l01420">ekf_aw_get_param_handle()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00553">ekf_aw_update_params()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01470">fx_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01457">fx_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01503">fx_fy_hover()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01517">fx_pusher()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01481">fx_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01538">fy_wing()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01563">fz_elevator()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01551">fz_fuselage()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01593">fz_hover()</a>, and <a class="el" href="ekf__aw_8cpp_source.html#l01573">fz_wing()</a>.</p>
 
 </div>
 </div>
@@ -3792,7 +3799,7 @@ state</td>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00380">380</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00381">381</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>
@@ -3803,12 +3810,12 @@ state</td>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float rad2deg = 180.0 / M_PI</td>
+          <td class="memname">float rad2deg = DegOfRad(1.0)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00389">389</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw_8cpp_source.html#l00390">390</a> of file <a class="el" href="ekf__aw_8cpp_source.html">ekf_aw.cpp</a>.</p>
 
 </div>
 </div>

@@ -1,40 +1,45 @@
 <map id="sw/airborne/modules/ins/vf_float.c" name="sw/airborne/modules/ins/vf_float.c">
-<area shape="rect" id="Node000001" title="Vertical filter (in float) estimating altitude, velocity and accel bias." alt="" coords="171,5,328,50"/>
+<area shape="rect" id="Node000001" title="Vertical filter (in float) estimating altitude, velocity and accel bias." alt="" coords="240,5,397,50"/>
 <area shape="rect" id="Node000002" href="$vf__float_8h.html" title="Vertical filter (in float) estimating altitude, velocity and accel bias." alt="" coords="5,98,171,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,53,129,93,126,89,208,48"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="246,266,405,294"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="257,48,320,252,314,252,254,52"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="441,418,495,445"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="242,48,222,115,214,155,211,195,211,281,217,315,234,343,259,366,290,384,325,399,361,410,428,425,423,425,360,415,324,404,288,389,256,370,230,346,212,317,205,282,205,195,209,154,217,114,239,53"/>
-<area shape="rect" id="Node000005" href="$telemetry_8h.html" title="Periodic telemetry system header (includes downlink utility and generated code)." alt="" coords="463,98,676,126"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="328,46,506,92,501,95,329,52"/>
-<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="543,125,513,148,488,175,473,203,464,233,456,296,458,355,464,404,460,401,452,356,450,296,459,232,468,201,483,172,509,144,539,128"/>
-<area shape="rect" id="Node000006" href="$uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="1118,342,1258,370"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="676,114,860,126,967,137,1076,152,1179,171,1270,196,1344,227,1372,245,1393,265,1402,282,1401,298,1391,311,1374,322,1328,338,1273,349,1273,343,1326,333,1372,317,1387,307,1396,296,1397,283,1389,268,1368,249,1341,232,1269,201,1178,177,1075,157,967,142,860,131,676,119"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="498,174,641,218"/>
-<area shape="poly" id="edge10_Node000005_Node000009" title=" " alt="" coords="571,124,572,159,567,156,568,129"/>
-<area shape="rect" id="Node000010" href="$downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="681,182,890,210"/>
-<area shape="poly" id="edge11_Node000005_Node000010" title=" " alt="" coords="604,124,739,176,734,177,604,129"/>
-<area shape="poly" id="edge9_Node000006_Node000004" title=" " alt="" coords="1121,368,1107,372,763,409,510,430,510,424,762,403,1106,367,1115,368"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="1204,418,1378,445"/>
-<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="1207,368,1263,409,1257,408,1206,373"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="988,418,1180,445"/>
-<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="1172,369,1115,411,1114,406,1167,371"/>
-<area shape="poly" id="edge13_Node000010_Node000003" title=" " alt="" coords="709,212,415,266,414,260,714,209"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="888,266,974,294"/>
-<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="809,208,897,259,892,258,808,213"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="708,266,863,294"/>
-<area shape="poly" id="edge14_Node000010_Node000012" title=" " alt="" coords="787,208,788,252,783,249,784,212"/>
-<area shape="rect" id="Node000013" href="$datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="480,266,683,294"/>
-<area shape="poly" id="edge15_Node000010_Node000013" title=" " alt="" coords="755,210,629,263,627,258,750,211"/>
-<area shape="rect" id="Node000015" href="$pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="997,266,1195,294"/>
-<area shape="poly" id="edge18_Node000010_Node000015" title=" " alt="" coords="835,208,1034,262,1029,262,835,213"/>
-<area shape="rect" id="Node000017" title=" " alt="" coords="1219,266,1378,294"/>
-<area shape="poly" id="edge21_Node000010_Node000017" title=" " alt="" coords="868,208,1206,263,1201,264,868,213"/>
-<area shape="poly" id="edge16_Node000013_Node000004" title=" " alt="" coords="568,293,544,318,521,344,500,375,482,406,479,402,495,372,517,340,541,314,563,296"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="531,342,693,370"/>
-<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="588,292,603,329,598,326,585,297"/>
-<area shape="poly" id="edge20_Node000015_Node000006" title=" " alt="" coords="1113,292,1163,333,1157,332,1112,297"/>
-<area shape="rect" id="Node000016" title=" " alt="" coords="911,342,1094,370"/>
-<area shape="poly" id="edge19_Node000015_Node000016" title=" " alt="" coords="1082,294,1032,335,1030,330,1077,296"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="256,53,141,95,138,90,259,48"/>
+<area shape="rect" id="Node000003" href="$pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="256,98,381,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="320,48,321,83,316,82,318,53"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="283,418,336,445"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="288,53,267,74,246,100,219,144,213,166,211,195,211,281,218,318,235,352,259,382,283,408,278,407,255,385,231,355,213,320,205,282,205,195,207,165,214,142,242,96,264,70,291,49"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="1319,266,1478,294"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="397,37,704,86,898,125,1093,171,1235,215,1354,261,1349,260,1234,220,1091,176,897,130,703,92,398,42"/>
+<area shape="rect" id="Node000007" href="$telemetry_8h.html" title="Periodic telemetry system header (includes downlink utility and generated code)." alt="" coords="480,98,693,126"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="390,48,532,92,527,94,390,53"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="310,124,297,149,287,174,282,203,280,244,284,299,293,369,302,404,297,402,288,370,278,300,275,244,276,202,281,173,292,146,307,128"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="296,182,363,210"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="321,124,328,167,323,166,319,129"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="542,127,496,148,438,178,382,217,358,241,337,268,321,301,312,337,309,403,305,401,307,336,316,299,332,265,354,238,379,213,435,173,493,144,547,125"/>
+<area shape="rect" id="Node000008" href="$uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="584,342,723,370"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="588,124,593,199,601,246,614,293,635,331,630,329,610,295,596,247,588,199,585,128"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="936,174,1080,218"/>
+<area shape="poly" id="edge13_Node000007_Node000011" title=" " alt="" coords="670,124,924,172,919,174,670,129"/>
+<area shape="rect" id="Node000012" href="$downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="703,182,913,210"/>
+<area shape="poly" id="edge14_Node000007_Node000012" title=" " alt="" coords="622,124,761,176,756,177,622,129"/>
+<area shape="poly" id="edge12_Node000008_Node000004" title=" " alt="" coords="594,370,352,424,351,419,589,370"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="674,418,848,445"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="673,368,732,409,727,408,672,373"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="459,418,650,445"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="638,369,585,411,583,406,633,371"/>
+<area shape="poly" id="edge16_Node000012_Node000006" title=" " alt="" coords="877,208,924,216,1112,241,1306,266,1301,266,1112,246,924,221,877,213"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="845,266,931,294"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="822,208,867,256,862,255,820,213"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="956,266,1111,294"/>
+<area shape="poly" id="edge17_Node000012_Node000014" title=" " alt="" coords="845,208,986,261,980,261,844,213"/>
+<area shape="rect" id="Node000015" href="$datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="346,266,550,294"/>
+<area shape="poly" id="edge18_Node000012_Node000015" title=" " alt="" coords="748,211,521,265,520,260,753,210"/>
+<area shape="rect" id="Node000017" href="$pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="624,266,821,294"/>
+<area shape="poly" id="edge21_Node000012_Node000017" title=" " alt="" coords="797,209,748,258,745,253,792,212"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="1135,266,1294,294"/>
+<area shape="poly" id="edge24_Node000012_Node000019" title=" " alt="" coords="873,208,1137,262,1132,263,873,213"/>
+<area shape="poly" id="edge19_Node000015_Node000004" title=" " alt="" coords="437,293,389,344,332,408,328,403,385,340,432,295"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="398,342,559,370"/>
+<area shape="poly" id="edge20_Node000015_Node000016" title=" " alt="" coords="455,292,470,328,465,326,452,297"/>
+<area shape="poly" id="edge23_Node000017_Node000008" title=" " alt="" coords="713,293,677,333,675,328,708,296"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="747,342,930,370"/>
+<area shape="poly" id="edge22_Node000017_Node000018" title=" " alt="" coords="744,292,808,334,803,333,743,297"/>
 </map>

@@ -94,6 +94,7 @@ $(function(){initNavTree('nav__catapult_8c.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="nav__catapult_8h_source.html">modules/nav/nav_catapult.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="state_8h_source.html">state.h</a>&quot;</code><br />
 <code>#include &quot;generated/airframe.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="nav_8h_source.html">firmwares/fixedwing/nav.h</a>&quot;</code><br />
@@ -108,125 +109,130 @@ $(function(){initNavTree('nav__catapult_8c.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="nav__catapult_8c__incl.png" border="0" usemap="#asw_2airborne_2modules_2nav_2nav__catapult_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2nav_2nav__catapult_8c" id="asw_2airborne_2modules_2nav_2nav__catapult_8c">
-<area shape="rect" title=" " alt="" coords="1602,5,1760,50"/>
-<area shape="rect" href="nav__catapult_8h.html" title="catapult launch timing system" alt="" coords="1112,402,1317,429"/>
-<area shape="poly" title=" " alt="" coords="1599,33,1423,48,1314,60,1203,76,1096,96,1001,122,925,154,897,172,876,192,865,211,859,229,860,245,865,261,890,292,930,319,980,343,1034,364,1141,397,1136,397,1033,369,978,348,927,324,887,296,861,264,854,246,854,228,860,209,872,189,894,168,923,149,999,117,1095,91,1202,70,1314,54,1422,43,1604,32"/>
-<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="714,309,781,336"/>
-<area shape="poly" title=" " alt="" coords="1599,31,1406,39,1164,52,949,71,873,85,848,92,832,100,811,120,794,143,770,196,757,250,751,295,746,292,752,249,765,195,789,140,807,116,829,96,846,87,872,80,948,66,1164,46,1405,34,1604,30"/>
-<area shape="rect" title=" " alt="" coords="2512,309,2671,336"/>
-<area shape="poly" title=" " alt="" coords="1760,26,1978,31,2114,39,2256,52,2392,72,2513,101,2565,119,2609,139,2645,163,2671,189,2680,205,2682,221,2671,254,2653,281,2628,302,2626,297,2649,277,2666,251,2676,220,2675,207,2667,192,2642,167,2607,144,2563,124,2512,106,2391,78,2255,57,2114,44,1978,36,1760,31"/>
-<area shape="rect" href="nav_8h.html" title="Fixedwing Navigation library." alt="" coords="1295,98,1448,143"/>
-<area shape="poly" title=" " alt="" coords="1604,51,1461,96,1459,91,1609,50"/>
-<area shape="rect" href="autopilot_8h.html" title="Core autopilot interface common to all firmwares." alt="" coords="619,208,710,235"/>
-<area shape="poly" title=" " alt="" coords="1599,31,1385,39,1112,51,866,71,779,84,749,92,730,100,709,119,693,144,673,194,669,191,688,141,705,116,727,96,747,87,778,79,865,65,1111,45,1385,33,1604,30"/>
-<area shape="rect" href="fixedwing_2stabilization_2stabilization__attitude_8h.html" title="Fixed wing horizontal control." alt="" coords="2732,191,2921,252"/>
-<area shape="poly" title=" " alt="" coords="1759,28,1992,36,2289,49,2560,69,2657,81,2714,96,2741,112,2764,132,2802,179,2797,177,2761,136,2737,116,2712,100,2656,86,2560,74,2289,54,1992,41,1760,34"/>
-<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="1667,309,1806,336"/>
-<area shape="poly" title=" " alt="" coords="1683,48,1689,139,1697,195,1709,252,1725,296,1720,294,1704,253,1691,196,1684,140,1680,52"/>
-<area shape="rect" title=" " alt="" coords="1718,208,1873,235"/>
-<area shape="poly" title=" " alt="" coords="1695,48,1783,195,1778,194,1693,53"/>
-<area shape="rect" href="downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="2166,106,2375,134"/>
-<area shape="poly" title=" " alt="" coords="1760,38,2172,103,2166,104,1760,44"/>
-<area shape="rect" title=" " alt="" coords="1129,637,1182,665"/>
-<area shape="poly" title=" " alt="" coords="1214,428,1177,590,1166,624,1163,620,1172,588,1209,431"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="422,486,614,513"/>
-<area shape="poly" title=" " alt="" coords="1110,430,1049,440,629,489,628,483,1049,435,1115,429"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="233,561,350,589"/>
-<area shape="poly" title=" " alt="" coords="480,513,347,559,345,554,475,515"/>
-<area shape="rect" title=" " alt="" coords="246,637,308,665"/>
-<area shape="poly" title=" " alt="" coords="421,515,297,539,247,551,223,563,217,578,222,594,233,610,249,628,244,627,229,614,217,596,212,578,219,560,246,546,296,534,426,513"/>
-<area shape="rect" title=" " alt="" coords="368,637,436,665"/>
-<area shape="poly" title=" " alt="" coords="508,513,466,563,420,626,417,622,461,560,503,515"/>
-<area shape="rect" title=" " alt="" coords="476,561,632,589"/>
-<area shape="poly" title=" " alt="" coords="526,512,543,548,539,546,523,516"/>
-<area shape="poly" title=" " alt="" coords="350,584,369,586,588,609,803,626,1116,647,1110,648,803,631,588,614,369,592,351,589"/>
-<area shape="poly" title=" " alt="" coords="291,588,284,623,280,620,287,591"/>
-<area shape="rect" title=" " alt="" coords="138,637,208,665"/>
-<area shape="poly" title=" " alt="" coords="273,589,208,631,205,626,268,590"/>
-<area shape="poly" title=" " alt="" coords="312,587,373,629,368,628,311,592"/>
-<area shape="poly" title=" " alt="" coords="781,330,831,342,894,351,946,353,995,362,1021,373,1050,391,1077,414,1099,442,1116,474,1130,506,1148,570,1155,623,1151,620,1143,571,1125,508,1111,476,1094,445,1073,418,1047,395,1019,378,993,367,945,359,894,357,830,348,781,335"/>
-<area shape="poly" title=" " alt="" coords="711,328,650,337,574,350,505,369,479,381,463,395,456,414,462,434,475,455,493,476,488,475,471,458,457,436,451,413,459,391,476,377,503,364,573,345,649,332,716,326"/>
-<area shape="poly" title=" " alt="" coords="711,328,595,350,521,369,450,395,374,430,316,461,266,501,211,563,193,592,182,624,178,620,189,590,207,560,262,498,313,457,371,425,448,391,520,364,594,345,716,327"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="688,486,868,513"/>
-<area shape="poly" title=" " alt="" coords="737,335,721,358,707,383,699,410,699,424,703,436,719,458,741,478,735,477,715,462,698,439,694,424,694,410,702,381,717,355,733,338"/>
-<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="887,393,1037,438"/>
-<area shape="poly" title=" " alt="" coords="779,334,899,386,894,387,778,340"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="712,393,863,438"/>
-<area shape="poly" title=" " alt="" coords="754,334,774,379,769,378,752,339"/>
-<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="473,393,638,438"/>
-<area shape="poly" title=" " alt="" coords="722,336,617,388,614,383,717,338"/>
-<area shape="poly" title=" " alt="" coords="769,512,756,532,746,551,742,570,748,587,773,605,811,619,859,630,912,637,1023,645,1116,650,1111,650,1022,651,912,643,858,635,809,624,770,610,744,591,736,571,741,549,752,529,764,515"/>
-<area shape="poly" title=" " alt="" coords="688,515,366,565,365,560,693,513"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="851,561,1004,589"/>
-<area shape="poly" title=" " alt="" coords="805,511,890,554,885,554,804,517"/>
-<area shape="rect" title=" " alt="" coords="758,561,828,589"/>
-<area shape="poly" title=" " alt="" coords="782,512,789,547,785,545,779,516"/>
-<area shape="poly" title=" " alt="" coords="969,587,1117,637,1112,636,968,592"/>
-<area shape="poly" title=" " alt="" coords="1014,435,1049,456,1082,484,1098,509,1116,545,1147,623,1143,621,1111,548,1093,512,1077,487,1046,461,1013,441"/>
-<area shape="poly" title=" " alt="" coords="916,437,822,481,821,476,911,439"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="943,486,1067,513"/>
-<area shape="poly" title=" " alt="" coords="975,436,993,473,988,470,972,440"/>
-<area shape="poly" title=" " alt="" coords="818,436,932,511,1017,559,1126,629,1120,628,1014,564,929,516,817,441"/>
-<area shape="poly" title=" " alt="" coords="713,439,577,483,575,478,719,437"/>
-<area shape="poly" title=" " alt="" coords="845,436,958,480,953,480,845,441"/>
-<area shape="poly" title=" " alt="" coords="579,436,736,587,767,598,809,608,915,625,1117,647,1111,647,914,630,808,613,765,603,733,591,577,441"/>
-<area shape="poly" title=" " alt="" coords="548,436,532,473,529,469,544,440"/>
-<area shape="poly" title=" " alt="" coords="615,436,731,480,726,480,614,441"/>
-<area shape="poly" title=" " alt="" coords="1374,141,1383,194,1399,251,1416,275,1433,299,1453,355,1458,414,1458,501,1456,522,1450,541,1429,573,1397,598,1359,617,1316,631,1273,641,1198,650,1198,645,1273,635,1315,626,1357,612,1394,593,1425,569,1445,538,1451,521,1453,501,1453,414,1448,356,1428,302,1411,278,1394,253,1377,195,1372,146"/>
-<area shape="poly" title=" " alt="" coords="1292,127,1189,137,1067,150,954,169,909,180,875,193,841,215,811,243,766,298,763,294,807,239,838,211,873,188,907,175,953,164,1066,145,1188,132,1298,125"/>
-<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="2089,309,2185,336"/>
-<area shape="poly" title=" " alt="" coords="1448,121,1619,128,1826,141,2008,160,2072,173,2108,189,2126,212,2136,240,2141,268,2141,295,2137,292,2136,268,2131,241,2121,214,2105,193,2070,178,2007,166,1825,146,1619,133,1448,127"/>
-<area shape="rect" href="nav__survey__rectangle_8h.html" title=" " alt="" coords="1409,199,1593,244"/>
-<area shape="poly" title=" " alt="" coords="1392,140,1456,191,1451,190,1391,146"/>
-<area shape="rect" href="common__flight__plan_8h.html" title="Common flight_plan functions shared between fixedwing and rotorcraft." alt="" coords="1252,300,1419,345"/>
-<area shape="poly" title=" " alt="" coords="1367,141,1355,191,1341,287,1337,283,1350,190,1363,145"/>
-<area shape="rect" href="common__nav_8h.html" title=" " alt="" coords="886,199,1052,244"/>
-<area shape="poly" title=" " alt="" coords="1293,138,1186,163,1064,193,1051,197,1049,192,1063,188,1185,158,1298,136"/>
-<area shape="poly" title=" " alt="" coords="1292,128,1064,152,922,170,780,193,725,206,723,201,779,188,921,165,1063,147,1297,126"/>
-<area shape="rect" title=" " alt="" coords="1508,402,1699,429"/>
-<area shape="poly" title=" " alt="" coords="1448,132,1543,155,1582,170,1607,189,1621,213,1629,239,1633,293,1627,346,1615,389,1611,385,1621,345,1628,293,1624,240,1616,215,1603,192,1580,175,1541,160,1448,137"/>
-<area shape="rect" title=" " alt="" coords="1076,208,1283,235"/>
-<area shape="poly" title=" " alt="" coords="1332,142,1219,203,1217,198,1327,144"/>
-<area shape="rect" title=" " alt="" coords="2366,402,2452,429"/>
-<area shape="poly" title=" " alt="" coords="2175,334,2199,342,2357,396,2351,396,2197,348,2174,340"/>
-<area shape="poly" title=" " alt="" coords="1477,198,1419,154,1420,149,1483,199"/>
-<area shape="poly" title=" " alt="" coords="1352,343,1366,366,1375,392,1392,449,1403,496,1404,519,1401,542,1391,565,1375,591,1363,601,1346,611,1299,626,1198,646,1197,641,1298,621,1344,606,1360,597,1371,587,1386,563,1395,540,1399,519,1398,497,1387,450,1370,394,1361,369,1349,348"/>
-<area shape="poly" title=" " alt="" coords="1018,242,1207,327,1291,367,1331,391,1344,426,1342,462,1329,496,1307,529,1279,560,1248,588,1190,631,1188,626,1245,584,1275,556,1302,526,1324,494,1337,461,1339,427,1327,395,1289,372,1205,332,1018,247"/>
-<area shape="poly" title=" " alt="" coords="918,246,792,304,790,300,923,243"/>
-<area shape="poly" title=" " alt="" coords="1036,242,1064,250,1240,298,1235,298,1063,255,1037,247"/>
-<area shape="poly" title=" " alt="" coords="639,237,602,263,551,299,498,343,451,395,434,421,421,448,413,475,411,501,414,525,424,548,441,569,465,587,502,598,569,608,757,626,1116,648,1111,648,756,631,569,614,501,603,462,591,437,573,420,551,409,527,405,501,408,474,416,446,429,418,447,391,494,339,548,294,599,259,643,234"/>
-<area shape="poly" title=" " alt="" coords="676,233,730,297,725,297,675,238"/>
-<area shape="poly" title=" " alt="" coords="711,228,874,250,1104,266,1298,275,1628,279,1959,280,2154,285,2384,298,2499,310,2494,310,2383,303,2154,291,1959,285,1628,284,1298,281,1103,272,874,255,711,233"/>
-<area shape="poly" title=" " alt="" coords="711,228,874,250,1049,263,1198,269,1451,269,1703,272,1852,281,2026,298,2076,308,2070,308,2026,303,1851,286,1703,277,1451,274,1198,274,1049,268,874,255,711,233"/>
-<area shape="rect" title=" " alt="" coords="344,309,471,336"/>
-<area shape="poly" title=" " alt="" coords="628,237,457,305,455,300,633,234"/>
-<area shape="rect" title=" " alt="" coords="5,309,162,336"/>
-<area shape="poly" title=" " alt="" coords="616,230,425,260,175,303,153,307,150,303,174,298,424,255,621,228"/>
-<area shape="rect" title=" " alt="" coords="186,309,320,336"/>
-<area shape="poly" title=" " alt="" coords="617,235,333,303,318,307,315,302,332,298,620,231"/>
-<area shape="poly" title=" " alt="" coords="2824,251,2816,326,2811,414,2811,501,2807,510,2795,519,2751,533,2683,547,2594,560,2368,584,2100,605,1559,635,1198,651,1198,645,1559,630,2100,599,2367,579,2593,555,2682,542,2750,528,2792,514,2803,507,2806,500,2806,414,2811,326,2820,254"/>
-<area shape="poly" title=" " alt="" coords="2757,252,2637,305,2636,300,2752,254"/>
-<area shape="poly" title=" " alt="" coords="2734,242,2669,255,2537,269,2433,273,2329,281,2199,303,2185,306,2184,301,2198,298,2329,275,2432,268,2536,264,2668,250,2728,242"/>
-<area shape="poly" title=" " alt="" coords="2801,252,2750,303,2718,327,2685,347,2629,371,2572,389,2468,410,2467,405,2570,384,2628,366,2682,343,2715,322,2747,299,2797,254"/>
-<area shape="poly" title=" " alt="" coords="1739,335,1735,384,1727,413,1714,439,1687,473,1662,500,1637,521,1611,537,1551,563,1475,592,1401,616,1324,632,1198,649,1198,644,1323,627,1399,610,1473,586,1549,558,1608,532,1634,516,1659,496,1683,470,1709,436,1722,411,1730,383,1735,339"/>
-<area shape="poly" title=" " alt="" coords="1720,336,1636,395,1634,390,1715,338"/>
-<area shape="rect" title=" " alt="" coords="1774,402,1948,429"/>
-<area shape="poly" title=" " alt="" coords="1755,334,1833,393,1828,391,1754,339"/>
-<area shape="poly" title=" " alt="" coords="2312,132,2370,155,2429,188,2447,204,2459,219,2470,234,2487,250,2557,301,2552,300,2483,254,2466,237,2455,222,2443,208,2426,193,2368,160,2312,137"/>
-<area shape="poly" title=" " alt="" coords="2309,132,2351,154,2370,170,2386,189,2399,214,2408,240,2417,294,2419,345,2415,388,2411,384,2413,345,2412,295,2403,241,2394,216,2381,192,2366,174,2348,159,2308,137"/>
-<area shape="poly" title=" " alt="" coords="2173,135,2038,160,1885,193,1846,205,1845,200,1884,188,2037,155,2178,134"/>
-<area shape="rect" href="datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="2168,208,2372,235"/>
-<area shape="poly" title=" " alt="" coords="2272,132,2272,194,2268,191,2268,137"/>
-<area shape="rect" href="pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="1897,208,2094,235"/>
-<area shape="poly" title=" " alt="" coords="2236,134,2047,205,2045,199,2231,135"/>
-<area shape="rect" title=" " alt="" coords="2497,208,2656,235"/>
-<area shape="poly" title=" " alt="" coords="2311,132,2524,203,2519,202,2311,137"/>
-<area shape="poly" title=" " alt="" coords="2196,235,2132,262,2103,279,2079,302,2061,329,2054,353,2054,414,2054,501,2046,519,2023,534,1989,548,1944,562,1829,585,1692,605,1407,635,1198,650,1198,644,1406,629,1691,600,1828,580,1943,557,1987,543,2021,529,2042,515,2049,500,2049,414,2049,352,2056,326,2075,299,2100,275,2130,257,2191,237"/>
-<area shape="rect" title=" " alt="" coords="2210,309,2371,336"/>
-<area shape="poly" title=" " alt="" coords="2274,234,2287,295,2282,292,2271,238"/>
-<area shape="poly" title=" " alt="" coords="1964,235,1786,305,1785,300,1959,237"/>
-<area shape="rect" title=" " alt="" coords="1830,309,2014,336"/>
-<area shape="poly" title=" " alt="" coords="1988,234,1942,299,1939,294,1984,237"/>
+<area shape="rect" title=" " alt="" coords="1876,5,2034,50"/>
+<area shape="rect" href="nav__catapult_8h.html" title="catapult launch timing system" alt="" coords="988,402,1194,429"/>
+<area shape="poly" title=" " alt="" coords="1873,31,1675,42,1550,52,1421,67,1297,87,1187,115,1139,131,1098,149,1065,170,1041,192,1028,215,1023,240,1024,267,1030,294,1051,346,1076,390,1071,388,1046,349,1024,296,1018,268,1017,240,1023,213,1037,189,1062,166,1096,145,1137,126,1185,109,1296,82,1421,62,1550,47,1674,37,1879,30"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="976,486,1102,513"/>
+<area shape="poly" title=" " alt="" coords="1874,29,1698,34,1475,43,1363,52,1260,64,1174,80,1110,100,1067,124,1037,151,1015,181,1001,215,992,253,987,295,979,393,976,416,979,437,992,457,1009,476,1004,475,987,460,974,439,970,416,974,393,982,295,987,252,996,213,1010,179,1033,147,1064,120,1107,96,1172,75,1259,58,1362,46,1474,38,1698,28,1879,28"/>
+<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="755,309,822,336"/>
+<area shape="poly" title=" " alt="" coords="1874,30,1629,34,1311,43,1156,52,1022,64,920,80,886,90,865,100,844,120,828,143,806,196,795,250,791,295,786,292,790,249,801,195,823,140,840,116,862,96,884,85,919,75,1021,59,1156,47,1310,38,1629,29,1879,28"/>
+<area shape="rect" title=" " alt="" coords="2930,309,3090,336"/>
+<area shape="poly" title=" " alt="" coords="2034,28,2160,33,2324,44,2506,64,2688,95,2770,109,2836,119,2866,127,2897,140,2928,160,2961,189,2980,213,2994,240,3008,295,3004,292,2989,242,2976,216,2957,193,2925,165,2894,145,2865,132,2835,124,2769,114,2687,101,2505,69,2323,49,2160,38,2034,33"/>
+<area shape="rect" href="nav_8h.html" title="Fixedwing Navigation library." alt="" coords="1508,98,1661,143"/>
+<area shape="poly" title=" " alt="" coords="1874,49,1676,99,1675,94,1879,47"/>
+<area shape="rect" href="autopilot_8h.html" title="Core autopilot interface common to all firmwares." alt="" coords="1852,208,1944,235"/>
+<area shape="poly" title=" " alt="" coords="1951,49,1908,195,1904,191,1947,52"/>
+<area shape="rect" href="fixedwing_2stabilization_2stabilization__attitude_8h.html" title="Fixed wing horizontal control." alt="" coords="3031,191,3220,252"/>
+<area shape="poly" title=" " alt="" coords="2034,28,2272,35,2577,48,2855,68,2955,81,3014,96,3040,112,3064,132,3102,179,3097,177,3060,136,3037,116,3011,100,2954,86,2855,73,2577,54,2272,41,2035,33"/>
+<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="2151,309,2290,336"/>
+<area shape="poly" title=" " alt="" coords="1955,48,1956,92,1962,146,1978,202,1991,228,2008,250,2027,261,2064,274,2159,304,2154,304,2062,279,2024,265,2004,254,1986,230,1973,204,1957,147,1951,93,1952,53"/>
+<area shape="rect" title=" " alt="" coords="2018,208,2173,235"/>
+<area shape="poly" title=" " alt="" coords="1972,48,2079,196,2074,194,1970,53"/>
+<area shape="rect" href="downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="2465,106,2674,134"/>
+<area shape="poly" title=" " alt="" coords="2034,38,2468,103,2463,104,2034,43"/>
+<area shape="rect" title=" " alt="" coords="1086,637,1139,665"/>
+<area shape="poly" title=" " alt="" coords="1098,427,1109,454,1116,485,1121,559,1117,624,1114,620,1116,559,1111,486,1104,456,1095,432"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="177,486,368,513"/>
+<area shape="poly" title=" " alt="" coords="987,430,384,490,383,484,988,424"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="262,561,379,589"/>
+<area shape="poly" title=" " alt="" coords="282,511,306,549,301,548,280,516"/>
+<area shape="rect" title=" " alt="" coords="151,637,213,665"/>
+<area shape="poly" title=" " alt="" coords="183,516,106,536,75,549,56,563,50,575,51,585,57,596,68,605,100,622,138,637,133,638,98,627,65,610,53,599,46,587,45,574,52,560,72,544,105,531,187,512"/>
+<area shape="rect" title=" " alt="" coords="287,637,354,665"/>
+<area shape="poly" title=" " alt="" coords="174,512,126,524,85,539,71,549,63,560,63,573,70,587,97,600,149,614,274,640,269,642,148,619,95,605,67,591,58,574,58,558,67,545,82,535,125,519,179,509"/>
+<area shape="rect" title=" " alt="" coords="81,561,237,589"/>
+<area shape="poly" title=" " alt="" coords="255,512,193,555,190,551,250,515"/>
+<area shape="poly" title=" " alt="" coords="379,584,398,586,595,608,789,625,1073,647,1068,647,788,630,595,613,398,592,380,589"/>
+<area shape="poly" title=" " alt="" coords="298,589,221,632,219,627,293,590"/>
+<area shape="rect" title=" " alt="" coords="5,637,76,665"/>
+<area shape="poly" title=" " alt="" coords="271,592,91,639,90,634,270,587"/>
+<area shape="poly" title=" " alt="" coords="322,588,323,623,318,620,319,591"/>
+<area shape="poly" title=" " alt="" coords="1047,511,1102,624,1097,622,1044,516"/>
+<area shape="poly" title=" " alt="" coords="999,513,870,553,712,592,523,625,370,646,370,641,522,620,711,586,869,548,994,514"/>
+<area shape="poly" title=" " alt="" coords="808,334,842,360,877,391,905,423,923,451,940,479,966,512,1030,575,1087,628,1082,626,1026,578,963,515,936,482,918,454,900,427,873,395,839,364,807,340"/>
+<area shape="poly" title=" " alt="" coords="752,324,649,328,508,336,438,345,374,357,323,374,289,395,278,411,272,430,270,471,266,469,267,430,273,409,285,391,321,369,373,352,437,339,508,331,648,322,758,323"/>
+<area shape="poly" title=" " alt="" coords="753,327,505,351,364,371,307,382,264,396,189,426,132,456,108,474,86,497,65,526,44,562,37,592,38,622,32,622,31,591,39,560,60,523,82,493,104,470,129,451,187,421,262,390,305,377,363,365,505,346,757,325"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="454,486,633,513"/>
+<area shape="poly" title=" " alt="" coords="752,329,697,339,628,353,566,371,544,382,529,395,521,412,521,432,532,473,527,471,515,432,516,411,525,391,541,378,564,366,627,347,696,334,757,327"/>
+<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="713,393,864,438"/>
+<area shape="poly" title=" " alt="" coords="790,335,791,379,786,376,787,339"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="539,393,689,438"/>
+<area shape="poly" title=" " alt="" coords="766,336,670,388,668,383,761,338"/>
+<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="299,393,464,438"/>
+<area shape="poly" title=" " alt="" coords="753,333,480,395,479,390,757,330"/>
+<area shape="poly" title=" " alt="" coords="580,511,687,547,820,586,957,618,1073,642,1068,642,956,623,818,592,686,552,580,517"/>
+<area shape="poly" title=" " alt="" coords="506,513,376,559,374,553,501,515"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="547,561,699,589"/>
+<area shape="poly" title=" " alt="" coords="558,511,600,551,595,550,557,516"/>
+<area shape="rect" title=" " alt="" coords="454,561,523,589"/>
+<area shape="poly" title=" " alt="" coords="536,512,509,551,506,547,531,515"/>
+<area shape="poly" title=" " alt="" coords="700,585,1073,643,1068,644,699,591"/>
+<area shape="poly" title=" " alt="" coords="817,436,865,484,883,513,891,539,901,563,922,587,958,610,997,626,1073,646,1068,645,995,631,955,614,919,591,897,566,886,541,878,516,861,487,815,441"/>
+<area shape="poly" title=" " alt="" coords="726,437,597,483,596,478,721,439"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="726,486,851,513"/>
+<area shape="poly" title=" " alt="" coords="790,436,791,472,786,468,787,440"/>
+<area shape="poly" title=" " alt="" coords="633,436,670,474,715,511,761,538,809,561,908,599,999,624,1073,643,1068,642,998,630,906,604,807,566,758,543,712,516,666,478,631,441"/>
+<area shape="poly" title=" " alt="" coords="536,436,343,484,341,479,540,433"/>
+<area shape="poly" title=" " alt="" coords="661,436,750,479,744,479,660,441"/>
+<area shape="poly" title=" " alt="" coords="384,436,388,472,398,513,415,554,428,572,443,587,478,600,542,611,722,629,920,640,1073,648,1068,648,920,645,722,634,541,617,477,605,440,591,424,575,411,556,393,515,383,473,381,441"/>
+<area shape="poly" title=" " alt="" coords="355,437,304,478,301,474,351,440"/>
+<area shape="poly" title=" " alt="" coords="425,436,506,478,501,479,424,441"/>
+<area shape="poly" title=" " alt="" coords="1575,141,1539,206,1519,235,1501,254,1477,268,1454,275,1411,277,1371,280,1350,287,1329,302,1305,327,1292,351,1286,379,1284,414,1284,501,1281,526,1271,549,1257,569,1238,587,1196,616,1154,637,1153,632,1193,612,1235,583,1252,566,1267,546,1276,525,1279,501,1279,414,1281,378,1287,349,1301,324,1325,298,1348,283,1369,274,1411,271,1453,270,1475,263,1498,250,1515,232,1535,203,1571,144"/>
+<area shape="poly" title=" " alt="" coords="1505,127,1384,138,1243,152,1123,170,1082,181,1061,193,1050,209,1047,225,1050,239,1059,253,1090,281,1130,309,1171,337,1204,367,1215,383,1220,401,1218,419,1208,439,1190,459,1167,474,1118,492,1116,487,1165,469,1186,455,1204,436,1213,418,1214,401,1210,385,1200,370,1168,341,1127,313,1086,286,1055,257,1045,241,1042,225,1045,207,1057,189,1080,176,1122,165,1242,147,1383,133,1510,126"/>
+<area shape="poly" title=" " alt="" coords="1505,122,1408,128,1284,138,1149,159,1081,174,1016,193,959,217,905,246,819,302,816,297,902,241,957,212,1014,188,1080,169,1148,154,1283,133,1408,122,1510,121"/>
+<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="2522,309,2618,336"/>
+<area shape="poly" title=" " alt="" coords="1661,118,1835,119,2052,127,2161,136,2261,149,2345,166,2407,188,2425,202,2435,218,2444,234,2458,250,2494,277,2532,302,2527,301,2491,282,2455,254,2440,237,2431,220,2421,206,2405,193,2344,171,2260,154,2161,141,2052,133,1835,124,1661,123"/>
+<area shape="rect" href="nav__survey__rectangle_8h.html" title=" " alt="" coords="1071,199,1255,244"/>
+<area shape="poly" title=" " alt="" coords="1506,136,1256,193,1240,197,1239,192,1255,188,1511,134"/>
+<area shape="rect" href="common__flight__plan_8h.html" title="Common flight_plan functions shared between fixedwing and rotorcraft." alt="" coords="1369,300,1536,345"/>
+<area shape="poly" title=" " alt="" coords="1661,134,1706,155,1726,170,1741,189,1750,206,1754,222,1751,238,1741,254,1719,263,1674,275,1552,303,1550,298,1672,270,1718,258,1737,250,1746,236,1748,222,1745,208,1737,192,1722,174,1703,160,1661,140"/>
+<area shape="rect" href="common__nav_8h.html" title=" " alt="" coords="1561,199,1728,244"/>
+<area shape="poly" title=" " alt="" coords="1599,141,1626,187,1621,185,1597,146"/>
+<area shape="poly" title=" " alt="" coords="1661,137,1745,159,1835,188,1861,201,1856,201,1833,193,1744,164,1661,142"/>
+<area shape="rect" title=" " alt="" coords="1713,402,1904,429"/>
+<area shape="poly" title=" " alt="" coords="1661,128,1691,137,1719,149,1745,166,1765,189,1774,206,1777,221,1774,237,1765,254,1752,268,1737,275,1706,279,1676,282,1663,289,1651,302,1643,323,1651,344,1665,360,1681,374,1722,396,1717,396,1679,378,1661,364,1646,346,1638,323,1646,299,1659,285,1674,277,1706,274,1736,270,1749,264,1761,251,1769,235,1772,221,1769,208,1761,192,1741,171,1716,154,1689,142,1661,134"/>
+<area shape="rect" title=" " alt="" coords="1280,208,1487,235"/>
+<area shape="poly" title=" " alt="" coords="1543,142,1425,203,1422,198,1538,144"/>
+<area shape="rect" title=" " alt="" coords="2849,402,2936,429"/>
+<area shape="poly" title=" " alt="" coords="2617,334,2837,398,2832,398,2616,340"/>
+<area shape="poly" title=" " alt="" coords="1248,196,1279,188,1495,141,1490,143,1280,193,1250,201"/>
+<area shape="poly" title=" " alt="" coords="1453,344,1446,396,1429,462,1416,497,1400,532,1379,563,1353,591,1331,608,1306,621,1253,640,1201,649,1155,653,1155,647,1200,644,1252,635,1304,616,1328,603,1349,587,1374,560,1395,529,1412,495,1424,461,1441,395,1449,347"/>
+<area shape="poly" title=" " alt="" coords="1574,244,1544,255,1488,263,1442,265,1421,267,1401,273,1381,284,1360,302,1341,328,1334,352,1335,414,1335,501,1334,528,1330,551,1320,570,1302,591,1268,616,1229,633,1190,643,1154,649,1154,644,1189,638,1227,628,1265,611,1299,587,1316,567,1325,549,1329,528,1330,501,1330,414,1329,351,1336,325,1356,299,1378,279,1399,268,1420,262,1442,259,1488,258,1543,250,1569,245"/>
+<area shape="poly" title=" " alt="" coords="1558,242,1500,255,1308,280,1119,299,838,321,837,316,1119,294,1307,275,1499,250,1564,241"/>
+<area shape="poly" title=" " alt="" coords="1605,244,1509,295,1507,290,1600,245"/>
+<area shape="poly" title=" " alt="" coords="1855,234,1731,271,1678,289,1650,302,1632,328,1625,352,1626,414,1626,501,1622,519,1610,536,1592,552,1568,566,1508,589,1435,609,1280,636,1155,649,1154,644,1279,630,1434,604,1506,584,1566,561,1589,547,1606,533,1617,517,1621,501,1621,414,1620,352,1627,326,1647,298,1676,284,1729,266,1849,235"/>
+<area shape="poly" title=" " alt="" coords="1849,233,1740,255,1473,283,1212,303,838,322,837,317,1212,298,1473,278,1739,250,1854,232"/>
+<area shape="poly" title=" " alt="" coords="1938,233,2006,250,2136,268,2247,278,2344,282,2435,282,2625,283,2736,287,2867,298,2917,306,2912,306,2867,303,2736,292,2625,288,2435,288,2344,287,2246,283,2136,273,2005,255,1938,239"/>
+<area shape="poly" title=" " alt="" coords="1939,233,2006,250,2082,261,2147,267,2259,271,2370,276,2435,283,2510,298,2525,304,2520,304,2509,303,2434,289,2369,281,2258,276,2147,273,2082,267,2005,255,1939,239"/>
+<area shape="rect" title=" " alt="" coords="2000,309,2126,336"/>
+<area shape="poly" title=" " alt="" coords="1920,233,2031,301,2025,300,1919,239"/>
+<area shape="rect" title=" " alt="" coords="1661,309,1817,336"/>
+<area shape="poly" title=" " alt="" coords="1880,235,1774,303,1772,298,1875,237"/>
+<area shape="rect" title=" " alt="" coords="1841,309,1976,336"/>
+<area shape="poly" title=" " alt="" coords="1901,234,1908,295,1903,292,1898,238"/>
+<area shape="poly" title=" " alt="" coords="3141,250,3167,324,3177,369,3180,414,3180,501,3175,512,3159,522,3104,540,3017,556,2903,570,2616,595,2277,615,1595,641,1155,651,1155,646,1595,635,2277,610,2615,590,2903,565,3016,550,3102,535,3157,517,3171,509,3175,500,3175,414,3171,370,3162,326,3138,255"/>
+<area shape="poly" title=" " alt="" coords="3093,252,3038,301,3036,296,3088,254"/>
+<area shape="poly" title=" " alt="" coords="3034,239,2682,303,2634,312,2633,307,2681,298,3028,239"/>
+<area shape="poly" title=" " alt="" coords="3130,251,3126,300,3118,325,3104,347,3070,375,3031,394,2990,406,2951,413,2950,408,2988,401,3029,389,3067,370,3100,343,3113,323,3121,299,3126,255"/>
+<area shape="poly" title=" " alt="" coords="2201,336,2114,388,1980,458,1816,531,1729,564,1643,592,1504,622,1366,640,1244,649,1154,652,1154,646,1244,643,1366,634,1503,616,1641,586,1728,559,1814,526,1977,453,2111,384,2196,338"/>
+<area shape="poly" title=" " alt="" coords="2173,337,2138,348,1890,401,1889,395,2137,342,2168,338"/>
+<area shape="rect" title=" " alt="" coords="2133,402,2308,429"/>
+<area shape="poly" title=" " alt="" coords="2222,335,2223,388,2218,385,2219,339"/>
+<area shape="poly" title=" " alt="" coords="2675,121,2733,128,2794,140,2855,160,2913,188,2941,212,2966,239,3000,296,2995,294,2961,243,2938,215,2910,193,2853,165,2793,145,2732,133,2675,126"/>
+<area shape="poly" title=" " alt="" coords="2675,131,2790,153,2838,169,2869,189,2885,211,2896,237,2907,291,2907,344,2900,388,2897,384,2901,343,2902,291,2891,238,2880,214,2865,193,2836,173,2789,158,2675,136"/>
+<area shape="poly" title=" " alt="" coords="2473,135,2338,160,2185,193,2146,205,2145,200,2184,188,2337,155,2478,134"/>
+<area shape="rect" href="datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="2468,208,2672,235"/>
+<area shape="poly" title=" " alt="" coords="2572,133,2572,194,2568,191,2568,137"/>
+<area shape="rect" href="pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="2196,208,2394,235"/>
+<area shape="poly" title=" " alt="" coords="2536,134,2347,205,2345,199,2531,135"/>
+<area shape="rect" title=" " alt="" coords="2696,208,2855,235"/>
+<area shape="poly" title=" " alt="" coords="2598,132,2737,201,2732,200,2597,137"/>
+<area shape="poly" title=" " alt="" coords="2584,233,2609,262,2632,299,2653,355,2658,414,2658,501,2654,516,2643,530,2602,554,2539,575,2456,593,2357,607,2246,620,1997,637,1738,647,1493,652,1154,653,1154,647,1493,647,1738,642,1997,632,2245,614,2356,602,2455,587,2537,570,2600,549,2639,526,2649,514,2653,501,2653,414,2648,356,2627,302,2605,266,2582,238"/>
+<area shape="rect" title=" " alt="" coords="2693,309,2854,336"/>
+<area shape="poly" title=" " alt="" coords="2597,233,2736,302,2731,301,2596,239"/>
+<area shape="poly" title=" " alt="" coords="2288,234,2241,299,2238,294,2283,237"/>
+<area shape="rect" title=" " alt="" coords="2314,309,2498,336"/>
+<area shape="poly" title=" " alt="" coords="2310,233,2383,299,2378,298,2309,238"/>
 </map>
 </div>
 </div>
@@ -266,9 +272,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00056">56</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00057">57</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00102">nav_catapult_highrate_module()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00103">nav_catapult_highrate_module()</a>.</p>
 
 </div>
 </div>
@@ -284,9 +290,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00052">52</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00053">53</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00086">nav_catapult_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00087">nav_catapult_init()</a>.</p>
 
 </div>
 </div>
@@ -302,9 +308,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00076">76</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00077">77</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00159">nav_catapult_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00160">nav_catapult_run()</a>.</p>
 
 </div>
 </div>
@@ -320,9 +326,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00064">64</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00065">65</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00086">nav_catapult_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00087">nav_catapult_init()</a>.</p>
 
 </div>
 </div>
@@ -338,9 +344,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00068">68</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00069">69</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00086">nav_catapult_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00087">nav_catapult_init()</a>.</p>
 
 </div>
 </div>
@@ -356,9 +362,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00072">72</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00073">73</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00086">nav_catapult_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00087">nav_catapult_init()</a>.</p>
 
 </div>
 </div>
@@ -374,9 +380,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00060">60</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00061">61</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00086">nav_catapult_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00087">nav_catapult_init()</a>.</p>
 
 </div>
 </div>
@@ -392,9 +398,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00080">80</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00081">81</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00102">nav_catapult_highrate_module()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00103">nav_catapult_highrate_module()</a>.</p>
 
 </div>
 </div>
@@ -414,9 +420,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00102">102</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00103">103</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">References <a class="el" href="autopilot_8c_source.html#l00050">autopilot</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00128">float_rmat_transp_vmult()</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="nav__catapult_8c_source.html#l00083">nav_catapult</a>, <a class="el" href="nav__catapult_8c_source.html#l00056">NAV_CATAPULT_ACCELERATION_DETECTION</a>, <a class="el" href="nav__catapult_8h_source.html#l00045">NAV_CATAPULT_ARMED</a>, <a class="el" href="nav__catapult_8h_source.html#l00047">NAV_CATAPULT_MOTOR_ON</a>, <a class="el" href="nav__catapult_8c_source.html#l00080">NAV_CATAPULT_TIMEOUT</a>, <a class="el" href="nav__catapult_8h_source.html#l00044">NAV_CATAPULT_UNINIT</a>, <a class="el" href="nav__catapult_8h_source.html#l00046">NAV_CATAPULT_WAIT_ACCEL</a>, <a class="el" href="nav_8h_source.html#l00204">NavVerticalThrottleMode</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l01319">stateGetNedToBodyRMat_f()</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>.</p>
+<p class="reference">References <a class="el" href="autopilot_8c_source.html#l00050">autopilot</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00128">float_rmat_transp_vmult()</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="nav__catapult_8c_source.html#l00084">nav_catapult</a>, <a class="el" href="nav__catapult_8c_source.html#l00057">NAV_CATAPULT_ACCELERATION_DETECTION</a>, <a class="el" href="nav__catapult_8h_source.html#l00045">NAV_CATAPULT_ARMED</a>, <a class="el" href="nav__catapult_8h_source.html#l00047">NAV_CATAPULT_MOTOR_ON</a>, <a class="el" href="nav__catapult_8c_source.html#l00081">NAV_CATAPULT_TIMEOUT</a>, <a class="el" href="nav__catapult_8h_source.html#l00044">NAV_CATAPULT_UNINIT</a>, <a class="el" href="nav__catapult_8h_source.html#l00046">NAV_CATAPULT_WAIT_ACCEL</a>, <a class="el" href="nav_8h_source.html#l00205">NavVerticalThrottleMode</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l01319">stateGetNedToBodyRMat_f()</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -462,9 +468,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00086">86</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00087">87</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">References <a class="el" href="nav__catapult_8c_source.html#l00083">nav_catapult</a>, <a class="el" href="nav__catapult_8c_source.html#l00052">NAV_CATAPULT_ACCELERATION_THRESHOLD</a>, <a class="el" href="nav__catapult_8c_source.html#l00064">NAV_CATAPULT_HEADING_DELAY</a>, <a class="el" href="nav__catapult_8c_source.html#l00068">NAV_CATAPULT_INITIAL_PITCH</a>, <a class="el" href="nav__catapult_8c_source.html#l00072">NAV_CATAPULT_INITIAL_THROTTLE</a>, <a class="el" href="nav__catapult_8c_source.html#l00060">NAV_CATAPULT_MOTOR_DELAY</a>, and <a class="el" href="nav__catapult_8h_source.html#l00044">NAV_CATAPULT_UNINIT</a>.</p>
+<p class="reference">References <a class="el" href="nav__catapult_8c_source.html#l00084">nav_catapult</a>, <a class="el" href="nav__catapult_8c_source.html#l00053">NAV_CATAPULT_ACCELERATION_THRESHOLD</a>, <a class="el" href="nav__catapult_8c_source.html#l00065">NAV_CATAPULT_HEADING_DELAY</a>, <a class="el" href="nav__catapult_8c_source.html#l00069">NAV_CATAPULT_INITIAL_PITCH</a>, <a class="el" href="nav__catapult_8c_source.html#l00073">NAV_CATAPULT_INITIAL_THROTTLE</a>, <a class="el" href="nav__catapult_8c_source.html#l00061">NAV_CATAPULT_MOTOR_DELAY</a>, and <a class="el" href="nav__catapult_8h_source.html#l00044">NAV_CATAPULT_UNINIT</a>.</p>
 
 </div>
 </div>
@@ -483,9 +489,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00159">159</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00160">160</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__geodetic__float_8h_source.html#l00084">UtmCoor_f::alt</a>, <a class="el" href="nav_8c_source.html#l00497">DownlinkSendWpNr()</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="nav_8c_source.html#l00325">nav_approaching_xy()</a>, <a class="el" href="nav__catapult_8c_source.html#l00083">nav_catapult</a>, <a class="el" href="nav__catapult_8h_source.html#l00045">NAV_CATAPULT_ARMED</a>, <a class="el" href="nav__catapult_8c_source.html#l00076">NAV_CATAPULT_CLIMB_DISTANCE</a>, <a class="el" href="nav__catapult_8h_source.html#l00049">NAV_CATAPULT_DISARM</a>, <a class="el" href="nav__catapult_8h_source.html#l00048">NAV_CATAPULT_MOTOR_CLIMB</a>, <a class="el" href="nav__catapult_8h_source.html#l00047">NAV_CATAPULT_MOTOR_ON</a>, <a class="el" href="nav__catapult_8h_source.html#l00044">NAV_CATAPULT_UNINIT</a>, <a class="el" href="nav__catapult_8h_source.html#l00046">NAV_CATAPULT_WAIT_ACCEL</a>, <a class="el" href="nav_8h_source.html#l00214">NavAttitude</a>, <a class="el" href="nav_8h_source.html#l00096">NavGotoWaypoint</a>, <a class="el" href="nav_8h_source.html#l00191">NavVerticalAltitudeMode</a>, <a class="el" href="nav_8h_source.html#l00177">NavVerticalAutoThrottleMode</a>, <a class="el" href="nav_8h_source.html#l00204">NavVerticalThrottleMode</a>, <a class="el" href="state_8h_source.html#l00859">stateGetPositionEnu_f()</a>, <a class="el" href="state_8h_source.html#l00832">stateGetPositionUtm_f()</a>, <a class="el" href="common__nav_8h_source.html#l00048">WaypointAlt</a>, <a class="el" href="common__nav_8h_source.html#l00045">WaypointX</a>, <a class="el" href="common__nav_8h_source.html#l00046">WaypointY</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00073">EnuCoor_f::x</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00074">EnuCoor_f::y</a>.</p>
+<p class="reference">References <a class="el" href="pprz__geodetic__float_8h_source.html#l00084">UtmCoor_f::alt</a>, <a class="el" href="nav_8c_source.html#l00498">DownlinkSendWpNr()</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="nav_8c_source.html#l00326">nav_approaching_xy()</a>, <a class="el" href="nav__catapult_8c_source.html#l00084">nav_catapult</a>, <a class="el" href="nav__catapult_8h_source.html#l00045">NAV_CATAPULT_ARMED</a>, <a class="el" href="nav__catapult_8c_source.html#l00077">NAV_CATAPULT_CLIMB_DISTANCE</a>, <a class="el" href="nav__catapult_8h_source.html#l00049">NAV_CATAPULT_DISARM</a>, <a class="el" href="nav__catapult_8h_source.html#l00048">NAV_CATAPULT_MOTOR_CLIMB</a>, <a class="el" href="nav__catapult_8h_source.html#l00047">NAV_CATAPULT_MOTOR_ON</a>, <a class="el" href="nav__catapult_8h_source.html#l00044">NAV_CATAPULT_UNINIT</a>, <a class="el" href="nav__catapult_8h_source.html#l00046">NAV_CATAPULT_WAIT_ACCEL</a>, <a class="el" href="nav_8h_source.html#l00215">NavAttitude</a>, <a class="el" href="nav_8h_source.html#l00097">NavGotoWaypoint</a>, <a class="el" href="nav_8h_source.html#l00192">NavVerticalAltitudeMode</a>, <a class="el" href="nav_8h_source.html#l00178">NavVerticalAutoThrottleMode</a>, <a class="el" href="nav_8h_source.html#l00205">NavVerticalThrottleMode</a>, <a class="el" href="state_8h_source.html#l00859">stateGetPositionEnu_f()</a>, <a class="el" href="state_8h_source.html#l00832">stateGetPositionUtm_f()</a>, <a class="el" href="common__nav_8h_source.html#l00048">WaypointAlt</a>, <a class="el" href="common__nav_8h_source.html#l00045">WaypointX</a>, <a class="el" href="common__nav_8h_source.html#l00046">WaypointY</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00073">EnuCoor_f::x</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00074">EnuCoor_f::y</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -553,9 +559,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00083">83</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="nav__catapult_8c_source.html#l00084">84</a> of file <a class="el" href="nav__catapult_8c_source.html">nav_catapult.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00102">nav_catapult_highrate_module()</a>, <a class="el" href="nav__catapult_8c_source.html#l00086">nav_catapult_init()</a>, and <a class="el" href="nav__catapult_8c_source.html#l00159">nav_catapult_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="nav__catapult_8c_source.html#l00103">nav_catapult_highrate_module()</a>, <a class="el" href="nav__catapult_8c_source.html#l00087">nav_catapult_init()</a>, and <a class="el" href="nav__catapult_8c_source.html#l00160">nav_catapult_run()</a>.</p>
 
 </div>
 </div>

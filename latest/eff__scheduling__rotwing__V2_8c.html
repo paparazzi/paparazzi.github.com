@@ -94,6 +94,7 @@ $(function(){initNavTree('eff__scheduling__rotwing__V2_8c.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="eff__scheduling__rotwing__V2_8h_source.html">modules/ctrl/eff_scheduling_rotwing_V2.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &quot;generated/airframe.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="state_8h_source.html">state.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="modules_2actuators_2actuators_8h_source.html">modules/actuators/actuators.h</a>&quot;</code><br />
@@ -108,118 +109,122 @@ $(function(){initNavTree('eff__scheduling__rotwing__V2_8c.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="eff__scheduling__rotwing__V2_8c__incl.png" border="0" usemap="#asw_2airborne_2modules_2ctrl_2eff__scheduling__rotwing__V2_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2ctrl_2eff__scheduling__rotwing__V2_8c" id="asw_2airborne_2modules_2ctrl_2eff__scheduling__rotwing__V2_8c">
-<area shape="rect" title=" " alt="" coords="1122,5,1279,67"/>
-<area shape="rect" href="eff__scheduling__rotwing__V2_8h.html" title=" " alt="" coords="1105,427,1305,472"/>
-<area shape="poly" title=" " alt="" coords="1153,66,1125,91,1100,117,1086,138,1077,157,1068,194,1058,231,1048,251,1032,271,1007,288,983,294,960,300,951,307,942,319,934,335,930,349,933,363,941,377,959,387,994,399,1092,425,1087,425,992,404,956,392,937,381,928,364,925,349,929,333,937,316,947,303,958,296,981,289,1005,283,1028,267,1043,248,1053,229,1063,193,1072,155,1082,135,1096,113,1121,87,1149,69"/>
-<area shape="rect" title=" " alt="" coords="1956,520,2115,547"/>
-<area shape="poly" title=" " alt="" coords="1279,36,1492,48,1621,60,1750,78,1870,104,1923,119,1970,137,2008,158,2038,181,2057,208,2063,237,2063,350,2057,435,2043,507,2040,503,2051,434,2058,349,2058,237,2052,210,2034,185,2005,162,1967,142,1922,124,1869,109,1749,83,1620,65,1491,53,1280,42"/>
-<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="368,225,434,252"/>
-<area shape="poly" title=" " alt="" coords="1119,45,927,70,812,90,697,118,625,141,555,168,442,220,439,215,553,163,623,136,696,112,811,85,926,65,1124,43"/>
-<area shape="rect" href="modules_2actuators_2actuators_8h.html" title="Hardware independent API for actuators (servos, motor controllers)." alt="" coords="2463,436,2682,463"/>
-<area shape="poly" title=" " alt="" coords="1280,36,1470,42,1713,55,1834,64,1947,77,2043,93,2115,113,2191,159,2315,248,2547,426,2542,425,2311,253,2188,164,2113,117,2042,98,1946,82,1834,70,1712,60,1470,47,1280,41"/>
-<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="708,124,853,151"/>
-<area shape="poly" title=" " alt="" coords="1119,57,852,122,851,117,1124,55"/>
-<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="688,225,858,252"/>
-<area shape="poly" title=" " alt="" coords="1134,69,816,220,814,215,1139,66"/>
-<area shape="rect" href="ins__ext__pose_8h.html" title="Integrated Navigation System interface." alt="" coords="2288,427,2439,472"/>
-<area shape="poly" title=" " alt="" coords="1279,37,1483,43,1734,57,1854,67,1958,80,2037,95,2064,103,2081,113,2107,144,2119,177,2121,210,2117,244,2114,278,2114,311,2123,344,2145,377,2161,386,2191,397,2275,424,2270,424,2190,402,2159,391,2142,381,2118,347,2109,312,2108,277,2112,243,2115,210,2114,178,2103,147,2078,117,2062,108,2036,100,1958,85,1854,72,1734,62,1483,49,1280,42"/>
-<area shape="rect" href="oneloop__andi_8h.html" title=" " alt="" coords="1111,115,1291,160"/>
-<area shape="poly" title=" " alt="" coords="1202,65,1203,101,1198,98,1199,70"/>
-<area shape="rect" title=" " alt="" coords="2200,124,2359,151"/>
-<area shape="poly" title=" " alt="" coords="1279,38,1444,45,1668,59,1923,81,2181,112,2212,120,2206,120,2180,118,1923,86,1668,65,1444,51,1280,43"/>
-<area shape="rect" title=" " alt="" coords="981,595,1034,623"/>
-<area shape="poly" title=" " alt="" coords="1200,471,1182,511,1169,532,1153,549,1129,567,1102,582,1049,601,1048,596,1100,577,1126,563,1150,545,1165,528,1178,509,1195,474"/>
-<area shape="poly" title=" " alt="" coords="1305,459,1397,469,1943,523,1937,524,1396,474,1305,465"/>
-<area shape="poly" title=" " alt="" coords="365,245,300,255,219,270,145,291,118,304,100,319,92,333,90,347,101,378,134,442,152,465,172,484,221,516,288,545,347,562,427,575,623,593,820,602,968,608,963,608,820,607,622,598,427,580,346,567,286,550,219,520,168,488,148,469,129,445,96,380,85,347,87,332,96,316,115,300,143,286,218,265,299,250,370,242"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="902,436,1081,463"/>
-<area shape="poly" title=" " alt="" coords="434,245,527,267,587,277,635,281,682,291,738,315,758,330,770,346,781,361,800,377,860,407,923,431,917,431,858,412,797,381,777,365,766,349,754,334,735,320,681,296,635,287,586,282,526,272,435,250"/>
-<area shape="rect" title=" " alt="" coords="368,595,439,623"/>
-<area shape="poly" title=" " alt="" coords="365,244,291,252,196,266,109,288,77,303,56,319,35,348,20,377,11,405,8,433,11,461,20,489,35,517,56,545,75,560,105,572,185,590,275,600,355,607,350,607,274,605,184,595,103,578,73,565,52,549,30,520,15,491,6,462,3,433,6,404,15,375,31,346,52,315,74,298,108,283,195,261,290,247,370,241"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="1409,436,1600,463"/>
-<area shape="poly" title=" " alt="" coords="434,246,527,267,600,280,657,287,715,297,787,315,831,331,864,347,896,362,940,376,1116,400,1396,435,1391,435,1115,405,939,382,894,367,861,351,829,335,785,320,713,302,656,293,599,285,526,272,434,251"/>
-<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="110,326,260,370"/>
-<area shape="poly" title=" " alt="" coords="372,255,243,321,240,316,376,251"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="284,326,435,370"/>
-<area shape="poly" title=" " alt="" coords="397,251,375,313,371,310,394,255"/>
-<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="559,326,725,370"/>
-<area shape="poly" title=" " alt="" coords="430,250,582,318,577,320,430,256"/>
-<area shape="poly" title=" " alt="" coords="988,462,978,502,976,524,978,547,992,583,988,580,973,548,970,524,973,501,984,465"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="1264,520,1420,547"/>
-<area shape="poly" title=" " alt="" coords="1048,461,1274,516,1268,516,1047,466"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="987,520,1140,547"/>
-<area shape="poly" title=" " alt="" coords="1004,461,1045,509,1040,507,1002,466"/>
-<area shape="rect" title=" " alt="" coords="843,520,913,547"/>
-<area shape="poly" title=" " alt="" coords="976,463,909,513,907,508,971,465"/>
-<area shape="poly" title=" " alt="" coords="1284,548,1050,601,1049,596,1279,548"/>
-<area shape="rect" title=" " alt="" coords="1703,595,1765,623"/>
-<area shape="poly" title=" " alt="" coords="1413,545,1691,599,1685,599,1412,551"/>
-<area shape="poly" title=" " alt="" coords="1264,544,455,607,454,601,1264,538"/>
-<area shape="rect" title=" " alt="" coords="1456,595,1524,623"/>
-<area shape="poly" title=" " alt="" coords="1369,545,1453,589,1448,588,1368,550"/>
-<area shape="poly" title=" " alt="" coords="1056,547,1028,585,1025,581,1051,549"/>
-<area shape="poly" title=" " alt="" coords="1481,463,1382,515,1381,510,1476,464"/>
-<area shape="poly" title=" " alt="" coords="1534,461,1583,486,1636,517,1677,550,1713,585,1708,583,1674,554,1633,522,1580,490,1533,466"/>
-<area shape="poly" title=" " alt="" coords="1541,461,1573,476,1602,496,1612,508,1619,521,1620,534,1615,549,1600,567,1581,581,1540,600,1538,594,1578,576,1596,563,1610,546,1615,534,1614,522,1608,511,1598,500,1570,481,1540,466"/>
-<area shape="rect" title=" " alt="" coords="1444,520,1600,547"/>
-<area shape="poly" title=" " alt="" coords="1509,462,1518,506,1514,503,1506,466"/>
-<area shape="poly" title=" " alt="" coords="187,368,199,420,210,447,227,470,249,491,271,507,313,524,420,545,576,574,732,592,868,601,968,607,963,607,868,607,731,597,575,580,419,550,311,529,268,511,246,495,223,473,206,449,194,422,185,373"/>
-<area shape="poly" title=" " alt="" coords="242,368,273,376,440,405,608,425,761,437,889,445,884,446,761,442,607,430,439,411,272,382,243,374"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="237,436,362,463"/>
-<area shape="poly" title=" " alt="" coords="210,368,276,425,271,426,209,374"/>
-<area shape="poly" title=" " alt="" coords="364,369,374,410,390,458,417,506,434,527,454,545,495,564,552,579,621,590,697,597,848,605,968,608,963,608,848,610,696,603,620,595,551,584,493,569,451,550,430,531,412,509,386,460,369,411,361,374"/>
-<area shape="poly" title=" " alt="" coords="435,360,548,376,763,395,932,403,1101,410,1317,424,1396,435,1391,435,1316,430,1100,415,932,409,763,401,547,382,435,366"/>
-<area shape="poly" title=" " alt="" coords="348,369,317,424,313,421,344,373"/>
-<area shape="poly" title=" " alt="" coords="658,368,687,406,728,454,777,502,833,545,866,563,901,578,968,600,963,599,899,583,864,568,830,550,774,506,724,457,683,410,656,373"/>
-<area shape="poly" title=" " alt="" coords="716,368,744,376,932,431,927,431,743,382,716,374"/>
-<area shape="poly" title=" " alt="" coords="725,357,896,376,1396,435,1391,436,895,382,725,362"/>
-<area shape="poly" title=" " alt="" coords="2559,463,2496,509,2454,532,2409,550,2341,558,2200,567,1789,584,1050,609,1050,604,1789,579,2200,561,2340,553,2408,545,2452,528,2493,505,2554,465"/>
-<area shape="poly" title=" " alt="" coords="2502,463,2452,474,2131,522,2130,516,2451,469,2496,464"/>
-<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="2511,520,2608,547"/>
-<area shape="poly" title=" " alt="" coords="2573,462,2566,507,2562,503,2569,466"/>
-<area shape="rect" title=" " alt="" coords="2516,595,2603,623"/>
-<area shape="poly" title=" " alt="" coords="2561,546,2561,581,2557,578,2557,550"/>
-<area shape="rect" title=" " alt="" coords="538,225,664,252"/>
-<area shape="poly" title=" " alt="" coords="755,153,639,219,637,214,759,150"/>
-<area shape="poly" title=" " alt="" coords="727,254,606,294,532,319,525,333,524,346,533,378,542,413,555,442,569,465,587,485,608,502,633,517,696,545,768,568,842,585,968,605,962,605,841,590,767,573,694,550,631,521,605,506,583,489,565,469,550,444,537,415,527,380,519,347,520,332,528,315,604,289,732,252"/>
-<area shape="poly" title=" " alt="" coords="777,250,801,311,821,346,847,377,887,407,934,430,928,430,885,411,843,381,817,349,797,313,775,255"/>
-<area shape="poly" title=" " alt="" coords="2326,472,2236,515,2183,535,2128,550,2059,559,1941,568,1620,586,1049,609,1049,604,1620,581,1941,563,2058,554,2127,545,2181,530,2234,510,2320,473"/>
-<area shape="poly" title=" " alt="" coords="2290,469,2103,518,2102,513,2285,470"/>
-<area shape="rect" title=" " alt="" coords="2331,520,2396,547"/>
-<area shape="poly" title=" " alt="" coords="2365,470,2365,506,2361,502,2362,474"/>
-<area shape="poly" title=" " alt="" coords="1291,138,1389,143,1507,154,1633,174,1757,205,1824,224,1877,241,1924,268,1972,316,2001,362,2020,414,2031,464,2036,506,2032,503,2026,464,2015,416,1996,365,1968,319,1921,272,1875,246,1823,229,1756,210,1632,180,1506,160,1389,148,1292,143"/>
-<area shape="poly" title=" " alt="" coords="1108,156,996,181,871,210,829,222,827,217,869,205,995,176,1113,154"/>
-<area shape="rect" href="stabilization_8h.html" title="General stabilization interface for rotorcrafts." alt="" coords="1595,216,1745,261"/>
-<area shape="poly" title=" " alt="" coords="1291,155,1583,218,1577,219,1291,160"/>
-<area shape="rect" href="stabilization__attitude__common__int_8h.html" title="Common data structures shared by euler and quaternion int implementations." alt="" coords="951,317,1141,379"/>
-<area shape="poly" title=" " alt="" coords="1187,159,1079,307,1076,302,1182,162"/>
-<area shape="rect" href="stabilization__attitude__ref__quat__int_8h.html" title="Rotorcraft attitude reference generation." alt="" coords="1297,208,1486,269"/>
-<area shape="poly" title=" " alt="" coords="1243,158,1322,200,1317,200,1242,163"/>
-<area shape="rect" href="notch__filter__float_8h.html" title=" " alt="" coords="882,216,1018,261"/>
-<area shape="poly" title=" " alt="" coords="1143,161,1020,212,1018,208,1148,159"/>
-<area shape="poly" title=" " alt="" coords="1664,260,1634,322,1610,354,1581,381,1556,396,1534,405,1492,412,1449,416,1398,429,1357,450,1318,474,1251,514,1182,550,1113,577,1049,598,1048,593,1111,572,1180,545,1248,509,1315,469,1355,445,1396,425,1448,411,1491,407,1532,400,1554,391,1578,377,1606,350,1629,319,1660,263"/>
-<area shape="poly" title=" " alt="" coords="1745,241,1793,249,1843,263,1893,284,1936,315,1953,334,1963,352,1972,389,1978,427,1994,470,2017,509,2013,506,1989,473,1973,428,1967,390,1958,354,1948,337,1932,319,1890,289,1842,268,1792,254,1746,247"/>
-<area shape="poly" title=" " alt="" coords="1656,260,1601,324,1562,356,1519,381,1459,405,1405,418,1357,424,1311,424,1214,421,1158,422,1093,430,1066,435,1065,429,1092,424,1158,417,1214,415,1311,419,1357,418,1404,413,1457,400,1517,377,1559,352,1597,320,1652,263"/>
-<area shape="poly" title=" " alt="" coords="1677,259,1682,287,1684,318,1679,351,1666,380,1650,398,1632,412,1591,433,1589,427,1629,408,1647,394,1661,378,1674,349,1678,318,1677,287,1674,264"/>
-<area shape="rect" href="stabilization__attitude__rc__setpoint_8h.html" title="Read an attitude setpoint from the RC." alt="" coords="1733,317,1922,379"/>
-<area shape="poly" title=" " alt="" coords="1702,259,1773,309,1768,308,1701,264"/>
-<area shape="poly" title=" " alt="" coords="1808,378,1775,421,1730,468,1675,514,1614,550,1565,565,1499,578,1339,596,1175,606,1050,610,1050,604,1174,600,1338,591,1499,573,1564,560,1612,545,1672,509,1726,464,1771,418,1803,381"/>
-<area shape="poly" title=" " alt="" coords="1730,361,1562,382,1327,402,1224,412,1093,430,1065,435,1064,429,1092,424,1224,406,1327,397,1562,376,1735,360"/>
-<area shape="poly" title=" " alt="" coords="1735,378,1563,433,1562,428,1730,379"/>
-<area shape="rect" href="radio__control_8h.html" title="Generic interface for radio control modules." alt="" coords="2098,427,2264,472"/>
-<area shape="poly" title=" " alt="" coords="1923,373,2091,422,2086,422,1922,379"/>
-<area shape="poly" title=" " alt="" coords="2145,472,2073,514,2071,509,2140,473"/>
-<area shape="poly" title=" " alt="" coords="2265,467,2276,469,2499,519,2493,519,2275,474,2264,472"/>
-<area shape="poly" title=" " alt="" coords="1141,374,1153,376,1282,395,1383,401,1484,407,1613,424,1714,445,1815,468,1980,515,1974,515,1813,473,1713,450,1612,430,1484,413,1382,407,1281,400,1152,382,1141,379"/>
-<area shape="poly" title=" " alt="" coords="1032,378,1008,424,1004,420,1027,381"/>
-<area shape="poly" title=" " alt="" coords="1468,267,1498,288,1520,316,1529,343,1530,371,1518,423,1514,419,1525,371,1524,344,1516,319,1494,292,1467,272"/>
-<area shape="rect" href="stabilization__attitude__ref__int_8h.html" title="Rotorcraft attitude reference generation API." alt="" coords="1165,326,1324,370"/>
-<area shape="poly" title=" " alt="" coords="1353,269,1287,319,1285,314,1348,271"/>
-<area shape="rect" href="attitude__ref__saturate__naive_8h.html" title="Naive attitude reference saturation." alt="" coords="1348,326,1507,370"/>
-<area shape="poly" title=" " alt="" coords="1403,267,1418,312,1413,310,1400,272"/>
-<area shape="poly" title=" " alt="" coords="1192,370,1040,432,1039,427,1187,372"/>
-<area shape="poly" title=" " alt="" coords="1367,371,1337,382,1216,408,1093,430,1069,435,1068,429,1092,424,1215,403,1336,376,1362,372"/>
-<area shape="poly" title=" " alt="" coords="1445,368,1488,425,1483,423,1443,373"/>
-<area shape="poly" title=" " alt="" coords="894,262,871,272,811,282,748,286,628,291,580,298,563,304,549,313,541,323,538,337,540,355,550,378,567,406,587,432,636,477,692,514,752,543,813,565,872,582,968,603,963,603,870,587,812,570,750,548,690,518,633,481,583,436,563,409,545,380,535,357,532,337,536,321,546,309,560,299,579,293,627,285,748,281,811,277,869,267,899,260"/>
+<area shape="rect" title=" " alt="" coords="2096,5,2254,67"/>
+<area shape="rect" href="eff__scheduling__rotwing__V2_8h.html" title=" " alt="" coords="2187,427,2387,472"/>
+<area shape="poly" title=" " alt="" coords="2177,65,2181,126,2189,205,2206,293,2219,336,2235,378,2258,417,2254,414,2230,380,2214,338,2201,294,2184,206,2175,127,2174,69"/>
+<area shape="rect" title=" " alt="" coords="2045,520,2204,547"/>
+<area shape="poly" title=" " alt="" coords="2171,66,2159,144,2152,237,2152,350,2146,435,2133,507,2129,503,2140,434,2147,349,2147,237,2154,144,2167,69"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="99,520,224,547"/>
+<area shape="poly" title=" " alt="" coords="2094,38,1637,42,1321,50,990,65,676,89,536,105,412,125,309,148,231,174,202,189,181,204,169,220,164,237,164,350,164,505,159,504,159,350,159,237,164,218,178,200,199,184,229,169,308,142,411,119,535,100,675,84,989,59,1321,45,1637,37,2099,36"/>
+<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="623,225,690,252"/>
+<area shape="poly" title=" " alt="" coords="2096,51,706,233,705,228,2096,45"/>
+<area shape="rect" href="modules_2actuators_2actuators_8h.html" title="Hardware independent API for actuators (servos, motor controllers)." alt="" coords="2411,436,2630,463"/>
+<area shape="poly" title=" " alt="" coords="2186,65,2243,251,2285,377,2309,392,2345,406,2436,432,2431,432,2344,411,2306,397,2281,381,2238,253,2183,69"/>
+<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="2340,124,2485,151"/>
+<area shape="poly" title=" " alt="" coords="2248,65,2370,117,2365,117,2247,70"/>
+<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="1394,225,1564,252"/>
+<area shape="poly" title=" " alt="" coords="2093,50,1951,78,1868,96,1787,118,1712,142,1639,170,1521,220,1520,215,1637,165,1711,137,1785,112,1867,91,1950,72,2098,48"/>
+<area shape="rect" href="ins__ext__pose_8h.html" title="Integrated Navigation System interface." alt="" coords="2654,427,2806,472"/>
+<area shape="poly" title=" " alt="" coords="2196,65,2276,183,2315,238,2340,267,2412,319,2492,361,2570,395,2642,422,2637,422,2568,400,2489,366,2410,323,2336,271,2311,241,2272,186,2194,70"/>
+<area shape="rect" href="oneloop__andi_8h.html" title=" " alt="" coords="1798,115,1979,160"/>
+<area shape="poly" title=" " alt="" coords="2099,64,1967,112,1965,107,2094,65"/>
+<area shape="rect" title=" " alt="" coords="2509,124,2668,151"/>
+<area shape="poly" title=" " alt="" coords="2254,54,2522,119,2516,119,2254,59"/>
+<area shape="rect" title=" " alt="" coords="1376,595,1430,623"/>
+<area shape="poly" title=" " alt="" coords="2280,471,2257,514,2239,534,2218,550,2171,563,2090,575,1865,592,1623,604,1446,609,1445,604,1623,598,1864,587,2089,569,2170,558,2215,545,2235,530,2252,511,2276,474"/>
+<area shape="poly" title=" " alt="" coords="2247,472,2165,515,2164,510,2241,473"/>
+<area shape="poly" title=" " alt="" coords="225,539,287,545,611,567,925,584,1364,606,1358,606,925,589,610,572,287,550,225,544"/>
+<area shape="rect" title=" " alt="" coords="128,595,196,623"/>
+<area shape="poly" title=" " alt="" coords="164,546,164,581,159,578,160,550"/>
+<area shape="poly" title=" " alt="" coords="662,250,689,312,712,346,740,377,817,433,902,479,991,516,1080,546,1165,568,1243,584,1364,604,1358,604,1242,589,1164,573,1079,551,989,521,900,484,814,437,736,381,707,350,685,314,660,255"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="1296,436,1476,463"/>
+<area shape="poly" title=" " alt="" coords="690,240,740,248,801,261,867,283,929,315,945,331,954,347,963,363,979,377,1033,397,1110,413,1283,438,1278,439,1109,418,1031,402,976,381,959,366,950,350,941,334,926,320,865,288,800,266,739,253,690,246"/>
+<area shape="rect" title=" " alt="" coords="5,595,76,623"/>
+<area shape="poly" title=" " alt="" coords="621,244,534,255,417,270,305,292,261,305,229,320,193,346,161,378,134,414,110,452,73,524,51,582,47,579,69,522,105,449,129,411,157,375,189,342,226,315,259,300,304,287,417,265,533,249,626,242"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="282,436,474,463"/>
+<area shape="poly" title=" " alt="" coords="620,242,533,249,419,261,362,271,312,284,272,300,246,319,238,334,235,347,239,362,247,378,259,394,275,407,313,429,307,430,272,411,255,397,242,380,234,363,230,347,233,332,243,316,270,295,311,279,361,266,418,256,533,243,625,240"/>
+<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="525,326,676,370"/>
+<area shape="poly" title=" " alt="" coords="652,251,621,314,617,310,648,255"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="351,326,501,370"/>
+<area shape="poly" title=" " alt="" coords="626,254,487,321,485,317,631,252"/>
+<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="750,326,915,370"/>
+<area shape="poly" title=" " alt="" coords="678,250,787,318,782,318,678,256"/>
+<area shape="poly" title=" " alt="" coords="1389,462,1402,582,1398,578,1385,465"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="480,520,636,547"/>
+<area shape="poly" title=" " alt="" coords="1294,462,651,526,650,520,1297,458"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="1440,520,1593,547"/>
+<area shape="poly" title=" " alt="" coords="1408,461,1485,512,1480,511,1406,466"/>
+<area shape="rect" title=" " alt="" coords="1296,520,1366,547"/>
+<area shape="poly" title=" " alt="" coords="1379,462,1350,509,1347,505,1375,465"/>
+<area shape="poly" title=" " alt="" coords="636,543,654,545,1066,581,1364,605,1358,605,1065,587,654,550,636,548"/>
+<area shape="poly" title=" " alt="" coords="487,551,211,601,210,596,486,545"/>
+<area shape="rect" title=" " alt="" coords="379,595,441,623"/>
+<area shape="poly" title=" " alt="" coords="534,547,450,591,449,586,529,548"/>
+<area shape="poly" title=" " alt="" coords="477,546,469,550,117,598,91,602,90,597,116,593,468,545,483,545"/>
+<area shape="poly" title=" " alt="" coords="1499,547,1437,589,1435,584,1494,549"/>
+<area shape="poly" title=" " alt="" coords="279,462,223,473,166,485,118,501,101,511,89,521,84,538,91,554,106,570,127,587,122,587,103,574,86,557,79,538,85,518,98,507,116,497,165,480,222,467,284,460"/>
+<area shape="poly" title=" " alt="" coords="407,461,518,513,512,513,406,466"/>
+<area shape="poly" title=" " alt="" coords="352,462,324,481,300,501,286,523,285,534,289,546,304,563,323,577,366,598,361,598,320,582,301,567,285,549,280,535,281,522,296,497,321,477,347,465"/>
+<area shape="rect" title=" " alt="" coords="300,520,456,547"/>
+<area shape="poly" title=" " alt="" coords="380,462,380,506,376,503,376,466"/>
+<area shape="poly" title=" " alt="" coords="635,368,669,394,700,425,711,443,718,460,725,491,733,520,742,533,757,545,791,557,852,568,1026,585,1216,597,1364,606,1358,606,1216,602,1026,590,851,573,789,562,754,550,738,536,728,522,720,493,713,461,707,445,696,429,666,398,634,374"/>
+<area shape="poly" title=" " alt="" coords="676,365,738,376,885,397,1033,415,1283,440,1278,440,1032,420,884,403,737,382,676,370"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="561,436,685,463"/>
+<area shape="poly" title=" " alt="" coords="607,369,619,422,614,420,604,373"/>
+<area shape="poly" title=" " alt="" coords="444,368,490,419,519,445,550,469,636,510,725,545,815,564,908,579,1091,598,1249,605,1364,609,1358,609,1249,611,1090,603,908,585,814,570,724,550,634,514,547,474,515,449,486,422,442,374"/>
+<area shape="poly" title=" " alt="" coords="417,369,393,423,389,420,413,373"/>
+<area shape="poly" title=" " alt="" coords="469,368,586,428,581,428,469,374"/>
+<area shape="poly" title=" " alt="" coords="874,368,1034,449,1242,545,1365,594,1360,593,1239,550,1032,454,873,374"/>
+<area shape="poly" title=" " alt="" coords="902,368,934,376,1117,410,1283,436,1278,436,1116,416,933,382,902,374"/>
+<area shape="poly" title=" " alt="" coords="747,369,454,434,452,429,752,366"/>
+<area shape="poly" title=" " alt="" coords="2518,462,2497,508,2478,531,2455,550,2431,559,2393,567,2285,580,2145,591,1986,598,1669,607,1445,610,1445,605,1668,602,1986,593,2144,585,2284,575,2392,562,2429,554,2453,545,2475,527,2492,505,2514,465"/>
+<area shape="poly" title=" " alt="" coords="2460,463,2203,519,2202,513,2454,464"/>
+<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="2346,520,2442,547"/>
+<area shape="poly" title=" " alt="" coords="2503,463,2428,513,2426,508,2498,465"/>
+<area shape="rect" title=" " alt="" coords="2351,595,2437,623"/>
+<area shape="poly" title=" " alt="" coords="2396,546,2396,581,2392,578,2392,550"/>
+<area shape="rect" title=" " alt="" coords="2349,225,2476,252"/>
+<area shape="poly" title=" " alt="" coords="2414,150,2415,211,2410,208,2411,154"/>
+<area shape="poly" title=" " alt="" coords="1470,252,1416,311,1345,381,1327,394,1311,402,1298,412,1287,428,1273,461,1268,488,1272,515,1287,546,1302,564,1320,578,1364,599,1359,598,1318,582,1298,568,1282,549,1267,517,1263,488,1268,459,1282,426,1294,408,1309,398,1324,390,1341,377,1413,307,1465,254"/>
+<area shape="poly" title=" " alt="" coords="1476,251,1400,423,1396,419,1471,254"/>
+<area shape="poly" title=" " alt="" coords="2690,472,2598,515,2544,535,2488,550,2391,565,2263,578,1955,596,1653,606,1446,610,1446,605,1653,601,1955,591,2263,573,2391,560,2487,545,2542,529,2596,510,2685,473"/>
+<area shape="poly" title=" " alt="" coords="2656,469,2642,474,2415,507,2220,527,2219,522,2415,502,2641,469,2651,470"/>
+<area shape="rect" title=" " alt="" coords="2697,520,2762,547"/>
+<area shape="poly" title=" " alt="" coords="2732,470,2732,506,2728,502,2728,474"/>
+<area shape="poly" title=" " alt="" coords="1979,150,2032,171,2056,186,2076,206,2089,229,2099,263,2114,346,2123,434,2126,506,2122,502,2117,435,2109,347,2094,264,2084,232,2072,209,2052,190,2029,175,1979,155"/>
+<area shape="poly" title=" " alt="" coords="1796,161,1601,210,1548,223,1547,218,1600,205,1801,160"/>
+<area shape="rect" href="stabilization_8h.html" title="General stabilization interface for rotorcrafts." alt="" coords="1612,216,1762,261"/>
+<area shape="poly" title=" " alt="" coords="1847,159,1746,211,1744,206,1842,161"/>
+<area shape="rect" href="stabilization__attitude__common__int_8h.html" title="Common data structures shared by euler and quaternion int implementations." alt="" coords="1822,317,2011,379"/>
+<area shape="poly" title=" " alt="" coords="1893,158,1913,303,1908,300,1890,162"/>
+<area shape="rect" href="stabilization__attitude__ref__quat__int_8h.html" title="Rotorcraft attitude reference generation." alt="" coords="1066,208,1255,269"/>
+<area shape="poly" title=" " alt="" coords="1795,152,1271,225,1270,220,1800,150"/>
+<area shape="rect" href="notch__filter__float_8h.html" title=" " alt="" coords="1926,216,2062,261"/>
+<area shape="poly" title=" " alt="" coords="1912,157,1963,206,1957,205,1911,163"/>
+<area shape="poly" title=" " alt="" coords="1696,259,1711,317,1717,389,1714,419,1708,447,1697,474,1681,499,1659,524,1631,549,1587,577,1537,595,1488,605,1445,610,1445,604,1487,600,1535,590,1584,573,1628,545,1656,520,1677,496,1693,471,1703,446,1709,418,1711,389,1706,318,1693,263"/>
+<area shape="poly" title=" " alt="" coords="1707,259,1811,377,1833,389,1854,396,1891,401,1929,406,1951,413,1974,425,1988,436,1997,447,2018,470,2085,513,2080,512,2015,474,1993,450,1984,440,1971,429,1949,418,1928,411,1890,406,1852,401,1831,394,1808,381,1705,264"/>
+<area shape="poly" title=" " alt="" coords="1614,259,1553,286,1497,319,1482,334,1473,348,1452,381,1410,427,1408,422,1448,377,1468,345,1478,330,1494,315,1551,281,1609,260"/>
+<area shape="poly" title=" " alt="" coords="1613,262,1577,272,1361,277,950,281,734,286,543,293,404,304,361,311,341,319,334,330,330,342,333,369,345,397,361,423,355,423,340,400,328,371,325,342,329,328,337,315,359,306,403,299,543,288,734,280,950,276,1361,272,1576,267,1618,261"/>
+<area shape="rect" href="stabilization__attitude__rc__setpoint_8h.html" title="Read an attitude setpoint from the RC." alt="" coords="1507,317,1696,379"/>
+<area shape="poly" title=" " alt="" coords="1672,260,1637,307,1634,303,1668,263"/>
+<area shape="poly" title=" " alt="" coords="1614,377,1624,416,1630,461,1626,507,1618,529,1607,549,1591,566,1572,580,1530,598,1485,608,1445,611,1445,606,1485,603,1528,593,1570,575,1587,562,1602,546,1613,527,1620,506,1624,461,1619,417,1611,382"/>
+<area shape="poly" title=" " alt="" coords="1538,379,1429,431,1427,426,1533,380"/>
+<area shape="poly" title=" " alt="" coords="1504,362,1343,382,1120,398,946,405,772,413,549,430,489,436,488,431,548,424,772,408,946,400,1120,392,1343,376,1509,361"/>
+<area shape="rect" href="radio__control_8h.html" title="Generic interface for radio control modules." alt="" coords="1795,427,1961,472"/>
+<area shape="poly" title=" " alt="" coords="1686,377,1805,421,1800,421,1686,382"/>
+<area shape="poly" title=" " alt="" coords="1944,470,2073,515,2068,514,1943,475"/>
+<area shape="poly" title=" " alt="" coords="1961,461,2333,522,2328,522,1961,467"/>
+<area shape="poly" title=" " alt="" coords="1958,377,2018,425,2104,509,2099,507,2015,429,1956,382"/>
+<area shape="poly" title=" " alt="" coords="1824,367,1472,435,1471,429,1819,368"/>
+<area shape="poly" title=" " alt="" coords="1063,248,602,285,390,305,323,314,297,320,288,333,287,346,298,378,317,404,342,427,337,427,313,408,293,380,281,347,283,331,294,315,322,308,389,300,602,280,1068,245"/>
+<area shape="rect" href="stabilization__attitude__ref__int_8h.html" title="Rotorcraft attitude reference generation API." alt="" coords="1172,326,1331,370"/>
+<area shape="poly" title=" " alt="" coords="1187,267,1226,314,1220,313,1185,272"/>
+<area shape="rect" href="attitude__ref__saturate__naive_8h.html" title="Naive attitude reference saturation." alt="" coords="989,326,1148,370"/>
+<area shape="poly" title=" " alt="" coords="1137,268,1098,316,1095,312,1133,271"/>
+<area shape="poly" title=" " alt="" coords="1281,368,1359,427,1353,426,1280,373"/>
+<area shape="poly" title=" " alt="" coords="1134,368,1160,376,1330,431,1325,431,1158,382,1134,374"/>
+<area shape="poly" title=" " alt="" coords="986,368,928,382,489,437,488,432,927,376,991,367"/>
+<area shape="poly" title=" " alt="" coords="2009,259,2024,286,2035,318,2038,351,2034,366,2025,381,1998,405,1971,417,1942,420,1913,418,1851,412,1819,416,1784,429,1763,443,1748,457,1725,488,1702,520,1686,535,1664,550,1608,575,1549,592,1493,602,1446,608,1445,603,1492,597,1547,586,1606,570,1662,545,1683,531,1698,516,1721,485,1744,454,1760,439,1782,425,1818,411,1851,407,1913,413,1942,415,1969,412,1996,401,2021,377,2029,364,2032,350,2030,319,2019,288,2007,264"/>
 </map>
 </div>
 </div>
@@ -297,7 +302,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00034">34</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00035">35</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -315,7 +320,7 @@ Variables</h2></td></tr>
 
 <p>ABI binding wing position data. </p>
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00111">111</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00112">112</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -335,11 +340,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00514">514</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00515">515</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="oneloop__andi_8c_source.html#l00290">actuator_state_1l</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00508">calc_thrust_curve_d()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00062">RW_G_SCALE</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00089">temp_mQ_k</a>, and <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00088">thrust_curve</a>.</p>
+<p class="reference">References <a class="el" href="oneloop__andi_8c_source.html#l00291">actuator_state_1l</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00509">calc_thrust_curve_d()</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00062">RW_G_SCALE</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00090">temp_mQ_k</a>, and <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00089">thrust_curve</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00256">calc_G1_G2_RW()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00257">calc_G1_G2_RW()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -382,11 +387,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00256">256</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00257">257</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="oneloop__andi_8c_source.html#l00290">actuator_state_1l</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00514">calc_all_thrust_curve()</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00087">ele_eff</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00069">G1_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00081">G2_on</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00068">G2_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00071">I_inv</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00042">RW_ap</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00043">RW_aq</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00044">RW_ar</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00036">RW_aX</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00038">RW_aZ</a>, and <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00062">RW_G_SCALE</a>.</p>
+<p class="reference">References <a class="el" href="oneloop__andi_8c_source.html#l00291">actuator_state_1l</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00515">calc_all_thrust_curve()</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00088">ele_eff</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00070">G1_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00082">G2_on</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00069">G2_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00072">I_inv</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00042">RW_ap</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00043">RW_aq</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00044">RW_ar</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00036">RW_aX</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00038">RW_aZ</a>, and <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00062">RW_G_SCALE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00331">eff_scheduling_rotwing_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00332">eff_scheduling_rotwing_periodic()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -443,9 +448,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00504">504</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00505">505</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00547">init_all_thrust_curve()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00548">init_all_thrust_curve()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -488,9 +493,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00508">508</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00509">509</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00514">calc_all_thrust_curve()</a>, and <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00547">init_all_thrust_curve()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00515">calc_all_thrust_curve()</a>, and <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00548">init_all_thrust_curve()</a>.</p>
 <div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
@@ -530,9 +535,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00130">130</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00131">131</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00102">eff_scheduling_rotwing_init()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00144">init_RW_Model()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00077">phi_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00079">psi_filt</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00079">skew_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00078">theta_filt</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00238">update_attitude()</a>, <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00204">wing_position_cb()</a>, <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00202">wing_position_ev</a>, and <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00199">WING_ROTATION_CAN_ROTWING_ID</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00103">eff_scheduling_rotwing_init()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00145">init_RW_Model()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00078">phi_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00080">psi_filt</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00080">skew_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00079">theta_filt</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00239">update_attitude()</a>, <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00204">wing_position_cb()</a>, <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00202">wing_position_ev</a>, and <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00199">WING_ROTATION_CAN_ROTWING_ID</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -617,9 +622,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00331">331</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00332">332</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00256">calc_G1_G2_RW()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00482">eff_scheduling_rotwing_update_airspeed()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00461">eff_scheduling_rotwing_update_wing_angle()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00494">ele_pref_sched()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00348">sum_EFF_MAT_RW()</a>, and <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00238">update_attitude()</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00257">calc_G1_G2_RW()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00483">eff_scheduling_rotwing_update_airspeed()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00462">eff_scheduling_rotwing_update_wing_angle()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00495">ele_pref_sched()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00349">sum_EFF_MAT_RW()</a>, and <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00239">update_attitude()</a>.</p>
 <div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
@@ -695,11 +700,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00482">482</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00483">483</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00086">airspeed_fake</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00085">airspeed_fake_on</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, and <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00087">airspeed_fake</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00086">airspeed_fake_on</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, and <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00331">eff_scheduling_rotwing_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00332">eff_scheduling_rotwing_periodic()</a>.</p>
 <div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
@@ -750,11 +755,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00461">461</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00462">462</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00485">float_quat_of_eulers()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00079">skew_filt</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00116">skew_meas</a>, and <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00485">float_quat_of_eulers()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00080">skew_filt</a>, <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00117">skew_meas</a>, and <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00331">eff_scheduling_rotwing_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00332">eff_scheduling_rotwing_periodic()</a>.</p>
 <div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
@@ -799,11 +804,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00494">494</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00495">495</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8h_source.html#l00074">ELE_MAX_AS</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00084">ele_min</a>, <a class="el" href="eff__scheduling__rotwing__nB_8h_source.html#l00070">ELE_MIN_AS</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, and <a class="el" href="eff__scheduling__rotwing__nB_8h_source.html#l00066">ZERO_ELE_PPRZ</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8h_source.html#l00074">ELE_MAX_AS</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00085">ele_min</a>, <a class="el" href="eff__scheduling__rotwing__nB_8h_source.html#l00070">ELE_MIN_AS</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, and <a class="el" href="eff__scheduling__rotwing__nB_8h_source.html#l00066">ZERO_ELE_PPRZ</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00331">eff_scheduling_rotwing_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00332">eff_scheduling_rotwing_periodic()</a>.</p>
 <div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
@@ -833,11 +838,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00547">547</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00548">548</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00504">calc_thrust_curve()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00508">calc_thrust_curve_d()</a>, and <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00505">calc_thrust_curve()</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00509">calc_thrust_curve_d()</a>, and <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00144">init_RW_Model()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00145">init_RW_Model()</a>.</p>
 <div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-14-summary" class="dynsummary" style="display:block;">
 </div>
@@ -882,11 +887,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00144">144</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00145">145</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00087">ele_eff</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00547">init_all_thrust_curve()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, and <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00062">RW_G_SCALE</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00088">ele_eff</a>, <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00548">init_all_thrust_curve()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, and <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00062">RW_G_SCALE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00130">eff_scheduling_rotwing_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00131">eff_scheduling_rotwing_init()</a>.</p>
 <div id="dynsection-16" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-16-summary" class="dynsummary" style="display:block;">
 </div>
@@ -934,11 +939,11 @@ Variables</h2></td></tr>
 <p>Function that sums g1 and g2 to obtain the g1_g2 matrix. </p>
 <p>It also undoes the scaling that was done to make the values readable FIXME: make this function into a for loop to make it more adaptable to different configurations </p>
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00348">348</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00349">349</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00055">COMMAND_PITCH</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00051">COMMAND_ROLL</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00059">EFF_MAT_COLS_NB</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00033">EFF_MAT_ROWS_NB</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00070">EFF_MAT_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00074">flt_cut</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00072">flt_cut_a</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00073">flt_cut_ap</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00069">G1_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00068">G2_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00059">manual_pitch</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00058">manual_roll</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00060">manual_yaw</a>, <a class="el" href="trilateration_8c_source.html#l00031">P</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00041">RW_aD</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00040">RW_aE</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00039">RW_aN</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00042">RW_ap</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00043">RW_aq</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00044">RW_ar</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00036">RW_aX</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00038">RW_aZ</a>, and <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00112">RW_Model::T</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00055">COMMAND_PITCH</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00051">COMMAND_ROLL</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00059">EFF_MAT_COLS_NB</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00033">EFF_MAT_ROWS_NB</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00071">EFF_MAT_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00075">flt_cut</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00073">flt_cut_a</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00074">flt_cut_ap</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00070">G1_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00069">G2_RW</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00060">manual_pitch</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00059">manual_roll</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00061">manual_yaw</a>, <a class="el" href="trilateration_8c_source.html#l00031">P</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00041">RW_aD</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00040">RW_aE</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00039">RW_aN</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00042">RW_ap</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00043">RW_aq</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00044">RW_ar</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00036">RW_aX</a>, <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00038">RW_aZ</a>, and <a class="el" href="eff__scheduling__plusquad_8h_source.html#l00112">RW_Model::T</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00331">eff_scheduling_rotwing_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00332">eff_scheduling_rotwing_periodic()</a>.</p>
 <div id="dynsection-18" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-18-summary" class="dynsummary" style="display:block;">
 </div>
@@ -968,11 +973,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00238">238</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00239">239</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00076">eulers_zxy_RW_EFF</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00077">phi_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00079">psi_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00086">RW</a>, <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00078">theta_filt</a>, and <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00077">eulers_zxy_RW_EFF</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00078">phi_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00080">psi_filt</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00087">RW</a>, <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00079">theta_filt</a>, and <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00130">eff_scheduling_rotwing_init()</a>, and <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00331">eff_scheduling_rotwing_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00131">eff_scheduling_rotwing_init()</a>, and <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00332">eff_scheduling_rotwing_periodic()</a>.</p>
 <div id="dynsection-19" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-19-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1048,9 +1053,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00117">117</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00118">118</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
-<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00116">skew_meas</a>, <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>, and <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00204">wing_position_cb()</a>.</p>
+<p class="reference">References <a class="el" href="eff__scheduling__rotwing__nB_8c_source.html#l00117">skew_meas</a>, <a class="el" href="cc2500__frsky__x_8c_source.html#l00012">UNUSED</a>, and <a class="el" href="eff__scheduling__rotwing_8c_source.html#l00204">wing_position_cb()</a>.</p>
 <div id="dynsection-21" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-21-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1079,7 +1084,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00037">37</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00038">38</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1095,7 +1100,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00086">86</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00087">87</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1111,7 +1116,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00085">85</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00086">86</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1127,7 +1132,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00072">72</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00073">73</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1143,7 +1148,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00087">87</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00088">88</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1159,7 +1164,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00090">90</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00091">91</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1175,7 +1180,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00078">78</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00079">79</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1199,7 +1204,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00076">76</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00077">77</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1223,7 +1228,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00074">74</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00075">75</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1247,7 +1252,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00075">75</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00076">76</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1263,7 +1268,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00071">71</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00072">72</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1279,7 +1284,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00084">84</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00085">85</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1295,7 +1300,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00070">70</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00071">71</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1311,7 +1316,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00073">73</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00074">74</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1327,7 +1332,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00067">67</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00068">68</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1343,7 +1348,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00066">66</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00067">67</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1359,7 +1364,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00068">68</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00069">69</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1383,7 +1388,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00080">80</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00081">81</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1407,7 +1412,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00082">82</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00083">83</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1423,7 +1428,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00088">88</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00089">89</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1439,7 +1444,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00092">92</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00093">93</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1463,7 +1468,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00079">79</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00080">80</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1479,7 +1484,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00116">116</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00117">117</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1495,7 +1500,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00095">95</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00096">96</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1519,7 +1524,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00081">81</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00082">82</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1535,7 +1540,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00094">94</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00095">95</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1559,7 +1564,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00114">114</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00115">115</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>
@@ -1575,7 +1580,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00089">89</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html#l00090">90</a> of file <a class="el" href="eff__scheduling__rotwing__V2_8c_source.html">eff_scheduling_rotwing_V2.c</a>.</p>
 
 </div>
 </div>

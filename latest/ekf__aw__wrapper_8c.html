@@ -94,6 +94,7 @@ $(function(){initNavTree('ekf__aw__wrapper_8c.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="ekf__aw__wrapper_8h_source.html">modules/meteo/ekf_aw_wrapper.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="ekf__aw_8h_source.html">modules/meteo/ekf_aw.h</a>&quot;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
 <code>#include &quot;<a class="el" href="state_8h_source.html">state.h</a>&quot;</code><br />
@@ -110,133 +111,137 @@ $(function(){initNavTree('ekf__aw__wrapper_8c.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="ekf__aw__wrapper_8c__incl.png" border="0" usemap="#asw_2airborne_2modules_2meteo_2ekf__aw__wrapper_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2meteo_2ekf__aw__wrapper_8c" id="asw_2airborne_2modules_2meteo_2ekf__aw__wrapper_8c">
-<area shape="rect" title=" " alt="" coords="1369,5,1557,50"/>
-<area shape="rect" href="ekf__aw__wrapper_8h.html" title=" " alt="" coords="467,98,641,143"/>
-<area shape="poly" title=" " alt="" coords="1367,40,657,111,656,106,1370,36"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="104,435,260,462"/>
-<area shape="poly" title=" " alt="" coords="1366,32,1151,41,875,54,607,74,497,86,413,101,367,108,321,111,237,117,204,125,178,140,161,165,155,203,155,290,162,360,176,420,171,419,157,361,150,290,150,203,156,163,174,136,202,120,237,112,320,106,366,103,412,95,496,81,607,68,875,49,1151,36,1371,31"/>
-<area shape="rect" href="ekf__aw_8h.html" title=" " alt="" coords="305,191,490,218"/>
-<area shape="poly" title=" " alt="" coords="1366,31,1137,38,852,50,715,59,597,70,507,84,476,92,457,100,439,116,425,135,407,177,403,174,420,133,435,112,454,96,474,87,506,79,596,65,715,54,852,45,1137,33,1371,30"/>
-<area shape="rect" title=" " alt="" coords="1928,106,1993,134"/>
-<area shape="poly" title=" " alt="" coords="1558,35,1723,56,1817,73,1909,95,1920,101,1915,101,1908,101,1816,79,1722,62,1558,40"/>
-<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="767,191,834,218"/>
-<area shape="poly" title=" " alt="" coords="1378,52,850,193,848,188,1383,50"/>
-<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="1182,275,1352,302"/>
-<area shape="poly" title=" " alt="" coords="1449,49,1288,265,1284,260,1444,52"/>
-<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="2313,106,2458,134"/>
-<area shape="poly" title=" " alt="" coords="1558,36,2300,110,2295,111,1558,41"/>
-<area shape="rect" href="autopilot_8h.html" title="Core autopilot interface common to all firmwares." alt="" coords="1762,106,1853,134"/>
-<area shape="poly" title=" " alt="" coords="1546,48,1749,103,1744,103,1545,53"/>
-<area shape="rect" href="modules_2actuators_2actuators_8h.html" title="Hardware independent API for actuators (servos, motor controllers)." alt="" coords="1551,191,1770,218"/>
-<area shape="poly" title=" " alt="" coords="1488,48,1637,181,1632,180,1487,53"/>
-<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="1377,275,1549,302"/>
-<area shape="poly" title=" " alt="" coords="1465,49,1465,261,1461,258,1461,53"/>
-<area shape="rect" href="telemetry_8h.html" title="Periodic telemetry system header (includes downlink utility and generated code)." alt="" coords="2384,191,2596,218"/>
-<area shape="poly" title=" " alt="" coords="1558,28,1628,35,1706,47,1788,66,1866,96,1882,107,1892,119,1902,130,1917,140,2371,190,2365,191,1916,145,1899,134,1888,122,1879,111,1863,100,1786,71,1705,52,1627,40,1558,34"/>
-<area shape="rect" title=" " alt="" coords="1074,510,1127,538"/>
-<area shape="poly" title=" " alt="" coords="559,141,579,209,614,298,639,345,670,389,706,428,749,460,773,471,807,481,892,497,1061,519,1056,519,891,502,806,486,771,476,746,465,702,432,665,392,635,348,609,300,574,210,557,146"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="1004,359,1184,387"/>
-<area shape="poly" title=" " alt="" coords="641,129,764,148,902,176,967,194,1024,215,1070,238,1100,265,1109,284,1112,305,1106,346,1102,342,1107,305,1104,285,1096,268,1067,243,1022,220,966,199,901,181,764,153,642,134"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="190,359,382,387"/>
-<area shape="poly" title=" " alt="" coords="464,125,422,133,376,145,332,165,294,193,282,208,274,226,268,267,271,309,279,345,274,344,266,309,262,267,269,225,277,206,291,189,330,160,375,140,421,128,469,122"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="392,266,542,311"/>
-<area shape="poly" title=" " alt="" coords="544,142,488,254,483,250,541,145"/>
-<area shape="poly" title=" " alt="" coords="510,145,438,185,435,181,515,142"/>
-<area shape="poly" title=" " alt="" coords="1106,385,1123,407,1135,434,1137,451,1134,468,1120,500,1117,495,1129,467,1132,451,1130,435,1118,410,1104,389"/>
-<area shape="poly" title=" " alt="" coords="1001,379,686,402,275,437,274,432,686,396,1006,378"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="968,435,1121,462"/>
-<area shape="poly" title=" " alt="" coords="1087,386,1063,424,1060,419,1083,389"/>
-<area shape="rect" title=" " alt="" coords="1195,435,1264,462"/>
-<area shape="poly" title=" " alt="" coords="1119,385,1195,427,1190,427,1118,390"/>
-<area shape="poly" title=" " alt="" coords="260,458,271,460,504,481,732,499,1061,521,1056,521,732,504,504,487,271,465,260,464"/>
-<area shape="rect" title=" " alt="" coords="5,510,68,538"/>
-<area shape="poly" title=" " alt="" coords="157,465,77,505,75,501,155,461"/>
-<area shape="rect" title=" " alt="" coords="323,510,393,538"/>
-<area shape="poly" title=" " alt="" coords="214,460,315,504,310,505,213,465"/>
-<area shape="rect" title=" " alt="" coords="111,510,178,538"/>
-<area shape="poly" title=" " alt="" coords="177,461,160,498,156,495,173,464"/>
-<area shape="poly" title=" " alt="" coords="1056,460,1084,499,1079,497,1053,465"/>
-<area shape="poly" title=" " alt="" coords="270,386,214,428,211,424,265,389"/>
-<area shape="poly" title=" " alt="" coords="188,388,134,407,108,420,84,437,61,465,46,497,42,495,56,462,80,433,105,415,132,402,192,385"/>
-<area shape="poly" title=" " alt="" coords="187,382,163,391,137,401,114,416,95,436,90,451,94,467,104,483,119,500,113,500,100,487,89,469,84,451,90,433,110,412,135,397,161,385,192,379"/>
-<area shape="rect" title=" " alt="" coords="284,435,440,462"/>
-<area shape="poly" title=" " alt="" coords="300,385,340,424,335,424,299,390"/>
-<area shape="poly" title=" " alt="" coords="497,309,549,357,568,387,578,414,589,438,613,460,648,476,698,489,824,507,955,516,1061,522,1056,522,955,521,823,512,697,494,646,481,610,465,585,441,573,416,563,390,545,361,495,314"/>
-<area shape="poly" title=" " alt="" coords="417,313,330,355,327,350,421,310"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="718,359,843,387"/>
-<area shape="poly" title=" " alt="" coords="543,307,718,354,713,355,542,312"/>
-<area shape="poly" title=" " alt="" coords="393,217,379,262,377,286,383,310,401,343,420,369,440,390,461,406,513,433,580,460,621,472,676,483,811,500,1061,521,1056,521,811,505,675,488,620,477,578,465,511,438,458,411,436,394,416,372,397,346,378,312,372,287,374,261,389,221"/>
-<area shape="poly" title=" " alt="" coords="348,221,316,240,300,252,288,268,281,286,278,306,281,345,276,343,273,305,276,284,284,265,296,249,313,235,352,217"/>
-<area shape="poly" title=" " alt="" coords="409,216,442,254,436,254,408,222"/>
-<area shape="poly" title=" " alt="" coords="769,216,735,239,720,252,708,268,693,300,687,328,692,355,708,385,743,424,785,454,832,478,882,495,932,507,979,515,1061,523,1056,523,979,520,931,512,880,500,830,483,782,459,739,428,704,388,687,357,682,328,688,298,704,265,716,248,732,234,765,219"/>
-<area shape="poly" title=" " alt="" coords="834,206,964,225,1028,242,1053,252,1070,264,1083,282,1091,303,1097,345,1093,342,1086,304,1079,285,1067,268,1050,257,1026,247,963,231,834,212"/>
-<area shape="poly" title=" " alt="" coords="773,218,729,242,683,269,616,319,568,364,520,410,454,464,394,504,392,499,451,460,516,407,564,360,612,315,680,264,726,237,768,220"/>
-<area shape="poly" title=" " alt="" coords="765,209,567,228,457,245,414,256,382,269,358,285,336,306,303,348,299,344,332,302,354,281,379,264,412,251,456,240,566,223,769,207"/>
-<area shape="poly" title=" " alt="" coords="764,215,559,268,557,263,769,213"/>
-<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="907,266,1057,311"/>
-<area shape="poly" title=" " alt="" coords="830,216,923,260,917,260,829,222"/>
-<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="718,266,883,311"/>
-<area shape="poly" title=" " alt="" coords="802,217,803,252,798,249,799,221"/>
-<area shape="poly" title=" " alt="" coords="972,310,959,344,948,383,946,424,950,443,959,461,979,482,1004,498,1032,509,1061,518,1056,517,1031,514,1002,503,976,486,954,464,945,445,940,424,942,382,954,342,968,313"/>
-<area shape="poly" title=" " alt="" coords="1012,309,1066,350,1061,349,1011,314"/>
-<area shape="poly" title=" " alt="" coords="931,311,828,355,826,350,926,312"/>
-<area shape="poly" title=" " alt="" coords="819,309,941,460,969,478,1000,492,1061,514,1056,513,999,497,967,482,937,464,816,314"/>
-<area shape="poly" title=" " alt="" coords="879,309,1035,354,1030,355,878,314"/>
-<area shape="poly" title=" " alt="" coords="715,305,385,359,383,353,719,301"/>
-<area shape="poly" title=" " alt="" coords="1274,300,1286,333,1295,375,1295,421,1289,443,1279,464,1250,491,1215,509,1177,519,1143,524,1142,519,1176,514,1213,504,1247,487,1274,461,1285,442,1290,420,1290,376,1281,334,1271,305"/>
-<area shape="poly" title=" " alt="" coords="1242,302,1136,354,1135,349,1237,304"/>
-<area shape="rect" title=" " alt="" coords="2620,191,2746,218"/>
-<area shape="poly" title=" " alt="" coords="2434,132,2624,186,2618,186,2433,137"/>
-<area shape="poly" title=" " alt="" coords="1759,127,1702,138,1635,152,1577,170,1555,180,1541,192,1536,201,1535,209,1542,225,1554,243,1564,265,1581,330,1579,358,1564,388,1535,414,1491,437,1435,457,1373,475,1245,503,1142,520,1142,514,1244,497,1372,470,1434,452,1489,432,1532,409,1560,385,1574,356,1575,330,1559,267,1550,245,1537,227,1530,210,1531,200,1537,189,1552,176,1575,165,1634,146,1701,133,1764,126"/>
-<area shape="poly" title=" " alt="" coords="1759,128,849,202,849,197,1763,123"/>
-<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="1726,275,1822,302"/>
-<area shape="poly" title=" " alt="" coords="1807,133,1781,262,1777,258,1803,136"/>
-<area shape="rect" title=" " alt="" coords="1785,359,1944,387"/>
-<area shape="poly" title=" " alt="" coords="1812,133,1860,345,1856,342,1808,137"/>
-<area shape="rect" title=" " alt="" coords="1895,191,2021,218"/>
-<area shape="poly" title=" " alt="" coords="1832,132,1923,183,1918,183,1831,137"/>
-<area shape="rect" title=" " alt="" coords="2045,191,2201,218"/>
-<area shape="poly" title=" " alt="" coords="1845,132,1872,140,2051,187,2046,187,1870,145,1845,137"/>
-<area shape="rect" title=" " alt="" coords="2225,191,2360,218"/>
-<area shape="poly" title=" " alt="" coords="1844,132,1872,140,1965,159,2039,168,2212,190,2207,190,2038,174,1964,164,1871,145,1843,137"/>
-<area shape="rect" title=" " alt="" coords="1675,359,1761,387"/>
-<area shape="poly" title=" " alt="" coords="1767,302,1737,348,1734,344,1763,304"/>
-<area shape="poly" title=" " alt="" coords="1664,217,1669,266,1666,332,1659,368,1648,404,1631,436,1607,464,1582,476,1536,486,1405,503,1143,523,1143,518,1405,498,1535,481,1580,471,1604,460,1627,433,1643,402,1654,367,1660,332,1663,266,1661,221"/>
-<area shape="poly" title=" " alt="" coords="1679,216,1746,266,1741,265,1678,222"/>
-<area shape="poly" title=" " alt="" coords="1665,217,1683,262,1697,287,1716,309,1752,334,1794,354,1788,353,1749,339,1712,313,1693,290,1678,265,1663,221"/>
-<area shape="poly" title=" " alt="" coords="1455,302,1382,390,1338,435,1303,465,1263,485,1220,501,1143,519,1142,514,1219,496,1261,480,1300,460,1335,431,1378,386,1450,304"/>
-<area shape="poly" title=" " alt="" coords="1446,302,1263,428,1261,423,1441,304"/>
-<area shape="poly" title=" " alt="" coords="1504,300,1666,354,1660,354,1504,306"/>
-<area shape="rect" title=" " alt="" coords="1424,359,1550,387"/>
-<area shape="poly" title=" " alt="" coords="1469,301,1481,345,1477,343,1466,305"/>
-<area shape="poly" title=" " alt="" coords="2386,219,2243,243,2180,256,2135,269,2083,297,2046,327,2010,359,1958,389,1844,432,1725,465,1605,489,1489,506,1380,517,1283,523,1143,526,1143,521,1283,518,1380,512,1488,501,1604,484,1724,460,1842,427,1955,384,2007,355,2043,323,2080,293,2133,264,2178,250,2242,238,2381,219"/>
-<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="2462,435,2601,462"/>
-<area shape="poly" title=" " alt="" coords="2574,216,2639,234,2707,262,2740,280,2771,302,2798,328,2821,358,2827,373,2821,388,2808,400,2788,410,2737,425,2677,436,2617,444,2616,438,2676,431,2736,420,2786,405,2805,395,2817,385,2822,373,2817,360,2794,331,2768,306,2737,285,2705,266,2637,239,2574,222"/>
-<area shape="rect" title=" " alt="" coords="2146,266,2290,311"/>
-<area shape="poly" title=" " alt="" coords="2449,218,2305,264,2304,259,2444,219"/>
-<area shape="rect" href="downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="2313,275,2522,302"/>
-<area shape="poly" title=" " alt="" coords="2481,218,2440,266,2438,261,2476,220"/>
-<area shape="poly" title=" " alt="" coords="2464,461,2450,465,2253,482,2053,496,1666,514,1345,522,1143,525,1143,520,1345,517,1666,508,2052,490,2253,477,2450,460,2458,461"/>
-<area shape="rect" title=" " alt="" coords="2340,510,2514,538"/>
-<area shape="poly" title=" " alt="" coords="2515,462,2459,504,2457,499,2510,464"/>
-<area shape="rect" title=" " alt="" coords="2538,510,2730,538"/>
-<area shape="poly" title=" " alt="" coords="2550,460,2606,502,2601,500,2549,465"/>
-<area shape="poly" title=" " alt="" coords="2354,303,2302,314,2156,329,2040,336,1924,343,1777,361,1776,356,1924,338,2040,330,2155,324,2301,308,2348,303"/>
-<area shape="poly" title=" " alt="" coords="2351,303,2302,314,1960,362,1959,357,2301,308,2345,303"/>
-<area shape="rect" title=" " alt="" coords="2468,359,2624,387"/>
-<area shape="poly" title=" " alt="" coords="2439,301,2515,351,2510,350,2438,306"/>
-<area shape="rect" href="datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="2020,359,2224,387"/>
-<area shape="poly" title=" " alt="" coords="2373,303,2184,357,2183,352,2368,304"/>
-<area shape="rect" href="pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="2247,359,2444,387"/>
-<area shape="poly" title=" " alt="" coords="2409,302,2368,350,2366,345,2404,304"/>
-<area shape="rect" title=" " alt="" coords="2648,359,2807,387"/>
-<area shape="poly" title=" " alt="" coords="2468,300,2666,355,2660,354,2467,306"/>
-<area shape="poly" title=" " alt="" coords="2111,386,2065,428,2034,449,2000,465,1923,484,1820,499,1699,510,1569,517,1320,524,1143,526,1143,520,1320,519,1569,512,1698,504,1819,494,1922,479,1998,460,2031,444,2062,424,2106,388"/>
-<area shape="rect" title=" " alt="" coords="2069,435,2230,462"/>
-<area shape="poly" title=" " alt="" coords="2128,385,2142,422,2137,419,2125,389"/>
-<area shape="poly" title=" " alt="" coords="2379,385,2487,429,2482,428,2379,390"/>
-<area shape="rect" title=" " alt="" coords="2254,435,2438,462"/>
-<area shape="poly" title=" " alt="" coords="2348,385,2348,421,2344,417,2344,389"/>
+<area shape="rect" title=" " alt="" coords="760,5,949,50"/>
+<area shape="rect" href="ekf__aw__wrapper_8h.html" title=" " alt="" coords="498,98,672,143"/>
+<area shape="poly" title=" " alt="" coords="788,52,665,95,663,90,793,49"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="437,435,592,462"/>
+<area shape="poly" title=" " alt="" coords="758,37,604,56,517,69,431,87,354,109,291,136,267,151,250,167,238,185,235,203,235,290,235,343,242,363,259,385,280,394,321,406,430,431,424,432,320,411,278,399,256,389,238,366,230,344,229,290,229,203,234,183,246,164,264,147,289,131,352,104,430,82,516,64,604,50,762,35"/>
+<area shape="rect" href="ekf__aw_8h.html" title=" " alt="" coords="362,191,547,218"/>
+<area shape="poly" title=" " alt="" coords="757,37,683,47,603,59,533,77,507,88,488,100,475,116,466,136,458,176,453,174,461,134,471,113,485,96,505,83,532,72,602,54,682,41,762,35"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="5,435,131,462"/>
+<area shape="poly" title=" " alt="" coords="758,35,636,45,494,58,363,76,310,88,270,101,221,119,180,136,165,147,153,161,145,179,143,203,143,290,137,328,124,365,90,424,85,421,119,363,132,327,137,290,137,203,140,178,148,158,161,143,178,131,219,114,268,95,309,83,362,71,493,53,635,39,762,33"/>
+<area shape="rect" title=" " alt="" coords="697,106,762,134"/>
+<area shape="poly" title=" " alt="" coords="827,49,761,99,758,95,823,52"/>
+<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="987,191,1053,218"/>
+<area shape="poly" title=" " alt="" coords="929,48,967,68,998,96,1009,115,1017,136,1022,176,1018,174,1011,137,1005,117,994,100,964,72,929,53"/>
+<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="838,275,1008,302"/>
+<area shape="poly" title=" " alt="" coords="845,48,832,85,820,128,816,174,820,196,828,217,850,245,880,268,875,267,846,248,823,220,815,197,811,174,814,127,827,83,842,52"/>
+<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="838,106,983,134"/>
+<area shape="poly" title=" " alt="" coords="869,48,897,94,892,92,867,53"/>
+<area shape="rect" href="autopilot_8h.html" title="Core autopilot interface common to all firmwares." alt="" coords="1345,106,1436,134"/>
+<area shape="poly" title=" " alt="" coords="949,42,1332,108,1327,110,949,48"/>
+<area shape="rect" href="modules_2actuators_2actuators_8h.html" title="Hardware independent API for actuators (servos, motor controllers)." alt="" coords="1722,191,1942,218"/>
+<area shape="poly" title=" " alt="" coords="949,27,1128,32,1345,43,1552,63,1636,77,1700,96,1733,112,1764,134,1813,180,1808,178,1761,138,1730,117,1698,100,1635,83,1551,68,1345,48,1128,37,950,33"/>
+<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="1547,275,1720,302"/>
+<area shape="poly" title=" " alt="" coords="949,32,1219,56,1353,74,1407,84,1449,95,1496,112,1533,129,1565,152,1599,189,1619,224,1631,261,1626,259,1615,226,1595,192,1562,156,1530,134,1494,117,1447,101,1406,89,1352,79,1219,61,950,38"/>
+<area shape="rect" href="telemetry_8h.html" title="Periodic telemetry system header (includes downlink utility and generated code)." alt="" coords="2142,191,2354,218"/>
+<area shape="poly" title=" " alt="" coords="949,30,1303,49,1527,68,1752,95,1872,115,1991,139,2185,186,2180,186,1990,144,1871,121,1752,101,1527,74,1303,54,950,35"/>
+<area shape="rect" title=" " alt="" coords="1195,510,1248,538"/>
+<area shape="poly" title=" " alt="" coords="603,141,661,206,747,294,799,340,856,385,917,426,980,460,1032,481,1086,496,1182,518,1177,517,1085,501,1030,486,978,465,914,430,853,389,796,344,743,298,657,210,602,146"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="1005,359,1184,387"/>
+<area shape="poly" title=" " alt="" coords="637,141,679,162,719,189,752,221,772,252,792,281,827,309,866,328,907,342,992,363,987,363,906,348,864,333,824,313,788,285,767,255,747,225,716,193,676,167,637,146"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="270,359,461,387"/>
+<area shape="poly" title=" " alt="" coords="496,138,410,161,374,176,353,192,343,210,337,229,336,270,344,310,356,345,350,344,339,312,331,271,332,228,338,208,349,189,372,171,408,156,500,135"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="461,266,611,311"/>
+<area shape="poly" title=" " alt="" coords="582,141,563,219,551,253,547,250,557,218,578,145"/>
+<area shape="poly" title=" " alt="" coords="548,145,490,184,487,180,553,142"/>
+<area shape="poly" title=" " alt="" coords="1072,386,1048,404,1028,422,1018,442,1018,451,1022,461,1037,477,1055,490,1096,508,1140,518,1182,524,1177,524,1139,523,1095,513,1052,495,1034,481,1018,464,1012,452,1012,441,1024,419,1045,400,1067,388"/>
+<area shape="poly" title=" " alt="" coords="1002,386,608,438,607,433,1007,385"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="1032,435,1184,462"/>
+<area shape="poly" title=" " alt="" coords="1099,385,1105,421,1101,418,1095,389"/>
+<area shape="rect" title=" " alt="" coords="1259,435,1328,462"/>
+<area shape="poly" title=" " alt="" coords="1131,385,1246,429,1241,429,1130,390"/>
+<area shape="poly" title=" " alt="" coords="593,455,1181,517,1177,520,593,461"/>
+<area shape="rect" title=" " alt="" coords="368,510,430,538"/>
+<area shape="poly" title=" " alt="" coords="496,462,433,504,431,499,491,464"/>
+<area shape="rect" title=" " alt="" coords="537,510,607,538"/>
+<area shape="poly" title=" " alt="" coords="526,460,555,499,550,497,524,465"/>
+<area shape="rect" title=" " alt="" coords="134,510,202,538"/>
+<area shape="poly" title=" " alt="" coords="454,465,217,515,216,510,451,461"/>
+<area shape="poly" title=" " alt="" coords="1129,460,1191,502,1186,501,1128,465"/>
+<area shape="poly" title=" " alt="" coords="392,385,477,427,472,428,392,390"/>
+<area shape="poly" title=" " alt="" coords="315,388,286,403,257,419,248,429,242,439,241,449,246,461,268,483,295,499,324,509,355,519,350,518,323,515,292,504,264,487,242,464,236,450,237,437,243,426,254,415,284,398,320,386"/>
+<area shape="poly" title=" " alt="" coords="321,388,279,409,235,437,206,467,184,499,181,495,202,463,232,433,277,404,326,386"/>
+<area shape="rect" title=" " alt="" coords="256,435,413,462"/>
+<area shape="poly" title=" " alt="" coords="362,385,348,422,344,418,358,389"/>
+<area shape="poly" title=" " alt="" coords="541,309,553,349,563,368,577,385,605,406,633,415,663,421,700,432,731,447,763,460,880,486,997,503,1101,513,1182,521,1177,521,1101,519,996,508,879,491,762,465,729,452,698,437,661,426,631,420,603,411,573,389,559,371,549,351,538,314"/>
+<area shape="poly" title=" " alt="" coords="493,310,407,354,405,350,488,313"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="587,359,712,387"/>
+<area shape="poly" title=" " alt="" coords="566,309,621,350,616,349,565,314"/>
+<area shape="poly" title=" " alt="" coords="452,217,444,262,445,286,452,310,468,332,493,354,563,399,639,436,699,460,766,477,834,491,970,509,1091,518,1182,523,1177,523,1090,523,970,515,834,496,765,483,698,465,637,441,560,404,490,359,464,335,447,312,440,287,439,261,448,221"/>
+<area shape="poly" title=" " alt="" coords="444,217,426,242,408,268,389,307,375,346,371,342,384,305,403,265,421,239,440,221"/>
+<area shape="poly" title=" " alt="" coords="468,216,506,255,501,255,467,222"/>
+<area shape="poly" title=" " alt="" coords="131,452,244,460,1179,518,1179,523,244,465,131,457"/>
+<area shape="poly" title=" " alt="" coords="87,460,141,500,136,502,85,465"/>
+<area shape="poly" title=" " alt="" coords="1053,213,1066,216,1144,222,1246,224,1298,227,1344,234,1383,246,1410,264,1422,283,1430,304,1432,327,1430,351,1422,378,1409,405,1366,464,1343,484,1317,499,1264,518,1263,513,1315,494,1340,480,1362,461,1404,403,1417,376,1425,350,1427,327,1425,305,1418,285,1406,268,1381,251,1343,239,1297,232,1246,229,1143,227,1065,221,1054,218"/>
+<area shape="poly" title=" " alt="" coords="1053,213,1066,216,1138,222,1233,225,1281,229,1324,236,1360,247,1385,265,1398,289,1395,310,1379,327,1353,340,1281,359,1200,369,1200,364,1280,354,1351,335,1376,323,1390,308,1393,290,1381,268,1357,252,1323,241,1280,234,1233,230,1138,227,1065,221,1054,218"/>
+<area shape="poly" title=" " alt="" coords="984,216,892,245,827,269,794,296,773,324,754,354,726,388,660,452,601,503,598,498,656,448,722,385,750,351,769,321,790,293,824,264,891,240,989,214"/>
+<area shape="poly" title=" " alt="" coords="984,216,975,221,782,269,623,314,440,358,438,353,622,308,781,264,974,216,989,214"/>
+<area shape="poly" title=" " alt="" coords="984,216,975,221,879,238,803,246,727,254,630,269,627,269,626,264,629,264,726,249,802,241,878,233,974,216,989,215"/>
+<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="1221,266,1371,311"/>
+<area shape="poly" title=" " alt="" coords="1053,213,1211,261,1205,262,1053,218"/>
+<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="1032,266,1197,311"/>
+<area shape="poly" title=" " alt="" coords="1036,216,1081,256,1075,255,1035,222"/>
+<area shape="poly" title=" " alt="" coords="1312,309,1332,341,1348,381,1354,423,1351,444,1342,464,1327,483,1307,497,1264,516,1263,511,1304,493,1323,479,1338,461,1346,443,1349,423,1343,382,1327,344,1310,314"/>
+<area shape="poly" title=" " alt="" coords="1245,311,1142,355,1140,350,1240,312"/>
+<area shape="poly" title=" " alt="" coords="1218,309,1210,314,1077,334,945,350,727,369,726,364,944,344,1077,328,1209,308,1223,308"/>
+<area shape="poly" title=" " alt="" coords="1151,309,1177,331,1198,358,1213,393,1221,430,1225,497,1221,493,1216,431,1208,394,1194,360,1173,334,1150,314"/>
+<area shape="poly" title=" " alt="" coords="1111,310,1103,346,1100,342,1107,313"/>
+<area shape="poly" title=" " alt="" coords="1029,310,1020,314,874,334,726,349,477,368,476,363,726,344,873,328,1020,308,1034,309"/>
+<area shape="poly" title=" " alt="" coords="927,301,937,335,953,377,977,422,1011,460,1051,485,1096,502,1140,513,1182,521,1176,520,1139,518,1094,508,1049,490,1008,464,973,425,948,380,932,336,924,305"/>
+<area shape="poly" title=" " alt="" coords="951,300,1056,352,1051,352,950,306"/>
+<area shape="rect" title=" " alt="" coords="837,191,963,218"/>
+<area shape="poly" title=" " alt="" coords="911,133,906,177,901,174,907,137"/>
+<area shape="poly" title=" " alt="" coords="1423,132,1555,189,1560,204,1556,219,1530,278,1488,350,1439,418,1395,464,1363,485,1329,500,1264,519,1263,513,1327,495,1361,480,1392,460,1435,414,1483,347,1525,276,1551,217,1555,204,1551,192,1422,137"/>
+<area shape="poly" title=" " alt="" coords="1342,131,1069,193,1067,188,1347,130"/>
+<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="1744,275,1840,302"/>
+<area shape="poly" title=" " alt="" coords="1436,132,1513,157,1598,188,1684,228,1758,268,1753,267,1682,232,1596,193,1511,162,1436,137"/>
+<area shape="rect" title=" " alt="" coords="1908,359,2068,387"/>
+<area shape="poly" title=" " alt="" coords="1437,122,1566,130,1729,144,1875,164,1926,176,1955,189,1969,205,1980,225,1992,266,1996,308,1994,346,1990,342,1991,308,1987,267,1975,227,1965,208,1952,193,1925,181,1874,169,1729,150,1566,136,1437,127"/>
+<area shape="rect" title=" " alt="" coords="1077,191,1203,218"/>
+<area shape="poly" title=" " alt="" coords="1353,134,1195,188,1194,183,1348,136"/>
+<area shape="rect" title=" " alt="" coords="1227,191,1384,218"/>
+<area shape="poly" title=" " alt="" coords="1379,133,1331,182,1328,178,1375,136"/>
+<area shape="rect" title=" " alt="" coords="1408,191,1542,218"/>
+<area shape="poly" title=" " alt="" coords="1405,132,1453,181,1448,179,1403,137"/>
+<area shape="rect" title=" " alt="" coords="1748,359,1834,387"/>
+<area shape="poly" title=" " alt="" coords="1794,301,1793,345,1789,342,1790,305"/>
+<area shape="poly" title=" " alt="" coords="1840,216,1854,251,1866,296,1868,320,1867,345,1860,368,1847,388,1829,405,1805,420,1741,447,1662,469,1574,486,1398,511,1263,523,1263,517,1397,505,1573,481,1661,463,1739,442,1803,415,1826,401,1843,385,1855,366,1861,344,1863,320,1860,297,1849,252,1837,221"/>
+<area shape="poly" title=" " alt="" coords="1828,217,1806,263,1803,259,1823,220"/>
+<area shape="poly" title=" " alt="" coords="1847,216,1898,264,1970,348,1965,346,1894,268,1846,221"/>
+<area shape="poly" title=" " alt="" coords="1626,302,1588,360,1573,391,1565,417,1553,441,1530,464,1509,476,1480,485,1408,502,1264,522,1263,516,1407,497,1479,480,1507,471,1526,460,1549,438,1560,415,1568,389,1583,358,1621,304"/>
+<area shape="poly" title=" " alt="" coords="1608,303,1336,430,1334,425,1602,304"/>
+<area shape="poly" title=" " alt="" coords="1659,300,1755,352,1749,351,1658,306"/>
+<area shape="rect" title=" " alt="" coords="1597,359,1723,387"/>
+<area shape="poly" title=" " alt="" coords="1639,301,1653,346,1649,343,1636,305"/>
+<area shape="poly" title=" " alt="" coords="2210,218,2170,240,2134,268,2123,284,2116,299,2111,329,2104,359,2096,374,2082,389,2053,408,2016,425,1921,454,1807,477,1682,494,1439,516,1264,524,1263,519,1438,511,1682,489,1806,472,1920,449,2014,420,2050,403,2078,385,2091,371,2099,357,2105,328,2111,297,2118,281,2130,264,2167,236,2205,220"/>
+<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="2829,435,2968,462"/>
+<area shape="poly" title=" " alt="" coords="2355,211,2511,227,2687,255,2771,275,2845,298,2904,325,2926,341,2944,358,2950,374,2947,393,2925,426,2922,421,2942,391,2945,375,2939,360,2923,345,2901,330,2843,303,2770,280,2686,261,2510,232,2355,216"/>
+<area shape="rect" title=" " alt="" coords="2376,266,2520,311"/>
+<area shape="poly" title=" " alt="" coords="2281,216,2383,260,2378,260,2280,222"/>
+<area shape="rect" href="downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="2143,275,2353,302"/>
+<area shape="poly" title=" " alt="" coords="2250,217,2250,261,2246,258,2246,221"/>
+<area shape="poly" title=" " alt="" coords="2831,461,2818,465,2582,484,2341,499,1879,518,1497,525,1263,526,1263,520,1497,519,1878,512,2341,494,2581,479,2817,460,2826,461"/>
+<area shape="rect" title=" " alt="" coords="2708,510,2882,538"/>
+<area shape="poly" title=" " alt="" coords="2883,462,2826,504,2824,499,2878,464"/>
+<area shape="rect" title=" " alt="" coords="2906,510,3097,538"/>
+<area shape="poly" title=" " alt="" coords="2918,460,2973,502,2968,500,2916,465"/>
+<area shape="poly" title=" " alt="" coords="2177,303,1849,364,1849,358,2172,303"/>
+<area shape="poly" title=" " alt="" coords="2209,303,2045,357,2044,351,2204,304"/>
+<area shape="rect" title=" " alt="" coords="2553,359,2708,387"/>
+<area shape="poly" title=" " alt="" coords="2310,300,2557,355,2552,355,2309,306"/>
+<area shape="rect" href="datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="2142,359,2346,387"/>
+<area shape="poly" title=" " alt="" coords="2249,301,2247,345,2243,342,2245,305"/>
+<area shape="rect" href="pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="2732,359,2929,387"/>
+<area shape="poly" title=" " alt="" coords="2317,300,2364,308,2720,358,2714,358,2364,314,2317,306"/>
+<area shape="rect" title=" " alt="" coords="2370,359,2529,387"/>
+<area shape="poly" title=" " alt="" coords="2281,300,2406,353,2400,352,2280,306"/>
+<area shape="poly" title=" " alt="" coords="2234,386,2188,428,2158,449,2125,465,2048,484,1944,499,1822,510,1692,518,1441,525,1263,526,1263,520,1441,519,1692,512,1822,505,1943,494,2047,479,2123,460,2155,444,2185,424,2229,388"/>
+<area shape="rect" title=" " alt="" coords="2194,435,2355,462"/>
+<area shape="poly" title=" " alt="" coords="2251,385,2266,422,2261,419,2248,389"/>
+<area shape="poly" title=" " alt="" coords="2844,385,2879,424,2874,422,2842,390"/>
+<area shape="rect" title=" " alt="" coords="2622,435,2805,462"/>
+<area shape="poly" title=" " alt="" coords="2812,386,2747,429,2746,424,2807,388"/>
 </map>
 </div>
 </div>
@@ -298,7 +303,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00031">31</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00032">32</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
 </div>
 </div>
@@ -314,9 +319,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00025">25</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00026">26</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -332,9 +337,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00028">28</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00029">29</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -350,9 +355,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00022">22</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00023">23</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -368,7 +373,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00019">19</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00020">20</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
 </div>
 </div>
@@ -384,9 +389,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00133">133</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00134">134</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -402,9 +407,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00129">129</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00130">130</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -451,11 +456,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00063">63</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00064">64</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
 <p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00072">send_airspeed_wind_ekf_debug()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00073">send_airspeed_wind_ekf_debug()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -487,9 +492,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">338</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">339</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00221">ACCEL_BFP_OF_REAL</a>, <a class="el" href="pprz__algebra_8h_source.html#l00795">ACCELS_FLOAT_OF_BFP</a>, <a class="el" href="stabilization__indi_8c_source.html#l00350">actuators_pprz</a>, <a class="el" href="stabilization__indi_8c_source.html#l00362">body_accel_f</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">ekf_aw</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">filt_acc</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">filt_acc_low</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">filt_airspeed_pitot</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">filt_elevator_pprz</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">filt_euler</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00117">filt_groundspeed</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">filt_hover_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">filt_pusher_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">filt_rate</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">filt_skew</a>, <a class="el" href="pprz__algebra__int_8c_source.html#l00107">int32_rmat_vmult()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="state_8h_source.html#l01105">stateGetAccelBody_i()</a>, <a class="el" href="state_8h_source.html#l01196">stateGetAccelNed_i()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01392">stateGetBodyRates_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l01301">stateGetNedToBodyRMat_i()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>, <a class="el" href="pprz__algebra_8h_source.html#l00140">VECT3_COPY</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00091">Int32Vect3::z</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00221">ACCEL_BFP_OF_REAL</a>, <a class="el" href="pprz__algebra_8h_source.html#l00795">ACCELS_FLOAT_OF_BFP</a>, <a class="el" href="stabilization__indi_8c_source.html#l00350">actuators_pprz</a>, <a class="el" href="stabilization__indi_8c_source.html#l00362">body_accel_f</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">ekf_aw</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">filt_acc</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">filt_acc_low</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00127">filt_airspeed_pitot</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">filt_elevator_pprz</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">filt_euler</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">filt_groundspeed</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">filt_hover_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">filt_pusher_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">filt_rate</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">filt_skew</a>, <a class="el" href="pprz__algebra__int_8c_source.html#l00107">int32_rmat_vmult()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="state_8h_source.html#l01105">stateGetAccelBody_i()</a>, <a class="el" href="state_8h_source.html#l01196">stateGetAccelNed_i()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01392">stateGetBodyRates_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l01301">stateGetNedToBodyRMat_i()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="low__pass__filter_8h_source.html#l00325">update_butterworth_2_low_pass()</a>, <a class="el" href="pprz__algebra_8h_source.html#l00140">VECT3_COPY</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00091">Int32Vect3::z</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -567,9 +572,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">136</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">137</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">References <a class="el" href="abi__sender__ids_8h_source.html#l00562">ACT_FEEDBACK_RPM_SENSOR_ID</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">ekf_aw</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01419">ekf_aw_get_param_handle()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00457">ekf_aw_init()</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00403">ekf_params</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">filt_acc</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">filt_acc_low</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">filt_airspeed_pitot</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">filt_elevator_pprz</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">filt_euler</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00117">filt_groundspeed</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">filt_hover_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">filt_pusher_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">filt_rate</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">filt_skew</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00129">PERIODIC_FREQUENCY_AIRSPEED_EKF_FETCH</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00413">rpm_cb()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00095">RPM_ev</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00045">send_airspeed_wind_ekf()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00072">send_airspeed_wind_ekf_debug()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00104">tau_filter_high</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00105">tau_filter_low</a>.</p>
+<p class="reference">References <a class="el" href="abi__sender__ids_8h_source.html#l00562">ACT_FEEDBACK_RPM_SENSOR_ID</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">ekf_aw</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01420">ekf_aw_get_param_handle()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00458">ekf_aw_init()</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00403">ekf_params</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">filt_acc</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">filt_acc_low</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00127">filt_airspeed_pitot</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">filt_elevator_pprz</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">filt_euler</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">filt_groundspeed</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">filt_hover_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">filt_pusher_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">filt_rate</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">filt_skew</a>, <a class="el" href="low__pass__filter_8h_source.html#l00313">init_butterworth_2_low_pass()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00130">PERIODIC_FREQUENCY_AIRSPEED_EKF_FETCH</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00414">rpm_cb()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00096">RPM_ev</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00046">send_airspeed_wind_ekf()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00073">send_airspeed_wind_ekf_debug()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00105">tau_filter_high</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00106">tau_filter_low</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -621,9 +626,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">215</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">216</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">References <a class="el" href="autopilot_8c_source.html#l00351">autopilot_in_flight()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">ekf_aw</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01392">ekf_aw_get_elevator_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01374">ekf_aw_get_fuselage_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01295">ekf_aw_get_health()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01401">ekf_aw_get_hover_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01313">ekf_aw_get_innov_accel_filt()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01304">ekf_aw_get_innov_V_gnd()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01323">ekf_aw_get_innov_V_pitot()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01329">ekf_aw_get_meas_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01285">ekf_aw_get_offset()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01359">ekf_aw_get_process_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01410">ekf_aw_get_pusher_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01265">ekf_aw_get_speed_body()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01344">ekf_aw_get_state_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01275">ekf_aw_get_wind_ned()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01383">ekf_aw_get_wing_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00591">ekf_aw_propagate()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00025">EKF_AW_QUICK_CONVERGENCE</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00028">EKF_AW_QUICK_CONVERGENCE_TIME</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01426">ekf_aw_set_speed_body()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00022">EKF_AW_WRAPPER_RANDOM_INPUTS</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00403">ekf_params</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">filt_acc</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">filt_acc_low</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">filt_airspeed_pitot</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">filt_elevator_pprz</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">filt_euler</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00117">filt_groundspeed</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">filt_hover_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">filt_pusher_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">filt_rate</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">filt_skew</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00133">PERIODIC_FREQUENCY_AIRSPEED_EKF</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00129">PERIODIC_FREQUENCY_AIRSPEED_EKF_FETCH</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00445">set_in_air_status()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l00850">stateGetPositionNed_f()</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00110">zero_speed</a>.</p>
+<p class="reference">References <a class="el" href="autopilot_8c_source.html#l00351">autopilot_in_flight()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">ekf_aw</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01393">ekf_aw_get_elevator_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01375">ekf_aw_get_fuselage_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01296">ekf_aw_get_health()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01402">ekf_aw_get_hover_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01314">ekf_aw_get_innov_accel_filt()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01305">ekf_aw_get_innov_V_gnd()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01324">ekf_aw_get_innov_V_pitot()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01330">ekf_aw_get_meas_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01286">ekf_aw_get_offset()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01360">ekf_aw_get_process_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01411">ekf_aw_get_pusher_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01266">ekf_aw_get_speed_body()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01345">ekf_aw_get_state_cov()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01276">ekf_aw_get_wind_ned()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01384">ekf_aw_get_wing_force()</a>, <a class="el" href="ekf__aw_8cpp_source.html#l00592">ekf_aw_propagate()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00026">EKF_AW_QUICK_CONVERGENCE</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00029">EKF_AW_QUICK_CONVERGENCE_TIME</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="ekf__aw_8cpp_source.html#l01427">ekf_aw_set_speed_body()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00023">EKF_AW_WRAPPER_RANDOM_INPUTS</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l00403">ekf_params</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">filt_acc</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">filt_acc_low</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00127">filt_airspeed_pitot</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">filt_elevator_pprz</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">filt_euler</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">filt_groundspeed</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">filt_hover_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">filt_pusher_prop_rpm</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">filt_rate</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">filt_skew</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00134">PERIODIC_FREQUENCY_AIRSPEED_EKF</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00130">PERIODIC_FREQUENCY_AIRSPEED_EKF_FETCH</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00446">set_in_air_status()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l00850">stateGetPositionNed_f()</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00111">zero_speed</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -703,7 +708,7 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="413,1055,446,1069,462,1082,471,1095,480,1107,494,1120,531,1137,526,1138,492,1124,476,1111,467,1098,458,1085,444,1073,415,1060"/>
 <area shape="rect" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb" title="Get the time in microseconds since startup." alt="" coords="506,875,652,902"/>
 <area shape="poly" title=" " alt="" coords="412,1033,443,1016,454,1004,461,992,467,966,472,940,479,926,491,913,501,908,497,912,495,917,484,929,477,942,472,967,466,994,459,1007,447,1020,415,1037"/>
-<area shape="rect" href="ins__mekf__wind_8cpp.html#a2bf4b5bc0789c828d12dc95c7ed7b98d" title=" " alt="" coords="546,927,613,954"/>
+<area shape="rect" href="ins__mekf__wind_8cpp.html#aad18a6d8d2ad304debb563b992991279" title=" " alt="" coords="546,927,613,954"/>
 <area shape="poly" title=" " alt="" coords="412,1029,444,1016,458,1004,467,991,476,978,492,965,533,949,529,952,494,969,480,982,471,994,462,1007,446,1020,416,1034"/>
 <area shape="rect" href="nav__fish_8c.html#ab74daa0c9784c63e060bfb98cc06fbf5" title="sign function" alt="" coords="775,1083,824,1110"/>
 <area shape="poly" title=" " alt="" coords="627,1185,664,1171,764,1118,759,1120,666,1176,629,1190"/>
@@ -783,11 +788,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00413">413</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00414">414</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">ekf_aw</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="nps__radio__control__spektrum_8c_source.html#l00105">idx</a>, <a class="el" href="modules_2actuators_2actuators_8h_source.html#l00060">act_feedback_t::rpm</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00096">time_of_rpm</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">ekf_aw</a>, <a class="el" href="ekf__aw__wrapper_8h_source.html#l00024">EKF_AW_RPM_HOVER_NUM</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="nps__radio__control__spektrum_8c_source.html#l00105">idx</a>, <a class="el" href="modules_2actuators_2actuators_8h_source.html#l00060">act_feedback_t::rpm</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00097">time_of_rpm</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -840,11 +845,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00045">45</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00046">46</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">ekf_aw</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">ekf_aw</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -886,11 +891,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00072">72</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00073">73</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw__wrapper_8c_source.html#l00063">debug_vect()</a>, <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">ekf_aw</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw__wrapper_8c_source.html#l00064">debug_vect()</a>, <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">ekf_aw</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 <div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
@@ -931,11 +936,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00445">445</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00446">446</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">ekf_aw</a>.</p>
+<p class="reference">References <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">ekf_aw</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 <div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary" style="display:block;">
 </div>
@@ -963,9 +968,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00100">100</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">101</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00413">rpm_cb()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00045">send_airspeed_wind_ekf()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00072">send_airspeed_wind_ekf_debug()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00445">set_in_air_status()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00414">rpm_cb()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00046">send_airspeed_wind_ekf()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00073">send_airspeed_wind_ekf_debug()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00446">set_in_air_status()</a>.</p>
 
 </div>
 </div>
@@ -991,7 +996,7 @@ Variables</h2></td></tr>
 
 <p>The EKF parameters. </p>
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00101">101</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00102">102</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
 </div>
 </div>
@@ -1007,9 +1012,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">118</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">119</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1025,9 +1030,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00119">119</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">120</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1043,9 +1048,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">126</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00127">127</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1061,9 +1066,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">125</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00126">126</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1079,9 +1084,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">121</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">122</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1097,9 +1102,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00117">117</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00118">118</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1115,9 +1120,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00122">122</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">123</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1133,9 +1138,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00123">123</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">124</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1151,9 +1156,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00120">120</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00121">121</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1169,9 +1174,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00124">124</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00125">125</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00338">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>, and <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>
@@ -1187,7 +1192,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00108">108</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00109">109</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
 </div>
 </div>
@@ -1203,9 +1208,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00095">95</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00096">96</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 
 </div>
 </div>
@@ -1221,9 +1226,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00104">104</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00105">105</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 
 </div>
 </div>
@@ -1239,9 +1244,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00105">105</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00106">106</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00136">ekf_aw_wrapper_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00137">ekf_aw_wrapper_init()</a>.</p>
 
 </div>
 </div>
@@ -1257,9 +1262,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00096">96</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00097">97</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00413">rpm_cb()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00414">rpm_cb()</a>.</p>
 
 </div>
 </div>
@@ -1280,9 +1285,9 @@ Variables</h2></td></tr>
 <div class="line">  .z = 0.0f</div>
 <div class="line">}</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00110">110</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ekf__aw__wrapper_8c_source.html#l00111">111</a> of file <a class="el" href="ekf__aw__wrapper_8c_source.html">ekf_aw_wrapper.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00215">ekf_aw_wrapper_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ekf__aw__wrapper_8c_source.html#l00216">ekf_aw_wrapper_periodic()</a>.</p>
 
 </div>
 </div>

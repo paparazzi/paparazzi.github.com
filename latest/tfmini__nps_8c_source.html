@@ -187,7 +187,7 @@ $(function(){initNavTree('tfmini__nps_8c_source.html','',''); });
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  <span class="comment">// Calculate the angle of the rover (and servo if used)</span></div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  <span class="keywordtype">float</span> theta = M_PI / 2 - (<a class="code hl_function" href="group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682">stateGetNedToBodyEulers_f</a>()-&gt;<a class="code hl_variable" href="group__math__algebra__float.html#adafcac96d547392e830b872ac4dcdc75">psi</a>);</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="preprocessor">#ifdef USE_SERVO_LIDAR</span></div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  theta = theta - <a class="code hl_variable" href="servo__lidar_8c.html#a46e268d2d91f83607759b0ec8c681206">servoLidar</a>.angle * M_PI / 180;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  theta = theta - RadOfDeg(<a class="code hl_variable" href="servo__lidar_8c.html#a46e268d2d91f83607759b0ec8c681206">servoLidar</a>.angle);</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  <span class="keywordtype">float</span> min_distance = FLT_MAX;</div>

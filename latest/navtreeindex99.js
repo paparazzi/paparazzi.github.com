@@ -1,5 +1,7 @@
 var NAVTREEINDEX99 =
 {
+"iomcu_8c.html#structpage__config":[9,0,1,0,6,38,5,1],
+"iomcu_8c.html#structpage__mixing":[9,0,1,0,6,38,5,4],
 "iomcu_8c.html#structpage__rc__input":[9,0,1,0,6,38,5,3],
 "iomcu_8c.html#structpage__reg__status":[9,0,1,0,6,38,5,2],
 "iomcu_8c_source.html":[9,0,1,0,6,38,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX99 =
 "jevois_8c.html#ab4ae66ea4e5d98d27fa2e11b36c2f4b4":[9,0,1,0,6,65,0,0,0,5],
 "jevois_8c.html#ac7e840f52d134433e359f8b400809943":[9,0,1,0,6,65,0,0,1,4],
 "jevois_8c.html#aca189a8d3e70150d074f138283a64365":[9,0,1,0,6,65,0,0,3],
-"jevois_8c.html#ad29a2f3a311c4adb39f30e6598517114":[9,0,1,0,6,65,0,0,4],
-"jevois_8c.html#adfd0559dc6ad82fac1d6c635f0a84682":[9,0,1,0,6,65,0,0,1,1],
-"jevois_8c.html#ae7c0a60712036dc7f1583b9954230c89":[9,0,1,0,6,65,0,0,9]
+"jevois_8c.html#ad29a2f3a311c4adb39f30e6598517114":[9,0,1,0,6,65,0,0,4]
 };

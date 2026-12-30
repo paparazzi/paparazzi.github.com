@@ -119,7 +119,7 @@ Macros</h2></td></tr>
 <tr class="memitem:ga5cee30f4b0b8e7ba0cf01bf6c33ad463" id="r_ga5cee30f4b0b8e7ba0cf01bf6c33ad463"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5cee30f4b0b8e7ba0cf01bf6c33ad463">PPRZ_ISA_MOLAR_MASS</a>&#160;&#160;&#160;0.0289644</td></tr>
 <tr class="memdesc:ga5cee30f4b0b8e7ba0cf01bf6c33ad463"><td class="mdescLeft">&#160;</td><td class="mdescRight">molar mass of dry air in kg/mol  <br /></td></tr>
 <tr class="memitem:gafa91f419878630665f68348e39fc23f0" id="r_gafa91f419878630665f68348e39fc23f0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafa91f419878630665f68348e39fc23f0">PPRZ_ISA_AIR_GAS_CONSTANT</a>&#160;&#160;&#160;(<a class="el" href="#ga9bdc2f4f1eb8a54e79b08361726ccf63">PPRZ_ISA_GAS_CONSTANT</a>/<a class="el" href="#ga5cee30f4b0b8e7ba0cf01bf6c33ad463">PPRZ_ISA_MOLAR_MASS</a>)</td></tr>
-<tr class="memdesc:gafa91f419878630665f68348e39fc23f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">universal gas constant / molar mass of dry air in J*kg/K  <br /></td></tr>
+<tr class="memdesc:gafa91f419878630665f68348e39fc23f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">universal gas constant / molar mass of dry air in J/(kg*K)  <br /></td></tr>
 <tr class="memitem:ga7d0c2f65195eccd628c465918fef843b" id="r_ga7d0c2f65195eccd628c465918fef843b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7d0c2f65195eccd628c465918fef843b">PPRZ_ISA_AIR_DENSITY</a>&#160;&#160;&#160;1.225</td></tr>
 <tr class="memdesc:ga7d0c2f65195eccd628c465918fef843b"><td class="mdescLeft">&#160;</td><td class="mdescRight">standard air density in kg/m^3  <br /></td></tr>
 <tr class="memitem:ga2c519345c6647d01ad1fdb34f02009db" id="r_ga2c519345c6647d01ad1fdb34f02009db"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2c519345c6647d01ad1fdb34f02009db">PPRZ_ISA_ABS_NULL</a>&#160;&#160;&#160;-273.15</td></tr>
@@ -175,7 +175,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="pprz__isa_8h_source.html#l00071">71</a> of file <a class="el" href="pprz__isa_8h_source.html">pprz_isa.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="actuators__uavcan_8c_source.html#l00328">actuators_uavcan_device_temperature_cb()</a>, <a class="el" href="actuators__uavcan_8c_source.html#l00222">actuators_uavcan_esc_status_cb()</a>, <a class="el" href="temp__adc_8c_source.html#l00105">calc_ntc()</a>, <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>, and <a class="el" href="ir__mlx_8c_source.html#l00139">ir_mlx_event()</a>.</p>
 
 </div>
 </div>
@@ -199,7 +199,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="pprz__isa_8h_source.html#l00073">73</a> of file <a class="el" href="pprz__isa_8h_source.html">pprz_isa.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01186">get_tas_factor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01187">get_tas_factor()</a>.</p>
 
 </div>
 </div>
@@ -239,7 +239,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="pprz__isa_8h_source.html#l00064">64</a> of file <a class="el" href="pprz__isa_8h_source.html">pprz_isa.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01153">eas_from_dynamic_pressure()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01487">ins_ekf2_airspeed_update()</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l01160">ins_ekf2_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="airspeed__amsys_8c_source.html#l00116">airspeed_amsys_read_event()</a>, <a class="el" href="baro__amsys_8c_source.html#l00133">baro_amsys_read_event()</a>, <a class="el" href="air__data_8c_source.html#l01154">eas_from_dynamic_pressure()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01487">ins_ekf2_airspeed_update()</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l01160">ins_ekf2_init()</a>.</p>
 
 </div>
 </div>
@@ -255,7 +255,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>universal gas constant / molar mass of dry air in J*kg/K </p>
+<p>universal gas constant / molar mass of dry air in J/(kg*K) </p>
 
 <p class="definition">Definition at line <a class="el" href="pprz__isa_8h_source.html#l00062">62</a> of file <a class="el" href="pprz__isa_8h_source.html">pprz_isa.h</a>.</p>
 
@@ -299,7 +299,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="pprz__isa_8h_source.html#l00056">56</a> of file <a class="el" href="pprz__isa_8h_source.html">pprz_isa.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00261">nav_hybrid_circle()</a>, <a class="el" href="nps__fdm__fixedwing__sim_8c_source.html#l00164">nps_fdm_run_step()</a>, <a class="el" href="pprz__isa_8h_source.html#l00146">pprz_isa_height_of_pressure_full()</a>, <a class="el" href="pprz__isa_8h_source.html#l00166">pprz_isa_ref_pressure_of_height_full()</a>, and <a class="el" href="wind__estimation__quadrotor_8c_source.html#l00125">wind_estimation_quadrotor_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ins__alt__float_8c_source.html#l00371">accel_cb()</a>, <a class="el" href="ins__gps__passthrough_8c_source.html#l00217">accel_cb()</a>, <a class="el" href="ahrs__float__cmpl_8c_source.html#l00179">ahrs_fc_update_accel()</a>, <a class="el" href="ahrs__int__cmpl__quat_8c_source.html#l00224">ahrs_icq_set_accel_gains()</a>, <a class="el" href="ahrs__int__cmpl__quat_8c_source.html#l00245">ahrs_icq_update_accel()</a>, <a class="el" href="ahrs__float__mlkf_8c_source.html#l00113">ahrs_mlkf_update_accel()</a>, <a class="el" href="baro__amsys_8c_source.html#l00133">baro_amsys_read_event()</a>, <a class="el" href="eff__scheduling__plusquad_8c_source.html#l00347">calc_all_thrust_curve()</a>, <a class="el" href="ctc_8c_source.html#l00145">collective_tracking_control()</a>, <a class="el" href="ekf__aw__wrapper_8c_source.html#l00339">ekf_aw_wrapper_fetch()</a>, <a class="el" href="ins__ext__pose_8c_source.html#l00529">ekf_f()</a>, <a class="el" href="ins__ext__pose_8c_source.html#l00969">ekf_run()</a>, <a class="el" href="nav_8c_source.html#l00357">fly_to_xy()</a>, <a class="el" href="ins__mekf__wind_8cpp.html#aad18a6d8d2ad304debb563b992991279">gravity()</a>, <a class="el" href="ekf__aw_8cpp.html#acd6d269357726ab8aebcd69b2a7fd108">gravity()</a>, <a class="el" href="guidance__hybrid_8c_source.html#l00208">guidance_hybrid_airspeed_to_attitude()</a>, <a class="el" href="guidance__indi__hybrid__tailsitter_8c_source.html#l00042">guidance_indi_calcg_wing()</a>, <a class="el" href="guidance__indi__quadrotor_8c_source.html#l00040">guidance_indi_calcG_yxz()</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8c_source.html#l00062">guidance_indi_quadplane_init()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00420">guidance_indi_run()</a>, <a class="el" href="guidance__indi__fully__actuated_8c_source.html#l00111">guidance_indi_set_wls_settings()</a>, <a class="el" href="guidance__pid_8c_source.html#l00322">guidance_pid_v_run()</a>, <a class="el" href="guidance__v__adapt_8c_source.html#l00134">gv_adapt_run()</a>, <a class="el" href="nps__fdm__jsbsim_8cpp_source.html#l00724">init_ltp()</a>, <a class="el" href="ins__flow_8c_source.html#l00727">ins_flow_update()</a>, <a class="el" href="ins__int_8c_source.html#l00316">ins_int_propagate()</a>, <a class="el" href="nav__catapult_8c_source.html#l00103">nav_catapult_highrate_module()</a>, <a class="el" href="nav__rotorcraft__hybrid_8c_source.html#l00261">nav_hybrid_circle()</a>, <a class="el" href="nps__fdm__fixedwing__sim_8c_source.html#l00164">nps_fdm_run_step()</a>, <a class="el" href="oneloop__nB_8c_source.html#l02372">oneloop_nB_RM()</a>, <a class="el" href="oneloop__andi_8c_source.html#l00766">Pos_PID()</a>, <a class="el" href="nps__fdm__gz_8cpp_source.html#l00204">PaparazziSystem::PostUpdate()</a>, <a class="el" href="pprz__isa_8h_source.html#l00146">pprz_isa_height_of_pressure_full()</a>, <a class="el" href="pprz__isa_8h_source.html#l00166">pprz_isa_ref_pressure_of_height_full()</a>, <a class="el" href="ins__flow_8c_source.html#l00391">send_ins_flow()</a>, <a class="el" href="oneloop__andi_8c_source.html#l00800">shape_vector()</a>, <a class="el" href="oneloop__nB_8c_source.html#l01399">shape_vector()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>, <a class="el" href="energy__ctrl_8c_source.html#l00325">v_ctl_climb_loop()</a>, <a class="el" href="vf__extended__float_8c_source.html#l00182">vff_propagate()</a>, <a class="el" href="wind__estimation__quadrotor_8c_source.html#l00125">wind_estimation_quadrotor_periodic()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00273">wind_estimator_periodic()</a>.</p>
 
 </div>
 </div>
@@ -339,7 +339,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="pprz__isa_8h_source.html#l00050">50</a> of file <a class="el" href="pprz__isa_8h_source.html">pprz_isa.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ins__ekf2_8cpp_source.html#l01832">baro_cb()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00199">baro_cb()</a>, <a class="el" href="nps__fdm__gz_8cpp_source.html#l00502">gazebo_read()</a>, <a class="el" href="air__data_8c_source.html#l01186">get_tas_factor()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00532">ins_float_invariant_update_baro()</a>, <a class="el" href="nps__fdm__fixedwing__sim_8c_source.html#l00112">nps_fdm_init()</a>, <a class="el" href="pprz__isa_8h_source.html#l00082">pprz_isa_altitude_of_pressure()</a>, and <a class="el" href="pprz__isa_8h_source.html#l00117">pprz_isa_pressure_of_altitude()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="baro__bmp_8c_source.html#l00079">baro_bmp_event()</a>, <a class="el" href="ins__ekf2_8cpp_source.html#l01832">baro_cb()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00199">baro_cb()</a>, <a class="el" href="nps__fdm__gazebo_8cpp_source.html#l00521">gazebo_read()</a>, <a class="el" href="nps__fdm__gz_8cpp_source.html#l00502">gazebo_read()</a>, <a class="el" href="air__data_8c_source.html#l01187">get_tas_factor()</a>, <a class="el" href="ins__float__invariant_8c_source.html#l00532">ins_float_invariant_update_baro()</a>, <a class="el" href="nps__fdm__fixedwing__sim_8c_source.html#l00112">nps_fdm_init()</a>, <a class="el" href="pprz__isa_8h_source.html#l00082">pprz_isa_altitude_of_pressure()</a>, <a class="el" href="pprz__isa_8h_source.html#l00117">pprz_isa_pressure_of_altitude()</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l00634">send_ins_ref()</a>.</p>
 
 </div>
 </div>
@@ -359,7 +359,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="pprz__isa_8h_source.html#l00052">52</a> of file <a class="el" href="pprz__isa_8h_source.html">pprz_isa.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01186">get_tas_factor()</a>, <a class="el" href="pprz__isa_8h_source.html#l00146">pprz_isa_height_of_pressure_full()</a>, <a class="el" href="pprz__isa_8h_source.html#l00166">pprz_isa_ref_pressure_of_height_full()</a>, and <a class="el" href="pprz__isa_8h_source.html#l00181">pprz_isa_temperature_of_altitude()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01187">get_tas_factor()</a>, <a class="el" href="pprz__isa_8h_source.html#l00146">pprz_isa_height_of_pressure_full()</a>, <a class="el" href="pprz__isa_8h_source.html#l00166">pprz_isa_ref_pressure_of_height_full()</a>, and <a class="el" href="pprz__isa_8h_source.html#l00181">pprz_isa_temperature_of_altitude()</a>.</p>
 
 </div>
 </div>
@@ -538,7 +538,7 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="pprz__isa_8h_source.html#l00068">PPRZ_ISA_M_OF_P_CONST</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ins__int_8c_source.html#l00359">baro_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00167">ins_alt_float_update_baro()</a>, and <a class="el" href="ins__float__invariant_8c_source.html#l00532">ins_float_invariant_update_baro()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ins__int_8c_source.html#l00360">baro_cb()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00167">ins_alt_float_update_baro()</a>, and <a class="el" href="ins__float__invariant_8c_source.html#l00532">ins_float_invariant_update_baro()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -617,7 +617,7 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="pprz__isa_8h_source.html#l00058">PPRZ_ISA_GAS_CONSTANT</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="pprz__isa_8h_source.html#l00060">PPRZ_ISA_MOLAR_MASS</a>, <a class="el" href="pprz__isa_8h_source.html#l00052">PPRZ_ISA_SEA_LEVEL_TEMP</a>, and <a class="el" href="pprz__isa_8h_source.html#l00054">PPRZ_ISA_TEMP_LAPS_RATE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00437">air_data_set_pressure()</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l01832">baro_cb()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00438">air_data_set_pressure()</a>, and <a class="el" href="ins__ekf2_8cpp_source.html#l01832">baro_cb()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -674,7 +674,7 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="airspeed__uADC_8c_source.html#l00059">altitude</a>, <a class="el" href="pprz__isa_8h_source.html#l00068">PPRZ_ISA_M_OF_P_CONST</a>, and <a class="el" href="pprz__isa_8h_source.html#l00050">PPRZ_ISA_SEA_LEVEL_PRESSURE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="baro__sim_8c_source.html#l00041">baro_sim_periodic()</a>, and <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="baro__sim_8c_source.html#l00041">baro_sim_periodic()</a>, and <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -820,7 +820,7 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="pprz__isa_8h_source.html#l00058">PPRZ_ISA_GAS_CONSTANT</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="pprz__isa_8h_source.html#l00060">PPRZ_ISA_MOLAR_MASS</a>, <a class="el" href="pprz__isa_8h_source.html#l00052">PPRZ_ISA_SEA_LEVEL_TEMP</a>, and <a class="el" href="pprz__isa_8h_source.html#l00054">PPRZ_ISA_TEMP_LAPS_RATE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00437">air_data_set_pressure()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00438">air_data_set_pressure()</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -875,7 +875,7 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="pprz__isa_8h_source.html#l00052">PPRZ_ISA_SEA_LEVEL_TEMP</a>, and <a class="el" href="pprz__isa_8h_source.html#l00054">PPRZ_ISA_TEMP_LAPS_RATE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>.</p>
 <div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>

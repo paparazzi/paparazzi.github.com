@@ -14,6 +14,5 @@ var lps25h__i2c_8h =
     [ "lps25h_i2c_periodic", "lps25h__i2c_8h.html#a7dfc610e0bc463255583395e7f2712f8", null ],
     [ "lps25h_i2c_read", "lps25h__i2c_8h.html#aa4736bd7cbe27b3637e53a621b7e640f", null ],
     [ "lps25h_i2c_start_configure", "lps25h__i2c_8h.html#a4384ffd790e5267a88536b55f9ed9b06", null ],
-    [ "lps25h_readPressureMillibars", "lps25h__i2c_8h.html#a05f15627f1c63b473d7a262610837495", null ],
-    [ "pressureToAltMeters", "lps25h__i2c_8h.html#ad674a1066fdff1a0aabcdb1d0ace55d5", null ]
+    [ "lps25h_readPressureMillibars", "lps25h__i2c_8h.html#a05f15627f1c63b473d7a262610837495", null ]
 ];

@@ -37,6 +37,7 @@ var dir_29343b6f5fcd4b75a5dfbb985ff56864 =
     [ "pprz_stat.h", "pprz__stat_8h.html", "pprz__stat_8h" ],
     [ "pprz_trig_int.c", "pprz__trig__int_8c.html", "pprz__trig__int_8c" ],
     [ "pprz_trig_int.h", "pprz__trig__int_8h.html", "pprz__trig__int_8h" ],
+    [ "pprz_units.h", "pprz__units_8h.html", "pprz__units_8h" ],
     [ "RANSAC.c", "RANSAC_8c.html", "RANSAC_8c" ],
     [ "RANSAC.h", "RANSAC_8h.html", "RANSAC_8h" ]
 ];

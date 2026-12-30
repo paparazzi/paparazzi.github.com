@@ -1,55 +1,59 @@
 <map id="sw/airborne/modules/ahrs/ahrs_float_invariant.c" name="sw/airborne/modules/ahrs/ahrs_float_invariant.c">
-<area shape="rect" id="Node000001" title=" " alt="" coords="528,5,726,50"/>
-<area shape="rect" id="Node000002" href="$ahrs__float__invariant_8h.html" title="AHRS using invariant filter." alt="" coords="432,98,609,143"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="604,49,559,90,555,86,600,52"/>
-<area shape="rect" id="Node000005" href="$pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="122,292,313,320"/>
-<area shape="poly" id="edge31_Node000001_Node000005" title=" " alt="" coords="526,33,440,41,349,53,270,72,241,85,221,100,208,119,199,141,194,190,200,237,210,278,205,277,195,238,189,190,194,140,203,117,217,96,238,80,268,67,348,48,440,36,530,31"/>
-<area shape="rect" id="Node000012" href="$pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="580,292,759,320"/>
-<area shape="poly" id="edge32_Node000001_Node000012" title=" " alt="" coords="632,49,668,277,663,276,629,53"/>
-<area shape="rect" id="Node000015" href="$ahrs__int__utils_8h.html" title="Utility functions for fixed point AHRS implementations." alt="" coords="736,98,902,143"/>
-<area shape="poly" id="edge22_Node000001_Node000015" title=" " alt="" coords="673,48,762,91,757,92,673,53"/>
-<area shape="rect" id="Node000017" title=" " alt="" coords="966,376,1125,404"/>
-<area shape="poly" id="edge30_Node000001_Node000017" title=" " alt="" coords="726,36,821,57,869,74,915,96,979,134,1025,170,1062,216,1094,282,1099,306,1094,329,1084,349,1071,367,1068,362,1080,346,1089,327,1093,306,1089,284,1057,219,1022,174,976,138,912,100,867,79,819,62,726,41"/>
-<area shape="rect" id="Node000019" href="$pprz__rk__float_8h.html" title="Runge&#45;Kutta library (float version)." alt="" coords="231,106,386,134"/>
-<area shape="poly" id="edge33_Node000001_Node000019" title=" " alt="" coords="549,52,371,104,368,99,553,49"/>
-<area shape="rect" id="Node000003" href="$ahrs_8h.html" title=" " alt="" coords="289,199,442,227"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="481,145,403,193,400,189,486,142"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="429,141,342,165,305,179,279,193,261,211,247,233,228,278,223,275,242,231,257,208,276,189,302,174,341,160,434,138"/>
-<area shape="rect" id="Node000011" href="$pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="467,191,632,235"/>
-<area shape="poly" id="edge13_Node000002_Node000011" title=" " alt="" coords="528,141,541,177,536,175,526,145"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="490,452,543,479"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="375,225,481,402,503,439,498,437,477,405,372,229"/>
-<area shape="rect" id="Node000006" href="$pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="255,376,372,404"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="234,318,290,366,284,366,232,323"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="28,452,90,479"/>
-<area shape="poly" id="edge12_Node000005_Node000007" title=" " alt="" coords="120,316,92,325,62,338,35,355,13,377,8,392,12,408,21,424,34,440,29,442,17,427,7,410,3,392,9,375,32,351,59,333,90,320,124,313"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="185,452,253,479"/>
-<area shape="poly" id="edge11_Node000005_Node000009" title=" " alt="" coords="220,318,221,437,216,435,216,321"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="24,376,180,404"/>
-<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="197,322,134,369,131,365,201,318"/>
-<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="350,402,478,449,473,450,349,407"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="269,407,106,454,104,448,267,402"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="279,452,349,479"/>
-<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="316,402,316,438,312,434,312,406"/>
-<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="299,403,249,444,247,440,294,405"/>
-<area shape="poly" id="edge21_Node000011_Node000004" title=" " alt="" coords="540,234,512,298,499,337,488,377,486,390,488,403,502,440,498,437,483,404,481,390,483,375,493,335,507,296,536,237"/>
-<area shape="poly" id="edge20_Node000011_Node000005" title=" " alt="" coords="468,237,282,290,280,285,472,234"/>
-<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="579,233,643,282,638,282,578,238"/>
-<area shape="poly" id="edge15_Node000012_Node000004" title=" " alt="" coords="674,318,678,360,674,384,664,405,642,427,615,443,586,454,559,461,558,456,585,449,613,439,639,423,660,402,669,382,673,360,671,322"/>
-<area shape="poly" id="edge16_Node000012_Node000006" title=" " alt="" coords="610,321,386,375,385,370,615,319"/>
-<area shape="rect" id="Node000013" href="$pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="498,376,650,404"/>
-<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="657,319,602,368,599,363,652,321"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="724,376,794,404"/>
-<area shape="poly" id="edge19_Node000012_Node000014" title=" " alt="" coords="685,318,736,366,731,365,683,323"/>
-<area shape="poly" id="edge18_Node000013_Node000004" title=" " alt="" coords="566,403,537,442,534,437,561,405"/>
-<area shape="poly" id="edge23_Node000015_Node000012" title=" " alt="" coords="796,142,749,192,715,238,687,280,684,276,710,235,745,189,792,145"/>
-<area shape="rect" id="Node000016" href="$ahrs__magnetic__field__model_8h.html" title=" " alt="" coords="869,283,1078,328"/>
-<area shape="poly" id="edge24_Node000015_Node000016" title=" " alt="" coords="885,141,921,161,950,189,961,208,969,228,976,269,971,266,964,229,957,210,946,192,918,165,884,146"/>
-<area shape="rect" id="Node000018" href="$ahrs__float__utils_8h.html" title="Utility functions for floating point AHRS implementations." alt="" coords="758,191,936,235"/>
-<area shape="poly" id="edge26_Node000015_Node000018" title=" " alt="" coords="827,141,838,177,834,175,824,145"/>
-<area shape="poly" id="edge25_Node000016_Node000017" title=" " alt="" coords="994,326,1027,365,1022,363,992,331"/>
-<area shape="poly" id="edge29_Node000018_Node000004" title=" " alt="" coords="851,233,853,272,848,318,835,365,823,386,808,406,789,418,764,429,697,445,623,457,559,464,558,458,622,451,696,440,762,424,787,413,804,402,819,384,830,363,843,317,847,272,848,237"/>
-<area shape="poly" id="edge27_Node000018_Node000005" title=" " alt="" coords="757,230,325,292,324,286,759,225"/>
-<area shape="poly" id="edge28_Node000018_Node000016" title=" " alt="" coords="878,233,934,274,928,274,876,238"/>
-<area shape="poly" id="edge34_Node000019_Node000005" title=" " alt="" coords="285,137,260,160,235,192,226,213,222,235,219,277,214,275,216,234,221,211,230,189,256,156,289,133"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="411,5,608,50"/>
+<area shape="rect" id="Node000002" href="$ahrs__float__invariant_8h.html" title="AHRS using invariant filter." alt="" coords="421,98,598,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="511,48,512,84,507,82,508,53"/>
+<area shape="rect" id="Node000005" href="$pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="243,292,434,320"/>
+<area shape="poly" id="edge34_Node000001_Node000005" title=" " alt="" coords="465,52,438,73,411,100,384,144,365,192,352,239,345,278,340,275,347,237,360,191,380,142,407,96,435,69,469,49"/>
+<area shape="rect" id="Node000012" href="$pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="680,292,859,320"/>
+<area shape="poly" id="edge35_Node000001_Node000012" title=" " alt="" coords="585,48,639,69,694,99,745,139,767,163,785,189,793,212,794,235,783,279,779,276,788,235,787,213,780,192,763,166,742,143,691,104,637,74,586,53"/>
+<area shape="rect" id="Node000015" href="$pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="5,376,131,404"/>
+<area shape="poly" id="edge22_Node000001_Node000015" title=" " alt="" coords="408,37,332,46,251,58,181,76,155,87,136,100,113,129,95,162,82,198,73,234,67,305,68,361,63,360,61,305,68,234,77,196,90,160,108,126,133,96,152,83,179,71,250,53,331,41,412,34"/>
+<area shape="rect" id="Node000016" href="$ahrs__int__utils_8h.html" title="Utility functions for fixed point AHRS implementations." alt="" coords="899,98,1064,143"/>
+<area shape="poly" id="edge25_Node000001_Node000016" title=" " alt="" coords="608,45,886,99,881,101,608,51"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="1146,376,1305,404"/>
+<area shape="poly" id="edge33_Node000001_Node000018" title=" " alt="" coords="608,31,729,39,865,52,989,70,1039,82,1077,96,1147,131,1198,167,1219,188,1238,214,1273,282,1279,305,1273,329,1264,349,1250,367,1248,362,1259,346,1268,327,1273,305,1268,284,1233,217,1215,192,1194,171,1144,135,1075,100,1038,87,988,76,864,57,729,44,609,36"/>
+<area shape="rect" id="Node000020" href="$pprz__rk__float_8h.html" title="Runge&#45;Kutta library (float version)." alt="" coords="146,106,302,134"/>
+<area shape="poly" id="edge36_Node000001_Node000020" title=" " alt="" coords="439,52,281,104,279,99,443,49"/>
+<area shape="rect" id="Node000003" href="$ahrs_8h.html" title=" " alt="" coords="617,199,770,227"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="554,141,656,192,651,192,553,146"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="472,145,445,167,417,192,381,237,355,280,351,276,377,234,413,189,442,163,476,142"/>
+<area shape="rect" id="Node000011" href="$pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="427,191,592,235"/>
+<area shape="poly" id="edge13_Node000002_Node000011" title=" " alt="" coords="511,141,512,176,507,174,508,145"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="616,452,669,479"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="690,226,671,284,655,367,647,438,643,434,650,366,665,283,686,229"/>
+<area shape="rect" id="Node000006" href="$pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="437,376,555,404"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="364,317,460,368,455,369,363,323"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="301,452,363,479"/>
+<area shape="poly" id="edge12_Node000005_Node000007" title=" " alt="" coords="310,319,274,345,258,360,246,377,244,396,252,413,269,428,290,444,285,444,265,433,248,416,238,396,242,375,254,356,271,340,305,321"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="134,452,202,479"/>
+<area shape="poly" id="edge11_Node000005_Node000009" title=" " alt="" coords="317,319,277,346,236,378,209,409,186,440,182,436,205,405,233,374,274,342,312,321"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="256,376,413,404"/>
+<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="340,318,338,362,334,359,336,322"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="523,402,606,445,601,444,522,407"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="469,404,376,448,374,443,464,405"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="461,452,531,479"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="498,402,498,438,494,434,494,406"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="439,406,217,456,216,451,435,402"/>
+<area shape="poly" id="edge21_Node000011_Node000004" title=" " alt="" coords="522,234,631,438,626,437,519,238"/>
+<area shape="poly" id="edge20_Node000011_Node000005" title=" " alt="" coords="471,235,378,287,375,282,466,237"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="572,233,720,286,715,287,571,239"/>
+<area shape="poly" id="edge15_Node000012_Node000004" title=" " alt="" coords="761,319,664,442,661,437,756,321"/>
+<area shape="poly" id="edge16_Node000012_Node000006" title=" " alt="" coords="728,320,555,374,554,369,723,321"/>
+<area shape="rect" id="Node000013" href="$pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="824,376,976,404"/>
+<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="791,318,869,368,864,367,790,323"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="731,376,800,404"/>
+<area shape="poly" id="edge19_Node000012_Node000014" title=" " alt="" coords="771,318,769,362,765,359,767,322"/>
+<area shape="poly" id="edge18_Node000013_Node000004" title=" " alt="" coords="857,404,685,455,684,450,851,405"/>
+<area shape="poly" id="edge23_Node000015_Node000004" title=" " alt="" coords="131,397,601,456,600,461,131,402"/>
+<area shape="poly" id="edge24_Node000015_Node000009" title=" " alt="" coords="87,402,141,441,136,443,85,407"/>
+<area shape="poly" id="edge26_Node000016_Node000012" title=" " alt="" coords="959,142,797,284,795,279,954,144"/>
+<area shape="rect" id="Node000017" href="$ahrs__magnetic__field__model_8h.html" title=" " alt="" coords="1049,283,1258,328"/>
+<area shape="poly" id="edge27_Node000016_Node000017" title=" " alt="" coords="1043,141,1080,161,1113,189,1136,227,1149,269,1144,267,1131,230,1109,192,1077,165,1042,146"/>
+<area shape="rect" id="Node000019" href="$ahrs__float__utils_8h.html" title="Utility functions for floating point AHRS implementations." alt="" coords="921,191,1098,235"/>
+<area shape="poly" id="edge29_Node000016_Node000019" title=" " alt="" coords="989,141,1001,177,996,175,987,145"/>
+<area shape="poly" id="edge28_Node000017_Node000018" title=" " alt="" coords="1173,326,1206,365,1201,363,1171,331"/>
+<area shape="poly" id="edge32_Node000019_Node000004" title=" " alt="" coords="1016,234,1022,272,1023,317,1014,364,1004,386,990,406,968,421,936,433,853,451,762,461,685,466,685,460,762,456,852,446,934,428,965,416,986,402,1000,384,1009,363,1018,317,1017,272,1013,238"/>
+<area shape="poly" id="edge30_Node000019_Node000005" title=" " alt="" coords="919,228,450,292,449,287,922,224"/>
+<area shape="poly" id="edge31_Node000019_Node000017" title=" " alt="" coords="1044,233,1109,275,1104,275,1043,238"/>
+<area shape="poly" id="edge37_Node000020_Node000005" title=" " alt="" coords="233,132,325,278,320,279,231,137"/>
 </map>

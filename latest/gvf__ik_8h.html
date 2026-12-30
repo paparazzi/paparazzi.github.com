@@ -96,6 +96,7 @@ $(function(){initNavTree('gvf__ik_8h.html','',''); });
 <div class="textblock"><code>#include &quot;std.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="gvf__common_8h_source.html">modules/guidance/gvf_common.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="gvf__traj_8h_source.html">modules/guidance/trajectories/gvf_traj.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for gvf_ik.h:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
 </div>
@@ -103,14 +104,20 @@ $(function(){initNavTree('gvf__ik_8h.html','',''); });
 <div class="center"><img src="gvf__ik_8h__incl.png" border="0" usemap="#asw_2airborne_2modules_2guidance_2gvf__ik_2gvf__ik_8h" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2guidance_2gvf__ik_2gvf__ik_8h" id="asw_2airborne_2modules_2guidance_2gvf__ik_2gvf__ik_8h">
 <area shape="rect" title=" " alt="" coords="5,5,190,50"/>
-<area shape="rect" title=" " alt="" coords="80,283,134,311"/>
-<area shape="poly" title=" " alt="" coords="90,48,82,87,72,133,68,184,75,235,91,270,86,270,70,236,63,184,67,132,76,85,89,53"/>
-<area shape="rect" href="gvf__common_8h.html" title=" " alt="" coords="84,191,250,235"/>
-<area shape="poly" title=" " alt="" coords="101,48,110,93,125,142,145,178,139,178,120,144,105,95,100,53"/>
-<area shape="rect" href="gvf__traj_8h.html" title=" " alt="" coords="135,98,353,143"/>
-<area shape="poly" title=" " alt="" coords="133,48,199,89,194,91,133,53"/>
-<area shape="poly" title=" " alt="" coords="153,234,127,273,124,269,149,237"/>
-<area shape="poly" title=" " alt="" coords="228,141,197,181,193,177,224,145"/>
+<area shape="rect" title=" " alt="" coords="28,359,82,387"/>
+<area shape="poly" title=" " alt="" coords="71,53,55,74,41,99,32,132,27,166,28,234,37,296,49,344,44,344,32,297,23,234,22,165,27,130,36,97,51,71,73,48"/>
+<area shape="rect" href="gvf__common_8h.html" title=" " alt="" coords="58,191,223,235"/>
+<area shape="poly" title=" " alt="" coords="76,53,65,71,53,94,47,118,52,142,67,162,87,181,82,183,63,166,47,144,42,118,48,92,60,69,78,48"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="92,283,218,311"/>
+<area shape="poly" title=" " alt="" coords="189,36,220,44,248,57,273,74,294,97,306,122,305,148,296,174,280,198,236,243,191,277,188,272,233,239,276,195,291,171,300,147,300,123,290,99,270,78,245,62,218,50,191,41"/>
+<area shape="rect" href="gvf__traj_8h.html" title=" " alt="" coords="62,98,280,143"/>
+<area shape="poly" title=" " alt="" coords="115,48,147,85,141,87,115,53"/>
+<area shape="poly" title=" " alt="" coords="116,238,100,259,83,285,70,315,62,345,57,343,65,313,78,282,96,256,119,233"/>
+<area shape="poly" title=" " alt="" coords="145,233,152,268,147,267,143,238"/>
+<area shape="poly" title=" " alt="" coords="140,311,86,352,83,348,134,312"/>
+<area shape="rect" title=" " alt="" coords="121,359,188,387"/>
+<area shape="poly" title=" " alt="" coords="157,310,157,345,152,342,153,314"/>
+<area shape="poly" title=" " alt="" coords="165,141,155,177,150,175,162,145"/>
 </map>
 </div>
 </div><div class="textblock"><div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>This graph shows which files directly or indirectly include this file:</div>
@@ -140,7 +147,7 @@ Data Structures</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:aa9a9893b4d3dbd4277ad241a266f9116" id="r_aa9a9893b4d3dbd4277ad241a266f9116"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9a9893b4d3dbd4277ad241a266f9116">GVF_GRAVITY</a>&#160;&#160;&#160;9.806</td></tr>
+<tr class="memitem:aa9a9893b4d3dbd4277ad241a266f9116" id="r_aa9a9893b4d3dbd4277ad241a266f9116"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9a9893b4d3dbd4277ad241a266f9116">GVF_GRAVITY</a>&#160;&#160;&#160;<a class="el" href="group__math__isa.html#ga424ead36e871a77d13e408450460bc81">PPRZ_ISA_GRAVITY</a></td></tr>
 <tr class="memitem:ac709c77ea7a47bee3866a5b73249f1da" id="r_ac709c77ea7a47bee3866a5b73249f1da"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac709c77ea7a47bee3866a5b73249f1da">GVF_IK_GAMMA_AMPLITUDE</a>&#160;&#160;&#160;0</td></tr>
 <tr class="memitem:a708c27cb2411cb13161fbe6aebe3d614" id="r_a708c27cb2411cb13161fbe6aebe3d614"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a708c27cb2411cb13161fbe6aebe3d614">GVF_IK_GAMMA_OMEGA</a>&#160;&#160;&#160;0</td></tr>
 <tr class="memitem:afe2cdb2aba862c8f4435d377afdbd59f" id="r_afe2cdb2aba862c8f4435d377afdbd59f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe2cdb2aba862c8f4435d377afdbd59f">GVF_OCAML_GCS</a>&#160;&#160;&#160;<a class="el" href="microrl_8h.html#a41f9c5fb8b08eb5dc3edce4dcb37fee7">true</a></td></tr>
@@ -169,7 +176,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="gvf__ik_8h_source.html#l00060">60</a> of file <a class="el" href="gvf__ik_8h_source.html">gvf_ik.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gvf__ik_8h_source.html#l00061">61</a> of file <a class="el" href="gvf__ik_8h_source.html">gvf_ik.h</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -248,7 +255,7 @@ s</td>
       </table>
 </div><div class="memdoc">
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="gvf__ik_8h_source.html#l00074">74</a> of file <a class="el" href="gvf__ik_8h_source.html">gvf_ik.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gvf__ik_8h_source.html#l00075">75</a> of file <a class="el" href="gvf__ik_8h_source.html">gvf_ik.h</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Data Fields</th></tr>
 <tr><td class="fieldtype">
@@ -287,7 +294,7 @@ t_norm</td>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define GVF_GRAVITY&#160;&#160;&#160;9.806</td>
+          <td class="memname">#define GVF_GRAVITY&#160;&#160;&#160;<a class="el" href="group__math__isa.html#ga424ead36e871a77d13e408450460bc81">PPRZ_ISA_GRAVITY</a></td>
         </tr>
       </table>
 </div><div class="memdoc">

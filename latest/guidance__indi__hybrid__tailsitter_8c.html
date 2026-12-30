@@ -94,6 +94,7 @@ $(function(){initNavTree('guidance__indi__hybrid__tailsitter_8c.html','',''); })
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="guidance__indi__hybrid_8h_source.html">firmwares/rotorcraft/guidance/guidance_indi_hybrid.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="guidance__indi__hybrid__tailsitter_8h_source.html">firmwares/rotorcraft/guidance/guidance_indi_hybrid_tailsitter.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="state_8h_source.html">state.h</a>&quot;</code><br />
 <code>#include &quot;generated/modules.h&quot;</code><br />
@@ -103,117 +104,121 @@ $(function(){initNavTree('guidance__indi__hybrid__tailsitter_8c.html','',''); })
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="guidance__indi__hybrid__tailsitter_8c__incl.png" border="0" usemap="#asw_2airborne_2firmwares_2rotorcraft_2guidance_2guidance__indi__hybrid__tailsitter_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2firmwares_2rotorcraft_2guidance_2guidance__indi__hybrid__tailsitter_8c" id="asw_2airborne_2firmwares_2rotorcraft_2guidance_2guidance__indi__hybrid__tailsitter_8c">
-<area shape="rect" title=" " alt="" coords="1919,5,2085,84"/>
-<area shape="rect" href="guidance__indi__hybrid_8h.html" title="A guidance mode based on Incremental Nonlinear Dynamic Inversion Come to ICRA2016 to learn more!" alt="" coords="1189,132,1367,194"/>
-<area shape="poly" title=" " alt="" coords="1916,60,1383,147,1382,142,1921,58"/>
-<area shape="rect" href="guidance__indi__hybrid__tailsitter_8h.html" title=" " alt="" coords="1977,132,2155,194"/>
-<area shape="poly" title=" " alt="" coords="2024,82,2045,119,2039,118,2022,87"/>
-<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="1939,444,2006,472"/>
-<area shape="poly" title=" " alt="" coords="1983,82,1967,133,1957,216,1957,300,1963,374,1970,430,1965,428,1958,374,1952,300,1952,216,1962,131,1979,86"/>
-<area shape="rect" title=" " alt="" coords="2180,149,2339,177"/>
-<area shape="poly" title=" " alt="" coords="2086,81,2219,142,2214,142,2085,86"/>
-<area shape="rect" title=" " alt="" coords="1475,815,1529,842"/>
-<area shape="poly" title=" " alt="" coords="1367,172,1513,195,1594,212,1674,233,1746,257,1804,285,1827,301,1844,318,1855,336,1859,355,1859,670,1857,695,1849,717,1838,736,1823,753,1784,781,1736,801,1685,815,1633,823,1544,830,1544,825,1632,818,1684,810,1735,796,1781,776,1819,749,1834,733,1845,714,1851,693,1854,670,1854,356,1850,338,1840,321,1824,305,1802,290,1744,262,1672,238,1593,217,1512,201,1368,178"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="1332,655,1512,682"/>
-<area shape="poly" title=" " alt="" coords="1321,191,1356,222,1389,260,1414,305,1422,330,1424,355,1425,459,1424,640,1420,637,1419,459,1419,355,1417,331,1409,307,1385,263,1352,226,1320,197"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="598,655,790,682"/>
-<area shape="poly" title=" " alt="" coords="1186,171,1063,183,918,198,783,219,729,231,688,244,634,264,589,282,572,294,559,309,550,329,547,355,547,459,550,488,559,517,573,543,590,568,628,611,666,646,661,645,625,615,586,571,568,546,555,519,545,490,542,459,542,355,545,328,554,306,568,290,587,278,632,259,686,239,728,226,782,213,917,193,1062,178,1191,169"/>
-<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="1649,554,1819,581"/>
-<area shape="poly" title=" " alt="" coords="1357,192,1401,213,1442,240,1488,276,1532,317,1611,402,1675,481,1719,542,1714,540,1671,484,1607,405,1528,321,1484,280,1439,244,1398,218,1357,197"/>
-<area shape="rect" href="quaternion__filter_8h.html" title="Quaternion second order filter." alt="" coords="1049,545,1181,590"/>
-<area shape="poly" title=" " alt="" coords="1268,192,1132,532,1127,529,1264,195"/>
-<area shape="rect" href="guidance_8h.html" title=" " alt="" coords="699,242,849,286"/>
-<area shape="poly" title=" " alt="" coords="1186,181,868,244,865,245,863,240,867,239,1191,179"/>
-<area shape="rect" href="stabilization_8h.html" title="General stabilization interface for rotorcrafts." alt="" coords="751,436,901,480"/>
-<area shape="poly" title=" " alt="" coords="1186,192,1124,217,1052,249,980,289,913,336,874,379,845,423,842,420,870,375,909,332,977,284,1050,244,1122,212,1191,190"/>
-<area shape="poly" title=" " alt="" coords="1503,680,1553,701,1574,717,1592,738,1597,749,1597,760,1587,780,1567,797,1543,812,1542,806,1564,793,1583,776,1592,759,1592,750,1588,740,1571,721,1550,706,1502,686"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="436,739,592,767"/>
-<area shape="poly" title=" " alt="" coords="1329,676,1016,702,607,741,606,736,1016,697,1335,676"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="1426,739,1578,767"/>
-<area shape="poly" title=" " alt="" coords="1436,681,1481,729,1476,727,1434,686"/>
-<area shape="rect" title=" " alt="" coords="1333,739,1402,767"/>
-<area shape="poly" title=" " alt="" coords="1415,682,1386,728,1383,724,1411,684"/>
-<area shape="poly" title=" " alt="" coords="592,763,603,764,858,787,1107,804,1462,825,1457,825,1106,809,857,792,603,769,592,768"/>
-<area shape="rect" title=" " alt="" coords="647,815,709,842"/>
-<area shape="poly" title=" " alt="" coords="544,765,638,808,632,808,543,770"/>
-<area shape="rect" title=" " alt="" coords="1936,815,2006,842"/>
-<area shape="poly" title=" " alt="" coords="592,763,603,764,890,782,1280,800,1923,825,1918,826,1280,805,890,788,603,769,592,768"/>
-<area shape="rect" title=" " alt="" coords="423,815,490,842"/>
-<area shape="poly" title=" " alt="" coords="506,766,477,805,475,800,501,768"/>
-<area shape="poly" title=" " alt="" coords="1504,765,1504,801,1500,797,1500,769"/>
-<area shape="poly" title=" " alt="" coords="667,682,558,735,556,730,662,684"/>
-<area shape="poly" title=" " alt="" coords="723,680,751,696,776,717,791,741,792,754,787,768,775,784,759,797,724,816,723,811,756,793,771,780,782,765,786,754,785,742,772,720,748,701,722,686"/>
-<area shape="poly" title=" " alt="" coords="595,683,494,707,452,722,427,741,421,755,422,770,438,804,433,802,417,772,416,754,422,737,450,718,493,702,600,681"/>
-<area shape="rect" title=" " alt="" coords="616,739,772,767"/>
-<area shape="poly" title=" " alt="" coords="696,681,696,725,692,722,692,685"/>
-<area shape="poly" title=" " alt="" coords="1733,580,1722,618,1703,668,1675,721,1637,769,1616,786,1592,800,1544,819,1543,814,1589,795,1613,781,1633,765,1671,718,1699,665,1717,617,1729,583"/>
-<area shape="poly" title=" " alt="" coords="1695,581,1479,652,1477,647,1690,582"/>
-<area shape="poly" title=" " alt="" coords="1128,588,1152,627,1185,675,1228,723,1278,764,1323,788,1372,804,1462,824,1457,823,1371,809,1321,793,1275,769,1224,727,1181,678,1147,630,1125,593"/>
-<area shape="poly" title=" " alt="" coords="1046,585,765,653,764,648,1051,584"/>
-<area shape="rect" href="rotorcraft_2guidance_2guidance__h_8h.html" title="Horizontal guidance for rotorcrafts." alt="" coords="675,334,849,379"/>
-<area shape="poly" title=" " alt="" coords="772,284,769,321,764,318,770,289"/>
-<area shape="rect" href="rotorcraft_2guidance_2guidance__v_8h.html" title="Vertical guidance for rotorcrafts." alt="" coords="923,334,1097,379"/>
-<area shape="poly" title=" " alt="" coords="830,284,942,328,937,329,830,290"/>
-<area shape="poly" title=" " alt="" coords="832,377,875,397,914,425,946,459,967,492,982,524,992,555,1016,620,1035,654,1064,689,1091,716,1114,735,1176,764,1252,789,1330,806,1462,825,1457,825,1329,811,1251,794,1174,769,1112,739,1087,720,1060,693,1031,657,1011,622,987,557,977,526,962,494,941,462,911,429,873,402,832,382"/>
-<area shape="poly" title=" " alt="" coords="849,376,940,401,1046,436,1157,480,1265,534,1304,560,1341,589,1401,644,1396,643,1338,593,1301,564,1262,539,1155,485,1044,441,938,406,850,381"/>
-<area shape="poly" title=" " alt="" coords="746,378,699,448,676,491,659,537,654,567,659,598,667,620,679,643,674,641,662,622,654,599,649,567,654,536,671,489,695,445,742,381"/>
-<area shape="rect" href="guidance__h__ref_8h.html" title="Reference generation for horizontal guidance." alt="" coords="87,545,285,590"/>
-<area shape="poly" title=" " alt="" coords="702,382,261,542,259,537,703,377"/>
-<area shape="rect" title=" " alt="" coords="32,739,191,767"/>
-<area shape="poly" title=" " alt="" coords="672,368,514,389,325,423,234,446,154,473,91,503,68,520,51,538,47,565,48,614,58,690,70,710,86,728,80,729,65,713,53,692,43,615,41,565,46,535,64,516,88,499,152,468,232,441,323,418,513,384,677,365"/>
-<area shape="poly" title=" " alt="" coords="776,377,806,423,801,422,775,382"/>
-<area shape="poly" title=" " alt="" coords="259,588,298,596,505,618,790,637,1319,663,1314,664,790,642,505,623,297,601,260,593"/>
-<area shape="poly" title=" " alt="" coords="243,588,303,613,364,644,432,687,488,729,483,729,429,691,362,649,301,618,243,593"/>
-<area shape="poly" title=" " alt="" coords="264,588,298,596,452,626,593,651,588,652,451,631,297,601,265,593"/>
-<area shape="rect" title=" " alt="" coords="220,815,306,842"/>
-<area shape="poly" title=" " alt="" coords="142,593,91,626,40,669,21,693,10,717,10,741,21,765,32,775,50,784,97,799,206,819,203,823,95,804,48,789,29,779,17,768,4,742,5,716,17,690,36,665,88,622,145,588"/>
-<area shape="poly" title=" " alt="" coords="165,592,149,617,132,647,121,687,115,725,110,723,115,686,127,645,144,615,168,588"/>
-<area shape="poly" title=" " alt="" coords="847,478,868,505,887,536,899,570,904,603,904,661,904,688,909,714,922,739,945,764,972,776,1023,787,1170,804,1462,825,1457,825,1169,809,1022,792,971,781,942,769,917,742,904,716,899,689,898,661,899,603,894,572,882,538,864,508,845,483"/>
-<area shape="poly" title=" " alt="" coords="901,465,1040,490,1118,509,1195,534,1389,647,1384,647,1193,539,1117,514,1039,495,902,471"/>
-<area shape="poly" title=" " alt="" coords="752,477,707,503,689,519,674,538,665,563,665,590,672,616,682,642,677,640,667,618,660,591,660,562,669,535,685,515,704,499,748,479"/>
-<area shape="poly" title=" " alt="" coords="748,462,574,471,361,485,261,495,174,507,110,522,89,530,77,539,64,559,57,583,56,608,60,634,77,684,98,725,92,726,72,686,55,635,51,608,52,582,59,557,73,535,87,525,109,517,173,502,260,490,361,480,574,466,753,460"/>
-<area shape="rect" href="stabilization__attitude__rc__setpoint_8h.html" title="Read an attitude setpoint from the RC." alt="" coords="683,537,873,598"/>
-<area shape="poly" title=" " alt="" coords="818,479,799,524,796,520,814,483"/>
-<area shape="poly" title=" " alt="" coords="787,596,802,637,824,683,854,729,873,748,894,764,940,784,1004,799,1081,810,1166,818,1333,825,1462,828,1457,828,1333,830,1165,823,1081,816,1003,805,938,789,891,769,869,752,850,732,819,686,797,639,784,601"/>
-<area shape="poly" title=" " alt="" coords="873,581,1324,651,1319,653,873,586"/>
-<area shape="poly" title=" " alt="" coords="754,598,716,645,713,641,750,600"/>
-<area shape="rect" href="radio__control_8h.html" title="Generic interface for radio control modules." alt="" coords="185,646,352,691"/>
-<area shape="poly" title=" " alt="" coords="681,589,368,651,366,646,685,585"/>
-<area shape="poly" title=" " alt="" coords="225,693,151,734,149,729,229,690"/>
-<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="215,739,311,767"/>
-<area shape="poly" title=" " alt="" coords="269,689,267,725,263,722,265,694"/>
-<area shape="poly" title=" " alt="" coords="265,765,265,800,261,797,261,769"/>
-<area shape="poly" title=" " alt="" coords="1009,377,1007,422,1008,478,1018,539,1026,569,1039,597,1078,659,1120,699,1170,731,1238,764,1296,788,1356,804,1462,824,1457,824,1355,809,1294,793,1235,769,1168,735,1116,704,1074,662,1034,600,1021,571,1012,540,1003,478,1002,422,1006,382"/>
-<area shape="poly" title=" " alt="" coords="972,378,880,430,878,426,967,381"/>
-<area shape="rect" href="guidance__v__ref_8h.html" title="Reference generation for vertical guidance." alt="" coords="309,545,508,590"/>
-<area shape="poly" title=" " alt="" coords="920,378,834,401,740,430,592,486,469,541,466,536,590,481,738,424,833,396,925,376"/>
-<area shape="rect" href="guidance__v__adapt_8h.html" title="Adaptation block of the vertical guidance." alt="" coords="1222,427,1384,489"/>
-<area shape="poly" title=" " alt="" coords="1074,377,1210,424,1204,424,1074,382"/>
-<area shape="poly" title=" " alt="" coords="508,578,671,596,1319,657,1315,660,671,601,508,583"/>
-<area shape="poly" title=" " alt="" coords="427,588,467,645,505,725,500,724,462,648,425,593"/>
-<area shape="poly" title=" " alt="" coords="405,588,377,672,354,722,325,768,291,806,288,802,321,765,349,719,372,670,401,592"/>
-<area shape="poly" title=" " alt="" coords="332,592,236,624,175,649,158,666,144,685,123,726,119,723,139,683,154,662,172,644,234,619,337,589"/>
-<area shape="poly" title=" " alt="" coords="1297,487,1286,546,1281,619,1283,658,1290,696,1303,732,1323,765,1351,791,1387,808,1425,819,1462,826,1457,826,1424,824,1385,813,1349,796,1318,768,1298,735,1285,697,1278,658,1276,619,1281,546,1293,491"/>
-<area shape="poly" title=" " alt="" coords="2006,460,2075,469,2158,484,2234,505,2263,519,2283,535,2292,551,2294,567,2283,600,2257,636,2228,657,2194,673,2152,693,2071,738,2034,754,1984,769,1860,797,1736,815,1626,824,1544,829,1544,823,1626,819,1736,809,1859,792,1982,764,2032,749,2069,733,2150,689,2192,668,2225,653,2253,633,2278,597,2289,566,2287,553,2278,538,2261,524,2233,510,2157,489,2074,474,2006,465"/>
-<area shape="poly" title=" " alt="" coords="1966,471,1915,536,1876,572,1832,601,1756,632,1676,652,1598,664,1527,669,1527,664,1597,658,1675,647,1755,626,1830,596,1873,567,1911,532,1961,473"/>
-<area shape="poly" title=" " alt="" coords="2006,459,2084,466,2181,480,2270,502,2304,517,2326,535,2348,565,2363,594,2373,623,2376,652,2373,681,2364,710,2348,739,2326,769,2305,784,2274,797,2192,815,2101,825,2022,829,2022,824,2101,819,2192,810,2273,792,2303,780,2323,765,2344,736,2359,708,2368,680,2371,652,2367,624,2358,596,2343,568,2323,539,2301,522,2268,507,2180,485,2083,471,2006,464"/>
-<area shape="poly" title=" " alt="" coords="1937,463,1731,493,1591,514,1448,539,1376,555,1321,570,1266,585,1194,601,988,634,806,658,805,653,988,629,1193,596,1265,580,1320,565,1375,550,1447,534,1590,509,1731,487,1942,463"/>
-<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="2119,545,2269,590"/>
-<area shape="poly" title=" " alt="" coords="2000,470,2138,538,2133,538,1999,475"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="1944,545,2094,590"/>
-<area shape="poly" title=" " alt="" coords="1980,470,2006,532,2001,530,1977,475"/>
-<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="1459,545,1625,590"/>
-<area shape="poly" title=" " alt="" coords="1942,466,1807,498,1637,539,1624,543,1623,538,1636,534,1806,492,1936,467"/>
-<area shape="poly" title=" " alt="" coords="2187,589,2159,642,2139,669,2114,693,2062,728,2015,745,1904,769,1804,791,1704,807,1544,826,1544,821,1703,802,1803,786,1903,764,2014,740,2059,723,2111,689,2135,666,2155,639,2182,592"/>
-<area shape="poly" title=" " alt="" coords="2138,590,2106,601,1950,629,1792,648,1646,660,1527,667,1527,661,1646,655,1791,643,1949,623,2105,596,2133,591"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="1976,655,2100,682"/>
-<area shape="poly" title=" " alt="" coords="2162,590,2072,649,2071,644,2157,591"/>
-<area shape="poly" title=" " alt="" coords="2006,589,1877,769,1850,781,1813,792,1722,808,1544,827,1544,822,1721,803,1812,786,1848,776,1873,765,2001,591"/>
-<area shape="poly" title=" " alt="" coords="1946,582,1831,601,1541,628,1254,647,805,667,805,661,1254,641,1541,622,1831,596,1941,583"/>
-<area shape="poly" title=" " alt="" coords="2025,588,2035,642,2030,639,2022,592"/>
-<area shape="poly" title=" " alt="" coords="1562,588,1589,624,1613,669,1621,694,1625,719,1623,744,1613,768,1600,785,1582,799,1544,818,1543,813,1580,795,1596,782,1609,765,1618,743,1620,719,1616,695,1608,671,1584,627,1560,593"/>
-<area shape="poly" title=" " alt="" coords="1518,589,1450,647,1448,643,1513,591"/>
-<area shape="poly" title=" " alt="" coords="1456,580,805,657,805,652,1461,578"/>
+<area shape="rect" title=" " alt="" coords="809,5,975,84"/>
+<area shape="rect" href="guidance__indi__hybrid_8h.html" title="A guidance mode based on Incremental Nonlinear Dynamic Inversion Come to ICRA2016 to learn more!" alt="" coords="1047,132,1225,194"/>
+<area shape="poly" title=" " alt="" coords="974,82,1062,125,1056,125,974,87"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="24,739,150,767"/>
+<area shape="poly" title=" " alt="" coords="807,52,609,72,490,87,371,109,262,137,214,153,172,171,137,191,112,213,95,237,90,263,90,569,90,724,84,723,84,569,84,262,90,235,108,210,134,187,170,167,212,148,260,132,370,104,489,82,609,66,811,49"/>
+<area shape="rect" href="guidance__indi__hybrid__tailsitter_8h.html" title=" " alt="" coords="803,132,981,194"/>
+<area shape="poly" title=" " alt="" coords="893,82,895,117,890,115,891,87"/>
+<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="571,444,637,472"/>
+<area shape="poly" title=" " alt="" coords="842,86,793,134,738,185,717,209,693,243,666,292,644,344,614,431,610,428,639,342,661,290,689,240,713,206,734,181,789,130,846,83"/>
+<area shape="rect" title=" " alt="" coords="1250,149,1409,177"/>
+<area shape="poly" title=" " alt="" coords="976,63,1238,129,1279,143,1274,144,1237,135,976,68"/>
+<area shape="rect" title=" " alt="" coords="1163,815,1216,842"/>
+<area shape="poly" title=" " alt="" coords="1138,192,1139,355,1139,459,1144,558,1157,655,1185,801,1181,799,1152,655,1139,558,1134,459,1134,355,1135,196"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="1525,655,1705,682"/>
+<area shape="poly" title=" " alt="" coords="1225,188,1238,191,1290,202,1342,207,1447,207,1645,194,1688,194,1727,197,1762,205,1792,220,1817,241,1836,270,1847,308,1851,355,1851,459,1846,504,1833,539,1809,568,1775,600,1731,631,1682,652,1681,647,1728,626,1772,596,1805,565,1828,536,1841,503,1846,459,1846,355,1842,309,1831,272,1813,244,1790,224,1760,210,1726,202,1687,199,1645,199,1448,213,1342,212,1289,207,1237,196,1226,193"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="775,655,967,682"/>
+<area shape="poly" title=" " alt="" coords="1046,195,967,229,885,269,850,291,822,313,804,335,798,356,798,459,804,511,819,561,838,605,857,642,852,641,834,608,814,563,799,512,792,459,792,355,799,332,818,309,847,286,882,265,965,224,1051,193"/>
+<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="1174,554,1344,581"/>
+<area shape="poly" title=" " alt="" coords="1147,192,1253,539,1248,538,1144,196"/>
+<area shape="rect" href="quaternion__filter_8h.html" title="Quaternion second order filter." alt="" coords="574,545,706,590"/>
+<area shape="poly" title=" " alt="" coords="1044,184,778,244,747,275,721,310,700,349,683,389,659,467,647,531,642,528,654,466,678,387,695,347,717,307,743,271,775,239,1049,182"/>
+<area shape="rect" href="guidance_8h.html" title=" " alt="" coords="1885,242,2035,286"/>
+<area shape="poly" title=" " alt="" coords="1226,189,1238,191,1333,206,1414,214,1552,218,1691,221,1772,227,1867,239,1872,242,1867,242,1867,244,1771,232,1690,226,1552,224,1413,219,1332,211,1237,196,1227,194"/>
+<area shape="rect" href="stabilization_8h.html" title="General stabilization interface for rotorcrafts." alt="" coords="1549,436,1699,480"/>
+<area shape="poly" title=" " alt="" coords="1187,191,1578,427,1573,428,1186,197"/>
+<area shape="poly" title=" " alt="" coords="1705,677,1768,688,1822,706,1841,718,1852,732,1854,750,1842,769,1815,778,1757,787,1581,804,1232,827,1232,822,1581,798,1756,781,1813,773,1839,765,1848,748,1848,734,1837,722,1819,711,1766,693,1705,682"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="1673,739,1829,767"/>
+<area shape="poly" title=" " alt="" coords="1637,681,1719,731,1714,730,1636,686"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="1404,739,1556,767"/>
+<area shape="poly" title=" " alt="" coords="1596,682,1516,733,1514,728,1591,684"/>
+<area shape="rect" title=" " alt="" coords="1580,739,1650,767"/>
+<area shape="poly" title=" " alt="" coords="1617,681,1617,725,1613,722,1613,685"/>
+<area shape="poly" title=" " alt="" coords="1676,765,1662,769,1232,825,1232,819,1661,764,1670,765"/>
+<area shape="rect" title=" " alt="" coords="1477,815,1539,842"/>
+<area shape="poly" title=" " alt="" coords="1710,767,1555,816,1554,811,1705,768"/>
+<area shape="rect" title=" " alt="" coords="624,815,694,842"/>
+<area shape="poly" title=" " alt="" coords="1676,765,1662,769,1380,793,1105,810,710,828,710,823,1105,805,1380,788,1661,764,1670,766"/>
+<area shape="rect" title=" " alt="" coords="53,815,121,842"/>
+<area shape="poly" title=" " alt="" coords="1676,765,1662,769,1326,789,870,807,136,829,136,823,870,802,1326,784,1661,764,1670,766"/>
+<area shape="poly" title=" " alt="" coords="1431,767,1232,819,1231,814,1425,768"/>
+<area shape="poly" title=" " alt="" coords="967,674,1271,698,1661,739,1655,739,1271,704,967,679"/>
+<area shape="poly" title=" " alt="" coords="925,680,1465,815,1459,816,924,686"/>
+<area shape="poly" title=" " alt="" coords="774,677,321,703,112,721,44,731,14,741,9,748,8,756,15,773,31,789,52,805,47,807,27,793,10,776,3,757,4,747,11,737,43,726,111,716,321,697,776,672"/>
+<area shape="rect" title=" " alt="" coords="793,739,949,767"/>
+<area shape="poly" title=" " alt="" coords="873,681,873,725,869,722,869,685"/>
+<area shape="poly" title=" " alt="" coords="1254,580,1224,647,1209,693,1199,739,1192,801,1188,797,1194,739,1204,691,1219,645,1250,583"/>
+<area shape="poly" title=" " alt="" coords="1305,579,1364,596,1555,650,1550,650,1362,601,1305,585"/>
+<area shape="poly" title=" " alt="" coords="650,587,669,628,697,676,735,725,757,746,782,764,811,777,851,788,953,805,1060,816,1150,825,1145,825,1060,822,952,811,850,794,809,782,779,769,754,750,731,729,692,679,664,630,647,592"/>
+<area shape="poly" title=" " alt="" coords="691,588,829,648,824,648,691,593"/>
+<area shape="rect" href="rotorcraft_2guidance_2guidance__h_8h.html" title="Horizontal guidance for rotorcrafts." alt="" coords="1637,334,1811,379"/>
+<area shape="poly" title=" " alt="" coords="1906,286,1796,331,1794,326,1901,288"/>
+<area shape="rect" href="rotorcraft_2guidance_2guidance__v_8h.html" title="Vertical guidance for rotorcrafts." alt="" coords="2170,334,2343,379"/>
+<area shape="poly" title=" " alt="" coords="2031,284,2174,329,2168,329,2031,290"/>
+<area shape="poly" title=" " alt="" coords="1642,379,1589,402,1539,429,1504,458,1462,500,1367,608,1210,805,1207,800,1363,604,1458,496,1501,454,1536,425,1586,397,1637,380"/>
+<area shape="poly" title=" " alt="" coords="1735,377,1752,422,1765,479,1768,510,1767,541,1761,571,1748,600,1735,617,1718,631,1681,651,1680,646,1715,626,1731,613,1743,597,1756,570,1762,540,1763,510,1760,480,1747,423,1733,382"/>
+<area shape="poly" title=" " alt="" coords="1634,364,1449,383,1337,397,1221,415,1110,438,1011,466,932,499,902,518,880,538,867,561,862,588,862,615,866,641,861,638,857,615,857,588,862,560,876,535,899,514,929,495,1009,461,1108,433,1220,410,1336,391,1449,378,1639,363"/>
+<area shape="rect" href="guidance__h__ref_8h.html" title="Reference generation for horizontal guidance." alt="" coords="1885,545,2083,590"/>
+<area shape="poly" title=" " alt="" coords="1752,377,1949,536,1943,535,1750,382"/>
+<area shape="rect" title=" " alt="" coords="2074,739,2233,767"/>
+<area shape="poly" title=" " alt="" coords="1812,371,1890,392,1977,425,2021,446,2062,472,2101,501,2136,535,2162,572,2172,607,2173,645,2168,691,2162,726,2159,722,2163,691,2167,645,2167,608,2157,574,2132,538,2098,505,2059,476,2018,451,1975,430,1889,397,1812,376"/>
+<area shape="poly" title=" " alt="" coords="1705,378,1658,427,1656,422,1700,381"/>
+<area shape="poly" title=" " alt="" coords="1906,590,1679,653,1678,648,1901,591"/>
+<area shape="poly" title=" " alt="" coords="1904,590,1826,619,1795,633,1776,648,1765,665,1758,685,1752,725,1748,721,1753,683,1760,663,1772,645,1792,629,1824,614,1899,591"/>
+<area shape="poly" title=" " alt="" coords="1882,581,1722,601,1314,637,982,662,982,657,1313,631,1721,596,1887,580"/>
+<area shape="rect" title=" " alt="" coords="1993,815,2079,842"/>
+<area shape="poly" title=" " alt="" coords="1993,588,2010,646,2025,729,2035,801,2031,798,2020,730,2004,647,1990,593"/>
+<area shape="poly" title=" " alt="" coords="2005,588,2134,728,2129,727,2003,593"/>
+<area shape="poly" title=" " alt="" coords="1590,480,1550,508,1510,539,1481,569,1453,600,1323,718,1218,807,1216,802,1320,714,1449,596,1477,565,1507,535,1547,504,1585,482"/>
+<area shape="poly" title=" " alt="" coords="1667,478,1699,503,1724,535,1734,568,1731,583,1724,600,1699,629,1666,650,1665,645,1695,625,1719,597,1726,581,1728,568,1719,538,1696,507,1666,483"/>
+<area shape="poly" title=" " alt="" coords="1546,466,1179,502,1006,522,949,531,923,539,903,560,890,587,875,641,872,638,885,585,899,557,920,534,948,526,1005,517,1178,497,1552,465"/>
+<area shape="poly" title=" " alt="" coords="1700,459,1803,466,1921,480,2027,502,2068,517,2097,535,2115,555,2129,579,2148,630,2156,681,2157,725,2153,722,2151,682,2143,632,2125,581,2111,558,2093,539,2065,521,2025,507,1920,485,1803,471,1700,465"/>
+<area shape="rect" href="stabilization__attitude__rc__setpoint_8h.html" title="Read an attitude setpoint from the RC." alt="" coords="1520,537,1710,598"/>
+<area shape="poly" title=" " alt="" coords="1624,479,1621,523,1617,519,1621,483"/>
+<area shape="poly" title=" " alt="" coords="1578,598,1450,693,1336,769,1282,795,1231,815,1230,810,1280,790,1334,764,1447,689,1572,600"/>
+<area shape="poly" title=" " alt="" coords="1617,597,1617,641,1613,637,1613,601"/>
+<area shape="poly" title=" " alt="" coords="1517,582,983,655,982,650,1523,581"/>
+<area shape="rect" href="radio__control_8h.html" title="Generic interface for radio control modules." alt="" coords="1829,646,1995,691"/>
+<area shape="poly" title=" " alt="" coords="1706,596,1835,641,1830,641,1705,602"/>
+<area shape="poly" title=" " alt="" coords="1977,689,2103,734,2098,733,1976,694"/>
+<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="1903,739,1999,767"/>
+<area shape="poly" title=" " alt="" coords="1924,689,1941,726,1936,724,1921,694"/>
+<area shape="poly" title=" " alt="" coords="1967,765,2012,805,2007,803,1965,770"/>
+<area shape="poly" title=" " alt="" coords="2343,363,2377,371,2411,384,2443,401,2470,425,2492,459,2499,491,2496,566,2496,670,2491,703,2478,725,2456,740,2430,749,2365,758,2293,769,1827,797,1232,828,1232,822,1827,792,2292,764,2364,752,2428,744,2454,735,2474,722,2486,701,2491,670,2491,566,2494,491,2487,461,2466,429,2440,406,2409,388,2376,376,2343,368"/>
+<area shape="poly" title=" " alt="" coords="2166,372,1715,445,1714,440,2172,371"/>
+<area shape="rect" href="guidance__v__ref_8h.html" title="Reference generation for vertical guidance." alt="" coords="2208,545,2406,590"/>
+<area shape="poly" title=" " alt="" coords="2261,377,2284,488,2297,532,2292,529,2279,489,2258,382"/>
+<area shape="rect" href="guidance__v__adapt_8h.html" title="Adaptation block of the vertical guidance." alt="" coords="2294,427,2456,489"/>
+<area shape="poly" title=" " alt="" coords="2283,377,2330,418,2325,416,2281,382"/>
+<area shape="poly" title=" " alt="" coords="2210,583,1720,655,1720,650,2205,583"/>
+<area shape="poly" title=" " alt="" coords="2210,582,1967,620,1866,637,1819,649,1800,665,1785,685,1762,727,1759,722,1780,682,1796,661,1816,644,1865,632,1966,615,2205,583"/>
+<area shape="poly" title=" " alt="" coords="2309,588,2306,628,2297,676,2278,725,2265,748,2247,769,2213,794,2174,811,2133,822,2095,828,2095,822,2132,817,2172,806,2210,789,2244,765,2260,745,2273,723,2291,675,2301,627,2305,592"/>
+<area shape="poly" title=" " alt="" coords="2292,589,2175,730,2173,725,2287,591"/>
+<area shape="poly" title=" " alt="" coords="2397,487,2411,512,2422,540,2426,570,2420,599,2389,662,2355,705,2309,738,2246,769,2105,782,1802,799,1232,828,1231,823,1802,794,2104,776,2245,764,2307,734,2351,701,2385,659,2415,597,2421,570,2417,541,2407,514,2395,491"/>
+<area shape="poly" title=" " alt="" coords="150,757,236,764,774,800,1150,825,1144,825,773,805,236,769,150,762"/>
+<area shape="poly" title=" " alt="" coords="89,765,89,800,84,798,85,769"/>
+<area shape="poly" title=" " alt="" coords="596,470,581,497,566,529,559,564,559,581,564,597,596,659,633,701,679,732,743,764,776,776,822,787,935,803,1150,825,1145,825,935,809,821,792,775,781,741,769,677,737,629,705,592,662,559,599,554,582,553,563,561,527,577,495,592,474"/>
+<area shape="poly" title=" " alt="" coords="638,456,758,456,937,465,1040,474,1146,488,1253,508,1357,534,1423,558,1486,588,1586,647,1581,646,1483,592,1421,563,1356,539,1252,513,1146,494,1039,480,937,470,758,461,639,461"/>
+<area shape="poly" title=" " alt="" coords="568,461,475,467,352,478,291,488,236,501,193,518,165,538,157,552,155,566,165,597,182,628,201,656,251,703,309,741,374,770,440,791,503,806,611,824,606,824,502,811,438,796,372,775,307,745,248,707,197,659,177,631,161,599,150,566,151,551,161,535,190,513,235,496,290,483,351,473,475,461,573,459"/>
+<area shape="poly" title=" " alt="" coords="627,469,672,498,721,535,750,565,778,596,841,646,836,645,775,600,746,569,717,539,669,502,626,475"/>
+<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="349,545,499,590"/>
+<area shape="poly" title=" " alt="" coords="580,474,475,539,472,535,584,471"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="174,545,325,590"/>
+<area shape="poly" title=" " alt="" coords="569,470,338,539,329,542,326,538,337,534,572,467"/>
+<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="934,545,1099,590"/>
+<area shape="poly" title=" " alt="" coords="638,465,921,540,916,542,638,471"/>
+<area shape="poly" title=" " alt="" coords="433,588,471,687,496,735,519,764,554,777,619,788,800,805,998,817,1150,826,1145,826,997,822,799,811,618,793,553,782,516,769,491,738,466,689,430,593"/>
+<area shape="poly" title=" " alt="" coords="500,584,562,596,829,626,1094,646,1330,657,1512,665,1507,666,1330,663,1094,651,828,631,561,601,500,590"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="310,655,434,682"/>
+<area shape="poly" title=" " alt="" coords="415,588,388,643,384,640,411,592"/>
+<area shape="poly" title=" " alt="" coords="254,588,269,639,282,666,300,689,344,725,386,743,491,764,585,783,681,798,870,816,1033,824,1150,828,1145,828,1033,829,869,821,681,803,584,788,490,769,384,748,341,730,296,693,277,669,264,641,252,593"/>
+<area shape="poly" title=" " alt="" coords="308,588,338,596,450,618,563,635,763,659,758,660,562,640,449,623,337,601,309,593"/>
+<area shape="poly" title=" " alt="" coords="277,588,347,645,342,645,276,593"/>
+<area shape="poly" title=" " alt="" coords="1022,588,1046,672,1068,720,1097,765,1122,788,1152,809,1147,808,1119,793,1093,768,1063,723,1041,673,1019,592"/>
+<area shape="poly" title=" " alt="" coords="1100,584,1162,596,1513,653,1507,653,1161,601,1100,589"/>
+<area shape="poly" title=" " alt="" coords="987,589,904,648,902,643,982,591"/>
 </map>
 </div>
 </div>
@@ -280,11 +285,11 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid__tailsitter_8c_source.html#l00041">41</a> of file <a class="el" href="guidance__indi__hybrid__tailsitter_8c_source.html">guidance_indi_hybrid_tailsitter.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__indi__hybrid__tailsitter_8c_source.html#l00042">42</a> of file <a class="el" href="guidance__indi__hybrid__tailsitter_8c_source.html">guidance_indi_hybrid_tailsitter.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__indi__hybrid__quadplane_8c_source.html#l00055">accel_bodyz_filt</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00763">float_eulers_of_quat_zxy()</a>, <a class="el" href="guidance__indi_8c_source.html#l00104">Gmat</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00889">guidance_indi_get_liftd()</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8c.html#acedb2156e6867b5b21a2b938b5e09728">GUIDANCE_INDI_PITCH_EFF_SCALING</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00284">v_gih</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
+<p class="reference">References <a class="el" href="guidance__indi__hybrid__quadplane_8c_source.html#l00056">accel_bodyz_filt</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00763">float_eulers_of_quat_zxy()</a>, <a class="el" href="guidance__indi_8c_source.html#l00104">Gmat</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00890">guidance_indi_get_liftd()</a>, <a class="el" href="guidance__indi__hybrid__quadplane_8c.html#acedb2156e6867b5b21a2b938b5e09728">GUIDANCE_INDI_PITCH_EFF_SCALING</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="guidance__indi_8c_source.html#l00102">quat_filt</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00285">v_gih</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00420">guidance_indi_run()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>

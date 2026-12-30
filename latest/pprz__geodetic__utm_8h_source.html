@@ -122,46 +122,48 @@ $(function(){initNavTree('pprz__geodetic__utm_8h_source.html','',''); });
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;std.h&quot;</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment">/* Computation for the WGS84 geoid only */</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga07484107e6d9fdf38b53edf631d6511d">   40</a></span><span class="preprocessor">#define E 0.08181919106</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga307c72605e3713972b4f4fb2d53ea20e">   41</a></span><span class="preprocessor">#define K0 0.9996</span></div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga84f493cc544c5ccd1fd9be8653e4f974">   42</a></span><span class="preprocessor">#define DELTA_EAST  500000.</span></div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga9712f5643bfd305111af1446550d42e1">   43</a></span><span class="preprocessor">#define DELTA_NORTH 0.</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga955f504eccf76b4eb2489c0adab03121">   44</a></span><span class="preprocessor">#define A 6378137.0</span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga0240ac851181b84ac374872dc5434ee4">   45</a></span><span class="preprocessor">#define N (K0*A)</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga9f746e2071fa15c7848f25af2aadb7ff">   47</a></span><span class="preprocessor">#define LambdaOfUtmZone(utm_zone) RadOfDeg((utm_zone-1)*6-180+3)</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga83562c4d230d5c58ed2b9b950b8885b0">   48</a></span><span class="preprocessor">#define UtmZoneOfLlaLonRad(lla_lon) (floor(DegOfRad(lla_lon) + 180) / 6) + 1</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#gad2403db707c4b44bcccedeba825af3ba">   49</a></span><span class="preprocessor">#define UtmZoneOfLlaLonDeg(lla_lon) (floor((lla_lon) / 1e7 + 180) / 6) + 1</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="foldopen" id="foldopen00051" data-start="{" data-end="};">
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga3a2a981fbf6e71561e56716c8ea956a0">   51</a></span><span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">float</span> <a class="code hl_variable" href="group__math__geodetic__utm.html#ga3a2a981fbf6e71561e56716c8ea956a0">serie_coeff_proj_mercator</a>[5] = {</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  0.99832429842242842444,</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  0.00083632803657738403,</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  0.00000075957783563707,</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  0.00000000119563131778,</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  0.00000000000241079916</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>};</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &quot;<a class="code" href="pprz__geodetic_8h.html">math/pprz_geodetic.h</a>&quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">/* Computation for the WGS84 geoid only */</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga07484107e6d9fdf38b53edf631d6511d">   41</a></span><span class="preprocessor">#define E 0.08181919106</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga307c72605e3713972b4f4fb2d53ea20e">   42</a></span><span class="preprocessor">#define K0 0.9996</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga84f493cc544c5ccd1fd9be8653e4f974">   43</a></span><span class="preprocessor">#define DELTA_EAST  500000.</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga9712f5643bfd305111af1446550d42e1">   44</a></span><span class="preprocessor">#define DELTA_NORTH 0.</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga955f504eccf76b4eb2489c0adab03121">   45</a></span><span class="preprocessor">#define A PPRZ_GEODETIC_WGS84_A</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga0240ac851181b84ac374872dc5434ee4">   46</a></span><span class="preprocessor">#define N (K0*A)</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga9f746e2071fa15c7848f25af2aadb7ff">   48</a></span><span class="preprocessor">#define LambdaOfUtmZone(utm_zone) RadOfDeg((utm_zone-1)*6-180+3)</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga83562c4d230d5c58ed2b9b950b8885b0">   49</a></span><span class="preprocessor">#define UtmZoneOfLlaLonRad(lla_lon) (floor(DegOfRad(lla_lon) + 180) / 6) + 1</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#gad2403db707c4b44bcccedeba825af3ba">   50</a></span><span class="preprocessor">#define UtmZoneOfLlaLonDeg(lla_lon) (floor((lla_lon) / 1e7 + 180) / 6) + 1</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="foldopen" id="foldopen00052" data-start="{" data-end="};">
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga3a2a981fbf6e71561e56716c8ea956a0">   52</a></span><span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">float</span> <a class="code hl_variable" href="group__math__geodetic__utm.html#ga3a2a981fbf6e71561e56716c8ea956a0">serie_coeff_proj_mercator</a>[5] = {</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  0.99832429842242842444,</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  0.00083632803657738403,</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  0.00000075957783563707,</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  0.00000000119563131778,</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  0.00000000000241079916</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>};</div>
 </div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="foldopen" id="foldopen00059" data-start="{" data-end="};">
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga653990708c0a66a7609ee1d8da41879b">   59</a></span><span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">float</span> <a class="code hl_variable" href="group__math__geodetic__utm.html#ga653990708c0a66a7609ee1d8da41879b">serie_coeff_proj_mercator_inverse</a>[5] = {</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  0.998324298422428424,</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  0.000837732168742475825,</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  5.90586914811817062e-08,</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  1.6734091890305064e-10,</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  2.13883575853313883e-13</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>};</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="};">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="group__math__geodetic__utm.html#ga653990708c0a66a7609ee1d8da41879b">   60</a></span><span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">float</span> <a class="code hl_variable" href="group__math__geodetic__utm.html#ga653990708c0a66a7609ee1d8da41879b">serie_coeff_proj_mercator_inverse</a>[5] = {</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  0.998324298422428424,</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  0.000837732168742475825,</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  5.90586914811817062e-08,</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  1.6734091890305064e-10,</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  2.13883575853313883e-13</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>};</div>
 </div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="preprocessor">#ifdef __cplusplus</span></div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>} <span class="comment">/* extern &quot;C&quot; */</span></div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="preprocessor">#endif </span><span class="comment">/* PPRZ_GEODETIC_UTM_H */</span><span class="preprocessor"></span><span class="preprocessor"></span><span class="preprocessor"></span></div>
-<div class="ttc" id="agroup__math__geodetic__utm_html_ga3a2a981fbf6e71561e56716c8ea956a0"><div class="ttname"><a href="group__math__geodetic__utm.html#ga3a2a981fbf6e71561e56716c8ea956a0">serie_coeff_proj_mercator</a></div><div class="ttdeci">static const float serie_coeff_proj_mercator[5]</div><div class="ttdef"><b>Definition</b> <a href="#l00051">pprz_geodetic_utm.h:51</a></div></div>
-<div class="ttc" id="agroup__math__geodetic__utm_html_ga653990708c0a66a7609ee1d8da41879b"><div class="ttname"><a href="group__math__geodetic__utm.html#ga653990708c0a66a7609ee1d8da41879b">serie_coeff_proj_mercator_inverse</a></div><div class="ttdeci">static const float serie_coeff_proj_mercator_inverse[5]</div><div class="ttdef"><b>Definition</b> <a href="#l00059">pprz_geodetic_utm.h:59</a></div></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="preprocessor">#ifdef __cplusplus</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>} <span class="comment">/* extern &quot;C&quot; */</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="preprocessor">#endif </span><span class="comment">/* PPRZ_GEODETIC_UTM_H */</span><span class="preprocessor"></span><span class="preprocessor"></span><span class="preprocessor"></span></div>
+<div class="ttc" id="agroup__math__geodetic__utm_html_ga3a2a981fbf6e71561e56716c8ea956a0"><div class="ttname"><a href="group__math__geodetic__utm.html#ga3a2a981fbf6e71561e56716c8ea956a0">serie_coeff_proj_mercator</a></div><div class="ttdeci">static const float serie_coeff_proj_mercator[5]</div><div class="ttdef"><b>Definition</b> <a href="#l00052">pprz_geodetic_utm.h:52</a></div></div>
+<div class="ttc" id="agroup__math__geodetic__utm_html_ga653990708c0a66a7609ee1d8da41879b"><div class="ttname"><a href="group__math__geodetic__utm.html#ga653990708c0a66a7609ee1d8da41879b">serie_coeff_proj_mercator_inverse</a></div><div class="ttdeci">static const float serie_coeff_proj_mercator_inverse[5]</div><div class="ttdef"><b>Definition</b> <a href="#l00060">pprz_geodetic_utm.h:60</a></div></div>
+<div class="ttc" id="apprz__geodetic_8h_html"><div class="ttname"><a href="pprz__geodetic_8h.html">pprz_geodetic.h</a></div><div class="ttdoc">Paparazzi generic macros for geodetic calculations.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

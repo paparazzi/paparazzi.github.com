@@ -1,5 +1,12 @@
 var NAVTREEINDEX234 =
 {
+"wind__estimator_8h.html":[9,0,1,0,6,44,54],
+"wind__estimator_8h.html#a0a4f52d63873704d3581f69f44d71751":[9,0,1,0,6,44,54,3],
+"wind__estimator_8h.html#a1929777051168286cce7032efbbe3162":[9,0,1,0,6,44,54,6],
+"wind__estimator_8h.html#a1e2a539b7b2f227ba1c03b443997d00a":[9,0,1,0,6,44,54,0,2],
+"wind__estimator_8h.html#a2c5c69e32a4d868eeb83d3e0febfc963":[9,0,1,0,6,44,54,7],
+"wind__estimator_8h.html#a2ffe4f4db770b033adba58c93cf6dc27":[9,0,1,0,6,44,54,0,10],
+"wind__estimator_8h.html#a30d4140a84279d04c9d9d8c78ece4ab7":[9,0,1,0,6,44,54,0,8],
 "wind__estimator_8h.html#a36c24690b669f887f364661d4e56c977":[9,0,1,0,6,44,54,0,4],
 "wind__estimator_8h.html#a522a42367833ed2b89d93db1a65c60a0":[9,0,1,0,6,44,54,5],
 "wind__estimator_8h.html#a58fc46363127f443aa4d2c3d07426277":[9,0,1,0,6,44,54,0,1],
@@ -242,7 +249,5 @@ var NAVTREEINDEX234 =
 "xtend__rssi_8c.html#aaa55d9916a48b8e26f5e4ddaeca4cac5":[9,0,1,0,6,15,35,2],
 "xtend__rssi_8c.html#ac1a8e8fba0278c75b157856120bdbe12":[9,0,1,0,6,15,35,0],
 "xtend__rssi_8c_source.html":[9,0,1,0,6,15,35],
-"xtend__rssi_8h.html":[9,0,1,0,6,15,36],
-"xtend__rssi_8h.html#aaa55d9916a48b8e26f5e4ddaeca4cac5":[9,0,1,0,6,15,36,0],
-"xtend__rssi_8h_source.html":[9,0,1,0,6,15,36]
+"xtend__rssi_8h.html":[9,0,1,0,6,15,36]
 };

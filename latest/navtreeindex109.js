@@ -1,5 +1,7 @@
 var NAVTREEINDEX109 =
 {
+"logger__file_8h.html#a61d6da065f21ff3b0317135f1f4d5367":[9,0,1,0,6,42,6,0],
+"logger__file_8h.html#ac15c2262d562fe07b457e6b7cc00d6ca":[9,0,1,0,6,42,6,1],
 "logger__file_8h_source.html":[9,0,1,0,6,42,6],
 "logger__utils_8c.html":[9,0,1,0,6,42,7],
 "logger__utils_8c.html#aa61bd0100b29a1d1b88fb80efa47f771":[9,0,1,0,6,42,7,0],
@@ -146,7 +148,6 @@ var NAVTREEINDEX109 =
 "lps25h__i2c_8c.html#a5eae1a808c0624d5f0b07461fba908f7":[9,0,1,0,7,77,2],
 "lps25h__i2c_8c.html#aa4736bd7cbe27b3637e53a621b7e640f":[9,0,1,0,7,77,3],
 "lps25h__i2c_8c.html#ab3cba2a5e74bcc3df601e45df0089d4c":[9,0,1,0,7,77,6],
-"lps25h__i2c_8c.html#ad674a1066fdff1a0aabcdb1d0ace55d5":[9,0,1,0,7,77,8],
 "lps25h__i2c_8c_source.html":[9,0,1,0,7,77],
 "lps25h__i2c_8h.html":[9,0,1,0,7,78],
 "lps25h__i2c_8h.html#a05f15627f1c63b473d7a262610837495":[9,0,1,0,7,78,6],
@@ -161,7 +162,6 @@ var NAVTREEINDEX109 =
 "lps25h__i2c_8h.html#aafb478d039202a066d6001deda03a350":[9,0,1,0,7,78,0,4],
 "lps25h__i2c_8h.html#ab6438a61255c880cff5e9c985ada3ac3":[9,0,1,0,7,78,0,5],
 "lps25h__i2c_8h.html#ab773968d41e40d3499100b4d8b073232":[9,0,1,0,7,78,0,1],
-"lps25h__i2c_8h.html#ad674a1066fdff1a0aabcdb1d0ace55d5":[9,0,1,0,7,78,7],
 "lps25h__i2c_8h.html#ae2454aba91551b505e34f870253eaa25":[9,0,1,0,7,78,0,0],
 "lps25h__i2c_8h.html#structLps25h__I2c":[9,0,1,0,7,78,0],
 "lps25h__i2c_8h_source.html":[9,0,1,0,7,78],

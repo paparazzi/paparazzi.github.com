@@ -97,6 +97,7 @@ $(function(){initNavTree('wind__estimator_8c.html','',''); });
 <p>Original Simulink files available at <a href="https://github.com/enacuavlab/UKF_Wind_Estimation">https://github.com/enacuavlab/UKF_Wind_Estimation</a>.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="wind__estimator_8h_source.html">modules/meteo/wind_estimator.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="UKF__Wind__Estimator_8h_source.html">modules/meteo/lib_ukf_wind_estimator/UKF_Wind_Estimator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="sys__time_8h_source.html">mcu_periph/sys_time.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="pprz__algebra__float_8h_source.html">math/pprz_algebra_float.h</a>&quot;</code><br />
@@ -115,117 +116,121 @@ $(function(){initNavTree('wind__estimator_8c.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="wind__estimator_8c__incl.png" border="0" usemap="#asw_2airborne_2modules_2meteo_2wind__estimator_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2modules_2meteo_2wind__estimator_8c" id="asw_2airborne_2modules_2meteo_2wind__estimator_8c">
-<area shape="rect" title="Original Simulink files available at https://github.com/enacuavlab/UKF_Wind_Estimation." alt="" coords="977,5,1159,50"/>
-<area shape="rect" href="wind__estimator_8h.html" title="Wind Estimator based on generated library from Matlab." alt="" coords="497,174,655,218"/>
-<area shape="poly" title=" " alt="" coords="974,34,913,43,841,55,767,74,696,100,648,130,608,165,605,160,645,126,694,96,765,69,840,50,912,38,979,32"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="566,266,757,294"/>
-<area shape="poly" title=" " alt="" coords="974,33,802,45,698,55,593,69,493,87,404,110,333,140,307,157,288,175,281,186,279,196,281,206,287,217,304,230,328,241,394,258,473,268,553,276,548,277,472,273,393,263,326,246,301,234,284,220,276,208,273,196,276,184,283,172,304,153,331,135,402,105,492,82,593,63,698,49,801,40,979,31"/>
-<area shape="rect" title=" " alt="" coords="277,452,347,479"/>
-<area shape="poly" title=" " alt="" coords="974,32,825,40,647,52,478,71,411,85,360,100,329,114,307,128,289,146,273,175,262,209,257,246,258,283,263,319,281,386,302,439,297,437,276,388,258,320,253,283,252,245,257,208,268,173,285,143,303,124,327,109,358,96,409,79,478,66,646,46,825,34,979,30"/>
+<area shape="rect" title="Original Simulink files available at https://github.com/enacuavlab/UKF_Wind_Estimation." alt="" coords="933,5,1115,50"/>
+<area shape="rect" href="wind__estimator_8h.html" title="Wind Estimator based on generated library from Matlab." alt="" coords="581,174,739,218"/>
+<area shape="poly" title=" " alt="" coords="930,44,851,66,808,81,768,100,725,130,690,164,687,160,722,126,765,96,806,77,849,61,935,42"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="575,266,766,294"/>
+<area shape="poly" title=" " alt="" coords="930,36,786,53,616,80,536,98,465,120,408,146,387,160,372,175,360,198,362,217,378,233,404,246,438,256,477,264,562,275,557,276,476,269,437,261,402,251,375,237,358,220,354,198,367,172,384,156,406,141,463,115,534,93,615,75,785,48,935,35"/>
+<area shape="rect" title=" " alt="" coords="233,452,303,479"/>
+<area shape="poly" title=" " alt="" coords="930,30,738,40,624,49,511,63,407,84,323,113,290,130,266,149,251,171,245,195,245,281,252,366,264,438,259,436,247,367,240,282,240,194,246,169,262,146,287,126,321,108,406,79,510,58,623,44,738,34,935,28"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="331,359,456,387"/>
+<area shape="poly" title=" " alt="" coords="930,34,808,44,665,57,533,76,480,87,440,100,409,114,387,128,369,147,353,175,346,197,344,219,349,266,363,309,380,346,375,345,358,311,344,267,338,219,341,195,348,173,365,143,384,124,407,110,438,96,478,82,532,70,664,52,807,39,935,32"/>
 <area shape="rect" href="UKF__Wind__Estimator_8h.html" title=" " alt="" coords="5,342,206,404"/>
-<area shape="poly" title=" " alt="" coords="974,31,773,39,527,50,410,59,310,70,234,84,208,92,192,100,169,123,151,150,136,179,125,210,112,273,108,327,103,326,107,272,120,209,131,177,146,147,165,119,189,96,206,87,233,79,309,65,410,54,526,45,772,33,979,30"/>
-<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="707,98,880,126"/>
-<area shape="poly" title=" " alt="" coords="993,52,853,96,851,91,998,50"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="881,174,1031,218"/>
-<area shape="poly" title=" " alt="" coords="1056,49,981,162,978,158,1051,52"/>
-<area shape="rect" title=" " alt="" coords="2208,182,2368,210"/>
-<area shape="poly" title=" " alt="" coords="1160,34,1350,53,1607,83,1901,122,2197,171,2222,178,2216,178,2196,176,1900,127,1607,88,1349,59,1160,40"/>
-<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="1035,98,1101,126"/>
-<area shape="poly" title=" " alt="" coords="1070,48,1070,84,1066,81,1067,53"/>
-<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="1164,98,1309,126"/>
-<area shape="poly" title=" " alt="" coords="1113,48,1198,91,1193,91,1113,53"/>
-<area shape="rect" title=" " alt="" coords="1543,98,1591,126"/>
-<area shape="poly" title=" " alt="" coords="1159,35,1328,57,1427,73,1530,98,1525,98,1426,79,1327,62,1160,40"/>
-<area shape="rect" title=" " alt="" coords="1615,98,1668,126"/>
-<area shape="poly" title=" " alt="" coords="1160,33,1359,54,1478,72,1602,98,1597,98,1477,77,1358,59,1160,38"/>
-<area shape="rect" href="downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="2184,98,2393,126"/>
-<area shape="poly" title=" " alt="" coords="1160,32,2170,101,2166,104,1160,38"/>
-<area shape="rect" href="imu_8h.html" title="Inertial Measurement Unit interface." alt="" coords="1372,98,1519,126"/>
-<area shape="poly" title=" " alt="" coords="1160,46,1372,94,1367,94,1160,51"/>
-<area shape="rect" title=" " alt="" coords="1328,452,1382,479"/>
-<area shape="poly" title=" " alt="" coords="656,216,714,237,771,264,821,298,865,340,881,358,891,374,903,388,921,401,953,414,997,424,1106,441,1315,462,1310,462,1106,447,996,429,952,419,919,406,899,392,887,378,877,362,861,344,817,302,768,269,712,242,655,222"/>
-<area shape="poly" title=" " alt="" coords="599,216,639,255,634,255,598,221"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="734,359,851,387"/>
-<area shape="poly" title=" " alt="" coords="681,292,763,350,758,349,680,297"/>
-<area shape="rect" title=" " alt="" coords="642,452,705,479"/>
-<area shape="poly" title=" " alt="" coords="610,294,571,315,555,328,542,343,535,359,532,373,534,387,542,402,559,421,581,436,630,457,624,456,578,441,556,425,538,405,529,388,527,373,529,357,538,341,551,324,568,310,605,295"/>
-<area shape="rect" title=" " alt="" coords="430,452,498,479"/>
-<area shape="poly" title=" " alt="" coords="613,294,567,316,526,344,508,366,493,390,473,439,470,435,488,388,503,363,522,340,564,311,608,296"/>
-<area shape="rect" title=" " alt="" coords="553,359,709,387"/>
-<area shape="poly" title=" " alt="" coords="659,293,642,346,638,342,655,296"/>
-<area shape="poly" title=" " alt="" coords="822,385,870,401,995,426,1120,444,1315,462,1310,462,1119,449,994,432,869,406,821,390"/>
-<area shape="poly" title=" " alt="" coords="778,386,704,445,701,440,773,388"/>
-<area shape="poly" title=" " alt="" coords="768,387,722,406,651,421,553,436,363,461,362,456,552,431,650,416,721,401,763,388"/>
-<area shape="poly" title=" " alt="" coords="766,387,722,406,611,437,514,458,513,453,610,432,721,401,761,388"/>
-<area shape="poly" title=" " alt="" coords="175,402,271,444,266,446,174,407"/>
-<area shape="poly" title=" " alt="" coords="206,397,417,450,413,454,206,402"/>
+<area shape="poly" title=" " alt="" coords="930,33,746,42,525,55,331,74,263,86,226,100,200,123,178,149,160,179,146,210,125,273,113,328,108,326,120,271,141,208,156,176,174,146,196,119,223,96,262,81,330,69,525,49,746,36,935,31"/>
+<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="779,98,952,126"/>
+<area shape="poly" title=" " alt="" coords="984,49,905,93,903,88,980,52"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="914,174,1065,218"/>
+<area shape="poly" title=" " alt="" coords="1022,49,999,160,995,157,1018,53"/>
+<area shape="rect" title=" " alt="" coords="2108,182,2268,210"/>
+<area shape="poly" title=" " alt="" coords="1116,46,1195,68,1276,96,1301,110,1326,123,1440,150,1537,164,1625,167,1707,164,1879,156,1979,159,2097,171,2125,178,2120,178,2096,176,1979,164,1879,162,1707,170,1625,172,1537,169,1439,156,1325,128,1299,115,1274,100,1193,73,1116,51"/>
+<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="1027,98,1093,126"/>
+<area shape="poly" title=" " alt="" coords="1035,48,1051,84,1046,83,1033,53"/>
+<area shape="rect" href="abi_8h.html" title="Main include for ABI (AirBorneInterface)." alt="" coords="1117,98,1262,126"/>
+<area shape="poly" title=" " alt="" coords="1068,48,1152,91,1147,91,1068,53"/>
+<area shape="rect" title=" " alt="" coords="1337,98,1386,126"/>
+<area shape="poly" title=" " alt="" coords="1115,46,1319,95,1325,99,1319,99,1318,101,1115,52"/>
+<area shape="rect" title=" " alt="" coords="1410,98,1463,126"/>
+<area shape="poly" title=" " alt="" coords="1116,40,1245,62,1397,97,1392,98,1244,67,1116,45"/>
+<area shape="rect" href="downlink_8h.html" title="Common code for AP and FBW telemetry." alt="" coords="2268,98,2477,126"/>
+<area shape="poly" title=" " alt="" coords="1116,32,2254,101,2250,105,1116,37"/>
+<area shape="rect" href="imu_8h.html" title="Inertial Measurement Unit interface." alt="" coords="1742,98,1890,126"/>
+<area shape="poly" title=" " alt="" coords="1116,36,1730,100,1725,102,1116,41"/>
+<area shape="rect" title=" " alt="" coords="1299,452,1352,479"/>
+<area shape="poly" title=" " alt="" coords="699,216,780,264,839,299,894,340,911,358,921,374,932,388,951,401,978,412,1014,422,1106,438,1286,461,1280,461,1105,444,1013,427,976,417,948,406,929,392,917,377,906,361,890,344,836,304,777,269,698,221"/>
+<area shape="poly" title=" " alt="" coords="664,217,669,252,665,249,662,221"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="763,359,880,387"/>
+<area shape="poly" title=" " alt="" coords="693,292,789,351,784,350,692,297"/>
+<area shape="rect" title=" " alt="" coords="621,452,683,479"/>
+<area shape="poly" title=" " alt="" coords="632,294,598,315,583,328,572,343,565,359,562,373,565,386,572,402,589,424,612,444,606,443,585,428,567,405,560,388,557,373,559,357,567,341,579,324,595,311,627,296"/>
+<area shape="rect" title=" " alt="" coords="410,452,478,479"/>
+<area shape="poly" title=" " alt="" coords="641,294,599,317,556,344,504,393,464,441,461,437,501,389,553,340,596,313,636,296"/>
+<area shape="rect" title=" " alt="" coords="582,359,738,387"/>
+<area shape="poly" title=" " alt="" coords="671,292,666,345,661,342,667,296"/>
+<area shape="poly" title=" " alt="" coords="851,385,900,401,1007,424,1114,441,1286,461,1281,461,1114,446,1006,430,898,406,851,390"/>
+<area shape="poly" title=" " alt="" coords="799,387,691,446,689,441,794,388"/>
+<area shape="poly" title=" " alt="" coords="798,387,751,406,563,433,319,461,319,456,562,428,750,401,792,388"/>
+<area shape="poly" title=" " alt="" coords="796,387,752,406,612,440,494,460,493,455,611,435,750,401,791,388"/>
+<area shape="poly" title=" " alt="" coords="457,383,570,401,779,423,985,441,1286,462,1281,462,985,446,779,429,569,406,456,389"/>
+<area shape="poly" title=" " alt="" coords="402,385,432,439,427,437,399,389"/>
+<area shape="poly" title=" " alt="" coords="160,402,234,443,229,445,159,407"/>
+<area shape="poly" title=" " alt="" coords="207,398,398,450,393,453,206,404"/>
 <area shape="rect" href="rtwtypes_8h.html" title=" " alt="" coords="60,452,151,479"/>
 <area shape="poly" title=" " alt="" coords="107,402,108,437,103,435,104,406"/>
-<area shape="poly" title=" " alt="" coords="797,124,807,168,825,217,897,313,945,371,976,401,1003,413,1040,423,1133,440,1316,461,1310,461,1133,445,1039,428,1001,418,973,406,941,374,893,317,820,220,802,169,794,128"/>
-<area shape="rect" title=" " alt="" coords="1105,182,1191,210"/>
-<area shape="poly" title=" " alt="" coords="851,124,1093,181,1087,182,850,129"/>
-<area shape="rect" title=" " alt="" coords="1320,359,1390,387"/>
-<area shape="poly" title=" " alt="" coords="800,124,828,170,848,195,871,216,906,236,953,256,1074,296,1202,332,1308,360,1303,360,1201,337,1073,301,952,261,903,241,868,220,844,198,823,173,799,129"/>
-<area shape="rect" title=" " alt="" coords="297,182,423,210"/>
-<area shape="poly" title=" " alt="" coords="704,127,581,149,442,176,424,180,422,176,441,171,581,144,709,125"/>
-<area shape="poly" title=" " alt="" coords="958,217,962,258,971,308,991,359,1005,382,1023,402,1044,414,1075,425,1154,442,1240,453,1315,462,1310,462,1239,458,1153,448,1073,430,1042,419,1020,406,1001,385,986,361,966,310,957,259,955,221"/>
-<area shape="poly" title=" " alt="" coords="878,219,724,264,722,259,883,217"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="1129,266,1253,294"/>
-<area shape="poly" title=" " alt="" coords="1019,216,1141,261,1136,261,1018,222"/>
-<area shape="poly" title=" " alt="" coords="1070,124,1074,158,1081,201,1095,249,1118,292,1163,343,1216,385,1269,419,1317,446,1312,445,1267,424,1213,389,1160,347,1114,296,1090,251,1076,203,1069,159,1067,128"/>
-<area shape="poly" title=" " alt="" coords="1032,119,939,140,882,156,827,176,752,217,691,259,689,254,749,212,824,171,881,151,938,135,1037,117"/>
-<area shape="poly" title=" " alt="" coords="1032,117,724,145,565,162,487,176,467,193,445,221,400,295,357,375,326,440,322,436,353,372,395,292,441,218,463,190,484,171,564,157,723,140,1037,115"/>
-<area shape="poly" title=" " alt="" coords="1053,125,999,167,997,162,1048,127"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="1337,266,1516,294"/>
-<area shape="poly" title=" " alt="" coords="1102,116,1265,145,1341,161,1379,171,1396,189,1408,209,1424,252,1419,250,1404,212,1392,192,1376,176,1340,166,1264,151,1102,122"/>
-<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="1216,174,1366,218"/>
-<area shape="poly" title=" " alt="" coords="1102,123,1221,168,1215,168,1102,128"/>
-<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="1440,174,1606,218"/>
-<area shape="poly" title=" " alt="" coords="1102,116,1422,171,1428,174,1422,174,1421,176,1102,121"/>
-<area shape="poly" title=" " alt="" coords="1428,293,1422,344,1415,375,1404,405,1379,442,1376,438,1399,402,1410,373,1417,343,1424,296"/>
-<area shape="poly" title=" " alt="" coords="1339,294,867,364,866,358,1334,295"/>
-<area shape="poly" title=" " alt="" coords="1419,293,1376,349,1373,345,1414,296"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="1464,359,1616,387"/>
-<area shape="poly" title=" " alt="" coords="1444,292,1514,350,1509,348,1442,297"/>
-<area shape="poly" title=" " alt="" coords="1516,387,1396,447,1394,442,1511,388"/>
-<area shape="poly" title=" " alt="" coords="1291,217,1291,302,1297,353,1311,403,1320,421,1333,441,1329,439,1316,424,1306,405,1292,354,1285,302,1287,221"/>
-<area shape="poly" title=" " alt="" coords="1267,218,1220,259,1217,254,1262,220"/>
-<area shape="poly" title=" " alt="" coords="1327,216,1395,258,1390,258,1326,222"/>
-<area shape="poly" title=" " alt="" coords="1550,216,1589,254,1626,302,1639,328,1645,355,1643,381,1630,405,1614,418,1591,429,1528,446,1459,457,1397,464,1397,458,1458,452,1527,441,1589,424,1611,414,1626,402,1638,379,1640,355,1634,330,1621,305,1585,258,1548,221"/>
-<area shape="poly" title=" " alt="" coords="1437,211,1378,221,1048,253,773,274,772,269,1048,248,1377,216,1442,210"/>
-<area shape="poly" title=" " alt="" coords="1500,218,1455,258,1453,253,1495,220"/>
-<area shape="rect" title=" " alt="" coords="1629,182,1755,210"/>
-<area shape="poly" title=" " alt="" coords="1309,120,1453,140,1618,171,1637,178,1632,178,1617,176,1452,146,1309,125"/>
-<area shape="poly" title=" " alt="" coords="2180,115,1957,123,1675,134,1402,151,1290,163,1205,176,1193,179,1191,174,1204,171,1289,158,1402,146,1675,129,1957,118,2186,115"/>
-<area shape="poly" title=" " alt="" coords="2290,124,2290,168,2286,165,2286,128"/>
-<area shape="rect" title=" " alt="" coords="2024,182,2184,210"/>
-<area shape="poly" title=" " alt="" coords="2261,126,2148,178,2147,173,2256,127"/>
-<area shape="rect" title=" " alt="" coords="2392,182,2547,210"/>
-<area shape="poly" title=" " alt="" coords="2318,124,2429,176,2424,175,2317,129"/>
-<area shape="rect" href="datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="2572,182,2775,210"/>
-<area shape="poly" title=" " alt="" coords="2350,124,2600,178,2594,178,2350,129"/>
-<area shape="rect" href="pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="2799,182,2996,210"/>
-<area shape="poly" title=" " alt="" coords="2393,121,2577,142,2787,171,2820,179,2815,179,2786,176,2577,148,2393,126"/>
-<area shape="poly" title=" " alt="" coords="2668,209,2634,255,2610,278,2581,296,2535,316,2476,335,2332,367,2162,395,1980,418,1632,449,1397,465,1397,459,1632,444,1979,412,2161,390,2331,362,2475,330,2533,311,2579,292,2606,274,2630,251,2663,212"/>
-<area shape="rect" title=" " alt="" coords="2406,266,2568,294"/>
-<area shape="poly" title=" " alt="" coords="2646,210,2531,262,2530,257,2641,211"/>
-<area shape="rect" title=" " alt="" coords="2874,266,3057,294"/>
-<area shape="poly" title=" " alt="" coords="2909,208,2948,255,2943,253,2907,213"/>
-<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="2710,266,2850,294"/>
-<area shape="poly" title=" " alt="" coords="2881,210,2812,260,2810,255,2876,211"/>
-<area shape="poly" title=" " alt="" coords="2757,294,2720,318,2683,344,2667,361,2657,377,2645,393,2625,406,2595,416,2548,424,2414,438,2241,448,2046,456,1661,464,1397,467,1397,461,1661,459,2046,451,2241,443,2414,432,2547,419,2593,410,2623,401,2642,389,2653,374,2663,358,2680,340,2717,313,2752,295"/>
-<area shape="rect" title=" " alt="" coords="2693,359,2867,387"/>
-<area shape="poly" title=" " alt="" coords="2782,292,2782,346,2778,342,2778,296"/>
-<area shape="rect" title=" " alt="" coords="2891,359,3082,387"/>
-<area shape="poly" title=" " alt="" coords="2811,292,2946,353,2940,352,2810,297"/>
-<area shape="poly" title=" " alt="" coords="1369,122,870,176,851,186,838,196,806,221,713,263,711,258,803,216,834,192,848,181,869,171,1374,120"/>
-<area shape="poly" title=" " alt="" coords="1520,122,1675,149,1739,161,1768,172,1776,184,1779,196,1776,208,1769,220,1753,233,1731,244,1672,260,1602,271,1532,277,1532,272,1601,265,1671,255,1729,239,1750,228,1765,217,1772,206,1774,196,1772,186,1765,176,1737,167,1674,154,1520,127"/>
-<area shape="poly" title=" " alt="" coords="1459,124,1494,163,1489,161,1457,129"/>
-<area shape="poly" title=" " alt="" coords="1519,122,1531,123,1666,137,1772,144,1878,153,2013,171,2040,178,2034,178,2012,176,1877,158,1772,149,1666,142,1531,128,1520,127"/>
-<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="1830,182,2000,210"/>
-<area shape="poly" title=" " alt="" coords="1520,122,1811,171,1840,179,1834,179,1810,176,1520,127"/>
-<area shape="poly" title=" " alt="" coords="1906,209,1867,250,1809,303,1736,359,1696,384,1655,406,1587,431,1516,448,1451,459,1397,464,1397,459,1450,454,1515,443,1585,426,1652,401,1693,380,1733,355,1805,299,1863,247,1901,211"/>
-<area shape="poly" title=" " alt="" coords="1855,210,1811,221,1532,266,1532,261,1810,216,1850,211"/>
+<area shape="poly" title=" " alt="" coords="865,124,865,168,868,193,876,217,909,256,973,316,1074,401,1128,424,1184,441,1286,461,1281,460,1183,446,1126,429,1071,406,969,320,906,259,871,220,863,195,860,169,862,128"/>
+<area shape="rect" title=" " alt="" coords="1564,182,1650,210"/>
+<area shape="poly" title=" " alt="" coords="952,118,1551,171,1565,177,1559,177,1550,176,952,123"/>
+<area shape="rect" title=" " alt="" coords="1219,359,1288,387"/>
+<area shape="poly" title=" " alt="" coords="869,124,880,169,891,194,905,217,936,249,973,277,1013,300,1054,319,1135,346,1206,364,1201,364,1134,352,1052,324,1010,305,970,281,933,253,901,220,886,196,875,171,866,128"/>
+<area shape="rect" title=" " alt="" coords="381,182,507,210"/>
+<area shape="poly" title=" " alt="" coords="779,127,661,150,526,176,508,180,506,175,525,171,660,144,784,125"/>
+<area shape="poly" title=" " alt="" coords="995,216,1008,255,1029,292,1057,323,1088,350,1158,395,1227,428,1287,452,1282,452,1225,433,1155,400,1085,354,1053,327,1025,296,1003,257,993,221"/>
+<area shape="poly" title=" " alt="" coords="911,217,737,265,736,259,917,216"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="1039,266,1164,294"/>
+<area shape="poly" title=" " alt="" coords="1020,216,1074,257,1069,256,1018,221"/>
+<area shape="poly" title=" " alt="" coords="1094,120,1106,123,1137,129,1164,130,1214,130,1236,132,1258,138,1280,151,1302,172,1323,203,1337,238,1345,275,1348,312,1345,382,1334,438,1331,434,1339,382,1343,312,1340,275,1332,239,1318,206,1298,175,1277,155,1256,143,1235,137,1213,135,1164,136,1136,134,1105,128,1094,125"/>
+<area shape="poly" title=" " alt="" coords="1029,124,904,176,713,262,711,257,902,171,1024,126"/>
+<area shape="poly" title=" " alt="" coords="1024,118,964,128,904,134,851,135,762,133,719,135,675,141,626,154,571,176,555,185,545,196,520,220,463,255,414,276,368,300,345,318,321,344,305,366,293,391,276,439,272,435,288,389,301,363,317,340,342,314,365,296,412,271,460,250,517,216,541,192,552,181,568,171,625,149,674,136,719,130,762,128,851,130,903,128,964,123,1029,117"/>
+<area shape="poly" title=" " alt="" coords="1051,125,1020,164,1017,159,1047,128"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="1362,266,1542,294"/>
+<area shape="poly" title=" " alt="" coords="1094,120,1106,123,1174,134,1229,137,1282,146,1312,156,1346,171,1387,206,1433,255,1428,254,1383,210,1343,176,1310,161,1281,151,1228,143,1173,139,1105,128,1094,125"/>
+<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="1138,174,1289,218"/>
+<area shape="poly" title=" " alt="" coords="1085,124,1162,166,1157,166,1084,129"/>
+<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="1674,174,1839,218"/>
+<area shape="poly" title=" " alt="" coords="1094,120,1106,123,1188,136,1259,144,1380,149,1503,154,1661,173,1656,174,1502,159,1380,155,1258,149,1188,141,1105,128,1094,126"/>
+<area shape="poly" title=" " alt="" coords="1443,293,1404,344,1342,440,1339,436,1399,340,1438,296"/>
+<area shape="poly" title=" " alt="" coords="1365,294,896,364,895,358,1359,295"/>
+<area shape="poly" title=" " alt="" coords="1426,294,1297,355,1295,350,1421,295"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="1413,359,1566,387"/>
+<area shape="poly" title=" " alt="" coords="1459,292,1481,346,1476,344,1456,297"/>
+<area shape="poly" title=" " alt="" coords="1468,387,1363,446,1362,441,1463,388"/>
+<area shape="poly" title=" " alt="" coords="1208,217,1198,257,1191,304,1192,355,1198,380,1209,402,1224,420,1243,434,1286,455,1281,454,1240,439,1220,424,1205,405,1193,381,1187,356,1185,304,1193,255,1204,220"/>
+<area shape="poly" title=" " alt="" coords="1187,218,1133,259,1131,254,1182,220"/>
+<area shape="poly" title=" " alt="" coords="1277,216,1402,261,1397,261,1277,222"/>
+<area shape="poly" title=" " alt="" coords="1746,217,1721,260,1683,311,1635,362,1579,406,1525,432,1468,449,1414,459,1368,465,1367,459,1413,454,1467,444,1523,427,1576,401,1631,359,1679,307,1716,257,1742,220"/>
+<area shape="poly" title=" " alt="" coords="1671,217,1662,221,1485,238,1242,254,782,277,782,272,1242,249,1485,233,1661,216,1676,216"/>
+<area shape="poly" title=" " alt="" coords="1678,218,1516,265,1515,259,1673,219"/>
+<area shape="rect" title=" " alt="" coords="1413,182,1539,210"/>
+<area shape="poly" title=" " alt="" coords="1236,124,1418,177,1413,178,1235,129"/>
+<area shape="poly" title=" " alt="" coords="2265,113,2143,119,1991,128,1826,147,1662,176,1651,179,1650,174,1661,171,1825,141,1991,123,2143,114,2270,113"/>
+<area shape="poly" title=" " alt="" coords="2345,126,2232,178,2231,173,2340,127"/>
+<area shape="rect" title=" " alt="" coords="2292,182,2452,210"/>
+<area shape="poly" title=" " alt="" coords="2374,124,2374,168,2370,165,2370,128"/>
+<area shape="rect" title=" " alt="" coords="2697,182,2852,210"/>
+<area shape="poly" title=" " alt="" coords="2445,124,2686,171,2708,178,2703,178,2685,176,2444,129"/>
+<area shape="rect" href="datalink_8h.html" title="Handling of messages coming from ground and other A/Cs." alt="" coords="2877,182,3080,210"/>
+<area shape="poly" title=" " alt="" coords="2477,122,2658,143,2865,171,2899,179,2893,179,2864,176,2658,148,2477,127"/>
+<area shape="rect" href="pprz__dl_8h.html" title="Datalink using PPRZ protocol." alt="" coords="2476,182,2674,210"/>
+<area shape="poly" title=" " alt="" coords="2405,124,2531,176,2525,176,2404,129"/>
+<area shape="poly" title=" " alt="" coords="2981,208,2978,252,2970,276,2955,296,2892,347,2831,379,2772,396,2712,402,2582,399,2507,399,2423,406,2266,424,2106,438,1797,456,1537,464,1368,467,1368,461,1537,459,1797,451,2106,433,2266,419,2423,401,2507,394,2582,394,2712,397,2771,391,2829,374,2889,343,2952,292,2965,273,2973,251,2978,212"/>
+<area shape="rect" title=" " alt="" coords="2780,266,2941,294"/>
+<area shape="poly" title=" " alt="" coords="2962,210,2893,260,2891,255,2957,211"/>
+<area shape="rect" title=" " alt="" coords="2483,266,2666,294"/>
+<area shape="poly" title=" " alt="" coords="2577,208,2577,253,2573,249,2573,212"/>
+<area shape="rect" href="uart_8h.html" title="arch independent UART (Universal Asynchronous Receiver/Transmitter) API" alt="" coords="2192,266,2331,294"/>
+<area shape="poly" title=" " alt="" coords="2527,210,2327,265,2326,259,2522,211"/>
+<area shape="poly" title=" " alt="" coords="2256,293,2219,357,2196,387,2176,406,2127,420,2042,432,1805,450,1552,461,1368,466,1368,461,1552,455,1805,444,2041,427,2126,415,2174,401,2192,384,2215,354,2252,296"/>
+<area shape="rect" title=" " alt="" coords="2237,359,2411,387"/>
+<area shape="poly" title=" " alt="" coords="2272,292,2309,347,2304,345,2269,297"/>
+<area shape="rect" title=" " alt="" coords="1971,359,2162,387"/>
+<area shape="poly" title=" " alt="" coords="2236,294,2109,355,2108,350,2231,295"/>
+<area shape="poly" title=" " alt="" coords="1739,118,1393,143,1223,159,1163,167,1128,176,1113,186,1103,197,1093,210,1077,221,1024,237,948,252,782,272,781,267,948,246,1022,232,1075,216,1090,206,1099,194,1109,182,1126,171,1162,162,1223,153,1393,137,1745,117"/>
+<area shape="poly" title=" " alt="" coords="1828,124,1844,144,1857,169,1862,195,1860,208,1853,220,1833,235,1805,248,1730,266,1643,276,1558,280,1557,275,1642,270,1729,260,1803,243,1831,231,1849,217,1855,206,1857,195,1852,171,1840,147,1826,128"/>
+<area shape="poly" title=" " alt="" coords="1809,125,1783,163,1780,159,1804,128"/>
+<area shape="poly" title=" " alt="" coords="1890,118,2069,139,2281,171,2307,179,2302,178,2280,176,2068,144,1890,123"/>
+<area shape="rect" href="low__pass__filter_8h.html" title="Simple first order low pass filter with bilinear transform." alt="" coords="1914,182,2084,210"/>
+<area shape="poly" title=" " alt="" coords="1846,124,1959,176,1953,175,1845,129"/>
+<area shape="poly" title=" " alt="" coords="1983,209,1926,251,1843,303,1742,359,1634,406,1563,428,1490,445,1368,463,1368,458,1489,439,1561,423,1633,401,1740,354,1840,299,1924,246,1978,211"/>
+<area shape="poly" title=" " alt="" coords="1940,210,1895,221,1717,248,1558,269,1557,264,1716,243,1894,216,1935,211"/>
 </map>
 </div>
 </div>
@@ -289,7 +294,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00084">84</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00085">85</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
 </div>
 </div>
@@ -323,9 +328,9 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">_m[_l + _c * _n]</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00102">102</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00103">103</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>, <a class="el" href="wind__estimator_8c_source.html#l00484">wind_estimator_Set_Q_VA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00500">wind_estimator_Set_Q_VA_SCALE()</a>, <a class="el" href="wind__estimator_8c_source.html#l00492">wind_estimator_Set_Q_WIND()</a>, <a class="el" href="wind__estimator_8c_source.html#l00472">wind_estimator_Set_R_AOA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00458">wind_estimator_Set_R_GS()</a>, <a class="el" href="wind__estimator_8c_source.html#l00478">wind_estimator_Set_R_SSA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00466">wind_estimator_Set_R_VA()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00186">wind_estimator_step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>, <a class="el" href="wind__estimator_8c_source.html#l00485">wind_estimator_Set_Q_VA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00501">wind_estimator_Set_Q_VA_SCALE()</a>, <a class="el" href="wind__estimator_8c_source.html#l00493">wind_estimator_Set_Q_WIND()</a>, <a class="el" href="wind__estimator_8c_source.html#l00473">wind_estimator_Set_R_AOA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00459">wind_estimator_Set_R_GS()</a>, <a class="el" href="wind__estimator_8c_source.html#l00479">wind_estimator_Set_R_SSA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00467">wind_estimator_Set_R_VA()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00187">wind_estimator_step()</a>.</p>
 
 </div>
 </div>
@@ -341,9 +346,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00051">51</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00052">52</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -359,9 +364,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00054">54</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00055">55</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -379,9 +384,9 @@ Variables</h2></td></tr>
 
 <p>Default parameters. </p>
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00048">48</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00049">49</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -397,9 +402,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00057">57</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00058">58</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -415,9 +420,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00072">72</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00073">73</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -433,9 +438,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00075">75</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00076">76</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -451,9 +456,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00078">78</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00079">79</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -469,9 +474,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00066">66</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00067">67</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -487,9 +492,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00060">60</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00061">61</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -505,9 +510,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00069">69</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00070">70</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -523,9 +528,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00063">63</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00064">64</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>.</p>
 
 </div>
 </div>
@@ -545,11 +550,11 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00125">125</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00126">126</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="wind__estimator_8c_source.html#l00108">time_step_before</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00027">ukf_DW</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00023">ukf_init</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00030">ukf_U</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l02098">UKF_Wind_Estimator_initialize()</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00033">ukf_Y</a>, <a class="el" href="wind__estimator_8c_source.html#l00051">WE_UKF_ALPHA</a>, <a class="el" href="wind__estimator_8c_source.html#l00054">WE_UKF_BETA</a>, <a class="el" href="wind__estimator_8c_source.html#l00048">WE_UKF_KI</a>, <a class="el" href="wind__estimator_8c_source.html#l00057">WE_UKF_P0</a>, <a class="el" href="wind__estimator_8c_source.html#l00072">WE_UKF_Q_VA</a>, <a class="el" href="wind__estimator_8c_source.html#l00075">WE_UKF_Q_VA_SCALE</a>, <a class="el" href="wind__estimator_8c_source.html#l00078">WE_UKF_Q_WIND</a>, <a class="el" href="wind__estimator_8c_source.html#l00066">WE_UKF_R_AOA</a>, <a class="el" href="wind__estimator_8c_source.html#l00060">WE_UKF_R_GS</a>, <a class="el" href="wind__estimator_8c_source.html#l00069">WE_UKF_R_SSA</a>, <a class="el" href="wind__estimator_8c_source.html#l00063">WE_UKF_R_VA</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="wind__estimator_8c_source.html#l00109">time_step_before</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00027">ukf_DW</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00023">ukf_init</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00030">ukf_U</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l02098">UKF_Wind_Estimator_initialize()</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00033">ukf_Y</a>, <a class="el" href="wind__estimator_8c_source.html#l00052">WE_UKF_ALPHA</a>, <a class="el" href="wind__estimator_8c_source.html#l00055">WE_UKF_BETA</a>, <a class="el" href="wind__estimator_8c_source.html#l00049">WE_UKF_KI</a>, <a class="el" href="wind__estimator_8c_source.html#l00058">WE_UKF_P0</a>, <a class="el" href="wind__estimator_8c_source.html#l00073">WE_UKF_Q_VA</a>, <a class="el" href="wind__estimator_8c_source.html#l00076">WE_UKF_Q_VA_SCALE</a>, <a class="el" href="wind__estimator_8c_source.html#l00079">WE_UKF_Q_WIND</a>, <a class="el" href="wind__estimator_8c_source.html#l00067">WE_UKF_R_AOA</a>, <a class="el" href="wind__estimator_8c_source.html#l00061">WE_UKF_R_GS</a>, <a class="el" href="wind__estimator_8c_source.html#l00070">WE_UKF_R_SSA</a>, <a class="el" href="wind__estimator_8c_source.html#l00064">WE_UKF_R_VA</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00425">wind_estimator_init()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00272">wind_estimator_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00426">wind_estimator_init()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00273">wind_estimator_periodic()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -654,11 +659,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00404">404</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00405">405</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00186">wind_estimator_step()</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00187">wind_estimator_step()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00425">wind_estimator_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00426">wind_estimator_init()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -748,9 +753,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00381">381</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00382">382</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>, and <a class="el" href="abi__sender__ids_8h_source.html#l00156">WIND_ESTIMATOR_ID</a>.</p>
+<p class="reference">References <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>, and <a class="el" href="abi__sender__ids_8h_source.html#l00156">WIND_ESTIMATOR_ID</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -780,9 +785,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00425">425</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00426">426</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="ins__flow_8c_source.html#l00187">counter</a>, <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, and <a class="el" href="wind__estimator_8c_source.html#l00404">thd_windestimate()</a>.</p>
+<p class="reference">References <a class="el" href="ins__flow_8c_source.html#l00188">counter</a>, <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, and <a class="el" href="wind__estimator_8c_source.html#l00405">thd_windestimate()</a>.</p>
 <div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
@@ -838,9 +843,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00272">272</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00273">273</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra_8h_source.html#l00795">ACCELS_FLOAT_OF_BFP</a>, <a class="el" href="downlink_8h_source.html#l00041">DefaultChannel</a>, <a class="el" href="downlink_8h_source.html#l00045">DefaultDevice</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00118">float_rmat_vmult()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00105">get_sys_time_msec()</a>, <a class="el" href="ins__mekf__wind_8cpp.html#a2bf4b5bc0789c828d12dc95c7ed7b98d">gravity()</a>, <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00094">FloatRates::p</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00095">FloatRates::q</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00064">FloatQuat::qi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00065">FloatQuat::qx</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00066">FloatQuat::qy</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00067">FloatQuat::qz</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00096">FloatRates::r</a>, <a class="el" href="state_8h_source.html#l01105">stateGetAccelBody_i()</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01624">stateGetAngleOfAttack_f()</a>, <a class="el" href="state_8h_source.html#l01392">stateGetBodyRates_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l01313">stateGetNedToBodyQuat_f()</a>, <a class="el" href="state_8h_source.html#l01319">stateGetNedToBodyRMat_f()</a>, <a class="el" href="state_8h_source.html#l01633">stateGetSideslip_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="wind__estimator_8c_source.html#l00108">time_step_before</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00030">ukf_U</a>, <a class="el" href="pprz__algebra_8h_source.html#l00147">VECT3_ADD</a>, <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>, <a class="el" href="wind__estimator_8c_source.html#l00186">wind_estimator_step()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra_8h_source.html#l00795">ACCELS_FLOAT_OF_BFP</a>, <a class="el" href="downlink_8h_source.html#l00041">DefaultChannel</a>, <a class="el" href="downlink_8h_source.html#l00045">DefaultDevice</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00118">float_rmat_vmult()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00105">get_sys_time_msec()</a>, <a class="el" href="ins__mekf__wind_8cpp.html#aad18a6d8d2ad304debb563b992991279">gravity()</a>, <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00094">FloatRates::p</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00095">FloatRates::q</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00064">FloatQuat::qi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00065">FloatQuat::qx</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00066">FloatQuat::qy</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00067">FloatQuat::qz</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00096">FloatRates::r</a>, <a class="el" href="state_8h_source.html#l01105">stateGetAccelBody_i()</a>, <a class="el" href="state_8h_source.html#l01214">stateGetAccelNed_f()</a>, <a class="el" href="state_8h_source.html#l01615">stateGetAirspeed_f()</a>, <a class="el" href="state_8h_source.html#l01624">stateGetAngleOfAttack_f()</a>, <a class="el" href="state_8h_source.html#l01392">stateGetBodyRates_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l01313">stateGetNedToBodyQuat_f()</a>, <a class="el" href="state_8h_source.html#l01319">stateGetNedToBodyRMat_f()</a>, <a class="el" href="state_8h_source.html#l01633">stateGetSideslip_f()</a>, <a class="el" href="state_8h_source.html#l01060">stateGetSpeedNed_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>, <a class="el" href="wind__estimator_8c_source.html#l00109">time_step_before</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00030">ukf_U</a>, <a class="el" href="pprz__algebra_8h_source.html#l00147">VECT3_ADD</a>, <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>, <a class="el" href="wind__estimator_8c_source.html#l00187">wind_estimator_step()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00064">NedCoor_f::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00065">NedCoor_f::y</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>, and <a class="el" href="pprz__geodetic__float_8h_source.html#l00066">NedCoor_f::z</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -852,7 +857,7 @@ Variables</h2></td></tr>
 <area shape="poly" title=" " alt="" coords="96,368,105,309,128,221,145,173,168,126,197,82,233,44,257,31,254,35,236,48,202,85,173,129,150,175,133,223,111,310,101,369"/>
 <area shape="rect" href="chibios_2mcu__periph_2sys__time__arch_8c.html#ad3cb294b0d1d74dfb511534b36a17960" title="Get the time in milliseconds since startup." alt="" coords="261,57,411,85"/>
 <area shape="poly" title=" " alt="" coords="97,368,109,316,134,243,152,203,174,164,201,127,233,96,248,88,245,92,236,100,205,131,179,167,157,205,139,245,115,318,103,369"/>
-<area shape="rect" href="ins__mekf__wind_8cpp.html#a2bf4b5bc0789c828d12dc95c7ed7b98d" title=" " alt="" coords="302,109,370,137"/>
+<area shape="rect" href="ins__mekf__wind_8cpp.html#aad18a6d8d2ad304debb563b992991279" title=" " alt="" coords="302,109,370,137"/>
 <area shape="poly" title=" " alt="" coords="99,368,114,325,141,265,180,202,205,173,233,148,259,134,289,126,285,130,261,139,236,152,209,177,185,205,146,268,119,327,104,370"/>
 <area shape="rect" href="wind__estimator_8c.html#a74cc0278d635a265eaeb50c18bbaf1d4" title=" " alt="" coords="279,161,392,189"/>
 <area shape="poly" title=" " alt="" coords="101,368,120,333,148,288,187,240,233,200,266,185,263,190,236,204,190,244,153,291,124,336,107,370"/>
@@ -955,9 +960,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00484">484</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00485">485</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
 </div>
 </div>
@@ -976,9 +981,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00500">500</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00501">501</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
 </div>
 </div>
@@ -997,9 +1002,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00492">492</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00493">493</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
 </div>
 </div>
@@ -1018,9 +1023,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00472">472</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00473">473</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
 </div>
 </div>
@@ -1039,9 +1044,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00458">458</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00459">459</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
 </div>
 </div>
@@ -1060,9 +1065,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00478">478</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00479">479</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
 </div>
 </div>
@@ -1081,9 +1086,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00466">466</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00467">467</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
 </div>
 </div>
@@ -1110,11 +1115,11 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00186">186</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00187">187</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">References <a class="el" href="logger__utils_8h_source.html#l00043">LogFileIsOpen</a>, <a class="el" href="wind__estimator_8c_source.html#l00102">MAT_EL</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, <a class="el" href="wind__estimator_8c_source.html#l00108">time_step_before</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00023">ukf_init</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00030">ukf_U</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l01088">UKF_Wind_Estimator_step()</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00033">ukf_Y</a>, and <a class="el" href="wind__estimator_8c_source.html#l00105">wind_estimator</a>.</p>
+<p class="reference">References <a class="el" href="logger__utils_8h_source.html#l00043">LogFileIsOpen</a>, <a class="el" href="wind__estimator_8c_source.html#l00103">MAT_EL</a>, <a class="el" href="logger__control__effectiveness_8c_source.html#l00040">pprzLogFile</a>, <a class="el" href="wind__estimator_8c_source.html#l00109">time_step_before</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00023">ukf_init</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00024">ukf_params</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00030">ukf_U</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l01088">UKF_Wind_Estimator_step()</a>, <a class="el" href="UKF__Wind__Estimator_8c_source.html#l00033">ukf_Y</a>, and <a class="el" href="wind__estimator_8c_source.html#l00106">wind_estimator</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00404">thd_windestimate()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00272">wind_estimator_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00405">thd_windestimate()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00273">wind_estimator_periodic()</a>.</p>
 <div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1183,9 +1188,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00108">108</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00109">109</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>, <a class="el" href="wind__estimator_8c_source.html#l00272">wind_estimator_periodic()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00186">wind_estimator_step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>, <a class="el" href="wind__estimator_8c_source.html#l00273">wind_estimator_periodic()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00187">wind_estimator_step()</a>.</p>
 
 </div>
 </div>
@@ -1201,9 +1206,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00105">105</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="wind__estimator_8c_source.html#l00106">106</a> of file <a class="el" href="wind__estimator_8c_source.html">wind_estimator.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00125">init_calculator()</a>, <a class="el" href="wind__estimator_8c_source.html#l00381">wind_estimator_event()</a>, <a class="el" href="wind__estimator_8c_source.html#l00272">wind_estimator_periodic()</a>, <a class="el" href="wind__estimator_8c_source.html#l00484">wind_estimator_Set_Q_VA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00500">wind_estimator_Set_Q_VA_SCALE()</a>, <a class="el" href="wind__estimator_8c_source.html#l00492">wind_estimator_Set_Q_WIND()</a>, <a class="el" href="wind__estimator_8c_source.html#l00472">wind_estimator_Set_R_AOA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00458">wind_estimator_Set_R_GS()</a>, <a class="el" href="wind__estimator_8c_source.html#l00478">wind_estimator_Set_R_SSA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00466">wind_estimator_Set_R_VA()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00186">wind_estimator_step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="wind__estimator_8c_source.html#l00126">init_calculator()</a>, <a class="el" href="wind__estimator_8c_source.html#l00382">wind_estimator_event()</a>, <a class="el" href="wind__estimator_8c_source.html#l00273">wind_estimator_periodic()</a>, <a class="el" href="wind__estimator_8c_source.html#l00485">wind_estimator_Set_Q_VA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00501">wind_estimator_Set_Q_VA_SCALE()</a>, <a class="el" href="wind__estimator_8c_source.html#l00493">wind_estimator_Set_Q_WIND()</a>, <a class="el" href="wind__estimator_8c_source.html#l00473">wind_estimator_Set_R_AOA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00459">wind_estimator_Set_R_GS()</a>, <a class="el" href="wind__estimator_8c_source.html#l00479">wind_estimator_Set_R_SSA()</a>, <a class="el" href="wind__estimator_8c_source.html#l00467">wind_estimator_Set_R_VA()</a>, and <a class="el" href="wind__estimator_8c_source.html#l00187">wind_estimator_step()</a>.</p>
 
 </div>
 </div>

@@ -97,6 +97,7 @@ $(function(){initNavTree('guidance__v__ref_8c.html','',''); });
 <p>Reference generation for vertical guidance.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="guidance__v__ref_8h_source.html">firmwares/rotorcraft/guidance/guidance_v_ref.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &quot;generated/airframe.h&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for guidance_v_ref.c:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -104,33 +105,37 @@ $(function(){initNavTree('guidance__v__ref_8c.html','',''); });
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="guidance__v__ref_8c__incl.png" border="0" usemap="#asw_2airborne_2firmwares_2rotorcraft_2guidance_2guidance__v__ref_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2firmwares_2rotorcraft_2guidance_2guidance__v__ref_8c" id="asw_2airborne_2firmwares_2rotorcraft_2guidance_2guidance__v__ref_8c">
-<area shape="rect" title="Reference generation for vertical guidance." alt="" coords="269,5,436,67"/>
-<area shape="rect" href="guidance__v__ref_8h.html" title="Reference generation for vertical guidance." alt="" coords="185,115,384,160"/>
-<area shape="poly" title=" " alt="" coords="333,66,310,104,306,100,330,70"/>
-<area shape="rect" title=" " alt="" coords="398,208,558,235"/>
-<area shape="poly" title=" " alt="" coords="374,65,463,195,458,195,372,70"/>
-<area shape="rect" title=" " alt="" coords="35,208,121,235"/>
-<area shape="poly" title=" " alt="" coords="228,162,126,204,124,199,231,158"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="80,283,236,311"/>
-<area shape="poly" title=" " alt="" coords="238,162,211,183,185,209,171,239,163,269,158,267,166,237,181,206,208,179,242,158"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="195,208,374,235"/>
-<area shape="poly" title=" " alt="" coords="286,158,287,193,282,191,283,162"/>
-<area shape="poly" title=" " alt="" coords="336,158,436,201,430,202,336,163"/>
-<area shape="rect" title=" " alt="" coords="5,359,68,387"/>
-<area shape="poly" title=" " alt="" coords="139,313,72,353,70,349,134,310"/>
-<area shape="rect" title=" " alt="" coords="92,359,162,387"/>
-<area shape="poly" title=" " alt="" coords="155,310,141,346,136,343,150,313"/>
-<area shape="rect" title=" " alt="" coords="278,359,331,387"/>
-<area shape="poly" title=" " alt="" coords="185,309,268,351,262,352,183,314"/>
-<area shape="rect" title=" " alt="" coords="187,359,254,387"/>
-<area shape="poly" title=" " alt="" coords="170,309,202,347,197,347,168,314"/>
-<area shape="poly" title=" " alt="" coords="260,237,194,278,192,273,264,235"/>
-<area shape="poly" title=" " alt="" coords="288,234,303,344,298,343,284,237"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="310,283,462,311"/>
-<area shape="poly" title=" " alt="" coords="303,233,358,274,353,274,302,238"/>
-<area shape="rect" title=" " alt="" coords="486,283,555,311"/>
-<area shape="poly" title=" " alt="" coords="327,233,473,280,468,281,326,239"/>
-<area shape="poly" title=" " alt="" coords="374,311,331,351,329,346,369,313"/>
+<area shape="rect" title="Reference generation for vertical guidance." alt="" coords="411,5,577,67"/>
+<area shape="rect" href="guidance__v__ref_8h.html" title="Reference generation for vertical guidance." alt="" coords="395,115,593,160"/>
+<area shape="poly" title=" " alt="" coords="495,65,496,101,492,98,493,70"/>
+<area shape="rect" title=" " alt="" coords="561,208,720,235"/>
+<area shape="poly" title=" " alt="" coords="551,65,581,87,607,113,628,153,639,194,634,192,623,155,602,117,578,91,551,70"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="295,283,421,311"/>
+<area shape="poly" title=" " alt="" coords="435,66,407,91,386,116,369,154,360,196,357,235,358,269,353,267,352,235,355,195,364,153,381,114,404,87,431,69"/>
+<area shape="rect" title=" " alt="" coords="451,208,537,235"/>
+<area shape="poly" title=" " alt="" coords="496,158,496,193,492,191,492,162"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="444,283,600,311"/>
+<area shape="poly" title=" " alt="" coords="470,159,455,178,444,196,438,215,442,234,458,256,482,276,476,275,455,260,437,236,433,215,439,194,451,175,466,162"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="106,208,285,235"/>
+<area shape="poly" title=" " alt="" coords="413,162,259,206,257,201,417,159"/>
+<area shape="poly" title=" " alt="" coords="533,158,607,200,601,200,533,163"/>
+<area shape="rect" title=" " alt="" coords="563,359,625,387"/>
+<area shape="poly" title=" " alt="" coords="536,309,573,349,568,347,534,314"/>
+<area shape="rect" title=" " alt="" coords="468,359,538,387"/>
+<area shape="poly" title=" " alt="" coords="521,310,512,346,509,342,517,313"/>
+<area shape="rect" title=" " alt="" coords="226,359,279,387"/>
+<area shape="poly" title=" " alt="" coords="477,311,295,363,294,358,471,312"/>
+<area shape="rect" title=" " alt="" coords="342,359,409,387"/>
+<area shape="poly" title=" " alt="" coords="498,311,416,354,414,349,493,312"/>
+<area shape="poly" title=" " alt="" coords="254,233,451,278,446,281,254,239"/>
+<area shape="poly" title=" " alt="" coords="103,238,62,249,27,265,15,275,9,285,9,296,16,309,28,320,47,329,99,345,212,365,209,369,97,350,45,334,25,324,12,313,4,297,4,283,11,271,24,261,60,244,107,234"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="119,283,271,311"/>
+<area shape="poly" title=" " alt="" coords="197,234,198,269,193,267,194,238"/>
+<area shape="rect" title=" " alt="" coords="26,283,95,311"/>
+<area shape="poly" title=" " alt="" coords="170,238,99,278,96,274,173,234"/>
+<area shape="poly" title=" " alt="" coords="207,309,236,347,231,346,204,314"/>
+<area shape="poly" title=" " alt="" coords="342,311,285,352,282,348,337,312"/>
+<area shape="poly" title=" " alt="" coords="363,309,371,345,366,342,359,314"/>
 </map>
 </div>
 </div>
@@ -138,9 +143,9 @@ $(function(){initNavTree('guidance__v__ref_8c.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:ac4ae2e21103b49408288902413d80176" id="r_ac4ae2e21103b49408288902413d80176"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4ae2e21103b49408288902413d80176">GUIDANCE_V_REF_MIN_ZDD</a>&#160;&#160;&#160;(-2.0*9.81)</td></tr>
+<tr class="memitem:ac4ae2e21103b49408288902413d80176" id="r_ac4ae2e21103b49408288902413d80176"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4ae2e21103b49408288902413d80176">GUIDANCE_V_REF_MIN_ZDD</a>&#160;&#160;&#160;(-2.0*<a class="el" href="group__math__isa.html#ga424ead36e871a77d13e408450460bc81">PPRZ_ISA_GRAVITY</a>)</td></tr>
 <tr class="memitem:a71d52b476a867a47c6a9293960b4e5ce" id="r_a71d52b476a867a47c6a9293960b4e5ce"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71d52b476a867a47c6a9293960b4e5ce">GV_MIN_ZDD</a>&#160;&#160;&#160;<a class="el" href="group__math__algebra__int.html#gaa6bb9343d0a10947a0824bc67cf4a47d">BFP_OF_REAL</a>(<a class="el" href="#ac4ae2e21103b49408288902413d80176">GUIDANCE_V_REF_MIN_ZDD</a>, <a class="el" href="guidance__v__ref_8h.html#a56ce61e48bdd6a1384b5d330e79d38d6">GV_ZDD_REF_FRAC</a>)</td></tr>
-<tr class="memitem:a460620357a4cf9177140f11ef5de8fcc" id="r_a460620357a4cf9177140f11ef5de8fcc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a460620357a4cf9177140f11ef5de8fcc">GUIDANCE_V_REF_MAX_ZDD</a>&#160;&#160;&#160;( 0.8*9.81)</td></tr>
+<tr class="memitem:a460620357a4cf9177140f11ef5de8fcc" id="r_a460620357a4cf9177140f11ef5de8fcc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a460620357a4cf9177140f11ef5de8fcc">GUIDANCE_V_REF_MAX_ZDD</a>&#160;&#160;&#160;( 0.8*<a class="el" href="group__math__isa.html#ga424ead36e871a77d13e408450460bc81">PPRZ_ISA_GRAVITY</a>)</td></tr>
 <tr class="memitem:a0f9c7ad43b095fd085888d547b7a2bb3" id="r_a0f9c7ad43b095fd085888d547b7a2bb3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f9c7ad43b095fd085888d547b7a2bb3">GV_MAX_ZDD</a>&#160;&#160;&#160;<a class="el" href="group__math__algebra__int.html#gaa6bb9343d0a10947a0824bc67cf4a47d">BFP_OF_REAL</a>(<a class="el" href="#a460620357a4cf9177140f11ef5de8fcc">GUIDANCE_V_REF_MAX_ZDD</a>, <a class="el" href="guidance__v__ref_8h.html#a56ce61e48bdd6a1384b5d330e79d38d6">GV_ZDD_REF_FRAC</a>)</td></tr>
 <tr class="memitem:a3106b6a870bf88bb7a3efad7d1b7b260" id="r_a3106b6a870bf88bb7a3efad7d1b7b260"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3106b6a870bf88bb7a3efad7d1b7b260">GUIDANCE_V_REF_MAX_Z_DIFF</a>&#160;&#160;&#160;10.0</td></tr>
 <tr class="memdesc:a3106b6a870bf88bb7a3efad7d1b7b260"><td class="mdescLeft">&#160;</td><td class="mdescRight">maximum distance altitude setpoint is advanced in climb mode  <br /></td></tr>
@@ -192,7 +197,7 @@ Variables</h2></td></tr>
 
 <p>maximum distance altitude setpoint is advanced in climb mode </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00063">63</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00064">64</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
 </div>
 </div>
@@ -203,12 +208,12 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define GUIDANCE_V_REF_MAX_ZDD&#160;&#160;&#160;( 0.8*9.81)</td>
+          <td class="memname">#define GUIDANCE_V_REF_MAX_ZDD&#160;&#160;&#160;( 0.8*<a class="el" href="group__math__isa.html#ga424ead36e871a77d13e408450460bc81">PPRZ_ISA_GRAVITY</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00057">57</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00058">58</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
 </div>
 </div>
@@ -219,12 +224,12 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define GUIDANCE_V_REF_MIN_ZDD&#160;&#160;&#160;(-2.0*9.81)</td>
+          <td class="memname">#define GUIDANCE_V_REF_MIN_ZDD&#160;&#160;&#160;(-2.0*<a class="el" href="group__math__isa.html#ga424ead36e871a77d13e408450460bc81">PPRZ_ISA_GRAVITY</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00052">52</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00053">53</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
 </div>
 </div>
@@ -240,7 +245,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00072">72</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00073">73</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
 </div>
 </div>
@@ -256,7 +261,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00075">75</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00076">76</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
 </div>
 </div>
@@ -272,9 +277,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00065">65</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00066">66</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -290,9 +295,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00068">68</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00069">69</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -308,9 +313,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00059">59</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00060">60</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -326,9 +331,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00067">67</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00068">68</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -344,9 +349,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00054">54</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00055">55</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -362,9 +367,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00080">80</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00081">81</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>.</p>
 
 </div>
 </div>
@@ -380,9 +385,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00079">79</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00080">80</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>.</p>
 
 </div>
 </div>
@@ -398,9 +403,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00085">85</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00086">86</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -416,9 +421,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00084">84</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00085">85</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -434,7 +439,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00083">83</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00084">84</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
 </div>
 </div>
@@ -450,9 +455,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00078">78</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00079">79</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>.</p>
 
 </div>
 </div>
@@ -468,9 +473,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00077">77</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00078">78</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>.</p>
 
 </div>
 </div>
@@ -499,9 +504,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00087">87</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00088">88</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__v__ref_8c_source.html#l00047">gv_z_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00075">GV_Z_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00041">gv_zd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00066">GV_ZD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00035">gv_zdd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00057">GV_ZDD_REF_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00078">INT32_ACCEL_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00068">INT32_POS_FRAC</a>, and <a class="el" href="pprz__algebra__int_8h_source.html#l00073">INT32_SPEED_FRAC</a>.</p>
+<p class="reference">References <a class="el" href="guidance__v__ref_8c_source.html#l00048">gv_z_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00075">GV_Z_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00042">gv_zd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00066">GV_ZD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00036">gv_zdd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00057">GV_ZDD_REF_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00078">INT32_ACCEL_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00068">INT32_POS_FRAC</a>, and <a class="el" href="pprz__algebra__int_8h_source.html#l00073">INT32_SPEED_FRAC</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00285">guidance_v_set_ref()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
@@ -553,9 +558,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00095">95</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00096">96</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__v__ref_8c_source.html#l00068">GV_MAX_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00059">GV_MAX_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00067">GV_MIN_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00054">GV_MIN_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00080">GV_OMEGA_2</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00079">GV_OMEGA_2_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00047">gv_z_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00075">GV_Z_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00041">gv_zd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00066">GV_ZD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00035">gv_zdd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00057">GV_ZDD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00078">GV_ZETA_OMEGA</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00077">GV_ZETA_OMEGA_FRAC</a>, and <a class="el" href="pprz__algebra__int_8h_source.html#l00068">INT32_POS_FRAC</a>.</p>
+<p class="reference">References <a class="el" href="guidance__v__ref_8c_source.html#l00069">GV_MAX_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00060">GV_MAX_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00068">GV_MIN_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00055">GV_MIN_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00081">GV_OMEGA_2</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00080">GV_OMEGA_2_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00048">gv_z_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00075">GV_Z_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00042">gv_zd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00066">GV_ZD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00036">gv_zdd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00057">GV_ZDD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00079">GV_ZETA_OMEGA</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00078">GV_ZETA_OMEGA_FRAC</a>, and <a class="el" href="pprz__algebra__int_8h_source.html#l00068">INT32_POS_FRAC</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00305">guidance_v_from_nav()</a>, and <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00346">guidance_v_guided_run()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
@@ -619,9 +624,9 @@ Variables</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00129">129</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00130">130</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">References <a class="el" href="guidance__v__ref_8c_source.html#l00065">GV_MAX_Z_DIFF</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00068">GV_MAX_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00059">GV_MAX_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00067">GV_MIN_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00054">GV_MIN_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00085">GV_REF_INV_THAU</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00084">GV_REF_INV_THAU_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00047">gv_z_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00075">GV_Z_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00041">gv_zd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00066">GV_ZD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00035">gv_zdd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00057">GV_ZDD_REF_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00068">INT32_POS_FRAC</a>, and <a class="el" href="pprz__algebra__int_8h_source.html#l00073">INT32_SPEED_FRAC</a>.</p>
+<p class="reference">References <a class="el" href="guidance__v__ref_8c_source.html#l00066">GV_MAX_Z_DIFF</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00069">GV_MAX_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00060">GV_MAX_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00068">GV_MIN_ZD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00055">GV_MIN_ZDD</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00086">GV_REF_INV_THAU</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00085">GV_REF_INV_THAU_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00048">gv_z_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00075">GV_Z_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00042">gv_zd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00066">GV_ZD_REF_FRAC</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00036">gv_zdd_ref</a>, <a class="el" href="guidance__v__ref_8h_source.html#l00057">GV_ZDD_REF_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00068">INT32_POS_FRAC</a>, and <a class="el" href="pprz__algebra__int_8h_source.html#l00073">INT32_SPEED_FRAC</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00305">guidance_v_from_nav()</a>, <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00346">guidance_v_guided_run()</a>, and <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00223">guidance_v_run()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
@@ -673,9 +678,9 @@ Variables</h2></td></tr>
 
 <p>reference model altitude in meters (output) fixed point representation with <a class="el" href="guidance__v__ref_8h.html#a3d96f130f69bd6fa87c9eb2ca2ec4640" title="number of bits for the fractional part of gv_z_ref">GV_Z_REF_FRAC</a> Q37.26 : </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00047">47</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00048">48</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00294">guidance_v_update_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00087">gv_set_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00294">guidance_v_update_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00088">gv_set_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -693,9 +698,9 @@ Variables</h2></td></tr>
 
 <p>reference model vertical speed in meters/sec (output) fixed point representation with <a class="el" href="guidance__v__ref_8h.html#a055f3597b97d42c30aa9332337149c19" title="number of bits for the fractional part of gv_zd_ref">GV_ZD_REF_FRAC</a> Q14.17 : accuracy 0.0000076 , range 16384m/s2 </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00041">41</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00042">42</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00294">guidance_v_update_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00087">gv_set_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00294">guidance_v_update_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00088">gv_set_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>
@@ -713,9 +718,9 @@ Variables</h2></td></tr>
 
 <p>reference model vertical accel in meters/s^2 (output) fixed point representation with <a class="el" href="guidance__v__ref_8h.html#a56ce61e48bdd6a1384b5d330e79d38d6" title="number of bits for the fractional part of gv_zdd_ref">GV_ZDD_REF_FRAC</a> Q23.8 : accuracy 0.0039 , range 8388km/s^2 </p>
 
-<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00035">35</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="guidance__v__ref_8c_source.html#l00036">36</a> of file <a class="el" href="guidance__v__ref_8c_source.html">guidance_v_ref.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00294">guidance_v_update_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00087">gv_set_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00095">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00129">gv_update_ref_from_zd_sp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="rotorcraft_2guidance_2guidance__v_8c_source.html#l00294">guidance_v_update_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00088">gv_set_ref()</a>, <a class="el" href="guidance__v__ref_8c_source.html#l00096">gv_update_ref_from_z_sp()</a>, and <a class="el" href="guidance__v__ref_8c_source.html#l00130">gv_update_ref_from_zd_sp()</a>.</p>
 
 </div>
 </div>

@@ -97,15 +97,18 @@ $(function(){initNavTree('pprz__geodetic__utm_8h.html','',''); });
 <p>Constants UTM (Mercator) projections.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;std.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__geodetic_8h_source.html">math/pprz_geodetic.h</a>&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for pprz_geodetic_utm.h:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="pprz__geodetic__utm_8h__incl.png" border="0" usemap="#asw_2airborne_2math_2pprz__geodetic__utm_8h" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2math_2pprz__geodetic__utm_8h" id="asw_2airborne_2math_2pprz__geodetic__utm_8h">
-<area shape="rect" title="Constants UTM (Mercator) projections." alt="" coords="5,5,173,50"/>
-<area shape="rect" title=" " alt="" coords="62,98,116,126"/>
-<area shape="poly" title=" " alt="" coords="91,48,92,83,86,82,87,52"/>
+<area shape="rect" title="Constants UTM (Mercator) projections." alt="" coords="14,5,181,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,59,126"/>
+<area shape="poly" title=" " alt="" coords="82,49,54,87,50,84,78,52"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="83,98,245,126"/>
+<area shape="poly" title=" " alt="" coords="116,48,146,86,141,86,114,53"/>
 </map>
 </div>
 </div><div class="textblock"><div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>This graph shows which files directly or indirectly include this file:</div>
@@ -134,7 +137,7 @@ Macros</h2></td></tr>
 <tr class="memitem:ga307c72605e3713972b4f4fb2d53ea20e" id="r_ga307c72605e3713972b4f4fb2d53ea20e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga307c72605e3713972b4f4fb2d53ea20e">K0</a>&#160;&#160;&#160;0.9996</td></tr>
 <tr class="memitem:ga84f493cc544c5ccd1fd9be8653e4f974" id="r_ga84f493cc544c5ccd1fd9be8653e4f974"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga84f493cc544c5ccd1fd9be8653e4f974">DELTA_EAST</a>&#160;&#160;&#160;500000.</td></tr>
 <tr class="memitem:ga9712f5643bfd305111af1446550d42e1" id="r_ga9712f5643bfd305111af1446550d42e1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga9712f5643bfd305111af1446550d42e1">DELTA_NORTH</a>&#160;&#160;&#160;0.</td></tr>
-<tr class="memitem:ga955f504eccf76b4eb2489c0adab03121" id="r_ga955f504eccf76b4eb2489c0adab03121"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga955f504eccf76b4eb2489c0adab03121">A</a>&#160;&#160;&#160;6378137.0</td></tr>
+<tr class="memitem:ga955f504eccf76b4eb2489c0adab03121" id="r_ga955f504eccf76b4eb2489c0adab03121"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga955f504eccf76b4eb2489c0adab03121">A</a>&#160;&#160;&#160;<a class="el" href="group__math__geodetic__generic.html#ga1d4d88651d6bac86f216390e64f88314">PPRZ_GEODETIC_WGS84_A</a></td></tr>
 <tr class="memitem:ga0240ac851181b84ac374872dc5434ee4" id="r_ga0240ac851181b84ac374872dc5434ee4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga0240ac851181b84ac374872dc5434ee4">N</a>&#160;&#160;&#160;(<a class="el" href="group__math__geodetic__utm.html#ga307c72605e3713972b4f4fb2d53ea20e">K0</a>*<a class="el" href="group__math__geodetic__utm.html#ga955f504eccf76b4eb2489c0adab03121">A</a>)</td></tr>
 <tr class="memitem:ga9f746e2071fa15c7848f25af2aadb7ff" id="r_ga9f746e2071fa15c7848f25af2aadb7ff"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga9f746e2071fa15c7848f25af2aadb7ff">LambdaOfUtmZone</a>(utm_zone)</td></tr>
 <tr class="memitem:ga83562c4d230d5c58ed2b9b950b8885b0" id="r_ga83562c4d230d5c58ed2b9b950b8885b0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__math__geodetic__utm.html#ga83562c4d230d5c58ed2b9b950b8885b0">UtmZoneOfLlaLonRad</a>(lla_lon)</td></tr>

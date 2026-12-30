@@ -1,5 +1,7 @@
 var NAVTREEINDEX98 =
 {
+"invensense3__regs_8h.html#a024f4cb87b30a771b1ffc9169bdc3d2c":[9,0,1,0,7,56,89],
+"invensense3__regs_8h.html#a036e887d3bdd983690635043859710cc":[9,0,1,0,7,56,87],
 "invensense3__regs_8h.html#a03fccba1b45971e4a8ac22de7a9c1685":[9,0,1,0,7,56,142],
 "invensense3__regs_8h.html#a0773899ccd20e25444ac42bc5d13b514":[9,0,1,0,7,56,90],
 "invensense3__regs_8h.html#a07e746eaf91f8c73eeef096ceed99bfb":[9,0,1,0,7,56,53],
@@ -247,7 +249,5 @@ var NAVTREEINDEX98 =
 "iomcu_8c.html#af8c9a1c1ba718021e4dee5895c43ca29":[9,0,1,0,6,38,5,2,5],
 "iomcu_8c.html#afb2ac51042a1e538652ef5a5819b20de":[9,0,1,0,6,38,5,6],
 "iomcu_8c.html#afdd5b2e6f4742c8119b7ab61fff92c59":[9,0,1,0,6,38,5,3,0],
-"iomcu_8c.html#structpage__GPIO":[9,0,1,0,6,38,5,5],
-"iomcu_8c.html#structpage__config":[9,0,1,0,6,38,5,1],
-"iomcu_8c.html#structpage__mixing":[9,0,1,0,6,38,5,4]
+"iomcu_8c.html#structpage__GPIO":[9,0,1,0,6,38,5,5]
 };

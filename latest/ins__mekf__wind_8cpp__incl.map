@@ -1,32 +1,36 @@
 <map id="sw/airborne/modules/ins/ins_mekf_wind.cpp" name="sw/airborne/modules/ins/ins_mekf_wind.cpp">
-<area shape="rect" id="Node000001" title="Multiplicative Extended Kalman Filter in rotation matrix formulation." alt="" coords="231,5,404,50"/>
-<area shape="rect" id="Node000002" href="$ins__mekf__wind_8h.html" title="Multiplicative Extended Kalman Filter in rotation matrix formulation." alt="" coords="50,98,214,143"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="271,53,191,93,188,89,275,49"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="238,106,397,134"/>
-<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="318,48,320,92,315,90,316,53"/>
-<area shape="rect" id="Node000013" title=" " alt="" coords="421,106,523,134"/>
-<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="354,48,439,98,434,99,354,53"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,435,59,462"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="91,146,68,166,48,192,35,221,26,251,20,315,22,374,29,420,23,420,17,374,14,315,21,250,30,219,43,189,65,162,94,141"/>
-<area shape="rect" id="Node000004" href="$pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="218,283,409,311"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="161,141,221,189,296,271,291,272,217,193,161,146"/>
-<area shape="rect" id="Node000010" href="$pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="57,191,207,235"/>
-<area shape="poly" id="edge12_Node000002_Node000010" title=" " alt="" coords="133,140,135,176,129,175,131,146"/>
-<area shape="rect" id="Node000005" href="$pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="301,359,419,387"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="323,309,346,347,341,345,321,314"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="161,435,223,462"/>
-<area shape="poly" id="edge11_Node000004_Node000006" title=" " alt="" coords="233,313,159,334,129,347,110,361,106,369,105,377,113,394,130,410,153,427,147,427,127,415,109,397,100,378,101,368,106,357,126,342,157,329,237,310"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="421,435,488,462"/>
-<area shape="poly" id="edge10_Node000004_Node000008" title=" " alt="" coords="358,309,398,328,417,341,433,357,449,388,455,421,451,418,444,390,429,361,413,345,395,333,358,314"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="120,359,277,387"/>
-<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="295,310,233,353,230,348,290,313"/>
-<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="301,390,75,440,73,435,300,385"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="333,387,236,431,235,426,327,388"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="325,435,395,462"/>
-<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="362,385,362,421,358,417,358,389"/>
-<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="378,385,429,425,423,425,376,390"/>
-<area shape="poly" id="edge15_Node000010_Node000003" title=" " alt="" coords="99,238,79,259,60,285,46,319,38,355,34,420,28,419,33,355,41,317,55,282,75,255,101,234"/>
-<area shape="poly" id="edge14_Node000010_Node000004" title=" " alt="" coords="180,233,273,276,268,278,180,239"/>
-<area shape="rect" id="Node000011" href="$pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="70,283,194,311"/>
-<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="133,233,135,268,129,267,131,238"/>
+<area shape="rect" id="Node000001" title="Multiplicative Extended Kalman Filter in rotation matrix formulation." alt="" coords="524,5,698,50"/>
+<area shape="rect" id="Node000002" href="$ins__mekf__wind_8h.html" title="Multiplicative Extended Kalman Filter in rotation matrix formulation." alt="" coords="437,98,601,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="591,49,553,89,550,85,587,52"/>
+<area shape="rect" id="Node000012" href="$pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="444,359,570,387"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="522,40,497,50,470,62,446,78,427,100,409,126,401,143,396,163,395,189,400,221,413,261,435,310,451,331,472,351,467,350,447,335,430,312,408,263,395,223,390,190,390,163,396,141,404,123,422,96,443,74,467,58,495,45,526,38"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="625,106,784,134"/>
+<area shape="poly" id="edge19_Node000001_Node000013" title=" " alt="" coords="634,48,683,96,678,95,633,53"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="808,106,910,134"/>
+<area shape="poly" id="edge20_Node000001_Node000014" title=" " alt="" coords="671,48,812,100,806,101,671,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="530,435,583,462"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="574,140,606,161,630,189,640,225,639,271,628,326,606,388,581,425,578,420,601,385,623,325,634,271,635,226,625,192,602,165,574,146"/>
+<area shape="rect" id="Node000004" href="$pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="137,283,328,311"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="482,145,269,277,266,273,486,141"/>
+<area shape="rect" id="Node000010" href="$pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="465,191,616,235"/>
+<area shape="poly" id="edge12_Node000002_Node000010" title=" " alt="" coords="525,141,534,177,529,175,523,145"/>
+<area shape="rect" id="Node000005" href="$pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="71,359,188,387"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="212,313,162,352,159,348,216,310"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="5,435,68,462"/>
+<area shape="poly" id="edge11_Node000004_Node000006" title=" " alt="" coords="143,313,100,332,79,345,61,361,46,389,40,420,35,418,41,387,57,357,76,340,97,327,146,310"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="192,435,260,462"/>
+<area shape="poly" id="edge10_Node000004_Node000008" title=" " alt="" coords="234,310,230,420,225,418,230,313"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="264,359,420,387"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="253,309,312,350,307,350,252,314"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="189,382,515,438,513,442,189,387"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="116,386,66,427,63,423,111,388"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="95,435,165,462"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="132,385,132,420,127,418,128,389"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="148,385,199,425,194,425,146,390"/>
+<area shape="poly" id="edge15_Node000010_Node000003" title=" " alt="" coords="559,233,574,257,584,283,592,335,584,387,572,423,569,419,579,386,587,335,579,284,569,259,557,238"/>
+<area shape="poly" id="edge14_Node000010_Node000004" title=" " alt="" coords="462,236,297,281,296,276,467,233"/>
+<area shape="rect" id="Node000011" href="$pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="445,283,569,311"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="534,234,520,271,516,267,530,238"/>
+<area shape="poly" id="edge17_Node000012_Node000003" title=" " alt="" coords="517,385,542,423,537,421,515,390"/>
+<area shape="poly" id="edge18_Node000012_Node000008" title=" " alt="" coords="460,387,275,437,274,432,454,387"/>
 </map>

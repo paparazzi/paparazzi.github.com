@@ -700,7 +700,7 @@ Zero the differential pressures, true while running. </td></tr>
 
 <p class="definition">Definition at line <a class="el" href="air__data_8h_source.html#l00042">42</a> of file <a class="el" href="air__data_8h_source.html">air_data.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00700">air_data_finish_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00239">air_data_get_sensor()</a>, <a class="el" href="air__data_8c_source.html#l00371">air_data_get_wind()</a>, <a class="el" href="air__data_8c_source.html#l00922">air_data_init()</a>, <a class="el" href="air__data_8c_source.html#l00820">air_data_next()</a>, <a class="el" href="air__data_8c_source.html#l00294">air_data_select()</a>, <a class="el" href="air__data_8c_source.html#l00399">air_data_select_wind()</a>, <a class="el" href="air__data_8c_source.html#l00669">air_data_start_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00847">send_airspeed_raw()</a>, and <a class="el" href="air__data_8c_source.html#l00894">send_wind_raw()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00701">air_data_finish_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00240">air_data_get_sensor()</a>, <a class="el" href="air__data_8c_source.html#l00372">air_data_get_wind()</a>, <a class="el" href="air__data_8c_source.html#l00923">air_data_init()</a>, <a class="el" href="air__data_8c_source.html#l00821">air_data_next()</a>, <a class="el" href="air__data_8c_source.html#l00295">air_data_select()</a>, <a class="el" href="air__data_8c_source.html#l00400">air_data_select_wind()</a>, <a class="el" href="air__data_8c_source.html#l00670">air_data_start_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00848">send_airspeed_raw()</a>, and <a class="el" href="air__data_8c_source.html#l00895">send_wind_raw()</a>.</p>
 
 </div>
 </div>
@@ -731,9 +731,9 @@ Zero the differential pressures, true while running. </td></tr>
 <p><a class="el" href="nav__survey__poly__rotorcraft_8c.html#structLine">Line</a> up the barometers with the one in use and reset the QFE (setting handler). </p>
 <p>Refused while the motors are armed, unless <a class="el" href="#a6587934f62ab178a9158bc740e8503e8" title="Allow the calibration while the motors are armed.">AirData.calib_armed</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00746">746</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00747">747</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="air__data_8c_source.html#l00669">air_data_start_calibration()</a>, and <a class="el" href="air__data_8c_source.html#l00198">calib_running</a>.</p>
+<p class="reference">References <a class="el" href="air__data_8c_source.html#l00670">air_data_start_calibration()</a>, and <a class="el" href="air__data_8c_source.html#l00199">calib_running</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -778,11 +778,11 @@ Zero the differential pressures, true while running. </td></tr>
 <p>Return AMSL (altitude AboveSeaLevel). </p>
 <p>If AMSL from baro is valid, return that, otherwise from gps. </p>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00988">988</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00989">989</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="air__data_8c_source.html#l00177">air_data</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00057">LlaCoor_f::alt</a>, and <a class="el" href="state_8h_source.html#l00868">stateGetPositionLla_f()</a>.</p>
+<p class="reference">References <a class="el" href="air__data_8c_source.html#l00178">air_data</a>, <a class="el" href="pprz__geodetic__float_8h_source.html#l00057">LlaCoor_f::alt</a>, and <a class="el" href="state_8h_source.html#l00868">stateGetPositionLla_f()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>.</p>
 <div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
@@ -891,11 +891,11 @@ Zero the differential pressures, true while running. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The sensor, NULL if not found or full </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00239">239</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00240">240</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="abi__common_8h_source.html#l00086">ABI_DISABLE</a>, <a class="el" href="air__data_8h_source.html#l00056">air_data_sensor_t::abi_id</a>, <a class="el" href="air__data_8h_source.html#l00042">AIR_DATA_MAX_SENSORS</a>, <a class="el" href="air__data_8c_source.html#l00209">air_data_sensor_defaults()</a>, and <a class="el" href="cc2500__compat_8h_source.html#l00068">sensors</a>.</p>
+<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="abi__common_8h_source.html#l00086">ABI_DISABLE</a>, <a class="el" href="air__data_8h_source.html#l00056">air_data_sensor_t::abi_id</a>, <a class="el" href="air__data_8h_source.html#l00042">AIR_DATA_MAX_SENSORS</a>, <a class="el" href="air__data_8c_source.html#l00210">air_data_sensor_defaults()</a>, and <a class="el" href="cc2500__compat_8h_source.html#l00068">sensors</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00813">air_data_sensor_temp()</a>, <a class="el" href="air__data_8c_source.html#l00760">air_data_SetAirspeedFilter()</a>, <a class="el" href="air__data_8c_source.html#l00570">airspeed_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00510">baro_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00541">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00832">send_baro_raw()</a>, and <a class="el" href="air__data_8c_source.html#l00599">temp_raw_cb()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00814">air_data_sensor_temp()</a>, <a class="el" href="air__data_8c_source.html#l00761">air_data_SetAirspeedFilter()</a>, <a class="el" href="air__data_8c_source.html#l00571">airspeed_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00511">baro_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00542">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00833">send_baro_raw()</a>, and <a class="el" href="air__data_8c_source.html#l00600">temp_raw_cb()</a>.</p>
 <div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
@@ -970,9 +970,9 @@ Zero the differential pressures, true while running. </td></tr>
 <p>Called at startup.</p>
 <p>Called at startup. Bind ABI messages </p>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00922">922</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00923">923</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="abi__common_8h_source.html#l00086">ABI_DISABLE</a>, <a class="el" href="air__data_8h_source.html#l00056">air_data_sensor_t::abi_id</a>, <a class="el" href="air__data_8c_source.html#l00177">air_data</a>, <a class="el" href="air__data_8h_source.html#l00042">AIR_DATA_MAX_SENSORS</a>, <a class="el" href="air__data_8c_source.html#l00209">air_data_sensor_defaults()</a>, <a class="el" href="air__data_8c_source.html#l00570">airspeed_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00192">airspeed_raw_ev</a>, <a class="el" href="air__data_8c_source.html#l00195">baro_health_counter</a>, <a class="el" href="air__data_8c_source.html#l00510">baro_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00192">baro_raw_ev</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="air__data_8c_source.html#l00541">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00192">diff_raw_ev</a>, <a class="el" href="air__data_8c_source.html#l00651">incidence_cb()</a>, <a class="el" href="air__data_8c_source.html#l00192">incidence_ev</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="air__data_8c_source.html#l00876">send_air_data()</a>, <a class="el" href="air__data_8c_source.html#l00847">send_airspeed_raw()</a>, <a class="el" href="air__data_8c_source.html#l00886">send_amsl()</a>, <a class="el" href="air__data_8c_source.html#l00832">send_baro_raw()</a>, <a class="el" href="air__data_8c_source.html#l00894">send_wind_raw()</a>, <a class="el" href="cc2500__compat_8h_source.html#l00068">sensors</a>, <a class="el" href="air__data_8c_source.html#l00599">temp_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00192">temp_raw_ev</a>, <a class="el" href="air__data_8c_source.html#l00624">wind_raw_cb()</a>, and <a class="el" href="air__data_8c_source.html#l00192">wind_raw_ev</a>.</p>
+<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00080">ABI_BROADCAST</a>, <a class="el" href="abi__common_8h_source.html#l00086">ABI_DISABLE</a>, <a class="el" href="air__data_8h_source.html#l00056">air_data_sensor_t::abi_id</a>, <a class="el" href="air__data_8c_source.html#l00178">air_data</a>, <a class="el" href="air__data_8h_source.html#l00042">AIR_DATA_MAX_SENSORS</a>, <a class="el" href="air__data_8c_source.html#l00210">air_data_sensor_defaults()</a>, <a class="el" href="air__data_8c_source.html#l00571">airspeed_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00193">airspeed_raw_ev</a>, <a class="el" href="air__data_8c_source.html#l00196">baro_health_counter</a>, <a class="el" href="air__data_8c_source.html#l00511">baro_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00193">baro_raw_ev</a>, <a class="el" href="telemetry_8h_source.html#l00066">DefaultPeriodic</a>, <a class="el" href="air__data_8c_source.html#l00542">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00193">diff_raw_ev</a>, <a class="el" href="air__data_8c_source.html#l00652">incidence_cb()</a>, <a class="el" href="air__data_8c_source.html#l00193">incidence_ev</a>, <a class="el" href="preflight__checks_8c_source.html#l00068">preflight_check_register()</a>, <a class="el" href="telemetry_8c_source.html#l00051">register_periodic_telemetry()</a>, <a class="el" href="air__data_8c_source.html#l00877">send_air_data()</a>, <a class="el" href="air__data_8c_source.html#l00848">send_airspeed_raw()</a>, <a class="el" href="air__data_8c_source.html#l00887">send_amsl()</a>, <a class="el" href="air__data_8c_source.html#l00833">send_baro_raw()</a>, <a class="el" href="air__data_8c_source.html#l00895">send_wind_raw()</a>, <a class="el" href="cc2500__compat_8h_source.html#l00068">sensors</a>, <a class="el" href="air__data_8c_source.html#l00600">temp_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00193">temp_raw_ev</a>, <a class="el" href="air__data_8c_source.html#l00625">wind_raw_cb()</a>, and <a class="el" href="air__data_8c_source.html#l00193">wind_raw_ev</a>.</p>
 <div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1140,9 +1140,9 @@ Zero the differential pressures, true while running. </td></tr>
 
 <p>Parse the WIND_INFO datalink message: a wind source, an airspeed estimate and the ground temperature. </p>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01116">1116</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01117">1117</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="air__data_8c_source.html#l01238">eas_from_tas()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="air__data_8h_source.html#l00063">air_data_sensor_t::stamp</a>, <a class="el" href="abi__common_8h_source.html#l00094">TEMPERATURE_TYPE_GROUND</a>, <a class="el" href="abi__sender__ids_8h_source.html#l00172">WIND_INFO_SENDER_ID</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>.</p>
+<p class="reference">References <a class="el" href="e__identification__fr_8c_source.html#l00040">dev</a>, <a class="el" href="air__data_8c_source.html#l01239">eas_from_tas()</a>, <a class="el" href="chibios_2mcu__periph_2sys__time__arch_8c_source.html#l00078">get_sys_time_usec()</a>, <a class="el" href="air__data_8h_source.html#l00063">air_data_sensor_t::stamp</a>, <a class="el" href="abi__common_8h_source.html#l00094">TEMPERATURE_TYPE_GROUND</a>, <a class="el" href="abi__sender__ids_8h_source.html#l00172">WIND_INFO_SENDER_ID</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>.</p>
 <div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1212,9 +1212,9 @@ Zero the differential pressures, true while running. </td></tr>
 <p>Check health. </p>
 <p>Needs to be called periodically. </p>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01079">1079</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01080">1080</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00086">ABI_DISABLE</a>, <a class="el" href="air__data_8c_source.html#l00177">air_data</a>, <a class="el" href="air__data_8c_source.html#l00133">AIR_DATA_CALIB_BOOT_DELAY</a>, <a class="el" href="air__data_8c_source.html#l00121">AIR_DATA_CALIB_TIME</a>, <a class="el" href="air__data_8c_source.html#l00700">air_data_finish_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00355">air_data_select_airspeed()</a>, <a class="el" href="air__data_8c_source.html#l00349">air_data_select_baro()</a>, <a class="el" href="air__data_8c_source.html#l00361">air_data_select_temp()</a>, <a class="el" href="air__data_8c_source.html#l00669">air_data_start_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00421">air_data_update_wind()</a>, <a class="el" href="air__data_8c_source.html#l00195">baro_health_counter</a>, <a class="el" href="air__data_8c_source.html#l00198">calib_running</a>, <a class="el" href="air__data_8c_source.html#l00202">calib_start</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
+<p class="reference">References <a class="el" href="abi__common_8h_source.html#l00086">ABI_DISABLE</a>, <a class="el" href="air__data_8c_source.html#l00178">air_data</a>, <a class="el" href="air__data_8c_source.html#l00134">AIR_DATA_CALIB_BOOT_DELAY</a>, <a class="el" href="air__data_8c_source.html#l00122">AIR_DATA_CALIB_TIME</a>, <a class="el" href="air__data_8c_source.html#l00701">air_data_finish_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00356">air_data_select_airspeed()</a>, <a class="el" href="air__data_8c_source.html#l00350">air_data_select_baro()</a>, <a class="el" href="air__data_8c_source.html#l00362">air_data_select_temp()</a>, <a class="el" href="air__data_8c_source.html#l00670">air_data_start_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00422">air_data_update_wind()</a>, <a class="el" href="air__data_8c_source.html#l00196">baro_health_counter</a>, <a class="el" href="air__data_8c_source.html#l00199">calib_running</a>, <a class="el" href="air__data_8c_source.html#l00203">calib_start</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
 <div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-12-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1288,9 +1288,9 @@ Zero the differential pressures, true while running. </td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00760">760</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00761">761</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="air__data_8c_source.html#l00177">air_data</a>, <a class="el" href="air__data_8c_source.html#l00217">air_data_filter_init()</a>, <a class="el" href="air__data_8c_source.html#l00239">air_data_get_sensor()</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
+<p class="reference">References <a class="el" href="air__data_8c_source.html#l00178">air_data</a>, <a class="el" href="air__data_8c_source.html#l00218">air_data_filter_init()</a>, <a class="el" href="air__data_8c_source.html#l00240">air_data_get_sensor()</a>, and <a class="el" href="light__scheduler_8c_source.html#l00105">s</a>.</p>
 <div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1343,9 +1343,9 @@ Zero the differential pressures, true while running. </td></tr>
 <p>Zero the differential pressures (setting handler). </p>
 <p>Refused while the motors are armed, unless <a class="el" href="#a6587934f62ab178a9158bc740e8503e8" title="Allow the calibration while the motors are armed.">AirData.calib_armed</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00753">753</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00754">754</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="air__data_8c_source.html#l00669">air_data_start_calibration()</a>, and <a class="el" href="air__data_8c_source.html#l00198">calib_running</a>.</p>
+<p class="reference">References <a class="el" href="air__data_8c_source.html#l00670">air_data_start_calibration()</a>, and <a class="el" href="air__data_8c_source.html#l00199">calib_running</a>.</p>
 <div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-14-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1409,11 +1409,11 @@ Zero the differential pressures, true while running. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>equivalent airspeed in m/s </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01153">1153</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01154">1154</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
 <p class="reference">References <a class="el" href="pprz__isa_8h_source.html#l00064">PPRZ_ISA_AIR_DENSITY</a>, and <a class="el" href="nav__fish_8c_source.html#l00232">sign()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00541">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00847">send_airspeed_raw()</a>, and <a class="el" href="air__data_8c_source.html#l01252">tas_from_dynamic_pressure()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00542">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00848">send_airspeed_raw()</a>, and <a class="el" href="air__data_8c_source.html#l01253">tas_from_dynamic_pressure()</a>.</p>
 <div id="dynsection-15" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-15-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1490,11 +1490,11 @@ Zero the differential pressures, true while running. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>equivalent airspeed in m/s </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01238">1238</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01239">1239</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="air__data_8c_source.html#l00177">air_data</a>, and <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>.</p>
+<p class="reference">References <a class="el" href="air__data_8c_source.html#l00178">air_data</a>, and <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01116">air_data_parse_WIND_INFO()</a>, and <a class="el" href="wind__estimation__quadrotor_8c_source.html#l00125">wind_estimation_quadrotor_periodic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01117">air_data_parse_WIND_INFO()</a>, and <a class="el" href="wind__estimation__quadrotor_8c_source.html#l00125">wind_estimation_quadrotor_periodic()</a>.</p>
 <div id="dynsection-17" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-17-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1603,11 +1603,11 @@ Zero the differential pressures, true while running. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>tas factor </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01186">1186</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01187">1187</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
 <p class="reference">References <a class="el" href="pprz__isa_8h_source.html#l00073">KelvinOfCelsius</a>, <a class="el" href="ins__alt__float_8c_source.html#l00268">p</a>, <a class="el" href="pprz__isa_8h_source.html#l00050">PPRZ_ISA_SEA_LEVEL_PRESSURE</a>, and <a class="el" href="pprz__isa_8h_source.html#l00052">PPRZ_ISA_SEA_LEVEL_TEMP</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>.</p>
 <div id="dynsection-19" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-19-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1680,9 +1680,9 @@ Zero the differential pressures, true while running. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true airspeed in m/s </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01252">1252</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01253">1253</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="air__data_8c_source.html#l01153">eas_from_dynamic_pressure()</a>, and <a class="el" href="air__data_8c_source.html#l01223">tas_from_eas()</a>.</p>
+<p class="reference">References <a class="el" href="air__data_8c_source.html#l01154">eas_from_dynamic_pressure()</a>, and <a class="el" href="air__data_8c_source.html#l01224">tas_from_eas()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00241">pressure_diff_cb()</a>.</p>
 <div id="dynsection-20" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -1783,11 +1783,11 @@ Zero the differential pressures, true while running. </td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true airspeed in m/s </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01223">1223</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l01224">1224</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">References <a class="el" href="air__data_8c_source.html#l00177">air_data</a>, and <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>.</p>
+<p class="reference">References <a class="el" href="air__data_8c_source.html#l00178">air_data</a>, and <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00466">air_data_set_airspeed()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00255">airspeed_cb()</a>, and <a class="el" href="air__data_8c_source.html#l01252">tas_from_dynamic_pressure()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00467">air_data_set_airspeed()</a>, <a class="el" href="ins__mekf__wind__wrapper_8c_source.html#l00255">airspeed_cb()</a>, and <a class="el" href="air__data_8c_source.html#l01253">tas_from_dynamic_pressure()</a>.</p>
 <div id="dynsection-22" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-22-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1877,9 +1877,9 @@ Zero the differential pressures, true while running. </td></tr>
 <p>global <a class="el" href="#structAirData" title="Air Data structure.">AirData</a> state </p>
 <p>global <a class="el" href="#structAirData" title="Air Data structure.">AirData</a> state </p>
 
-<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00177">177</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="air__data_8c_source.html#l00178">178</a> of file <a class="el" href="air__data_8c_source.html">air_data.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00700">air_data_finish_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00988">air_data_get_amsl()</a>, <a class="el" href="air__data_8c_source.html#l00371">air_data_get_wind()</a>, <a class="el" href="air__data_8c_source.html#l00922">air_data_init()</a>, <a class="el" href="air__data_8c_source.html#l01079">air_data_periodic()</a>, <a class="el" href="air__data_8c_source.html#l00355">air_data_select_airspeed()</a>, <a class="el" href="air__data_8c_source.html#l00349">air_data_select_baro()</a>, <a class="el" href="air__data_8c_source.html#l00361">air_data_select_temp()</a>, <a class="el" href="air__data_8c_source.html#l00399">air_data_select_wind()</a>, <a class="el" href="air__data_8c_source.html#l00813">air_data_sensor_temp()</a>, <a class="el" href="air__data_8c_source.html#l00466">air_data_set_airspeed()</a>, <a class="el" href="air__data_8c_source.html#l00437">air_data_set_pressure()</a>, <a class="el" href="air__data_8c_source.html#l00760">air_data_SetAirspeedFilter()</a>, <a class="el" href="air__data_8c_source.html#l00669">air_data_start_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00421">air_data_update_wind()</a>, <a class="el" href="air__data_8c_source.html#l00570">airspeed_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00510">baro_raw_cb()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00596">compute_accel_from_speed_sp()</a>, <a class="el" href="air__data_8c_source.html#l01199">compute_tas_factor()</a>, <a class="el" href="air__data_8c_source.html#l00541">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l01238">eas_from_tas()</a>, <a class="el" href="air__data_8c_source.html#l00651">incidence_cb()</a>, <a class="el" href="airspeed__consistency_8c_source.html#l00103">save_speeds()</a>, <a class="el" href="air__data_8c_source.html#l00876">send_air_data()</a>, <a class="el" href="air__data_8c_source.html#l00847">send_airspeed_raw()</a>, <a class="el" href="air__data_8c_source.html#l00886">send_amsl()</a>, <a class="el" href="air__data_8c_source.html#l00832">send_baro_raw()</a>, <a class="el" href="air__data_8c_source.html#l00894">send_wind_raw()</a>, <a class="el" href="ctrl__windtunnel_8c_source.html#l00061">send_windtunnel_meas()</a>, <a class="el" href="air__data_8c_source.html#l01223">tas_from_eas()</a>, <a class="el" href="air__data_8c_source.html#l00599">temp_raw_cb()</a>, and <a class="el" href="air__data_8c_source.html#l00624">wind_raw_cb()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="air__data_8c_source.html#l00701">air_data_finish_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00989">air_data_get_amsl()</a>, <a class="el" href="air__data_8c_source.html#l00372">air_data_get_wind()</a>, <a class="el" href="air__data_8c_source.html#l00923">air_data_init()</a>, <a class="el" href="air__data_8c_source.html#l01080">air_data_periodic()</a>, <a class="el" href="air__data_8c_source.html#l00356">air_data_select_airspeed()</a>, <a class="el" href="air__data_8c_source.html#l00350">air_data_select_baro()</a>, <a class="el" href="air__data_8c_source.html#l00362">air_data_select_temp()</a>, <a class="el" href="air__data_8c_source.html#l00400">air_data_select_wind()</a>, <a class="el" href="air__data_8c_source.html#l00814">air_data_sensor_temp()</a>, <a class="el" href="air__data_8c_source.html#l00467">air_data_set_airspeed()</a>, <a class="el" href="air__data_8c_source.html#l00438">air_data_set_pressure()</a>, <a class="el" href="air__data_8c_source.html#l00761">air_data_SetAirspeedFilter()</a>, <a class="el" href="air__data_8c_source.html#l00670">air_data_start_calibration()</a>, <a class="el" href="air__data_8c_source.html#l00422">air_data_update_wind()</a>, <a class="el" href="air__data_8c_source.html#l00571">airspeed_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l00511">baro_raw_cb()</a>, <a class="el" href="guidance__indi__hybrid_8c_source.html#l00597">compute_accel_from_speed_sp()</a>, <a class="el" href="air__data_8c_source.html#l01200">compute_tas_factor()</a>, <a class="el" href="air__data_8c_source.html#l00542">diff_raw_cb()</a>, <a class="el" href="air__data_8c_source.html#l01239">eas_from_tas()</a>, <a class="el" href="air__data_8c_source.html#l00652">incidence_cb()</a>, <a class="el" href="airspeed__consistency_8c_source.html#l00103">save_speeds()</a>, <a class="el" href="air__data_8c_source.html#l00877">send_air_data()</a>, <a class="el" href="air__data_8c_source.html#l00848">send_airspeed_raw()</a>, <a class="el" href="air__data_8c_source.html#l00887">send_amsl()</a>, <a class="el" href="air__data_8c_source.html#l00833">send_baro_raw()</a>, <a class="el" href="air__data_8c_source.html#l00895">send_wind_raw()</a>, <a class="el" href="ctrl__windtunnel_8c_source.html#l00061">send_windtunnel_meas()</a>, <a class="el" href="air__data_8c_source.html#l01224">tas_from_eas()</a>, <a class="el" href="air__data_8c_source.html#l00600">temp_raw_cb()</a>, and <a class="el" href="air__data_8c_source.html#l00625">wind_raw_cb()</a>.</p>
 
 </div>
 </div>

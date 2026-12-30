@@ -117,7 +117,7 @@ var ins__mekf__wind_8cpp =
       [ "MEKF_WIND_qwz", "ins__mekf__wind_8cpp.html#a005d68afc6d2e6a5ecb44b82d5922cd7af6cbb908ff1fedd586ea63e60777f530", null ],
       [ "MEKF_WIND_PROC_NOISE_SIZE", "ins__mekf__wind_8cpp.html#a005d68afc6d2e6a5ecb44b82d5922cd7a3676a06e296ce1745d31c227bb8c640d", null ]
     ] ],
-    [ "gravity", "ins__mekf__wind_8cpp.html#a2bf4b5bc0789c828d12dc95c7ed7b98d", null ],
+    [ "gravity", "ins__mekf__wind_8cpp.html#aad18a6d8d2ad304debb563b992991279", null ],
     [ "init_mekf_state", "ins__mekf__wind_8cpp.html#a29644c7337734ffcf0780b5adf1b23ca", null ],
     [ "ins_mekf_wind_align", "ins__mekf__wind_8cpp.html#ab4cbd170e2e0bac6be3ca231bc403f47", null ],
     [ "ins_mekf_wind_get_accel_bias", "ins__mekf__wind_8cpp.html#a97c326d2469d2f8191845f7195340f8b", null ],

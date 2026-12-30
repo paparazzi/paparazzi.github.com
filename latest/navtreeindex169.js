@@ -1,7 +1,5 @@
 var NAVTREEINDEX169 =
 {
-"opticflow__calculator_8h.html#abb24128e6ff419613175073b90217f94":[9,0,1,0,6,12,2,4,0,2],
-"opticflow__calculator_8h.html#ac46ba0a23910701fc0416b9887585474":[9,0,1,0,6,12,2,4,0,25],
 "opticflow__calculator_8h.html#acca7d40c29039569cd1945dd77b8287a":[9,0,1,0,6,12,2,4,0,33],
 "opticflow__calculator_8h.html#ace971c356385c5fc287dfdb6874743ee":[9,0,1,0,6,12,2,4,0,35],
 "opticflow__calculator_8h.html#acef34ba76a199b1df7db8663575ebcf0":[9,0,1,0,6,12,2,4,0,12],
@@ -249,5 +247,7 @@ var NAVTREEINDEX169 =
 "paparazzi_messages.html#CAMERA_PAYLOAD":[2,0,75],
 "paparazzi_messages.html#CAMERA_PAYLOAD_DL":[2,1,30],
 "paparazzi_messages.html#CAMERA_SNAPSHOT":[2,0,84],
-"paparazzi_messages.html#CAMERA_SNAPSHOT_DL":[2,1,31]
+"paparazzi_messages.html#CAMERA_SNAPSHOT_DL":[2,1,31],
+"paparazzi_messages.html#CAM_POINT":[2,0,49],
+"paparazzi_messages.html#CIRCLE":[2,0,19]
 };

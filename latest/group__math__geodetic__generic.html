@@ -106,6 +106,10 @@ $(function(){initNavTree('group__math__geodetic__generic.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
+<tr class="memitem:ga1d4d88651d6bac86f216390e64f88314" id="r_ga1d4d88651d6bac86f216390e64f88314"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1d4d88651d6bac86f216390e64f88314">PPRZ_GEODETIC_WGS84_A</a>&#160;&#160;&#160;6378137.0</td></tr>
+<tr class="memdesc:ga1d4d88651d6bac86f216390e64f88314"><td class="mdescLeft">&#160;</td><td class="mdescRight">WGS84 ellipsoid semi-major axis (equatorial radius) in m.  <br /></td></tr>
+<tr class="memitem:ga5de7f6907eeed2ad6e53ca16d57d7c51" id="r_ga5de7f6907eeed2ad6e53ca16d57d7c51"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5de7f6907eeed2ad6e53ca16d57d7c51">PPRZ_GEODETIC_WGS84_F</a>&#160;&#160;&#160;(1. / 298.257223563)</td></tr>
+<tr class="memdesc:ga5de7f6907eeed2ad6e53ca16d57d7c51"><td class="mdescLeft">&#160;</td><td class="mdescRight">WGS84 ellipsoid flattening.  <br /></td></tr>
 <tr class="memitem:ga7f17564dc89a88d9e7ba574cc670a040" id="r_ga7f17564dc89a88d9e7ba574cc670a040"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7f17564dc89a88d9e7ba574cc670a040">ENU_OF_TO_NED</a>(_po,  _pi)</td></tr>
 <tr class="memitem:ga842069e6a764c1c7fc5f31825bd8d6e9" id="r_ga842069e6a764c1c7fc5f31825bd8d6e9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga842069e6a764c1c7fc5f31825bd8d6e9">VECT2_ENU_OF_TO_NED</a>(_po,  _pi)</td></tr>
 <tr class="memitem:ga9de2c525213c48959909d9ea8c618266" id="r_ga9de2c525213c48959909d9ea8c618266"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9de2c525213c48959909d9ea8c618266">LLA_ASSIGN</a>(_pos,  _lat,  _lon,  _alt)</td></tr>
@@ -143,9 +147,9 @@ Macros</h2></td></tr>
 <div class="line">    (_po).z = -(_pi).z;       \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00041">41</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00046">46</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cam__gimbal_8c_source.html#l00148">cam_gimbal_target()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00174">ecef_of_ned_point_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00157">ecef_of_ned_point_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00250">ecef_of_ned_point_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00283">ecef_of_ned_pos_i()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00186">ecef_of_ned_vect_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00192">ecef_of_ned_vect_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00225">ecef_of_ned_vect_i()</a>, <a class="el" href="ctrl_2follow__me_8c_source.html#l00170">follow_me_set_wp()</a>, <a class="el" href="ins__ext__pose_8c_source.html#l00343">ins_ext_pose_msg_update()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00147">ned_of_ecef_point_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00092">ned_of_ecef_point_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00116">ned_of_ecef_point_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00149">ned_of_ecef_pos_i()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00159">ned_of_ecef_vect_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00105">ned_of_ecef_vect_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00186">ned_of_ecef_vect_i()</a>, <a class="el" href="search__map_8c_source.html#l00050">search_map_init_from_wp()</a>, <a class="el" href="search__map_8c_source.html#l00135">search_map_update_wp()</a>, <a class="el" href="approach__moving__target_8c_source.html#l00142">update_waypoint()</a>, and <a class="el" href="tag__tracking_8c_source.html#l00339">update_wp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cam__gimbal_8c_source.html#l00148">cam_gimbal_target()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00174">ecef_of_ned_point_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00157">ecef_of_ned_point_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00250">ecef_of_ned_point_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00283">ecef_of_ned_pos_i()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00186">ecef_of_ned_vect_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00192">ecef_of_ned_vect_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00225">ecef_of_ned_vect_i()</a>, <a class="el" href="ctrl_2follow__me_8c_source.html#l00170">follow_me_set_wp()</a>, <a class="el" href="ins__ext__pose_8c_source.html#l00344">ins_ext_pose_msg_update()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00147">ned_of_ecef_point_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00092">ned_of_ecef_point_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00116">ned_of_ecef_point_i()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00149">ned_of_ecef_pos_i()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00159">ned_of_ecef_vect_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00105">ned_of_ecef_vect_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00186">ned_of_ecef_vect_i()</a>, <a class="el" href="search__map_8c_source.html#l00050">search_map_init_from_wp()</a>, <a class="el" href="search__map_8c_source.html#l00135">search_map_update_wp()</a>, <a class="el" href="approach__moving__target_8c_source.html#l00142">update_waypoint()</a>, and <a class="el" href="tag__tracking_8c_source.html#l00339">update_wp()</a>.</p>
 
 </div>
 </div>
@@ -178,7 +182,7 @@ Macros</h2></td></tr>
 <div class="line">    (_pos).z = (_utm1).alt - (_utm2).alt;       \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00078">78</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00083">83</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="traffic__info_8c_source.html#l00513">acInfoCalcPositionEnu_f()</a>, <a class="el" href="traffic__info_8c_source.html#l00413">acInfoCalcPositionEnu_i()</a>, <a class="el" href="nav__takeoff__and__landing__fw_8c_source.html#l00359">nav_land_at_loc()</a>, <a class="el" href="nav__takeoff__and__landing__fw_8c_source.html#l00209">nav_takeoff_from_loc()</a>, <a class="el" href="state_8c_source.html#l00655">stateCalcPositionEnu_f()</a>, and <a class="el" href="state_8c_source.html#l00335">stateCalcPositionEnu_i()</a>.</p>
 
@@ -218,7 +222,7 @@ Macros</h2></td></tr>
 <div class="line">    (_pos).alt = (_alt);      \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00052">52</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00057">57</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 </div>
 </div>
@@ -246,7 +250,7 @@ Macros</h2></td></tr>
 <div class="line">    (_pos1).alt = (_pos2).alt;      \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00058">58</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00063">63</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="traffic__info_8h_source.html#l00243">acInfoSetPositionLla_f()</a>, <a class="el" href="traffic__info_8h_source.html#l00189">acInfoSetPositionLla_i()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00057">ltp_def_from_lla_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00060">ltp_def_from_lla_f()</a>, <a class="el" href="pprz__geodetic__int_8c_source.html#l00072">ltp_def_from_lla_i()</a>, <a class="el" href="traffic__info_8c_source.html#l00319">set_ac_info_lla()</a>, <a class="el" href="traffic__info_8c_source.html#l00273">set_ac_info_utm()</a>, <a class="el" href="nps__autopilot__fixedwing_8c_source.html#l00250">sim_overwrite_ins()</a>, <a class="el" href="state_8h_source.html#l00759">stateSetPosition_f()</a>, <a class="el" href="state_8h_source.html#l00679">stateSetPosition_i()</a>, <a class="el" href="state_8h_source.html#l00749">stateSetPositionLla_f()</a>, and <a class="el" href="state_8h_source.html#l00669">stateSetPositionLla_i()</a>.</p>
 
@@ -277,7 +281,7 @@ Macros</h2></td></tr>
 <div class="line">    (_def1).hmsl = (_def2).hmsl;                                \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00064">64</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00069">69</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 </div>
 </div>
@@ -310,9 +314,49 @@ Macros</h2></td></tr>
 <div class="line">    (_pos).z = -(_utm1).alt + (_utm2).alt;      \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00084">84</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00089">89</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="state_8c_source.html#l00588">stateCalcPositionNed_f()</a>, and <a class="el" href="state_8c_source.html#l00255">stateCalcPositionNed_i()</a>.</p>
+
+</div>
+</div>
+<a id="ga1d4d88651d6bac86f216390e64f88314" name="ga1d4d88651d6bac86f216390e64f88314"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1d4d88651d6bac86f216390e64f88314">&#9670;&#160;</a></span>PPRZ_GEODETIC_WGS84_A</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PPRZ_GEODETIC_WGS84_A&#160;&#160;&#160;6378137.0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>WGS84 ellipsoid semi-major axis (equatorial radius) in m. </p>
+
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00042">42</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="ins__int_8c_source.html#l00360">baro_cb()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00120">ecef_of_lla_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00241">ecef_of_lla_f()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00210">gc_of_gd_lat_d()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00083">lla_of_ecef_d()</a>, and <a class="el" href="pprz__geodetic__float_8c_source.html#l00204">lla_of_ecef_f()</a>.</p>
+
+</div>
+</div>
+<a id="ga5de7f6907eeed2ad6e53ca16d57d7c51" name="ga5de7f6907eeed2ad6e53ca16d57d7c51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5de7f6907eeed2ad6e53ca16d57d7c51">&#9670;&#160;</a></span>PPRZ_GEODETIC_WGS84_F</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PPRZ_GEODETIC_WGS84_F&#160;&#160;&#160;(1. / 298.257223563)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>WGS84 ellipsoid flattening. </p>
+
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00044">44</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="pprz__geodetic__double_8c_source.html#l00120">ecef_of_lla_d()</a>, <a class="el" href="pprz__geodetic__float_8c_source.html#l00241">ecef_of_lla_f()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00210">gc_of_gd_lat_d()</a>, <a class="el" href="pprz__geodetic__double_8c_source.html#l00083">lla_of_ecef_d()</a>, and <a class="el" href="pprz__geodetic__float_8c_source.html#l00204">lla_of_ecef_f()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +385,7 @@ Macros</h2></td></tr>
 <div class="line">    (_u1).zone = (_u2).zone;     \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00071">71</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00076">76</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="traffic__info_8h_source.html#l00225">acInfoSetPositionUtm_f()</a>, <a class="el" href="traffic__info_8h_source.html#l00171">acInfoSetPositionUtm_i()</a>, <a class="el" href="ins__alt__float_8c_source.html#l00167">ins_alt_float_update_baro()</a>, <a class="el" href="traffic__info_8c_source.html#l00273">set_ac_info_utm()</a>, and <a class="el" href="gps_8c_source.html#l00616">utm_int_from_gps()</a>.</p>
 
@@ -376,7 +420,7 @@ Macros</h2></td></tr>
 <div class="line">    (_utm).alt = (_utm0).alt + (_pos).z;       \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00090">90</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00095">95</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="state_8c_source.html#l00728">stateCalcPositionLla_f()</a>, <a class="el" href="state_8c_source.html#l00422">stateCalcPositionLla_i()</a>, and <a class="el" href="state_8c_source.html#l00520">stateCalcPositionUtm_f()</a>.</p>
 
@@ -411,7 +455,7 @@ Macros</h2></td></tr>
 <div class="line">    (_utm).alt = (_utm0).alt - (_pos).z;       \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00096">96</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00101">101</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="state_8c_source.html#l00728">stateCalcPositionLla_f()</a>, <a class="el" href="state_8c_source.html#l00422">stateCalcPositionLla_i()</a>, and <a class="el" href="state_8c_source.html#l00520">stateCalcPositionUtm_f()</a>.</p>
 
@@ -440,7 +484,7 @@ Macros</h2></td></tr>
 <div class="line">    (_po).y =  (_pi).x;       \</div>
 <div class="line">  }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00047">47</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="pprz__geodetic_8h_source.html#l00052">52</a> of file <a class="el" href="pprz__geodetic_8h_source.html">pprz_geodetic.h</a>.</p>
 
 </div>
 </div>

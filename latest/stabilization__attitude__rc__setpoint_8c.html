@@ -97,6 +97,7 @@ $(function(){initNavTree('stabilization__attitude__rc__setpoint_8c.html','','');
 <p>Read an attitude setpoint from the RC.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html">firmwares/rotorcraft/stabilization/stabilization_attitude_rc_setpoint.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pprz__isa_8h_source.html">math/pprz_isa.h</a>&quot;</code><br />
 <code>#include &quot;generated/airframe.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="radio__control_8h_source.html">modules/radio_control/radio_control.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="state_8h_source.html">state.h</a>&quot;</code><br />
@@ -109,90 +110,94 @@ $(function(){initNavTree('stabilization__attitude__rc__setpoint_8c.html','','');
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
 <div class="center"><img src="stabilization__attitude__rc__setpoint_8c__incl.png" border="0" usemap="#asw_2airborne_2firmwares_2rotorcraft_2stabilization_2stabilization__attitude__rc__setpoint_8c" loading="lazy" alt=""/></div>
 <map name="asw_2airborne_2firmwares_2rotorcraft_2stabilization_2stabilization__attitude__rc__setpoint_8c" id="asw_2airborne_2firmwares_2rotorcraft_2stabilization_2stabilization__attitude__rc__setpoint_8c">
-<area shape="rect" title="Read an attitude setpoint from the RC." alt="" coords="1525,5,1694,84"/>
-<area shape="rect" href="stabilization__attitude__rc__setpoint_8h.html" title="Read an attitude setpoint from the RC." alt="" coords="1040,334,1230,396"/>
-<area shape="poly" title=" " alt="" coords="1522,61,1440,84,1345,120,1297,144,1251,172,1210,205,1173,243,1153,280,1142,320,1138,317,1148,278,1169,240,1206,201,1248,167,1294,139,1343,115,1439,79,1527,59"/>
-<area shape="rect" href="radio__control_8h.html" title="Generic interface for radio control modules." alt="" coords="1457,444,1624,489"/>
-<area shape="poly" title=" " alt="" coords="1625,82,1643,147,1655,227,1657,270,1655,314,1646,356,1631,397,1616,419,1596,437,1594,432,1612,415,1626,395,1641,355,1649,313,1652,270,1650,227,1638,148,1622,87"/>
-<area shape="rect" title=" " alt="" coords="1632,537,1791,564"/>
-<area shape="poly" title=" " alt="" coords="1641,82,1666,119,1689,163,1707,212,1714,262,1714,366,1713,523,1709,520,1708,366,1709,263,1702,213,1685,165,1662,122,1640,87"/>
-<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="666,250,732,278"/>
-<area shape="poly" title=" " alt="" coords="1522,58,1339,90,1122,135,1017,163,913,194,748,248,746,243,911,189,1015,157,1121,129,1338,85,1527,57"/>
-<area shape="rect" href="rotorcraft_2stabilization_2stabilization__attitude_8h.html" title="General attitude stabilization interface for rotorcrafts." alt="" coords="1383,132,1572,194"/>
-<area shape="poly" title=" " alt="" coords="1568,83,1525,124,1522,119,1564,86"/>
-<area shape="rect" href="rotorcraft_2autopilot__rc__helpers_8h.html" title="Some helper functions to check RC sticks." alt="" coords="1749,343,1918,388"/>
-<area shape="poly" title=" " alt="" coords="1677,82,1707,105,1732,130,1766,180,1793,233,1827,329,1822,327,1788,235,1761,183,1728,134,1703,108,1676,87"/>
-<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="1261,452,1433,480"/>
-<area shape="poly" title=" " alt="" coords="1611,82,1605,138,1598,167,1587,195,1565,235,1540,274,1482,344,1424,402,1377,445,1374,440,1421,398,1478,341,1535,270,1561,232,1582,193,1592,165,1600,137,1607,86"/>
-<area shape="rect" title=" " alt="" coords="832,612,886,640"/>
-<area shape="poly" title=" " alt="" coords="1132,395,1123,435,1106,481,1082,527,1049,566,1014,590,975,607,936,618,901,624,901,619,935,613,974,602,1012,586,1045,562,1078,524,1101,479,1118,434,1128,398"/>
-<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="812,452,992,480"/>
-<area shape="poly" title=" " alt="" coords="1066,396,947,449,946,444,1061,397"/>
-<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="220,452,411,480"/>
-<area shape="poly" title=" " alt="" coords="1039,381,426,454,425,449,1040,375"/>
-<area shape="poly" title=" " alt="" coords="1230,387,1445,441,1439,441,1230,392"/>
-<area shape="poly" title=" " alt="" coords="882,480,853,506,840,521,830,538,826,553,828,569,842,601,838,599,823,570,821,553,825,536,835,518,849,502,877,482"/>
-<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="332,537,488,564"/>
-<area shape="poly" title=" " alt="" coords="820,481,503,536,502,531,825,480"/>
-<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="839,537,991,564"/>
-<area shape="poly" title=" " alt="" coords="906,479,913,523,908,520,902,483"/>
-<area shape="rect" title=" " alt="" coords="1116,537,1186,564"/>
-<area shape="poly" title=" " alt="" coords="942,478,1104,533,1099,533,942,483"/>
-<area shape="poly" title=" " alt="" coords="488,562,820,617,814,619,488,567"/>
-<area shape="rect" title=" " alt="" coords="208,612,270,640"/>
-<area shape="poly" title=" " alt="" coords="382,564,284,608,283,603,377,565"/>
-<area shape="rect" title=" " alt="" coords="5,612,76,640"/>
-<area shape="poly" title=" " alt="" coords="344,568,92,617,90,612,343,562"/>
-<area shape="rect" title=" " alt="" coords="350,612,417,640"/>
-<area shape="poly" title=" " alt="" coords="407,563,395,600,391,596,403,566"/>
-<area shape="poly" title=" " alt="" coords="908,564,879,602,877,598,903,566"/>
-<area shape="poly" title=" " alt="" coords="331,478,386,527,381,526,330,483"/>
-<area shape="poly" title=" " alt="" coords="217,481,169,502,146,518,128,538,123,549,124,559,138,578,164,595,196,611,191,611,161,600,134,582,119,561,118,548,124,535,143,514,166,498,221,478"/>
-<area shape="poly" title=" " alt="" coords="238,482,195,496,155,514,142,525,135,536,134,548,141,562,166,575,216,589,337,615,331,617,215,594,164,580,137,566,129,550,130,534,138,521,153,510,193,491,243,479"/>
-<area shape="rect" title=" " alt="" coords="152,537,308,564"/>
-<area shape="poly" title=" " alt="" coords="304,479,256,528,252,524,299,482"/>
-<area shape="poly" title=" " alt="" coords="1586,487,1673,530,1668,529,1585,492"/>
-<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="1511,537,1607,564"/>
-<area shape="poly" title=" " alt="" coords="1547,487,1555,523,1551,520,1544,491"/>
-<area shape="rect" title=" " alt="" coords="1473,612,1560,640"/>
-<area shape="poly" title=" " alt="" coords="1554,564,1533,601,1530,597,1549,566"/>
-<area shape="poly" title=" " alt="" coords="733,268,816,289,864,308,909,332,943,356,969,378,988,405,1006,443,1018,477,1024,506,1021,535,1005,566,984,588,958,605,929,616,901,622,901,617,927,611,955,600,981,584,1001,563,1016,533,1019,506,1013,478,1001,445,984,408,965,382,940,360,906,337,862,313,815,295,733,274"/>
-<area shape="poly" title=" " alt="" coords="733,266,768,273,807,285,846,304,879,333,893,357,902,385,906,438,902,435,897,386,889,360,874,336,843,309,805,290,767,278,733,271"/>
-<area shape="poly" title=" " alt="" coords="663,269,577,278,464,292,355,311,311,323,279,337,239,364,201,397,167,433,137,471,88,543,56,600,51,597,83,541,132,467,163,429,198,393,235,360,277,332,309,318,353,306,463,287,577,273,668,267"/>
-<area shape="poly" title=" " alt="" coords="663,267,578,272,466,282,411,291,363,303,324,318,299,336,287,359,287,386,293,413,303,439,298,438,288,415,282,387,282,358,294,333,321,313,361,298,410,286,466,277,577,267,668,265"/>
-<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="715,343,865,388"/>
-<area shape="poly" title=" " alt="" coords="712,276,762,331,757,331,710,281"/>
-<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="352,343,502,388"/>
-<area shape="poly" title=" " alt="" coords="663,279,502,340,500,335,668,276"/>
-<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="526,343,691,388"/>
-<area shape="poly" title=" " alt="" coords="689,277,640,333,637,329,685,280"/>
-<area shape="poly" title=" " alt="" coords="791,386,796,467,805,516,820,563,841,601,837,599,815,565,800,517,791,468,787,390"/>
-<area shape="poly" title=" " alt="" coords="815,385,879,443,874,442,813,390"/>
-<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="613,452,737,480"/>
-<area shape="poly" title=" " alt="" coords="767,387,703,445,700,440,763,389"/>
-<area shape="poly" title=" " alt="" coords="445,385,478,424,524,472,579,520,640,562,685,583,733,598,819,620,814,619,731,604,683,588,638,567,576,525,520,476,474,428,443,391"/>
-<area shape="poly" title=" " alt="" coords="405,386,342,445,339,440,401,389"/>
-<area shape="poly" title=" " alt="" coords="482,385,631,446,626,447,481,391"/>
-<area shape="poly" title=" " alt="" coords="602,386,593,437,594,463,603,487,623,514,648,538,675,558,705,574,765,599,820,617,815,616,764,604,703,579,673,562,644,542,619,518,598,490,589,464,587,436,598,390"/>
-<area shape="poly" title=" " alt="" coords="673,385,851,447,846,447,673,391"/>
-<area shape="poly" title=" " alt="" coords="542,389,370,450,368,445,547,387"/>
-<area shape="poly" title=" " alt="" coords="1486,192,1535,430,1531,427,1482,196"/>
-<area shape="rect" href="stabilization_8h.html" title="General stabilization interface for rotorcrafts." alt="" coords="1183,242,1333,286"/>
-<area shape="poly" title=" " alt="" coords="1413,193,1321,237,1319,232,1408,195"/>
-<area shape="poly" title=" " alt="" coords="1234,286,1186,327,1183,322,1229,288"/>
-<area shape="poly" title=" " alt="" coords="1258,285,1254,351,1244,435,1226,514,1214,545,1200,566,1177,580,1146,592,1064,609,976,620,901,626,901,620,975,615,1063,604,1144,587,1175,576,1196,562,1210,543,1221,513,1239,434,1249,351,1255,289"/>
-<area shape="poly" title=" " alt="" coords="1180,279,1106,302,1067,317,1030,337,997,361,967,388,921,442,918,438,963,385,994,356,1027,332,1065,312,1105,297,1185,277"/>
-<area shape="poly" title=" " alt="" coords="1180,270,693,297,455,316,377,327,342,337,326,358,317,384,314,412,314,438,309,436,309,412,312,383,321,356,339,332,376,321,455,311,693,292,1185,267"/>
-<area shape="poly" title=" " alt="" coords="1329,284,1399,310,1478,344,1561,388,1637,442,1674,482,1700,524,1695,522,1669,485,1633,446,1558,393,1476,349,1397,314,1329,290"/>
-<area shape="poly" title=" " alt="" coords="1772,388,1620,441,1618,436,1767,389"/>
-<area shape="poly" title=" " alt="" coords="1822,387,1730,526,1727,522,1817,389"/>
-<area shape="rect" title=" " alt="" coords="1800,452,1959,480"/>
-<area shape="poly" title=" " alt="" coords="1845,386,1869,440,1865,437,1842,390"/>
-<area shape="poly" title=" " alt="" coords="1340,479,1301,525,1274,548,1243,567,1198,585,1151,600,1057,619,970,627,901,629,901,623,969,621,1056,613,1150,595,1197,580,1241,562,1270,544,1297,521,1335,482"/>
-<area shape="poly" title=" " alt="" coords="1318,480,1197,533,1196,528,1313,481"/>
-<area shape="poly" title=" " alt="" coords="1371,478,1410,503,1450,535,1479,566,1502,600,1497,598,1475,570,1447,539,1407,507,1370,483"/>
-<area shape="rect" title=" " alt="" coords="1311,537,1437,564"/>
-<area shape="poly" title=" " alt="" coords="1353,479,1367,523,1363,521,1350,483"/>
+<area shape="rect" title="Read an attitude setpoint from the RC." alt="" coords="1241,5,1410,84"/>
+<area shape="rect" href="stabilization__attitude__rc__setpoint_8h.html" title="Read an attitude setpoint from the RC." alt="" coords="815,334,1004,396"/>
+<area shape="poly" title=" " alt="" coords="1238,60,1197,72,1151,87,1105,108,1063,134,1019,177,981,227,952,277,929,322,926,318,947,274,977,224,1015,173,1060,130,1103,103,1149,82,1196,67,1243,58"/>
+<area shape="rect" href="radio__control_8h.html" title="Generic interface for radio control modules." alt="" coords="1489,444,1656,489"/>
+<area shape="poly" title=" " alt="" coords="1411,80,1445,102,1473,130,1498,167,1518,206,1547,289,1564,367,1572,430,1568,427,1559,367,1542,290,1513,208,1493,169,1469,134,1442,106,1410,85"/>
+<area shape="rect" title=" " alt="" coords="1602,537,1761,564"/>
+<area shape="poly" title=" " alt="" coords="1366,82,1397,118,1425,161,1447,210,1453,236,1455,263,1455,367,1454,433,1460,459,1480,487,1498,499,1526,511,1598,533,1593,533,1524,516,1495,504,1476,491,1456,461,1448,433,1450,366,1450,263,1448,237,1441,212,1420,164,1392,121,1364,87"/>
+<area shape="rect" href="pprz__isa_8h.html" title="Paparazzi atmospheric pressure conversion utilities." alt="" coords="1252,537,1378,564"/>
+<area shape="poly" title=" " alt="" coords="1334,82,1347,166,1354,263,1354,367,1351,410,1344,452,1326,523,1322,519,1339,451,1346,409,1348,366,1348,263,1342,167,1332,87"/>
+<area shape="rect" href="state_8h.html" title="API to get/set the generic vehicle states." alt="" coords="334,250,400,278"/>
+<area shape="poly" title=" " alt="" coords="1238,64,913,135,416,253,415,248,912,129,1243,62"/>
+<area shape="rect" href="rotorcraft_2stabilization_2stabilization__attitude_8h.html" title="General attitude stabilization interface for rotorcrafts." alt="" coords="1074,132,1263,194"/>
+<area shape="poly" title=" " alt="" coords="1276,83,1222,125,1220,121,1271,86"/>
+<area shape="rect" href="rotorcraft_2autopilot__rc__helpers_8h.html" title="Some helper functions to check RC sticks." alt="" coords="1604,343,1773,388"/>
+<area shape="poly" title=" " alt="" coords="1410,55,1454,65,1499,80,1543,102,1582,130,1603,152,1621,176,1651,229,1671,282,1683,329,1679,326,1666,284,1646,231,1617,179,1599,155,1579,134,1540,106,1497,85,1453,70,1411,60"/>
+<area shape="rect" href="sys__time_8h.html" title="Architecture independent timing functions." alt="" coords="1141,452,1313,480"/>
+<area shape="poly" title=" " alt="" coords="1319,83,1236,439,1231,436,1315,86"/>
+<area shape="rect" title=" " alt="" coords="419,612,472,640"/>
+<area shape="poly" title=" " alt="" coords="845,396,747,446,665,491,586,539,479,606,477,601,583,534,663,486,745,442,840,397"/>
+<area shape="rect" href="pprz__algebra__int_8h.html" title="Paparazzi fixed point algebra." alt="" coords="349,452,529,480"/>
+<area shape="poly" title=" " alt="" coords="812,389,782,399,521,452,520,446,781,393,817,388"/>
+<area shape="rect" href="pprz__algebra__float_8h.html" title="Paparazzi floating point algebra." alt="" coords="758,452,949,480"/>
+<area shape="poly" title=" " alt="" coords="895,395,870,441,867,437,890,398"/>
+<area shape="poly" title=" " alt="" coords="1005,378,1476,450,1471,451,1005,383"/>
+<area shape="poly" title=" " alt="" coords="416,479,392,498,370,518,357,540,356,551,360,563,380,588,408,608,403,607,377,592,355,566,351,552,352,539,366,515,388,494,412,482"/>
+<area shape="rect" href="pprz__algebra_8h.html" title="Paparazzi generic algebra macros." alt="" coords="596,537,751,564"/>
+<area shape="poly" title=" " alt="" coords="477,478,625,531,619,532,476,483"/>
+<area shape="rect" href="pprz__trig__int_8h.html" title="Paparazzi fixed point trig functions." alt="" coords="370,537,522,564"/>
+<area shape="poly" title=" " alt="" coords="442,479,446,523,441,520,439,483"/>
+<area shape="rect" title=" " alt="" coords="1007,537,1076,564"/>
+<area shape="poly" title=" " alt="" coords="529,477,994,541,989,544,529,483"/>
+<area shape="poly" title=" " alt="" coords="636,565,487,614,486,609,630,565"/>
+<area shape="rect" title=" " alt="" coords="791,612,853,640"/>
+<area shape="poly" title=" " alt="" coords="701,562,785,606,779,605,700,567"/>
+<area shape="rect" title=" " alt="" coords="129,612,200,640"/>
+<area shape="poly" title=" " alt="" coords="596,566,215,620,215,615,595,560"/>
+<area shape="rect" title=" " alt="" coords="1131,612,1198,640"/>
+<area shape="poly" title=" " alt="" coords="752,561,1118,617,1113,618,752,566"/>
+<area shape="poly" title=" " alt="" coords="448,563,448,598,444,595,444,567"/>
+<area shape="poly" title=" " alt="" coords="827,480,717,532,716,527,822,481"/>
+<area shape="poly" title=" " alt="" coords="883,478,911,494,936,514,951,539,952,552,947,566,931,584,911,599,868,618,867,612,909,594,927,580,942,563,947,551,946,540,932,518,908,498,882,483"/>
+<area shape="poly" title=" " alt="" coords="940,478,1016,499,1054,515,1090,534,1125,565,1151,601,1146,599,1121,569,1087,539,1052,520,1014,504,940,483"/>
+<area shape="rect" title=" " alt="" coords="776,537,932,564"/>
+<area shape="poly" title=" " alt="" coords="856,479,856,523,852,520,852,483"/>
+<area shape="poly" title=" " alt="" coords="1602,487,1654,528,1649,526,1600,492"/>
+<area shape="rect" href="paparazzi_8h.html" title=" " alt="" coords="1786,537,1882,564"/>
+<area shape="poly" title=" " alt="" coords="1642,487,1780,532,1775,531,1641,492"/>
+<area shape="rect" title=" " alt="" coords="1581,612,1668,640"/>
+<area shape="poly" title=" " alt="" coords="1799,564,1677,609,1675,604,1794,565"/>
+<area shape="poly" title=" " alt="" coords="1255,562,1234,567,1014,589,799,606,488,625,488,620,799,601,1014,584,1233,562,1249,562"/>
+<area shape="poly" title=" " alt="" coords="1291,564,1206,608,1204,603,1286,565"/>
+<area shape="poly" title=" " alt="" coords="331,269,263,277,177,289,99,309,70,321,52,336,45,350,45,363,52,396,58,450,68,494,77,512,90,530,107,546,130,562,164,580,200,594,275,612,346,621,406,626,401,626,345,626,274,618,198,599,161,585,127,567,103,550,86,533,73,515,63,496,53,451,47,396,40,363,39,349,48,333,68,317,98,304,176,284,262,271,335,266"/>
+<area shape="poly" title=" " alt="" coords="374,276,400,333,434,438,429,437,395,335,373,281"/>
+<area shape="poly" title=" " alt="" coords="331,269,260,276,171,288,89,308,58,321,38,336,19,365,10,394,9,421,15,449,28,476,45,504,90,563,111,583,134,603,128,603,107,587,86,566,41,507,23,479,10,450,4,422,5,393,15,363,34,333,55,316,87,303,170,283,260,271,336,266"/>
+<area shape="poly" title=" " alt="" coords="400,268,509,290,574,309,639,332,692,357,744,387,827,443,821,443,741,391,690,362,637,337,573,314,507,296,401,273"/>
+<area shape="rect" href="pprz__geodetic__int_8h.html" title="Paparazzi fixed point math for geodetic calculations." alt="" coords="61,343,212,388"/>
+<area shape="poly" title=" " alt="" coords="335,280,202,339,200,334,338,276"/>
+<area shape="rect" href="pprz__geodetic__float_8h.html" title="Paparazzi floating point math for geodetic calculations." alt="" coords="236,343,386,388"/>
+<area shape="poly" title=" " alt="" coords="361,276,333,331,328,328,358,280"/>
+<area shape="rect" href="pprz__orientation__conversion_8h.html" title="Generic orientation representation and conversions." alt="" coords="460,343,626,388"/>
+<area shape="poly" title=" " alt="" coords="391,276,494,334,489,335,390,281"/>
+<area shape="poly" title=" " alt="" coords="113,390,99,412,84,437,78,463,80,475,85,487,117,523,155,552,197,574,242,592,331,613,406,623,401,624,330,618,241,597,195,579,152,556,113,527,81,490,75,477,73,463,79,435,94,409,116,386"/>
+<area shape="poly" title=" " alt="" coords="200,385,225,393,386,446,381,449,224,399,201,391"/>
+<area shape="rect" href="pprz__geodetic_8h.html" title="Paparazzi generic macros for geodetic calculations." alt="" coords="96,452,220,480"/>
+<area shape="poly" title=" " alt="" coords="142,385,154,438,149,437,140,390"/>
+<area shape="poly" title=" " alt="" coords="309,385,308,424,309,470,318,518,327,542,339,563,352,579,369,591,407,613,402,612,366,596,349,582,334,566,322,544,313,520,304,470,303,424,307,390"/>
+<area shape="poly" title=" " alt="" coords="387,381,449,393,758,448,753,451,448,399,387,386"/>
+<area shape="poly" title=" " alt="" coords="275,390,192,446,189,442,279,386"/>
+<area shape="poly" title=" " alt="" coords="458,389,387,416,358,430,340,445,336,470,339,508,351,563,376,589,408,610,403,609,373,593,346,566,334,509,331,469,335,443,355,426,385,411,463,386"/>
+<area shape="poly" title=" " alt="" coords="523,386,465,444,462,440,518,389"/>
+<area shape="poly" title=" " alt="" coords="611,385,801,447,795,448,611,391"/>
+<area shape="poly" title=" " alt="" coords="1217,192,1314,255,1422,332,1541,434,1536,433,1419,336,1311,259,1216,197"/>
+<area shape="rect" href="stabilization_8h.html" title="General stabilization interface for rotorcrafts." alt="" coords="1008,242,1158,286"/>
+<area shape="poly" title=" " alt="" coords="1145,193,1113,232,1110,228,1140,196"/>
+<area shape="poly" title=" " alt="" coords="1047,286,977,329,974,324,1043,288"/>
+<area shape="poly" title=" " alt="" coords="1093,285,1113,341,1128,416,1129,456,1125,496,1112,533,1090,566,1063,575,1006,584,833,601,488,625,488,620,833,596,1005,579,1062,570,1087,562,1108,531,1120,495,1124,456,1123,417,1108,343,1091,289"/>
+<area shape="poly" title=" " alt="" coords="1005,282,910,307,804,337,721,366,639,399,493,449,491,444,637,393,719,361,802,332,909,302,1010,281"/>
+<area shape="poly" title=" " alt="" coords="1079,285,1058,342,1041,372,1018,398,973,429,925,450,923,445,971,424,1015,394,1036,368,1053,339,1075,288"/>
+<area shape="poly" title=" " alt="" coords="1111,284,1168,327,1246,381,1337,438,1435,486,1511,513,1589,534,1584,533,1510,518,1433,491,1335,442,1243,386,1164,331,1109,290"/>
+<area shape="poly" title=" " alt="" coords="1666,387,1610,436,1608,431,1661,389"/>
+<area shape="poly" title=" " alt="" coords="1690,386,1685,523,1681,519,1686,390"/>
+<area shape="rect" title=" " alt="" coords="1730,452,1889,480"/>
+<area shape="poly" title=" " alt="" coords="1716,385,1785,443,1780,442,1714,390"/>
+<area shape="poly" title=" " alt="" coords="1221,479,1187,525,1162,548,1133,567,1094,577,1027,587,841,604,488,625,488,620,841,599,1027,581,1093,572,1131,562,1159,544,1183,522,1217,482"/>
+<area shape="poly" title=" " alt="" coords="1200,480,1086,533,1085,527,1195,481"/>
+<area shape="poly" title=" " alt="" coords="1261,478,1391,534,1442,562,1506,587,1569,609,1564,608,1504,592,1439,567,1389,539,1260,483"/>
+<area shape="rect" title=" " alt="" coords="1452,537,1578,564"/>
+<area shape="poly" title=" " alt="" coords="1274,478,1457,532,1452,532,1273,483"/>
 </map>
 </div>
 </div>
@@ -257,9 +262,9 @@ Functions</h2></td></tr>
 <p>Airspeed that will be used in the turning speed calculation (m/s). </p>
 <p>This variable is for calculation of the turn speed, and does not influence the airspeed. With a higher speed, the vehicle will turn less in a turn with the same roll. </p>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00050">50</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00051">51</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
 
 </div>
 </div>
@@ -275,9 +280,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00036">36</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00037">37</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00057">get_rc_roll()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00081">get_rc_roll_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00058">get_rc_roll()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00082">get_rc_roll_f()</a>.</p>
 
 </div>
 </div>
@@ -293,9 +298,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00040">40</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00041">41</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00065">get_rc_pitch()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00088">get_rc_pitch_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00066">get_rc_pitch()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00089">get_rc_pitch_f()</a>.</p>
 
 </div>
 </div>
@@ -317,9 +322,9 @@ Functions</h2></td></tr>
 <div class="line">   rc-&gt;values[<a class="code hl_define" href="rc__datalink_8h.html#a0a504ca751f60fabf7900b13916561a6">RADIO_YAW</a>] &lt; -STABILIZATION_ATTITUDE_DEADBAND_R)</div>
 <div class="ttc" id="arc__datalink_8h_html_a0a504ca751f60fabf7900b13916561a6"><div class="ttname"><a href="rc__datalink_8h.html#a0a504ca751f60fabf7900b13916561a6">RADIO_YAW</a></div><div class="ttdeci">#define RADIO_YAW</div><div class="ttdef"><b>Definition</b> <a href="rc__datalink_8h_source.html#l00040">rc_datalink.h:40</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00053">53</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00054">54</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
 
 </div>
 </div>
@@ -347,11 +352,11 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00065">65</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00066">66</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00211">ANGLE_BFP_OF_REAL</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00040">STABILIZATION_ATTITUDE_DEADBAND_E</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00211">ANGLE_BFP_OF_REAL</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00041">STABILIZATION_ATTITUDE_DEADBAND_E</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
 <div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
@@ -394,11 +399,11 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00088">88</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00089">89</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00040">STABILIZATION_ATTITUDE_DEADBAND_E</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
+<p class="reference">References <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00039">RADIO_PITCH</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00041">STABILIZATION_ATTITUDE_DEADBAND_E</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00445">stabilization_attitude_read_rc_roll_pitch_earth_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00427">stabilization_attitude_read_rc_roll_pitch_quat_f()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00446">stabilization_attitude_read_rc_roll_pitch_earth_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00428">stabilization_attitude_read_rc_roll_pitch_quat_f()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
 <div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary" style="display:block;">
 </div>
@@ -455,11 +460,11 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00057">57</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00058">58</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00211">ANGLE_BFP_OF_REAL</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00036">STABILIZATION_ATTITUDE_DEADBAND_A</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00211">ANGLE_BFP_OF_REAL</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00037">STABILIZATION_ATTITUDE_DEADBAND_A</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
 <div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
@@ -502,11 +507,11 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00081">81</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00082">82</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00036">STABILIZATION_ATTITUDE_DEADBAND_A</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
+<p class="reference">References <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00038">RADIO_ROLL</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00037">STABILIZATION_ATTITUDE_DEADBAND_A</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00445">stabilization_attitude_read_rc_roll_pitch_earth_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00427">stabilization_attitude_read_rc_roll_pitch_quat_f()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00446">stabilization_attitude_read_rc_roll_pitch_earth_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00428">stabilization_attitude_read_rc_roll_pitch_quat_f()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
 <div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
@@ -563,11 +568,11 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00073">73</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00074">74</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
 <p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00211">ANGLE_BFP_OF_REAL</a>, <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00040">RADIO_YAW</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
 <div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
@@ -610,11 +615,11 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00095">95</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00096">96</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
 <p class="reference">References <a class="el" href="paparazzi_8h_source.html#l00008">MAX_PPRZ</a>, <a class="el" href="rc__datalink_8h_source.html#l00040">RADIO_YAW</a>, and <a class="el" href="radio__control_8h_source.html#l00067">RadioControl::values</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
 <div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
@@ -659,11 +664,11 @@ Functions</h2></td></tr>
 
 <p>Get attitude heading as float (avoiding jumps). </p>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00235">235</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00236">236</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
 <p class="reference">References <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00085">FloatEulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00086">FloatEulers::theta</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00419">guidance_indi_run()</a>, <a class="el" href="stabilization__attitude__euler__float_8c_source.html#l00131">stabilization_attitude_enter()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__indi__hybrid_8c_source.html#l00420">guidance_indi_run()</a>, <a class="el" href="stabilization__attitude__euler__float_8c_source.html#l00131">stabilization_attitude_enter()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
 <div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary" style="display:block;">
 </div>
@@ -733,11 +738,11 @@ Functions</h2></td></tr>
 
 <p>Get attitude heading as int (avoiding jumps). </p>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00219">219</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00220">220</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
 <p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00212">ANGLE_FLOAT_OF_BFP</a>, <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00119">INT32_ANGLE_PI_2</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00154">INT32_TRIG_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00226">INT_MULT_RSHIFT</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00147">Int32Eulers::phi</a>, <a class="el" href="pprz__trig__int_8h_source.html#l00111">PPRZ_ITRIG_SIN</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00149">Int32Eulers::psi</a>, <a class="el" href="state_8h_source.html#l01307">stateGetNedToBodyEulers_i()</a>, and <a class="el" href="pprz__algebra__int_8h_source.html#l00148">Int32Eulers::theta</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="guidance__flip_8c_source.html#l00056">guidance_flip_enter()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>, and <a class="el" href="stabilization__indi__simple_8c_source.html#l00248">stabilization_indi_enter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="guidance__flip_8c_source.html#l00056">guidance_flip_enter()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>, and <a class="el" href="stabilization__indi__simple_8c_source.html#l00248">stabilization_indi_enter()</a>.</p>
 <div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
@@ -803,7 +808,7 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00102">102</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00103">103</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
 <p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00039">AttitudeRCInput::care_free_heading</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00525">FLOAT_EULERS_ZERO</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00368">float_quat_identity()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00041">AttitudeRCInput::last_ts</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00038">AttitudeRCInput::rc_eulers</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00037">AttitudeRCInput::rc_quat</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00040">AttitudeRCInput::transition_theta_offset</a>.</p>
 
@@ -870,11 +875,11 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00445">445</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00446">446</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00088">get_rc_pitch_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00081">get_rc_roll_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00064">FloatQuat::qi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00065">FloatQuat::qx</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00066">FloatQuat::qy</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00067">FloatQuat::qz</a>.</p>
+<p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00089">get_rc_pitch_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00082">get_rc_roll_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00064">FloatQuat::qi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00065">FloatQuat::qx</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00066">FloatQuat::qy</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00067">FloatQuat::qz</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00169">stabilization_attitude_read_rc_setpoint_earth_bound()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00170">stabilization_attitude_read_rc_setpoint_earth_bound()</a>.</p>
 <div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-13-summary" class="dynsummary" style="display:block;">
 </div>
@@ -938,11 +943,11 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00427">427</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00428">428</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00568">float_quat_of_orientation_vect()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00088">get_rc_pitch_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00081">get_rc_roll_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00568">float_quat_of_orientation_vect()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00089">get_rc_pitch_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00082">get_rc_roll_f()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00055">FloatVect3::x</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00056">FloatVect3::y</a>, and <a class="el" href="pprz__algebra__float_8h_source.html#l00057">FloatVect3::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00119">stabilization_attitude_read_rc_setpoint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00120">stabilization_attitude_read_rc_setpoint()</a>.</p>
 <div id="dynsection-15" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-15-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1025,9 +1030,9 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00119">119</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00120">120</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00039">AttitudeRCInput::care_free_heading</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00328">float_quat_comp()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00336">float_quat_comp_inv()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00352">float_quat_comp_norm_shortest()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00383">float_quat_normalize()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00559">float_quat_of_axis_angle()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra_8h_source.html#l00596">QUAT_COPY</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00038">AttitudeRCInput::rc_eulers</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00037">AttitudeRCInput::rc_quat</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00427">stabilization_attitude_read_rc_roll_pitch_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>, and <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>.</p>
+<p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00039">AttitudeRCInput::care_free_heading</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00328">float_quat_comp()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00336">float_quat_comp_inv()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00352">float_quat_comp_norm_shortest()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00383">float_quat_normalize()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00559">float_quat_of_axis_angle()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra_8h_source.html#l00596">QUAT_COPY</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00038">AttitudeRCInput::rc_eulers</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00037">AttitudeRCInput::rc_quat</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00428">stabilization_attitude_read_rc_roll_pitch_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>, and <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="stabilization_8c_source.html#l00172">stabilization_attitude_read_rc()</a>.</p>
 <div id="dynsection-17" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -1152,9 +1157,9 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00169">169</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00170">170</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00328">float_quat_comp()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00383">float_quat_normalize()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00559">float_quat_of_axis_angle()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra_8h_source.html#l00596">QUAT_COPY</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00038">AttitudeRCInput::rc_eulers</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00037">AttitudeRCInput::rc_quat</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00445">stabilization_attitude_read_rc_roll_pitch_earth_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00040">AttitudeRCInput::transition_theta_offset</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__float_8c_source.html#l00328">float_quat_comp()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00383">float_quat_normalize()</a>, <a class="el" href="pprz__algebra__float_8c_source.html#l00559">float_quat_of_axis_angle()</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra_8h_source.html#l00596">QUAT_COPY</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00038">AttitudeRCInput::rc_eulers</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00037">AttitudeRCInput::rc_quat</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00446">stabilization_attitude_read_rc_roll_pitch_earth_quat_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00040">AttitudeRCInput::transition_theta_offset</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="stabilization_8c_source.html#l00172">stabilization_attitude_read_rc()</a>.</p>
 <div id="dynsection-19" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
@@ -1269,11 +1274,11 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>attitude setpoint in eulers (int) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">259</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">260</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00211">ANGLE_BFP_OF_REAL</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00212">ANGLE_FLOAT_OF_BFP</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00050">COORDINATED_TURN_AIRSPEED</a>, <a class="el" href="pprz__algebra_8h_source.html#l00715">EULERS_BFP_OF_REAL</a>, <a class="el" href="pprz__algebra_8h_source.html#l00709">EULERS_FLOAT_OF_BFP</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00065">get_rc_pitch()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00057">get_rc_roll()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00073">get_rc_yaw()</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00116">INT32_ANGLE_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00126">INT32_ANGLE_NORMALIZE</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00226">INT_MULT_RSHIFT</a>, <a class="el" href="oneloop__nB_8c_source.html#l00270">max_phi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00147">Int32Eulers::phi</a>, <a class="el" href="pprz__trig__int_8h_source.html#l00112">PPRZ_ITRIG_COS</a>, <a class="el" href="pprz__trig__int_8h_source.html#l00111">PPRZ_ITRIG_SIN</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00149">Int32Eulers::psi</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00219">stabilization_attitude_get_heading_i()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>, <a class="el" href="state_8h_source.html#l01307">stateGetNedToBodyEulers_i()</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00148">Int32Eulers::theta</a>, <a class="el" href="rotorcraft_2autopilot__rc__helpers_8h_source.html#l00057">THROTTLE_STICK_DOWN_FROM_RC</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00053">YAW_DEADBAND_EXCEEDED</a>.</p>
+<p class="reference">References <a class="el" href="pprz__algebra__int_8h_source.html#l00211">ANGLE_BFP_OF_REAL</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00212">ANGLE_FLOAT_OF_BFP</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00051">COORDINATED_TURN_AIRSPEED</a>, <a class="el" href="pprz__algebra_8h_source.html#l00715">EULERS_BFP_OF_REAL</a>, <a class="el" href="pprz__algebra_8h_source.html#l00709">EULERS_FLOAT_OF_BFP</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00066">get_rc_pitch()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00058">get_rc_roll()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00074">get_rc_yaw()</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00116">INT32_ANGLE_FRAC</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00126">INT32_ANGLE_NORMALIZE</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00226">INT_MULT_RSHIFT</a>, <a class="el" href="oneloop__nB_8c_source.html#l00271">max_phi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00147">Int32Eulers::phi</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="pprz__trig__int_8h_source.html#l00112">PPRZ_ITRIG_COS</a>, <a class="el" href="pprz__trig__int_8h_source.html#l00111">PPRZ_ITRIG_SIN</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00149">Int32Eulers::psi</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00220">stabilization_attitude_get_heading_i()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>, <a class="el" href="state_8h_source.html#l01307">stateGetNedToBodyEulers_i()</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00148">Int32Eulers::theta</a>, <a class="el" href="rotorcraft_2autopilot__rc__helpers_8h_source.html#l00057">THROTTLE_STICK_DOWN_FROM_RC</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00054">YAW_DEADBAND_EXCEEDED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ctrl__module__outerloop__demo_8c_source.html#l00060">guidance_module_enter()</a>, <a class="el" href="ctrl__module__outerloop__demo_8c_source.html#l00072">guidance_module_run()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00259">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ctrl__module__outerloop__demo_8c_source.html#l00060">guidance_module_enter()</a>, <a class="el" href="ctrl__module__outerloop__demo_8c_source.html#l00072">guidance_module_run()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00260">stabilization_attitude_read_rc_setpoint_eulers()</a>.</p>
 <div id="dynsection-21" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-21-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1369,11 +1374,11 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>attitude setpoint in eulers (float) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">349</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">350</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
-<p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00050">COORDINATED_TURN_AIRSPEED</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00099">FLOAT_ANGLE_NORMALIZE</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00088">get_rc_pitch_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00081">get_rc_roll_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00095">get_rc_yaw_f()</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="oneloop__nB_8c_source.html#l00270">max_phi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00147">Int32Eulers::phi</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00149">Int32Eulers::psi</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00235">stabilization_attitude_get_heading_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00148">Int32Eulers::theta</a>, <a class="el" href="rotorcraft_2autopilot__rc__helpers_8h_source.html#l00057">THROTTLE_STICK_DOWN_FROM_RC</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00053">YAW_DEADBAND_EXCEEDED</a>.</p>
+<p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00051">COORDINATED_TURN_AIRSPEED</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00099">FLOAT_ANGLE_NORMALIZE</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00089">get_rc_pitch_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00082">get_rc_roll_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00096">get_rc_yaw_f()</a>, <a class="el" href="sys__time_8h_source.html#l00241">get_sys_time_float()</a>, <a class="el" href="wedgebug_8c_source.html#l00258">heading</a>, <a class="el" href="oneloop__nB_8c_source.html#l00271">max_phi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00147">Int32Eulers::phi</a>, <a class="el" href="pprz__isa_8h_source.html#l00056">PPRZ_ISA_GRAVITY</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00149">Int32Eulers::psi</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00236">stabilization_attitude_get_heading_f()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="pprz__algebra__int_8h_source.html#l00148">Int32Eulers::theta</a>, <a class="el" href="rotorcraft_2autopilot__rc__helpers_8h_source.html#l00057">THROTTLE_STICK_DOWN_FROM_RC</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00054">YAW_DEADBAND_EXCEEDED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00119">stabilization_attitude_read_rc_setpoint()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00169">stabilization_attitude_read_rc_setpoint_earth_bound()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00349">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00120">stabilization_attitude_read_rc_setpoint()</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00170">stabilization_attitude_read_rc_setpoint_earth_bound()</a>, and <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00350">stabilization_attitude_read_rc_setpoint_eulers_f()</a>.</p>
 <div id="dynsection-23" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-23-summary" class="dynsummary" style="display:block;">
 </div>
@@ -1448,7 +1453,7 @@ Functions</h2></td></tr>
 <p>reset the heading for care-free mode to current heading </p>
 <p>Reset care free heading to current heading. </p>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00211">211</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00212">212</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
 <p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00039">AttitudeRCInput::care_free_heading</a>, <a class="el" href="pprz__algebra__float_8h_source.html#l00087">FloatEulers::psi</a>, and <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>.</p>
 
@@ -1512,7 +1517,7 @@ Functions</h2></td></tr>
 <p>reset to current state </p>
 <p>Reset rc input to current state. </p>
 
-<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00200">200</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html#l00201">201</a> of file <a class="el" href="stabilization__attitude__rc__setpoint_8c_source.html">stabilization_attitude_rc_setpoint.c</a>.</p>
 
 <p class="reference">References <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00038">AttitudeRCInput::rc_eulers</a>, <a class="el" href="stabilization__attitude__rc__setpoint_8h_source.html#l00037">AttitudeRCInput::rc_quat</a>, <a class="el" href="state_8h_source.html#l01325">stateGetNedToBodyEulers_f()</a>, <a class="el" href="state_8h_source.html#l01331">stateGetNedToBodyEulersZxy_f()</a>, and <a class="el" href="state_8h_source.html#l01313">stateGetNedToBodyQuat_f()</a>.</p>
 
