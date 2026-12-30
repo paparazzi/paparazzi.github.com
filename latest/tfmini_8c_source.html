@@ -256,67 +256,68 @@ $(function(){initNavTree('tfmini_8c_source.html','',''); });
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.strength = <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.raw_strength;</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>        <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.mode = <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.raw_mode;</div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>        <span class="comment">// When the distance is valid</span></div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance != 0xFFFF) {</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>          <span class="comment">// compensate AGL measurement for body rotation</span></div>
-<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>          <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.compensate_rotation) {</div>
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>            <span class="comment">// If it is a rover, we need to compensate the distance</span></div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.is_rover) {</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>              <span class="keywordtype">float</span> theta = <a class="code hl_function" href="group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682">stateGetNedToBodyEulers_f</a>()-&gt;<a class="code hl_variable" href="group__math__algebra__float.html#a98f8790d7dbb4d3ef03e99cdf27f844e">theta</a>;</div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>              <span class="keywordtype">float</span> ground_distance;</div>
-<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>              <span class="keywordflow">if</span> (fabs(theta) &lt; 0.01) {</div>
-<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>                ground_distance = 100;  <span class="comment">// If it is 0 it is straight</span></div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>              } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>                ground_distance = <a class="code hl_variable" href="tfmini_8c.html#a4a1ece89cf36140e30899e486d7e3f61">lidar_height</a> / sinf(-theta) - <a class="code hl_variable" href="tfmini_8c.html#aed6b26905fac19b45c76e9e3c8a6a425">lidar_offset</a>;</div>
-<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>              }</div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span> </div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>              <span class="keywordflow">if</span> ((<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance &gt;= ground_distance) &amp;&amp; (ground_distance &gt; 0)) {</div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>                <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance = 0;</div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>              }</div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>            }</div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>            <span class="comment">// If it is not a rover (like a drone), we need to compensate the distance differently</span></div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>            <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>              <span class="keywordtype">float</span> phi = <a class="code hl_function" href="group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682">stateGetNedToBodyEulers_f</a>()-&gt;<a class="code hl_variable" href="group__math__algebra__float.html#a4b2c73d59e89d78354658b20058720e0">phi</a>;</div>
-<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>              <span class="keywordtype">float</span> theta = <a class="code hl_function" href="group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682">stateGetNedToBodyEulers_f</a>()-&gt;<a class="code hl_variable" href="group__math__algebra__float.html#a98f8790d7dbb4d3ef03e99cdf27f844e">theta</a>;</div>
-<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>              <span class="keywordtype">float</span> gain = (float)fabs((<span class="keywordtype">double</span>)(cosf(phi) * cosf(theta)));</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>              <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance = <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance * gain;</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>            }</div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>          }</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span> </div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>          <span class="comment">// Send the AGL message</span></div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>          <a class="code hl_function" href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">tfmini_send_abi</a>();</div>
-<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>        }</div>
-<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>      }</div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span> </div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>      <span class="comment">// Start reading again</span></div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>      <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.parse_status = <a class="code hl_enumvalue" href="tfmini_8h.html#aef932ce5433dd3f28f352c8353f4afd8a370d852bb875a862133026b54250cb77">TFMINI_PARSE_HEAD</a>;</div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>      <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span> </div>
-<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    <span class="keywordflow">default</span>:</div>
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>      <span class="comment">// Error, return to start</span></div>
-<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>      <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.parse_status = <a class="code hl_enumvalue" href="tfmini_8h.html#aef932ce5433dd3f28f352c8353f4afd8a370d852bb875a862133026b54250cb77">TFMINI_PARSE_HEAD</a>;</div>
-<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>      <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  }</div>
-<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>}</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>        <span class="comment">// When the distance is valid: TFmini Plus outputs 0 and TFmini-S outputs</span></div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>        <span class="comment">// 0xFFFF (-1), 0xFFFE (-2) or 0xFFFC (-4) for an invalid reading</span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.raw_dist != 0 &amp;&amp; <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.raw_dist &lt; 0xFFFC) {</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>          <span class="comment">// compensate AGL measurement for body rotation</span></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>          <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.compensate_rotation) {</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>            <span class="comment">// If it is a rover, we need to compensate the distance</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.is_rover) {</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>              <span class="keywordtype">float</span> theta = <a class="code hl_function" href="group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682">stateGetNedToBodyEulers_f</a>()-&gt;<a class="code hl_variable" href="group__math__algebra__float.html#a98f8790d7dbb4d3ef03e99cdf27f844e">theta</a>;</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>              <span class="keywordtype">float</span> ground_distance;</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>              <span class="keywordflow">if</span> (fabs(theta) &lt; 0.01) {</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>                ground_distance = 100;  <span class="comment">// If it is 0 it is straight</span></div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>              } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>                ground_distance = <a class="code hl_variable" href="tfmini_8c.html#a4a1ece89cf36140e30899e486d7e3f61">lidar_height</a> / sinf(-theta) - <a class="code hl_variable" href="tfmini_8c.html#aed6b26905fac19b45c76e9e3c8a6a425">lidar_offset</a>;</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>              }</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span> </div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>              <span class="keywordflow">if</span> ((<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance &gt;= ground_distance) &amp;&amp; (ground_distance &gt; 0)) {</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>                <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance = 0;</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>              }</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>            }</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>            <span class="comment">// If it is not a rover (like a drone), we need to compensate the distance differently</span></div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>            <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>              <span class="keywordtype">float</span> phi = <a class="code hl_function" href="group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682">stateGetNedToBodyEulers_f</a>()-&gt;<a class="code hl_variable" href="group__math__algebra__float.html#a4b2c73d59e89d78354658b20058720e0">phi</a>;</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>              <span class="keywordtype">float</span> theta = <a class="code hl_function" href="group__state__attitude.html#gaa4fb84e753baa3a8812b2bec33df4682">stateGetNedToBodyEulers_f</a>()-&gt;<a class="code hl_variable" href="group__math__algebra__float.html#a98f8790d7dbb4d3ef03e99cdf27f844e">theta</a>;</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>              <span class="keywordtype">float</span> gain = (float)fabs((<span class="keywordtype">double</span>)(cosf(phi) * cosf(theta)));</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>              <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance = <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance * gain;</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>            }</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>          }</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span> </div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>          <span class="comment">// Send the AGL message</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>          <a class="code hl_function" href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">tfmini_send_abi</a>();</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>        }</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>      }</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span> </div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>      <span class="comment">// Start reading again</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>      <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.parse_status = <a class="code hl_enumvalue" href="tfmini_8h.html#aef932ce5433dd3f28f352c8353f4afd8a370d852bb875a862133026b54250cb77">TFMINI_PARSE_HEAD</a>;</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span> </div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    <span class="keywordflow">default</span>:</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>      <span class="comment">// Error, return to start</span></div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>      <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.parse_status = <a class="code hl_enumvalue" href="tfmini_8h.html#aef932ce5433dd3f28f352c8353f4afd8a370d852bb875a862133026b54250cb77">TFMINI_PARSE_HEAD</a>;</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>  }</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>}</div>
 </div>
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span> </div>
 <div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span> </div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span><span class="comment">// Send the lidar message (AGL, and, if requested, OBSTACLE_DETECTION)</span></div>
-<div class="foldopen" id="foldopen00217" data-start="{" data-end="}">
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno"><a class="line" href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">  217</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">tfmini_send_abi</a>(<span class="keywordtype">void</span>)</div>
-<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>{</div>
-<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>  <a class="code hl_typedef" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> now_ts = <a class="code hl_function" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb">get_sys_time_usec</a>();</div>
-<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>  <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.update_agl) {</div>
-<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    AbiSendMsgAGL(<a class="code hl_define" href="abi__sender__ids_8h.html#ae8c253bf0c8e895700a3d1ca92635de8">AGL_LIDAR_TFMINI_ID</a>, now_ts, <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance);</div>
-<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>  }</div>
-<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span><span class="preprocessor">#ifndef USE_SERVO_LIDAR</span></div>
-<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>  <span class="comment">//send message (if there is not servo module)</span></div>
-<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>  AbiSendMsgOBSTACLE_DETECTION(<a class="code hl_define" href="abi__sender__ids_8h.html#ae8c253bf0c8e895700a3d1ca92635de8">AGL_LIDAR_TFMINI_ID</a>, <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance, 0, 0);</div>
-<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>}</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span> </div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span><span class="comment">// Send the lidar message (AGL, and, if requested, OBSTACLE_DETECTION)</span></div>
+<div class="foldopen" id="foldopen00218" data-start="{" data-end="}">
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno"><a class="line" href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">  218</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">tfmini_send_abi</a>(<span class="keywordtype">void</span>)</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>{</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>  <a class="code hl_typedef" href="vl53l1__types_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> now_ts = <a class="code hl_function" href="chibios_2mcu__periph_2sys__time__arch_8c.html#a7ddfef1f78a56c6b4c4c536b5d670bfb">get_sys_time_usec</a>();</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>  <span class="keywordflow">if</span> (<a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.update_agl) {</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    AbiSendMsgAGL(<a class="code hl_define" href="abi__sender__ids_8h.html#ae8c253bf0c8e895700a3d1ca92635de8">AGL_LIDAR_TFMINI_ID</a>, now_ts, <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>  }</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span><span class="preprocessor">#ifndef USE_SERVO_LIDAR</span></div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>  <span class="comment">//send message (if there is not servo module)</span></div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>  AbiSendMsgOBSTACLE_DETECTION(<a class="code hl_define" href="abi__sender__ids_8h.html#ae8c253bf0c8e895700a3d1ca92635de8">AGL_LIDAR_TFMINI_ID</a>, <a class="code hl_variable" href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a>.distance, 0, 0);</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>}</div>
 </div>
-<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span> </div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span> </div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span> </div>
 <div class="ttc" id="aabi_8h_html"><div class="ttname"><a href="abi_8h.html">abi.h</a></div><div class="ttdoc">Main include for ABI (AirBorneInterface).</div></div>
 <div class="ttc" id="aabi__sender__ids_8h_html_ae8c253bf0c8e895700a3d1ca92635de8"><div class="ttname"><a href="abi__sender__ids_8h.html#ae8c253bf0c8e895700a3d1ca92635de8">AGL_LIDAR_TFMINI_ID</a></div><div class="ttdeci">#define AGL_LIDAR_TFMINI_ID</div><div class="ttdef"><b>Definition</b> <a href="abi__sender__ids_8h_source.html#l00235">abi_sender_ids.h:235</a></div></div>
 <div class="ttc" id="abaro__MS5534A_8c_html_ade818037fd6c985038ff29656089758d"><div class="ttname"><a href="baro__MS5534A_8c.html#ade818037fd6c985038ff29656089758d">status</a></div><div class="ttdeci">static uint8_t status</div><div class="ttdef"><b>Definition</b> <a href="baro__MS5534A_8c_source.html#l00057">baro_MS5534A.c:57</a></div></div>
@@ -337,7 +338,7 @@ $(function(){initNavTree('tfmini_8c_source.html','',''); });
 <div class="ttc" id="atfmini_8c_html_a8242c40e35436569d901511998b1e6c2"><div class="ttname"><a href="tfmini_8c.html#a8242c40e35436569d901511998b1e6c2">tfmini_send_lidar</a></div><div class="ttdeci">static void tfmini_send_lidar(struct transport_tx *trans, struct link_device *dev)</div><div class="ttdoc">Downlink message lidar.</div><div class="ttdef"><b>Definition</b> <a href="#l00063">tfmini.c:63</a></div></div>
 <div class="ttc" id="atfmini_8c_html_acc2f57eb02b15674ee39a6739340bfb6"><div class="ttname"><a href="tfmini_8c.html#acc2f57eb02b15674ee39a6739340bfb6">tfmini</a></div><div class="ttdeci">struct TFMini tfmini</div><div class="ttdef"><b>Definition</b> <a href="#l00053">tfmini.c:53</a></div></div>
 <div class="ttc" id="atfmini_8c_html_ad16b319367765f99f0eec7ddbeb16fa4"><div class="ttname"><a href="tfmini_8c.html#ad16b319367765f99f0eec7ddbeb16fa4">LIDAR_OFFSET</a></div><div class="ttdeci">#define LIDAR_OFFSET</div><div class="ttdef"><b>Definition</b> <a href="#l00042">tfmini.c:42</a></div></div>
-<div class="ttc" id="atfmini_8c_html_ae05e02afa8ad8d0b4f57d7c188e8a519"><div class="ttname"><a href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">tfmini_send_abi</a></div><div class="ttdeci">void tfmini_send_abi(void)</div><div class="ttdef"><b>Definition</b> <a href="#l00217">tfmini.c:217</a></div></div>
+<div class="ttc" id="atfmini_8c_html_ae05e02afa8ad8d0b4f57d7c188e8a519"><div class="ttname"><a href="tfmini_8c.html#ae05e02afa8ad8d0b4f57d7c188e8a519">tfmini_send_abi</a></div><div class="ttdeci">void tfmini_send_abi(void)</div><div class="ttdef"><b>Definition</b> <a href="#l00218">tfmini.c:218</a></div></div>
 <div class="ttc" id="atfmini_8c_html_ae0b86051c41e1b41b79e0273c952fa07"><div class="ttname"><a href="tfmini_8c.html#ae0b86051c41e1b41b79e0273c952fa07">tfmini_init</a></div><div class="ttdeci">void tfmini_init(void)</div><div class="ttdoc">Initialization function.</div><div class="ttdef"><b>Definition</b> <a href="#l00077">tfmini.c:77</a></div></div>
 <div class="ttc" id="atfmini_8c_html_aed6b26905fac19b45c76e9e3c8a6a425"><div class="ttname"><a href="tfmini_8c.html#aed6b26905fac19b45c76e9e3c8a6a425">lidar_offset</a></div><div class="ttdeci">static float lidar_offset</div><div class="ttdef"><b>Definition</b> <a href="#l00050">tfmini.c:50</a></div></div>
 <div class="ttc" id="atfmini_8h_html"><div class="ttname"><a href="tfmini_8h.html">tfmini.h</a></div><div class="ttdoc">driver for the TFMini lidar</div></div>
